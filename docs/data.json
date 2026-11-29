@@ -1,6 +1,51 @@
 {
  "news": [
   {
+   "titel": "OpenAI verklagt Apple wegen Geschäftsgeheimnis-Diebstahl und Druck auf gemeinsame Zulieferer",
+   "kurz": "OpenAI hat bei einem kalifornischen Gericht eine Gegenklage gegen Apple eingereicht. Der Vorwurf: Apple habe Geschäftsgeheimnisse gestohlen und gemeinsame Zulieferer unter Druck gesetzt.",
+   "artikel": [
+    "OpenAI hat Apple vor einem Gericht in Kalifornien verklagt. Dem Konzern wird vorgeworfen, Geschäftsgeheimnisse gestohlen und Zulieferer, die mit beiden Firmen arbeiten, unter Druck gesetzt zu haben. Laut Financial Times wurde die Klage am vergangenen Freitag eingereicht.",
+    "## Hintergrund",
+    "Die Klage ist eine Reaktion auf eine eigene Klage von Apple aus dem Sommer. Apple hatte mehreren früheren Mitarbeitern vorgeworfen, vertrauliche Informationen an OpenAI weitergegeben zu haben. OpenAI kontert nun mit dem Vorwurf unfairer Geschäftspraktiken und will Apple vorwerfen, seine Marktmacht zu nutzen, um den Wettbewerb zu ersticken.",
+    "## Die Vorwürfe im Detail",
+    "Laut der Klageschrift soll Apple Beschäftigte ermutigen, Unternehmensdaten auf privaten Geräten zu speichern. Wer das Unternehmen verlassen will, werde dann mit genau dieser Praxis konfrontiert. Außerdem soll ein ehemaliger OpenAI-Mitarbeiter nach seinem Wechsel zu Apple Details zu Produktplänen und Zulieferern weitergegeben haben.",
+    "## Hintergrund zur Partnerschaft",
+    "Vor knapp zwei Jahren hatten beide Unternehmen noch eine öffentlichkeitswirksame Partnerschaft angekündigt, um ChatGPT in das iPhone zu integrieren. Inzwischen baut OpenAI eigene Geräte, die direkt mit Apple konkurrieren sollen. Dafür hat das Unternehmen das Studio „io“ des früheren Apple-Chefdesigners Jony Ive für 6,4 Milliarden US-Dollar übernommen.",
+    "Die Vorwürfe sind bisher nur Behauptungen in der Klageschrift. Ein Urteil gibt es noch nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers – The Decoder",
+     "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+    },
+    {
+     "titel": "Financial Times (als Quelle im Artikel genannt)",
+     "url": "https://www.ft.com"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer im Job mit vertraulichen Daten arbeitet, sollte prüfen, ob Firmendaten auf privaten Geräten gespeichert werden dürfen.",
+    "Wer Rechtsstreitigkeiten rund um KI verfolgt, kann Klageschriften und Berichte dazu gezielt vergleichen."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-07-17",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Klage: OpenAI gegen Apple",
+    "zeilen": [
+     "> Gericht: Kalifornien",
+     "✓ Gegenklage eingereicht",
+     "⚠ Vorwürfe noch nicht bewiesen",
+     "- Geschäftsgeheimnisse (Vorwurf)",
+     "+ Zulieferer unter Druck (Vorwurf)",
+     "● Status: laufend"
+    ]
+   },
+   "id": "openai-verklagt-apple-wegen-geschaftsgeheimnis-diebstahl-und",
+   "hinzugefuegt": "2026-11-29T07:07:29Z"
+  },
+  {
    "titel": "Studie: Tests für KI-Überwacher prüfen die Sicherheit nur begrenzt",
    "kurz": "Ein Forschungsbericht des britischen AI Security Institute stellt in Frage, was simulierte Sabotage-Tests für KI-Überwachungssysteme tatsächlich belegen. Unter optimierten Angriffen stieg die Fehlerquote eines Monitors von unter einem Prozent auf fast 23 Prozent.",
    "artikel": [
@@ -25288,8 +25333,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-11-29T00:04:00Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-11-29T07:07:29Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-11-28T18:46:53Z"
  }
 }
