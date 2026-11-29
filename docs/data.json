@@ -1,6 +1,49 @@
 {
  "news": [
   {
+   "titel": "KI findet in 22 Minuten Lösung für Archiv-Rätsel über einen Skizzenbuch-Zeichner von 1808",
+   "kurz": "Der kanadische Historiker Mark Humphries nutzte das KI-Modell GPT-6.2 Astra, um den Urheber eines anonymen Skizzenbuchs aus dem Jahr 1808 zu finden. Die Debatte in der Geschichtswissenschaft dreht sich nun darum, ob KI das Fach ähnlich verändern könnte wie die Mathematik.",
+   "artikel": [
+    "Der kanadische Historiker Mark Humphries stieß 2022 in Yales Bibliothekskatalog auf ein anonymes Skizzenbuch. Es dokumentiert eine Hin- und Rückreise von Montreal nach Fort William am Lake Superior im Jahr 1808. Die Route war damals stark befahren, weshalb auch mehrere tausend Personen als Zeichner infrage kamen. Humphries hatte Jahre erfolglos versucht, den Künstler zu identifizieren.",
+    "## Der Versuch mit GPT-6.2 Astra",
+    "Humphries testete das Modell GPT-6.2 Astra laut Bericht ab Ende Oktober über die ChatGPT-Windows-App, öffentlich veröffentlicht wurde es am 17. November. Er fütterte es mit den digitalisierten Seiten des Skizzenbuchs, einem eigenen Fachaufsatz und zwei möglichen Künstlern. Genutzt wurden die höchste Denkstufe „Ultra“ sowie der „Goal Mode“, bei dem das Modell länger eigenständig arbeitet. Nach 22 Minuten nannte es einen bis dahin unbekannten Namen: Louis-Guy-Charles-Guillaume de Rohan-Chabot (1780 bis 1875), ein französischer Adliger im Exil, der 1808 als britischer Offizier in Kanada diente.",
+    "Laut Humphries verwarf das Modell beide eigenen Kandidaten, weil die datierten Zeichnungen belegten, dass diese zu den fraglichen Zeitpunkten an anderen Orten waren. Im Tagebuch des Pelzhändlers Joseph Frobisher fand es einen Vermerk, dass Chabot am 6. Juni 1808 nach Fort William aufbrach. Eine Zeichnung am Ottawa River ist fünf Tage später datiert. Ein Brief aus derselben Zeit verortet Chabot Mitte Juni in Fort St. Joseph, das auch im Skizzenbuch zu sehen ist.",
+    "## Das gefundene Reisetagebuch",
+    "Das Modell verwies außerdem auf eine Fußnote in einer Dissertation von 2014 der Historikerin Juliette Reboul über französische Émigrés. Wie die KI genau auf diese Fußnote kam, ist laut Humphries unklar. Das Modell empfahl, das Tagebuch Chabots anzufordern, das auf Mikrofilm archiviert ist. Humphries erhielt beide Teile von einem französischen Familienarchiv und aus dem Archiv der Cleveland State University. Die Handschrift stimme mit den Bildunterschriften im Skizzenbuch überein, Route und Daten passten ebenfalls. Entscheidend war ein Eintrag vom 18. Juni 1808, in dem Chabot notiert, er habe Fort St. Joseph skizziert. Der zweite Teil des Tagebuchs, rund 162 Notizbuchseiten, war der Pelzhandelsforschung bislang unbekannt.",
+    "## Einordnung und Vergleich",
+    "Humphries lobt, dass das Modell das Problem von zwei Seiten zugleich angehen konnte. Mit demselben Prompt testete er auch Claude Fable 5.2 von Anthropic (eine Herstellerangabe im Bericht). Es fand nach rund 35 Minuten ebenfalls Chabot, entdeckte aber das Reisetagebuch nicht. GPT-6.2 Astra zweifelte dagegen teils übermäßig an der Zuschreibung, weil das Tagebuch unsigniert ist. Humphries sieht darin eine Schwäche, die den Aufbau eigener Erkenntnisse erschweren könne.",
+    "Humphries vergleicht die Lage mit der Mathematik, wo KI-Modelle vor etwa einem Jahr erstmals offene Erdős-Probleme lösten. Er erwartet, dass Historiker bis Frühjahr oder Sommer 2027 verunsichert sein werden. Anders als Mathematiker suchten Historiker jedoch keine einzige universelle Wahrheit, sondern deuteten die Vergangenheit immer wieder neu. Andere Historiker halten das Auffinden von Quellen nur für eine Voraussetzung echter historischer Interpretation."
+   ],
+   "quellen": [
+    {
+     "titel": "AI's 22-minute archive find has historians wondering whether their math moment has arrived (The Decoder)",
+     "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Historiker oder Forschende können KI-Modelle nutzen, um verstreute Hinweise in digitalisierten Quellen zu verknüpfen.",
+    "Privatpersonen mit Familien- oder Archivfragen können KI als Ideengeber für Recherchewege nutzen, müssen Ergebnisse aber immer prüfen.",
+    "Man sollte Modellvorschläge wie Fundstellen stets im Original verifizieren, wie es Humphries mit dem Mikrofilm getan hat."
+   ],
+   "bereich": "Text",
+   "datum": "2026-11-17",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "GPT-6.2 Astra – Archivrecherche",
+    "zeilen": [
+     "> Skizzenbuch 1808 + Fachaufsatz eingegeben",
+     "● Denkstufe Ultra, Goal Mode aktiv",
+     "✓ Kandidat identifiziert nach 22 Minuten",
+     "⚠ Zuschreibung unsigniert, Modell zweifelt",
+     "+ Reisetagebuch aus Archiv bestätigt",
+     "● Status: Hypothese belegt"
+    ]
+   },
+   "id": "ki-findet-in-22-minuten-losung-fur-archiv-ratsel-uber-einen-",
+   "hinzugefuegt": "2026-11-29T16:18:58Z"
+  },
+  {
    "titel": "OpenAI verklagt Apple wegen Geschäftsgeheimnis-Diebstahl und Druck auf gemeinsame Zulieferer",
    "kurz": "OpenAI hat bei einem kalifornischen Gericht eine Gegenklage gegen Apple eingereicht. Der Vorwurf: Apple habe Geschäftsgeheimnisse gestohlen und gemeinsame Zulieferer unter Druck gesetzt.",
    "artikel": [
@@ -19522,6 +19565,56 @@
  ],
  "projekte": [
   {
+   "titel": "Amateure nutzen OpenAI-Werkzeuge für die Suche nach neuen Exoplaneten in alten NASA-Daten",
+   "kurz": "Zwei Hobbyastronomen haben mit KI-Werkzeugen von OpenAI öffentlich verfügbare Teleskopdaten der NASA durchsucht. Ein Experte hat zwei ihrer Funde unabhängig bestätigt, ob dort tatsächlich Planeten sind, ist aber noch offen.",
+   "artikel": [
+    "## Zwei unabhängige Suchen",
+    "Zwei Hobbyastronomen haben gezielt nach Exoplaneten gesucht: Kevin Bond, Ingenieur bei OpenAI und Amateur-Astrofotograf, sowie Ethan Byrd, Gründer des E-Mail-Startups Primitive. Beide arbeiteten unabhängig voneinander und nutzten öffentlich zugängliche Daten von NASA-Teleskopen.",
+    "Gesucht wurde nach sogenannten Transits. Dabei zieht ein Planet vor seinem Stern vorbei und blockiert einen winzigen Teil des Sternenlichts. In der Lichtkurve zeigt sich das als kleine Delle. Wiederholt sich diese Delle in regelmäßigen Abständen, könnte ein Planet die Ursache sein.",
+    "## Bonds Suche in Kepler-Daten",
+    "Bond ließ Codex bestehende Suchmethoden vergleichen, zu einem Programm zusammenführen und prüfen, ob Änderungen den Suchlauf verbesserten. Ein KI-Agent durchsuchte die Lichtkurven von rund 100.000 Sternen aus der Kepler-Mission (2009 bis 2018), ein zweiter Agent prüfte die markierten Kandidaten genauer. Das Programm meldete über 200 Signale, darunter zehn von bereits bestätigten Planeten.",
+    "Zwei Sterne stachen heraus: KIC 5689121 im Sternbild Leier ist kühler als die Sonne und etwa halb so groß. Dort wiederholt sich die Delle alle 13,8 Tage, ein möglicher Planet wäre etwa 2,4-mal so groß wie die Erde. Bei KIC 6691030 wiederholt sich die Delle alle 4,8 Tage, was zu einem Planeten kleiner als Neptun passen würde. Ein Astronom des SETI-Instituts fand beide Signale in einer separaten Suche.",
+    "## Byrds Suche in TESS-Daten",
+    "Byrd ließ GPT-6.2 Astra zwei Suchen entwerfen: eine breite Suche nach Planetenkandidaten und eine, die nur die sogenannte habitable Zone betrachtet. Dort könnte auf einem Planeten mit passender Atmosphäre flüssiges Wasser vorkommen. Die Daten zu rund 19 Millionen Sternen stammen vom TESS-Satelliten, der 2018 gestartet wurde, sowie aus weiteren öffentlichen Archiven.",
+    "Der erste Lauf ergab 49 Kandidaten. Byrd schickte einen der stärksten an die TESS-Forscher, die ihn nun genauer untersuchen wollen. Weitere zwei will er einreichen, die Suche läuft noch.",
+    "## Vorsicht vor Fehlalarmen",
+    "Eine Delle im Sternenlicht beweist noch keinen Planeten, denn zwei sich gegenseitig verfinsternde Sterne erzeugen ähnliche Signale. Auch Temperaturschwankungen am Teleskop können Instrumente beeinflussen und einen Stern dunkler erscheinen lassen. Die Radialgeschwindigkeitsmethode misst dagegen, wie stark die Schwerkraft eines Planeten seinen Stern hin- und herzieht, und hilft so bei der Prüfung.",
+    "OpenAI sagt, Nachuntersuchungen könnten Monate oder Jahre dauern. Der SETI-Forscher Vishal Gajjar hält die ersten Prüfungen für ermutigend, meint aber, die Folgebeobachtungen müssten erst zeigen, was hinter den Signalen steckt."
+   ],
+   "quellen": [
+    {
+     "titel": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data (The Decoder)",
+     "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Lichtkurven öffentlicher NASA-Daten ansehen, um zu verstehen, wie Transits als kleine Helligkeitsdellen aussehen.",
+    "Die Arbeitsweise der Hobbyastronomen als Vorlage nehmen, um eigene Datenanalysen mit KI-Hilfe zu strukturieren.",
+    "Die Ergebnisse der Nachprüfungen verfolgen, bevor man Funde als echte Planeten betrachtet."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Planeten-Kandidaten je Suche",
+    "balken": [
+     {
+      "label": "Kepler-Suche (Bond)",
+      "wert": 200,
+      "anzeige": "über 200 Signale"
+     },
+     {
+      "label": "TESS-Suche (Byrd)",
+      "wert": 49,
+      "anzeige": "49 Kandidaten"
+     }
+    ]
+   },
+   "projekte": null,
+   "id": "amateure-nutzen-openai-werkzeuge-fur-die-suche-nach-neuen-ex",
+   "hinzugefuegt": "2026-11-29T16:18:58Z",
+   "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+  },
+  {
    "titel": "KI macht Self-Hosting wieder Spaß",
    "kurz": "Der Entwickler Jan-Lukas Else beschreibt, wie KI-Coding-Agenten den Aufwand für seine selbst betriebene Infrastruktur senken. Dadurch probiert er wieder mehr Neues aus und automatisiert Updates und Deployments.",
    "artikel": [
@@ -25333,8 +25426,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-11-29T07:07:29Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-11-29T16:18:58Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-11-28T18:46:53Z"
  }
 }
