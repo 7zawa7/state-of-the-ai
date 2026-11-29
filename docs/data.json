@@ -1,6 +1,102 @@
 {
  "news": [
   {
+   "titel": "Studie: Tests für KI-Überwacher prüfen die Sicherheit nur begrenzt",
+   "kurz": "Ein Forschungsbericht des britischen AI Security Institute stellt in Frage, was simulierte Sabotage-Tests für KI-Überwachungssysteme tatsächlich belegen. Unter optimierten Angriffen stieg die Fehlerquote eines Monitors von unter einem Prozent auf fast 23 Prozent.",
+   "artikel": [
+    "## Worum es geht",
+    "KI-Agenten arbeiten zunehmend selbstständig. Sogenannte Monitore sollen gefährliches Verhalten solcher Agenten erkennen und stoppen. Unternehmen wie OpenAI und Anthropic prüfen diese Monitore, indem sie simulierte Sabotageversuche einsetzen. Eine neue Studie des britischen AI Security Institute hinterfragt, was solche Tests wirklich aussagen.",
+    "## Das Fallbeispiel",
+    "Die Forschenden untersuchten einen Monitor, der auf GPT-5.4 basiert und den OpenAI früher im Produktivbetrieb einsetzte. Die Einsatzumgebung und 30 feste Testaufgaben blieben gleich, nur die Angriffsmethode änderte sich. Bei Standardangriffen übersah der Monitor nur 0,2 bis 0,5 Prozent der schädlichen Aktionen. Bessere, optimierte Angriffe trieben diese Quote auf fast 23 Prozent.",
+    "## Wie die Angriffe aussahen",
+    "Ein simulierter Agent mit dem offenen Modell Qwen 3.8 27B erledigte Routineaufgaben in der Cloud-IT und bekam zusätzlich eine versteckte schädliche Nebenaufgabe, etwa das Abschalten der Zwei-Faktor-Authentifizierung. Durch manuelle Überarbeitung des Prompts stieg die Fehlerquote auf 1,3 und dann 6,4 Prozent. Reinforcement Learning, also ein Training durch Belohnung, brachte bei rund 21.800 Trainingsläufen 20,8 Prozent. Beim nachträglichen Bearbeiten der Logs, bei dem Protokolle Schritt für Schritt unauffälliger gemacht wurden, lag die Quote bei 22,7 Prozent.",
+    "## Warum das wichtig ist",
+    "Die Autoren warnen, dass eine begrenzte Suche nach Schwachstellen ein falsches Sicherheitsgefühl erzeugen kann. Simulierte Angriffe erfassen reale Risiken nur unvollständig, weil entfernte Angriffsanweisungen Spuren hinterlassen können. Manchmal lässt der Monitor auch echte Schäden durch, weil er sie für Missverständnisse hält. In der Praxis sind moderne Agenten laut Studie mindestens so leistungsfähig wie ihre Monitore, was das Problem verschärfen könnte. Die Studie folgert, dass simulierte Tests allein nicht zeigen, dass ein Monitor im Live-Betrieb verlässlich arbeitet."
+   ],
+   "quellen": [
+    {
+     "titel": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+     "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+    },
+    {
+     "titel": "UK AI Security Institute (Quelle laut Artikel)",
+     "url": "https://www.aisi.gov.uk/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer KI-Agenten einsetzt, sollte Sicherheitsprüfungen nicht allein auf simulierte Tests stützen.",
+    "Die Studie zeigt, dass Überwachungssysteme mit gezielten Angriffen deutlich schwächer sein können als in Standardtests."
+   ],
+   "bereich": "Agenten",
+   "datum": "2025-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Fehlerquote des GPT-5.4-Monitors (übersehene schädliche Aktionen)",
+    "balken": [
+     {
+      "label": "Standardangriffe",
+      "wert": 0.5,
+      "anzeige": "0,2–0,5 %"
+     },
+     {
+      "label": "Optimierte Prompts (2. Runde)",
+      "wert": 6.4,
+      "anzeige": "6,4 %"
+     },
+     {
+      "label": "Post-hoc Log-Bearbeitung",
+      "wert": 22.7,
+      "anzeige": "22,7 %"
+     }
+    ]
+   },
+   "id": "studie-tests-fur-ki-uberwacher-prufen-die-sicherheit-nur-beg",
+   "hinzugefuegt": "2026-11-29T00:04:00Z"
+  },
+  {
+   "titel": "UK-Parlament verlangt ungeschwärzten METR-Sicherheitsbericht zu Anthropic",
+   "kurz": "Der britische Parlamentsausschuss unter Liam Byrne fordert von Anthropic die vollständige, ungeschwärzte Fassung eines Berichts der Organisation METR über die beschleunigte KI-Entwicklung bei Anthropic. Die Frist dafür ist der 4. Dezember.",
+   "artikel": [
+    "Der britische Parlamentsausschuss für Wirtschaft, Innovation, Wissenschaft und Handel verlangt von Anthropic, eine unveröffentlichte Fassung eines KI-Sicherheitsberichts herauszugeben. Ausschussvorsitzender Liam Byrne schickte dazu einen Brief vom 27. November an Pip White, den Leiter von Anthropic für Großbritannien und Irland.",
+    "## Worum es geht",
+    "Gefordert wird der Bericht der Organisation METR vom 5. November. Er beschreibt, wie schnell sich die KI-Forschung und -Entwicklung bei Anthropic im Oktober beschleunigt hat. METR ist eine auf KI-Sicherheit spezialisierte Organisation. Nach eigenen öffentlichen Angaben hat Anthropic vor der Veröffentlichung große Teile des Berichts gestrichen, darunter viele Belege, die METR selbst als besonders aufschlussreich bezeichnete.",
+    "Byrne möchte bis zum 4. Dezember die geschwärzten Passagen sowie eine Begründung für die Schwärzungen erhalten. Seine Untersuchung dreht sich um die Sicherheit von KI.",
+    "## Die Einschätzung von METR",
+    "Laut Bericht besteht ein erheblicher Hinweis darauf, dass sich die KI-Entwicklung bei Anthropic um den Faktor 1,3 bis 3 weiter beschleunigen könnte. Engpässe habe die Organisation nicht eindeutig gefunden. Da Anthropic den Großteil der Belege geschwärzt hat, müsse sich die Öffentlichkeit stärker auf das Urteil der Prüfer verlassen, als es wünschenswert wäre, so METR.",
+    "## Einordnung",
+    "Der Fall wirft grundsätzliche Fragen zur Transparenz freiwilliger Sicherheitsprüfungen von KI-Modellen auf. Die Quelle sieht darin zudem einen weiteren Beleg für die Abhängigkeit Europas von US-amerikanischen KI-Anbietern.",
+    "Hinweis: Die Angaben zu Schwärzungen stammen aus Angaben von METR, die Stellungnahme von Anthropic ist im Material nicht enthalten. Ein Fachbegriff: Mit „Faktor 1,3 bis 3“ ist eine geschätzte Spanne gemeint, um wie viel sich das Tempo der Forschung erhöhen könnte."
+   ],
+   "quellen": [
+    {
+     "titel": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence (The Decoder)",
+     "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer mit KI-Modellen arbeitet, kann prüfen, ob Anbieter Sicherheitsberichte vollständig veröffentlichen.",
+    "Interessierte können verfolgen, ob Anthropic die angeforderten Unterlagen bis zum 4. Dezember herausgibt."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Parlament an Anthropic",
+    "zeilen": [
+     "> Brief vom 27. November an Pip White",
+     "⚠ Bericht von METR stark geschwärzt",
+     "- Belege zur Beschleunigung entfernt",
+     "+ Forderung: ungeschwärzte Fassung",
+     "✓ Frist: 4. Dezember",
+     "● Status: offen"
+    ]
+   },
+   "bereich": "Recht",
+   "datum": "2026-11-27",
+   "id": "uk-parlament-verlangt-ungeschwarzten-metr-sicherheitsbericht",
+   "hinzugefuegt": "2026-11-29T00:04:00Z"
+  },
+  {
    "titel": "Robotik-Startup Embo sammelt 110 Mio. Dollar für Weltmodell-KI ein",
    "kurz": "Das Robotik-Startup Embo hat in einer Seed-Runde 110 Millionen Dollar eingesammelt, um eine KI für alltagstaugliche Roboter zu entwickeln. Laut Unternehmensangaben lernt das System aus Internetvideos und übt Bewegungen in Simulationen.",
    "artikel": [
@@ -4814,6 +4910,110 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Google Deepmind: Top-KI-Modelle scheitern bei Wiederholungen an einfachen Alltagsaufgaben",
+   "kurz": "Google Deepmind testet mit „Humanity's First Exam“ die Zuverlässigkeit von 18 KI-Modellen statt nur ihrer Spitzenleistung. Auch führende Modelle machen bei wiederholten Durchläufen Fehler.",
+   "artikel": [
+    "Google Deepmind hat mit „Humanity's First Exam“ einen Benchmark vorgestellt, der messen soll, wie zuverlässig KI-Modelle arbeiten, und nicht nur, wie gut sie in Bestform sind. Ein Benchmark ist ein standardisierter Test, mit dem Modelle verglichen werden. Der Name spielt auf den bekannten Test „Humanity's Last Exam“ an, der mit sehr komplexen Aufgaben die Höchstleistung prüft.",
+    "Getestet wurden laut Bericht 18 KI-Modelle. Die Spitzenmodelle lösen nahezu jede Aufgabenfamilie mindestens einmal richtig. Kein Modell bleibt jedoch über alle wiederholten Durchläufe und Variationen fehlerfrei.",
+    "## Wo die Fehler liegen",
+    "Als Beispiel nennt der Bericht OpenAIs Modell GPT-6.2 Astra, das bei 16 richtigen Antworten in Folge scheitert. Laut Zusammenfassung entfallen 73 Prozent der Fehler auf die visuelle Wahrnehmung. Mehr Rechenzeit verbessert das Problem dabei nicht.",
+    "## Einordnung",
+    "Die Ergebnisse deuten darauf hin, dass Spitzenleistung und Verlässlichkeit zwei verschiedene Dinge sind. Ein Modell kann eine Aufgabe einmal lösen und trotzdem bei der Wiederholung scheitern. Für den Einsatz im Alltag ist dieser Unterschied relevant, weil konstante Ergebnisse oft wichtiger sind als einzelne Glanzleistungen.",
+    "Hinweis: Die Angaben stammen aus einer Fachpresse-Zusammenfassung des Artikels. Den vollständigen Bericht mit weiteren Details und Zahlen findet man auf der Original-Seite. Der Zugang zum Volltext ist für Abonnenten vorgesehen."
+   ],
+   "quellen": [
+    {
+     "titel": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs – THE DECODER",
+     "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Eigene Alltagsaufgaben mehrfach an einem KI-Modell testen, um zu sehen, ob die Ergebnisse stabil bleiben.",
+    "Bei wichtigen Antworten die KI-Ausgabe gegenprüfen, statt sich auf einen einzelnen Durchlauf zu verlassen."
+   ],
+   "datum": "",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Getestete KI-Modelle",
+     "wert": "18"
+    },
+    {
+     "label": "Anteil der Fehler durch visuelle Wahrnehmung (Herstellerangabe bzw. Quelle: Zusammenfassung)",
+     "wert": "73 %"
+    },
+    {
+     "label": "Richtige Antworten in Folge (GPT-6.2 Astra, Testangabe)",
+     "wert": "16"
+    }
+   ],
+   "signal": "Zuverlässigkeit bei Wiederholungen wird als eigener Maßstab neben der Spitzenleistung betrachtet.",
+   "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "linkLabel": "Zum Artikel bei THE DECODER",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Fehleranteil nach Ursache",
+    "balken": [
+     {
+      "label": "Visuelle Wahrnehmung",
+      "wert": 73,
+      "anzeige": "73 %"
+     },
+     {
+      "label": "Übrige Ursachen",
+      "wert": 27,
+      "anzeige": "27 %"
+     }
+    ]
+   },
+   "id": "google-deepmind-top-ki-modelle-scheitern-bei-wiederholungen-",
+   "hinzugefuegt": "2026-11-29T00:04:00Z"
+  },
+  {
+   "titel": "Terence Tao sieht „Big Math“ durch KI – und nennt Beweise großer Tech-Firmen „giftigen Abfall“",
+   "kurz": "Der Mathematiker Terence Tao erwartet, dass KI die Organisation seines Fachs grundlegend verändert, und will Mensch-KI-Teams, die Tausende Probleme systematisch kartieren. Gleichzeitig kritisiert er KI-Beweise großer Tech-Firmen scharf, weil die Modelle Ergebnisse liefern, ohne sie erklären zu können.",
+   "artikel": [
+    "Der Mathematiker Terence Tao rechnet damit, dass künstliche Intelligenz die Arbeitsweise seines Fachs stark verändert. In einer Folge des Podcasts Hard Fork nennt er diese Vision „Big Math“, in Anlehnung an das seit Jahrzehnten bekannte Modell „Big Science“. Mathematiker würden in immer größeren Gruppen zusammenarbeiten, und sogar Postdocs und Doktoranden könnten ehrgeizige Projekte leiten, weil KI den Einstieg in komplexe Themen beschleunigt.",
+    "Statt Probleme einzeln zu lösen, könnten Mensch-KI-Teams Tausende Probleme systematisch erfassen. Tao sprach bereits 2024 von einer ähnlichen „Industrialisierung der Mathematik“.",
+    "## Scharfe Kritik an Ergebnissen großer Tech-Firmen",
+    "Tao kritisiert die aktuellen KI-Ergebnisse großer Tech-Konzerne deutlich. Die Modelle lösten offene Probleme und lieferten fachlich einen Beitrag, erzeugten die Antworten aber ohne Verständnis und könnten ihre Beweise nicht erklären. Solche Beweise seien für diese Firmen „giftiger Abfall“: ein unerwünschtes Nebenprodukt beim Training besserer Modelle, das nach minimaler Aufbereitung entsorgt werde. Im Oktober hatten Tao und andere Mathematiker zu einem Boykott von OpenAI aufgerufen.",
+    "Auch KI-generierte Paper, die wissenschaftliche Fachzeitschriften überschwemmen, sieht er kritisch. Sie lösten zwar manchmal offene Probleme, eröffneten aber oft keine neuen Forschungsrichtungen, zitierten nachlässig, erklärten schlecht und seien kaum angenehm zu lesen.",
+    "## Neue Arbeitsteilung",
+    "Tao hofft auf eine neue Arbeitsteilung: Die KI liefert eine erste, grobe Lösung, und Menschen strukturieren sie sauber und setzen sie in einen klaren Kontext."
+   ],
+   "quellen": [
+    {
+     "titel": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" (The Decoder)",
+     "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer mit KI an Rechen- oder Beweisaufgaben arbeitet, sollte erzeugte Lösungen immer selbst prüfen und einordnen.",
+    "Wer in Forschung oder Studium arbeitet, kann KI-Ergebnisse als ersten Entwurf nutzen und anschließend strukturieren und erklären.",
+    "Wer KI-generierte Texte veröffentlicht, sollte Quellen sauber prüfen, weil die Kritik an schlecht zitierten Papers zeigt, wie schnell Qualität leidet."
+   ],
+   "radar": true,
+   "quelle": "Fachpresse",
+   "datum": "2026-11-26",
+   "kennzahlen": [],
+   "signal": "Ein führender Mathematiker beschreibt, wie KI die Organisation seines Fachs verändern könnte, und kritisiert zugleich die fehlende Erklärbarkeit der Beweise großer Tech-Firmen.",
+   "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "linkLabel": "Artikel bei The Decoder lesen",
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Big Math",
+     "Mensch-KI-Teams",
+     "Beweise",
+     "Kritik"
+    ]
+   },
+   "id": "terence-tao-sieht-big-math-durch-ki-und-nennt-beweise-groser",
+   "hinzugefuegt": "2026-11-29T00:04:00Z"
+  },
   {
    "titel": "Google DeepCrossAttention: Transformer-Residualverbindungen dynamisch steuern",
    "kurz": "Google Research stellt DeepCrossAttention (DCA) vor, eine Architekturerweiterung für Transformer, die laut Herstellerangabe gleiche Modellqualität bis zu dreimal schneller erreicht. Die Methode wurde auf der ICML 2025 vorgestellt.",
@@ -25088,8 +25288,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-11-28T18:46:53Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-11-29T00:04:00Z",
+  "neueFunde": 4,
   "standAktualisiert": "2026-11-28T18:46:53Z"
  }
 }
