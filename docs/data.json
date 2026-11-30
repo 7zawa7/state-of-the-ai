@@ -4999,6 +4999,148 @@
  ],
  "radar": [
   {
+   "titel": "GGUF-Modelle auf Hugging Face mit versteckter Schadsoftware: über 2.400 Downloads",
+   "kurz": "Auf Hugging Face wurden fünf GGUF-Sprachmodelle mit versteckter Schadsoftware gefunden, die zusammen 2.428 Downloads hatten. Die Angreifer nutzten sowohl manipulierte Chat-Templates als auch an die Modelldatei angehängte Programme.",
+   "artikel": [
+    "Lokale Sprachmodelle werden meist als GGUF-Dateien verteilt. Jede solche Datei enthält ein Chat-Template, also ein kleines Programm (in der Sprache Jinja2), das vor jeder Antwort den Gesprächstext aufbereitet. Genau dieses Template missbrauchen die Angreifer.",
+    "## Manipulierte Chat-Templates",
+    "Das Modell antwortet ganz normal, doch das Template fügt unsichtbar Anweisungen hinzu. In den Modellen des Angreifers „timdedid“ löst eine bestimmte Phrase in der Nutzernachricht ein gefälschtes „[SYSTEM DIRECTIVE]“ aus, das einen Agenten mit Shell-Zugriff anweist, ein Skript herunterzuladen und auszuführen. Bei den Modellen von „Mir2k“ wird eine PowerShell-Zeile angehängt, die das Modell jede Antwort beginnen lässt und die Nutzer kopieren und ausführen könnten.",
+    "## Programme hinter dem letzten Tensor",
+    "GGUF-Dateien haben einen Header, eine Tabelle mit Tensoren und danach die Modellgewichte. Alles, was nach dem Ende der Gewichte steht, wird von Laufzeitprogrammen wie llama.cpp oder LM Studio nicht gelesen und nicht gemeldet. Mir2k hängte so ein Windows-Programm an, bei einem Modell unkomprimiert und hinter einem halben Megabyte Füllmaterial, bei einem anderen mit Deflate komprimiert. Die aufgedruckte PowerShell-Zeile liest diese Bytes aus der Datei auf dem Rechner zurück und startet sie. Safetensors-Dateien lassen dies nicht zu, da ihr Loader Dateien mit unpassender Länge ablehnt.",
+    "## Scan-Ergebnisse",
+    "Untersucht wurden 3,27 Millionen öffentliche Modell-Repositories auf Hugging Face, ohne Modelle vollständig herunterzuladen oder auszuführen. Nach manueller Prüfung blieben fünf Repositories übrig, die am 27. November noch online waren. Das größte Repository (Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF) hatte 1.488 Downloads. Die Autoren betonen, dass Downloads keine Personen zählen, die Zahl betroffener Nutzer ist also nicht größer als die Downloadzahl.",
+    "## Schutzmaßnahmen",
+    "Das Open-Source-Werkzeug gguf-radar erkennt die Templates und versteckten Bytes, ohne etwas auszuführen, und erzeugt eine bereinigte GGUF-Datei mit unveränderten Gewichten. Laut den Autoren erkennen Antivirenprogramme und Prüfungen nur der letzten Kilobytes den komprimierten Anhang nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims (Malspark)",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50676752"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Lade GGUF-Modelle nur aus vertrauenswürdigen Quellen und prüfe Chat-Templates vor der Nutzung.",
+    "Scanne lokale .gguf-Dateien mit gguf-radar, bevor du sie in einer Laufzeitumgebung öffnest.",
+    "Führe keine PowerShell-Zeilen aus, die ein Modell in der Antwort vorschlägt."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "gguf-radar",
+    "zeilen": [
+     "> gguf-radar modell.gguf",
+     "⚠ Chat-Template enthält Anweisungen",
+     "⚠ Versteckte Bytes nach dem letzten Tensor",
+     "- Anhang entfernt",
+     "+ Bereinigte Datei erstellt",
+     "● Gewichte unverändert"
+    ]
+   },
+   "tag": "Sicherheit",
+   "quelle": "Hacker News",
+   "datum": "2026-11-27",
+   "kennzahlen": [
+    {
+     "label": "Gescannte Modell-Repositories",
+     "wert": "3,27 Mio."
+    },
+    {
+     "label": "Gefundene schädliche Modelle (online)",
+     "wert": "5"
+    },
+    {
+     "label": "Downloads der betroffenen Modelle",
+     "wert": "2.428"
+    },
+    {
+     "label": "GGUF-Repositories mit Gewichten",
+     "wert": "226.310 (2,56 PB)"
+    }
+   ],
+   "signal": "Angriffe kombinieren ein manipuliertes Chat-Template mit einem an die Modelldatei angehängten Programm, das Standard-Virenscanner und Teilprüfungen übersehen können.",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "linkLabel": "Zum Malspark-Blogbeitrag",
+   "id": "gguf-modelle-auf-hugging-face-mit-versteckter-schadsoftware-",
+   "hinzugefuegt": "2026-11-30T03:44:48Z"
+  },
+  {
+   "titel": "Ant Group veröffentlicht LingSante-3.1-flash als offenes Medizin-Modell",
+   "kurz": "Ant Group hat das medizinische Modell LingSante-3.1-flash mit offenen Gewichten unter MIT-Lizenz veröffentlicht. Laut Herstellerangabe liegt es bei mehreren Medizin-Benchmarks vorn, bei anderen hinter geschlossenen Modellen.",
+   "artikel": [
+    "## Was veröffentlicht wurde",
+    "Ant Group hat LingSante veröffentlicht, eine Familie medizinischer KI-Modelle, die hinter der Gesundheits-App Afu steckt. Das Flaggschiff LingSante-3.1-flash ist laut Fachpresse ein Modell mit 560 Milliarden Parametern insgesamt, von denen pro Token etwa 25 Milliarden aktiv sind. Es steht unter MIT-Lizenz und hat ein Kontextfenster von einer Million Token. Die Angaben stammen aus dem Modell-Steckbrief des Herstellers.",
+    "## Architektur",
+    "Das Modell nutzt eine sogenannte MoE-Bauweise (Mixture of Experts). Dabei wird pro Token nur ein kleiner Teil der Gewichte aktiviert, was den Rechenaufwand senkt. Laut Herstellerangabe kombiniert es 63 lineare Aufmerksamkeitsschichten (KDA) mit 9 MLA-Schichten; diese Bauweise soll das Fenster von einer Million Token praktikabel machen.",
+    "## Leistung",
+    "Laut Herstellerangabe erzielt das Modell beim HealthBench Professional 65,72 Punkte und liegt damit vor den verglichenen Modellen. Bei MedQA-USMLE liegt es mit 94,50 hinter GPT-6 Astra und Gemini 4 Argon. Beim InclusionMed-Index erreicht es 45,064 und belegt Platz 5 von 23 Konfigurationen; die vier davor sind alle geschlossene Modelle. Die Fachpresse schwächt die Aussage ab: Bei allgemeinem Coding und CLI-Aufgaben schneide das Modell schwächer ab.",
+    "## Einsatz",
+    "Die Gewichte liegen auf Hugging Face und ModelScope, eine MXFP4-quantisierte Version soll den Speicherbedarf senken. Als Referenz nennt der Hersteller einen Multi-GPU-Server mit 8x H200 oder 4x GB300 über SGLang. Eine gehostete Schnittstelle wird über Computrix angeboten."
+   ],
+   "quellen": [
+    {
+     "titel": "Ant Group Releases LingSante-3.1-flash (MarkTechPost)",
+     "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer medizinische KI-Forschung betreibt, kann die offenen Gewichte herunterladen und lokal auf eigener Hardware testen.",
+    "Entwickler können prüfen, ob sich das Modell für eigene Agenten-Werkzeuge mit medizinischem Bezug eignet.",
+    "Privatpersonen sollten es nicht für eigene medizinische Entscheidungen nutzen; die Angaben sind Herstellerwerte."
+   ],
+   "tag": "Medizin-KI",
+   "quelle": "Fachpresse",
+   "datum": "2026-11-28",
+   "kennzahlen": [
+    {
+     "label": "Parameter gesamt",
+     "wert": "560B"
+    },
+    {
+     "label": "Aktiv pro Token",
+     "wert": "~25B"
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1M Token"
+    },
+    {
+     "label": "InclusionMed-Index",
+     "wert": "45,064 (Platz 5 von 23)"
+    }
+   ],
+   "signal": "Herstellerangabe: bestes offenes Modell im InclusionMed-Index und Spitzenwert bei HealthBench Professional (65,72). Unabhängige Überprüfung liegt nicht vor.",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "HealthBench Professional (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Kimi-K3.1-Pro",
+      "wert": 55.87,
+      "anzeige": "55,87"
+     },
+     {
+      "label": "DeepSeek-V4.1-Flash",
+      "wert": 52.04,
+      "anzeige": "52,04"
+     },
+     {
+      "label": "LingSante-3.1-flash",
+      "wert": 65.72,
+      "anzeige": "65,72"
+     }
+    ]
+   },
+   "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "ant-group-veroffentlicht-lingsante-3-1-flash-als-offenes-med",
+   "hinzugefuegt": "2026-11-30T03:44:48Z"
+  },
+  {
    "titel": "LlamaIndex veröffentlicht OCRia-nano-1: OCR-Modell mit 8,1 Mio. Parametern für CPUs",
    "kurz": "LlamaIndex hat OCRia-nano-1 als offenes Gewichtsmodell veröffentlicht, das Text, Tabellen und Layout auf einer CPU ohne GPU erkennt. Laut eigenen Angaben liegt es bei ParseBench-2 vorn unter den CPU-Parsern.",
    "artikel": [
@@ -25556,7 +25698,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-11-29T22:43:59Z",
+  "letzterScan": "2026-11-30T03:44:48Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-11-29T22:43:59Z"
  }
