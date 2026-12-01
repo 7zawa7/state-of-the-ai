@@ -1,6 +1,137 @@
 {
  "news": [
   {
+   "titel": "Amazon stellt Ergo vor: schnelles, günstiges Open-Weights-Modell für Softwareentwicklung",
+   "kurz": "Amazon hat Ergo vorgestellt, ein als Open-Weights-Modell veröffentlichtes KI-Modell für Software-Engineering und agentische Arbeitsabläufe. Laut Amazon-Herstellerangaben gehört es zu den schnellsten und günstigsten verfügbaren Modellen.",
+   "artikel": [
+    "Amazon hat unter dem Namen Ergo ein neues KI-Modell vorgestellt, das für Software-Entwicklung und sogenannte agentische Arbeitsabläufe gedacht ist. Agentische Modelle sollen nicht nur Antworten geben, sondern mehrstufige Aufgaben eigenständig abarbeiten. Amazon beschreibt Ergo als ein Modell für reale Arbeit in Unternehmen.",
+    "## Open Weights als Kernmerkmal",
+    "Ergo wird vollständig als Open-Weights-Modell veröffentlicht. Open Weights bedeutet, dass die trainierten Gewichte des Modells frei verfügbar sind, sodass man es auf eigener Hardware betreiben oder mit eigenen Daten anpassen kann. Amazon begründet das damit, dass Kunden so mehr Kontrolle über ihre KI behalten möchten.",
+    "## Herstellerangaben zu Benchmarks",
+    "Laut Amazon erreicht Ergo in mehreren Agenten-Benchmarks starke Werte. Im DeepSWE-Test kommt das Modell laut Herstellerangabe auf 74,2 Prozent und liegt damit auf Platz zwei hinter Kimi K3.1 Pro mit 77,9 Prozent. Bei AutomationBench-AA erreicht Ergo 70,0 Punkte, Platz zwei hinter Kimi K3.1 Pro mit 73,3 Punkten. Im Terminal-Bench Science 0.1 liegt Ergo mit 21,3 Prozent nur auf Rang vier. Amazon nennt Ergo bei allen sieben berichteten Coding-Benchmarks den besten US-Open-Weights-Vertreter.",
+    "## Interne Tests",
+    "Amazon hat Ergo außerdem auf eigenen, nicht im Training verwendeten Aufgaben getestet, die aus verschiedenen Geschäftsbereichen stammen, von Handel bis Chipdesign. Dort erreicht Ergo im FMR-Bench 65,4 Punkte und übertrifft laut Amazon alle getesteten Open-Weights-Modelle sowie die Vorgängergeneration GPT-5.5 und Opus 4.8. Die Ergebnisse stammen von Amazon selbst; die Aussagen sind daher als Herstellerangaben zu verstehen.",
+    "## Einordnung",
+    "Zum Vergleich nennt Amazon auch geschlossene Modelle: Opus 5.5 erreicht im FMR-Bench 85,3 und GPT-6 Astra 80,8 Punkte. Ergo liegt also bei Amazons eigenen Tests deutlich unter den aktuellen geschlossenen Spitzenmodellen. Unabhängige Prüfungen einzelner Werte gibt es nur dort, wo Amazon sie ausdrücklich als unabhängig gekennzeichnet hat."
+   ],
+   "quellen": [
+    {
+     "titel": "Introducing Amazon Ergo (aboutamazon.com)",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50718402"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Entwickler können Ergo laut Amazon auf eigener Hardware betreiben, sofern sie die Open Weights herunterladen.",
+    "Teams können das Modell mit eigenen Daten anpassen, um es auf interne Softwareaufgaben zuzuschneiden.",
+    "Interessierte können die Benchmark-Angaben mit eigenen Coding-Aufgaben gegenprüfen, bevor sie das Modell einsetzen."
+   ],
+   "bereich": "Agenten",
+   "datum": "2026-12-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "DeepSWE pass@1 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Kimi K3.1 Pro",
+      "wert": 77.9,
+      "anzeige": "77,9 %"
+     },
+     {
+      "label": "Ergo",
+      "wert": 74.2,
+      "anzeige": "74,2 %"
+     },
+     {
+      "label": "Opus 5.5",
+      "wert": 71.3,
+      "anzeige": "71,3 %"
+     },
+     {
+      "label": "GPT-6 Astra",
+      "wert": 71.2,
+      "anzeige": "71,2 %"
+     },
+     {
+      "label": "GLM 5.3",
+      "wert": 69.5,
+      "anzeige": "69,5 %"
+     }
+    ]
+   },
+   "id": "amazon-stellt-ergo-vor-schnelles-gunstiges-open-weights-mode",
+   "hinzugefuegt": "2026-12-01T23:40:15Z"
+  },
+  {
+   "titel": "Hetzner startet Inference API mit offenen KI-Modellen in der EU",
+   "kurz": "Hetzner bietet eine Inference API an, über die offene KI-Modelle in eigenen Rechenzentren in Europa laufen. Laut Herstellerangaben werden Chatverläufe und generierte Ausgaben nicht gespeichert.",
+   "artikel": [
+    "Hetzner hat eine eigene Inference API vorgestellt. Inference bezeichnet das Ausführen eines bereits trainierten KI-Modells, etwa um eine Antwort auf eine Eingabe zu erzeugen. Die Schnittstelle ist laut Hetzner kompatibel zur OpenAI-API, sodass bestehende Projekte mit wenig Aufwand umgestellt werden sollen.",
+    "## Preise und Modelle",
+    "Abgerechnet wird pro Million Tokens, getrennt nach Eingabe und Ausgabe. Tokens sind kleine Textbausteine, aus denen Modelle Eingaben lesen und Antworten schreiben. Laut Preisliste kostet GLM 5.3 Flash 0,10 Euro pro Million Eingabe-Tokens und 0,40 Euro pro Million Ausgabe-Tokens, jeweils zzgl. MwSt. Wiederkehrende Prompts lassen sich über Prompt Caching günstiger abrechnen. Das Modell Kolibri 1 von Aleph Alpha kostet laut Angabe 0,07 Euro pro Million Eingabe-Tokens. Das Embedding-Modell BGE M3 ist für Ausgaben kostenlos.",
+    "## Datenschutz",
+    "Hetzner gibt an, dass die Modelle in eigenen Rechenzentren in Europa laufen und die Anbieter DSGVO-konform sowie nach ISO 27001 zertifiziert seien. Nach Herstellerangaben werden Chatverläufe und Ausgaben weder gespeichert noch zum Training verwendet. Außerdem nennt Hetzner Ökostrom sowie wasserlose Kühlung.",
+    "## Einordnung",
+    "Die Angaben stammen von Hetzner selbst und sind nicht unabhängig geprüft. Der Eintrag entstand nach einem Beitrag auf Hacker News, der dort 527 Punkte erhielt. Hetzner schreibt, die API sei aus einem Experiment mit kostenlosen Prototypen für Kunden hervorgegangen.",
+    "Wer die API nutzen will, erstellt in der Hetzner Console einen API-Token, wählt ein Modell und verwendet die angegebene Basis-URL. Hetzner nennt außerdem Anbindungen an OpenCode, n8n und Open WebUI."
+   ],
+   "quellen": [
+    {
+     "titel": "Hetzner Inference API",
+     "url": "https://www.hetzner.com/ai/inference-api/"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50712416"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Eigene Chat- oder Textprojekte mit einem offenen Modell testen, indem der Code auf die OpenAI-kompatible Schnittstelle umgestellt wird.",
+    "Kleine Automatisierungen, etwa in n8n, mit einem günstigen Modell für Textaufgaben aufbauen.",
+    "Mit Open WebUI als eigene Chatoberfläche ausprobieren, wie sich verschiedene Modelle verhalten."
+   ],
+   "ausprobieren": {
+    "prompt": "Hello!",
+    "tool": "Hetzner Inference API",
+    "url": "https://www.hetzner.com/ai/inference-api/"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Preis pro Million Ausgabe-Tokens (€, zzgl. MwSt.)",
+    "balken": [
+     {
+      "label": "BGE M3 (Embedding)",
+      "wert": 0,
+      "anzeige": "frei"
+     },
+     {
+      "label": "Kolibri 1",
+      "wert": 0.28,
+      "anzeige": "0,28 €"
+     },
+     {
+      "label": "GLM 5.3 Flash",
+      "wert": 0.4,
+      "anzeige": "0,40 €"
+     },
+     {
+      "label": "GLM 5.3",
+      "wert": 2.52,
+      "anzeige": "2,52 €"
+     }
+    ]
+   },
+   "bereich": "Text",
+   "datum": "2026-11-01",
+   "id": "hetzner-startet-inference-api-mit-offenen-ki-modellen-in-der",
+   "hinzugefuegt": "2026-12-01T23:40:15Z"
+  },
+  {
    "titel": "SpaceXSI führt Cursor in Grok Build zusammen und gibt die Marke Cursor auf",
    "kurz": "SpaceXSI bündelt das Programmierwerkzeug Cursor und die eigenen KI-Coding-Produkte unter dem neuen Namen Grok Build. Die Marke Cursor, die im August übernommen wurde, wird damit abgelöst.",
    "artikel": [
@@ -5039,6 +5170,78 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Mistral stellt Clipstral vor: offenes multimodales Embedding-Modell",
+   "kurz": "Mistral AI hat mit Mistral Multimodal Embed (intern „Clipstral“) sein erstes offenes multimodales Embedding-Modell veröffentlicht. Es bildet Bilder, Videos und Text in einem gemeinsamen Vektorraum ab.",
+   "artikel": [
+    "Das französische Unternehmen Mistral hat ein neues offenes Embedding-Modell vorgestellt. Ein Embedding-Modell wandelt Inhalte in Zahlenvektoren um, sodass ähnliche Inhalte im Vektorraum nahe beieinander liegen. Das Modell mit dem internen Namen Clipstral verarbeitet Bilder, Videos und Text gemeinsam. Eine Suchanfrage kann also ein Satz, ein Foto oder ein Videoclip sein, und die Ergebnisse kommen über alle drei Formate hinweg.",
+    "## Funktionen",
+    "Laut Angaben im Artikel kann das Modell außerdem Duplikate erkennen und Bilder ohne zusätzliches Training in frei definierte Kategorien sortieren. Bilder und Videos werden in ihrer Originalauflösung und ihrem Originalseitenverhältnis verarbeitet, Texte beliebiger Länge werden unterstützt.",
+    "## Technik",
+    "Clipstral kombiniert einen Vision Transformer, einen Video-Encoder und ein Textmodell und kommt insgesamt auf 1,24 Milliarden Parameter. Parameter sind die gelernten Gewichte eines Modells. Mistral gibt an, das Modell in 37 Tests gegen 14 offene Modelle getestet zu haben. Bei Retrieval-Aufgaben hat nur Qwen3-VL-Embedding mit acht Milliarden Parametern höher abgeschnitten. Über 35 weitere Sprachen soll Clipstral laut Herstellerangabe eine Leistung erreichen, die seiner englischen Leistung entspricht.",
+    "## Verfügbarkeit",
+    "Gewichte, Code und der technische Bericht stehen unter Apache-2.0-Lizenz auf Hugging Face bereit. Laut Mistral läuft das Modell auf einer einzelnen Nvidia H100 oder H200, was den Betrieb auf eigener Infrastruktur praktikabel macht. Über Mistral Forge kann das Unternehmen das Modell zudem auf die Daten einzelner Firmen feinabstimmen. Bisher bot Mistral Embedding-Modelle nur über seine API an; das letzte war Codestral Embed für Quellcode aus dem Mai 2025.",
+    "## Einordnung",
+    "Google hatte im März Gemini Embedding 2 für Text, Bild, Video und Audio veröffentlicht und im Oktober das offene EmbeddingGemma 2 nachgeschoben, das laut The Decoder bei Benchmarks zurückliegt. Die Leistungsangaben stammen von Mistral selbst und sind daher Herstellerangaben."
+   ],
+   "quellen": [
+    {
+     "titel": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+     "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Bilder oder Fotosammlungen nach Inhalt durchsuchen, indem man mit Text, Bild oder Videoclip sucht.",
+    "Doppelte Bilder in einer eigenen Sammlung finden lassen.",
+    "Für Experimente die Gewichte von Hugging Face herunterladen, sofern die eigene Hardware einen H100 oder H200 ersetzen kann."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-10-XX",
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "1,24 Mrd."
+    },
+    {
+     "label": "Getestete Aufgaben",
+     "wert": "37"
+    },
+    {
+     "label": "Verglichene offene Modelle",
+     "wert": "14"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "Apache 2.0"
+    },
+    {
+     "label": "Lauffähig auf",
+     "wert": "1× Nvidia H100 oder H200"
+    }
+   ],
+   "signal": "Mistral schließt mit einem offenen multimodalen Embedding-Modell eine Lücke im eigenen Angebot; die Leistungsangaben sind Herstellerangaben.",
+   "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+   "linkLabel": "Zum Artikel bei The Decoder",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Retrieval-Ergebnis laut Mistral (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Qwen3-VL-Embedding (8 Mrd.)",
+      "wert": 8,
+      "anzeige": "8 Mrd. Parameter"
+     },
+     {
+      "label": "Clipstral (1,24 Mrd.)",
+      "wert": 1.24,
+      "anzeige": "1,24 Mrd. Parameter"
+     }
+    ]
+   },
+   "id": "mistral-stellt-clipstral-vor-offenes-multimodales-embedding-",
+   "hinzugefuegt": "2026-12-01T23:40:15Z"
+  },
   {
    "titel": "Claude soll Schwachstelle in Post-Quanten-Verschlüsselung gefunden haben",
    "kurz": "Laut Berichten hat Anthropic seinen Chatbot Claude eingesetzt, um eine mögliche Schwachstelle in gitterbasierten Verfahren zu finden, die künftige Quantencomputer abwehren sollen. Die Forschung betrifft laut Quelle vor allem langfristige Planung, nicht die heute genutzten Netzwerke.",
@@ -20002,6 +20205,82 @@
  ],
  "projekte": [
   {
+   "titel": "CrowdGPT: Ein KI-Modell, trainiert auf Consumer-GPUs der Community",
+   "kurz": "CrowdGPT ist ein community-getriebenes KI-Projekt, das ein gemeinsames Sprachmodell mit den Rechnern von Freiwilligen trainiert, ohne eigene Rechenzentren. Das Projekt wurde auf Hacker News mit 585 Punkten diskutiert.",
+   "artikel": [
+    "CrowdGPT beschreibt sich selbst als community-getriebenes KI-Labor. Anders als klassische KI-Projekte, die ihre Modelle hinter verschlossenen Türen trainieren, verteilt CrowdGPT das Training auf die Computer vieler Teilnehmender. Laut Projektseite sollen Gaming-PCs mit RTX-Karten genutzt werden, die ohnehin laufen. Das entstehende Modell gehört nach eigener Aussage allen, die beim Training geholfen haben.",
+    "## Funktionsweise",
+    "Ein Client lädt sich einen 10 MB großen Ausschnitt aus einem öffentlichen Datensatz auf HuggingFace und die aktuellen Modellgewichte. Die GPU trainiert lokal und sendet nur die Differenz zu den ursprünglichen Gewichten zurück, im Fachjargon \"Delta\" genannt. Der Server prüft jedes Delta auf NaN- oder Inf-Werte, auf die passende Größe und auf statistisch plausible Normen, um Vergiftungsangriffe zu erschweren. Gültige Deltas werden nach festem Zeitplan gemittelt, und jede neue Version wird auf HuggingFace veröffentlicht.",
+    "## Angaben des Projekts",
+    "Laut Herstellerangaben ist das erste Modell Crowd-v1 ein Transformer mit 1 Milliarde Parametern, 24 Schichten und einem Vokabular von 151.000 Einträgen, basierend auf dem Qwen3-Tokenizer. Die Projektseite nennt außerdem Grouped-Query-Attention und BF16-Präzision. Crowd-v1.5 ist laut Roadmap in Arbeit, Crowd-v2 ist geplant. Diese Angaben stammen von den Betreibern und wurden hier nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Die Website nennt Datenschutz, Ökologie und Transparenz als Kernversprechen: Es würden keine persönlichen Dateien gelesen, keine neuen Rechenzentren gebaut und der Client sei als einzelne, prüfbare Python-Datei offen. Die Installation braucht etwa 6 GB freien Speicherplatz, eine dedizierte GPU wird stark empfohlen. Ob das Verfahren in der Praxis mit zentral trainierten Modellen konkurrieren kann, lässt die Quelle offen."
+   ],
+   "quellen": [
+    {
+     "titel": "CrowdGPT – offizielle Projektseite",
+     "url": "https://www.crowdgpt.net/"
+    },
+    {
+     "titel": "HN-Diskussion (585 Punkte)",
+     "url": "https://news.ycombinator.com/item?id=50705136"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Den Client auf einem Rechner mit dedizierter GPU installieren und das Training im Hintergrund mitlaufen lassen.",
+    "Den offen einsehbaren Python-Client lesen, prüfen und bei Bedarf verbessern.",
+    "Das veröffentlichte Modell auf HuggingFace herunterladen und selbst testen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Herstellerangabe: Modellgröße in Milliarden Parametern",
+    "balken": [
+     {
+      "label": "Crowd-v1",
+      "wert": 1,
+      "anzeige": "1 Mrd. (Hersteller)"
+     },
+     {
+      "label": "Crowd-v2 (geplant)",
+      "wert": 2,
+      "anzeige": "2 Mrd. dicht (geplant)"
+     }
+    ]
+   },
+   "macher": "CrowdGPT-Community (Projektbetreiber laut Website, Repository bei GitHub unter Vxtzq/CrowdGPT)",
+   "branche": "Open-Source-KI / verteiltes Training",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "Python",
+    "PyTorch",
+    "HuggingFace",
+    "GitHub"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Modellgröße (Herstellerangabe)",
+     "wert": "1 Mrd. Parameter"
+    },
+    {
+     "label": "Vokabular (Herstellerangabe)",
+     "wert": "151.000"
+    },
+    {
+     "label": "Speicherbedarf Installation",
+     "wert": "ca. 6 GB"
+    },
+    {
+     "label": "Hacker News Punkte",
+     "wert": "585"
+    }
+   ],
+   "link": "https://www.crowdgpt.net/",
+   "linkLabel": "Zur CrowdGPT-Website",
+   "id": "crowdgpt-ein-ki-modell-trainiert-auf-consumer-gpus-der-commu",
+   "hinzugefuegt": "2026-12-01T23:40:15Z"
+  },
+  {
    "titel": "Sprachmodell mit Gewichten aus Code: LLM schreibt 97 % der Startgewichte",
    "kurz": "Ein Forschungsprojekt lässt ein LLM ein Programm schreiben, das Korpus-Statistiken in eingefrorene Tabellen verwandelt, die 97 % der gespeicherten Bytes des Modells ausmachen. Nur ein 103-Millionen-Parameter-Netz wird darüber trainiert, und neue Fakten lassen sich ohne Training nachtragen.",
    "artikel": [
@@ -26002,8 +26281,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-01T04:56:24Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-01T23:40:15Z",
+  "neueFunde": 4,
   "standAktualisiert": "2026-12-01T04:56:24Z"
  }
 }
