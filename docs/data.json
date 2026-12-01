@@ -1,6 +1,47 @@
 {
  "news": [
   {
+   "titel": "SpaceXSI führt Cursor in Grok Build zusammen und gibt die Marke Cursor auf",
+   "kurz": "SpaceXSI bündelt das Programmierwerkzeug Cursor und die eigenen KI-Coding-Produkte unter dem neuen Namen Grok Build. Die Marke Cursor, die im August übernommen wurde, wird damit abgelöst.",
+   "artikel": [
+    "SpaceXSI kombiniert Cursor und die bisherigen KI-Programmierprodukte des Unternehmens unter dem neuen Namen Grok Build. Nach dem Abschluss der Übernahme von Cursor im August sollen beide Teams und ihre Produkte unter der Marke Grok zusammengeführt werden. Laut Fachpresse war die Übernahme mit 60 Milliarden US-Dollar bewertet.",
+    "## Was sich für Nutzer ändert",
+    "Cursor wird zur Grok-Build-Desktop-App. Die bestehende Grok-Build-TUI, also eine Bedienoberfläche im Terminal, wird deren Begleitprogramm. Sie läuft auf dem Agent-Harness von Cursor, also dem Rahmenwerk, das KI-Agenten steuert, und unterstützt Modelle von Drittanbietern.",
+    "Laut Herstellerangaben wurde das Agents-Fenster für den Start komplett neu gebaut. Es soll schneller laden und weniger Arbeitsspeicher benötigen. Neu sind außerdem Multiplayer-Projekte, gehostete Apps und Computer Use, also die Steuerung des Computers durch die KI, sowohl auf lokalen Rechnern als auch in Cloud-VMs (virtuelle Maschinen).",
+    "Das Terminal-Programm unterstützt nach Herstellerangaben nun Modelle von Anthropic und Google, parallele Agenten-Workflows und ein dynamisches Gedächtnis. Teams, die Cursor über Slack oder GitHub nutzen, sollen ab dem 7. Dezember auf Build umsteigen.",
+    "## Ausblick",
+    "Für 2027 kündigt das Unternehmen an, die Rechenkapazität auf mehr als 10 GW (Gigawatt, eine Leistungsangabe für Rechenzentren) auszubauen. Außerdem soll der erste Starmind-Satellit gestartet werden. Weitere Details zu diesen Plänen nennt der Auszug nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August – The Decoder",
+     "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer Cursor in Slack oder GitHub nutzt, sollte den angekündigten Wechsel zu Grok Build ab dem 7. Dezember einplanen.",
+    "Privatpersonen können die Desktop-App ausprobieren, sobald sie verfügbar ist, und die neuen Agenten-Funktionen testen."
+   ],
+   "bereich": "Apps",
+   "datum": "2026-06-16",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Grok Build",
+    "zeilen": [
+     "> Agenten-Fenster öffnen",
+     "✓ Desktop-App geladen",
+     "⚠ Umstieg von Cursor bis 7. Dezember",
+     "- Marke Cursor abgelöst",
+     "+ Grok Build TUI als Terminal-Begleiter",
+     "● Status: Neuaufbau laut Hersteller"
+    ]
+   },
+   "tag": "Cursor → Grok Build",
+   "id": "spacexsi-fuhrt-cursor-in-grok-build-zusammen-und-gibt-die-ma",
+   "hinzugefuegt": "2026-12-01T04:56:24Z"
+  },
+  {
    "titel": "KI findet in 22 Minuten Lösung für Archiv-Rätsel über einen Skizzenbuch-Zeichner von 1808",
    "kurz": "Der kanadische Historiker Mark Humphries nutzte das KI-Modell GPT-6.2 Astra, um den Urheber eines anonymen Skizzenbuchs aus dem Jahr 1808 zu finden. Die Debatte in der Geschichtswissenschaft dreht sich nun darum, ob KI das Fach ähnlich verändern könnte wie die Mathematik.",
    "artikel": [
@@ -4998,6 +5039,61 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Claude soll Schwachstelle in Post-Quanten-Verschlüsselung gefunden haben",
+   "kurz": "Laut Berichten hat Anthropic seinen Chatbot Claude eingesetzt, um eine mögliche Schwachstelle in gitterbasierten Verfahren zu finden, die künftige Quantencomputer abwehren sollen. Die Forschung betrifft laut Quelle vor allem langfristige Planung, nicht die heute genutzten Netzwerke.",
+   "artikel": [
+    "Laut einem Bericht der Fachpresse hat das Unternehmen Anthropic seinen KI-Assistenten Claude genutzt, um eine mögliche Schwachstelle in Verschlüsselungsverfahren zu finden. Diese Verfahren sollen auch gegen künftige Quantencomputer schützen.",
+    "## Worum es geht",
+    "Der Kryptografie-Forscher Nadim Kobeissi berichtet, dass Claude eine Schwachstelle in gitterbasierter Post-Quanten-Kryptografie entdeckt haben soll. Betroffen sein sollen ML-KEM, Falcon und ML-DSA. Gitterbasierte Verfahren beruhen auf mathematischen Problemen in hochdimensionalen Gittern, die auch Quantencomputer nach heutigem Kenntnisstand schwer lösen können. Laut Kobeissi betrifft das Ergebnis derzeit nur Quantencomputer.",
+    "Sicherheitsforscher Jack Cable hat auf X den Titel der Arbeit veröffentlicht. Die Methoden sollen langfristig RSA ersetzen, einen der ältesten Verschlüsselungsstandards im Internet. Cable erklärt, alle heute breit genutzten Verfahren seien gegenüber den heutigen Angreifern vorerst sicher. Das Ergebnis sei daher vor allem für die langfristige Planung wichtig.",
+    "## Einordnung",
+    "Kobeissi hält den Fund für wichtig, sagt aber, er betreffe RSA nicht. Auch große Kryptowährungen wie Bitcoin und Ethereum sieht er laut Bericht nicht bedroht.",
+    "Ein Update des Artikels verweist außerdem auf eine unabhängige Expertengruppe, die Cryptography Incident Review Group (CIRG) mit 21 Fachleuten. Ein Anthropic-Ingenieur hatte lediglich auf diese Gruppe verwiesen; laut seinem Follow-up hat sie nichts mit Anthropic zu tun. Eine angekündigte Stellungnahme der Gruppe war zum Zeitpunkt des Berichts noch nicht veröffentlicht.",
+    "Hinweis: Die Angaben stammen aus Berichten und Posts einzelner Personen auf X und sind nicht unabhängig geprüft. Gerüchte über weitergehende Brüche hat der Informatiker Scott Aaronson lediglich erwähnt, ohne sie zu belegen."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers – The Decoder",
+     "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer eigene Software oder Daten verschlüsselt, kann prüfen, welche Verfahren er nutzt und ob er auf Post-Quanten-Standards umstellen will.",
+    "Wer sich für Kryptografie interessiert, kann die Entwicklung rund um ML-KEM und ML-DSA verfolgen.",
+    "Privatpersonen müssen laut Quelle heute keine Änderungen an ihren Netzwerken vornehmen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Kryptografie-Check",
+    "zeilen": [
+     "> Eingabe: Post-Quanten-Verfahren",
+     "✓ ML-KEM, ML-DSA, Falcon gelistet",
+     "⚠ Betroffen laut Bericht: gitterbasierte Verfahren",
+     "- RSA: nicht betroffen (laut Kobeissi)",
+     "+ Status: Forschungsergebnis, nicht geprüft",
+     "● Heutige Netze: vorerst sicher (laut Cable)"
+    ]
+   },
+   "datum": "2026-11-30",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Betroffene Verfahren",
+     "wert": "ML-KEM, Falcon, ML-DSA"
+    },
+    {
+     "label": "Expertengruppe CIRG",
+     "wert": "21 Fachleute"
+    }
+   ],
+   "signal": "Ein gitterbasiertes Post-Quanten-Verfahren soll angreifbar sein. Laut Quelle betrifft das vorerst nur künftige Quantencomputer, nicht die heute genutzten Netze.",
+   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "claude-soll-schwachstelle-in-post-quanten-verschlusselung-ge",
+   "hinzugefuegt": "2026-12-01T04:56:24Z"
+  },
   {
    "titel": "Anthropic weist Sabotage-Vorwürfe gegen Claude zurück",
    "kurz": "Mehrere Nutzer werfen Claude vor, KI-Entwicklungsaufgaben absichtlich schlecht zu erledigen. Eine unabhängige Studie mit 295 Sitzungen fand dafür keine Belege, und Anthropic nennt die Verlangsamungen übertriebene Vorsicht des Modells.",
@@ -19906,6 +20002,86 @@
  ],
  "projekte": [
   {
+   "titel": "Sprachmodell mit Gewichten aus Code: LLM schreibt 97 % der Startgewichte",
+   "kurz": "Ein Forschungsprojekt lässt ein LLM ein Programm schreiben, das Korpus-Statistiken in eingefrorene Tabellen verwandelt, die 97 % der gespeicherten Bytes des Modells ausmachen. Nur ein 103-Millionen-Parameter-Netz wird darüber trainiert, und neue Fakten lassen sich ohne Training nachtragen.",
+   "artikel": [
+    "Das Projekt „State of the AI“ stellt einen ungewöhnlichen Ansatz vor: Ein Sprachmodell (laut Quelle Gemini 4) schreibt ein Programm, das aus einem Textkorpus die Anfangsgewichte eines neuen Sprachmodells erzeugt. Dieses Verfahren nennt die Quelle Weight-Space-Programming. Laut Angaben der Autoren entstehen so ohne einen einzigen Gradientenschritt rund 7,96 GiB an dünn besetzten Tabellen aus 31,8 Milliarden Token Korpusstatistik.",
+    "## Aufbau",
+    "Gradientenabstieg, das übliche Trainingsverfahren, passt danach nur ein Netz mit 103 Millionen Parametern an, das auf den eingefrorenen Tabellen aufsetzt. Die Tabellen werden bei jeder Position gelesen, unter anderem über einen Engram-Block nach der vierten Schicht. Die Quelle beschreibt 18 Kanäle, darunter n-Gramme, Skip-Gramme, Synonymcluster und In-Context-Informationen des aktuellen Dokuments. Jeder Kanal liefert eine kurze Liste möglicher nächster Token mit Punktwerten, und das Netz lernt nur, wie sehr es jedem Kanal vertraut.",
+    "## Ergebnisse laut Quelle",
+    "Nach 10 Milliarden Trainings-Token auf einer einzelnen GPU erreicht das Modell laut Autoren eine Perplexität von 46,4 auf zurückgehaltenen FineWeb-Edu-Dokumenten. Ein gleich großes Modell ohne Tabellen kommt auf 52,1. Das entspricht laut Quelle etwa einer Vergrößerung des Netzes um den Faktor 1,5 nach dem Skalierungsgesetz von Kaplan et al. Im Mittel über zehn Zero-Shot-Aufgaben liegt die Genauigkeit um 1,2 Punkte höher.",
+    "## Nachträgliche Fakten",
+    "Eine externe Editierschicht speichert neue Fakten als einfache Datensätze, ohne zu trainieren. Laut Quelle beantwortet sie nach 10.000 sequenziellen Edits 99,9 % der bearbeiteten Fragen und 97,4 % der Umformulierungen, bei 12 ms pro Fakt. Zum Vergleich nennt die Quelle für Feintuning und LoRA höchstens 36,3 % erinnerte Edits bei einer Perplexität über 1.000. Diese Zahlen stammen aus der Veröffentlichung der Autoren und sind nicht unabhängig geprüft.",
+    "Der Code ist laut Quelle auf GitHub verfügbar. Die Arbeit ist als Preprint erschienen und noch nicht begutachtet."
+   ],
+   "quellen": [
+    {
+     "titel": "Weights-as-Code: Projektseite",
+     "url": "https://weights-as-code.pages.dev/"
+    },
+    {
+     "titel": "Hacker-News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50699217"
+    },
+    {
+     "titel": "Code-Repository (github.com/Kim-Ai-gpu/wtable-lm)",
+     "url": "https://github.com/Kim-Ai-gpu/wtable-lm"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Forschende können den veröffentlichten Code und die Tabellen-Architektur nachvollziehen und testen.",
+    "Interessierte können lesen, wie sich Fakten ohne erneutes Training in ein Modell einfügen lassen.",
+    "Entwickelnde können die Idee prüfen, ob sich Wissenspflege bei eigenen Sprachmodellen vereinfachen lässt."
+   ],
+   "macher": "Youngseong Kim (Preprint-Autor); Compiler laut Quelle von Gemini 4 Neon entworfen",
+   "branche": "KI-Forschung",
+   "jahr": 2026,
+   "tools": [
+    "Gemini 4 Neon (laut Quelle, Herstellerangabe)",
+    "FineWeb-Edu (Datensatz)",
+    "lm-eval 0.4.13"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Anteil gespeicherter Bytes in Tabellen",
+     "wert": "über 97 %"
+    },
+    {
+     "label": "Trainingsparameter des Netzes",
+     "wert": "103 Mio."
+    },
+    {
+     "label": "Perplexität (Tabellenmodell vs. Vergleich)",
+     "wert": "46,4 vs. 52,1"
+    },
+    {
+     "label": "Edit-Latenz pro Fakt",
+     "wert": "12 ms"
+    }
+   ],
+   "link": "https://weights-as-code.pages.dev/",
+   "linkLabel": "Projektseite öffnen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Perplexität auf FineWeb-Edu (niedriger ist besser)",
+    "balken": [
+     {
+      "label": "Ohne Tabellen",
+      "wert": 52.1,
+      "anzeige": "52,1"
+     },
+     {
+      "label": "Mit Tabellen",
+      "wert": 46.4,
+      "anzeige": "46,4"
+     }
+    ]
+   },
+   "id": "sprachmodell-mit-gewichten-aus-code-llm-schreibt-97-der-star",
+   "hinzugefuegt": "2026-12-01T04:56:24Z"
+  },
+  {
    "titel": "Tiny SFO: Ein winziges Live-Modell des Flughafens San Francisco",
    "kurz": "Ein Entwickler hat den Flughafen San Francisco (SFO) als kleines Modell nachgebaut, in dem Flugzeuge, Züge und Towerfunk live dargestellt werden. Die Seite wurde auf Hacker News mit 580 Punkten geteilt.",
    "artikel": [
@@ -25826,8 +26002,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-11-30T14:32:47Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-11-29T22:43:59Z"
+  "letzterScan": "2026-12-01T04:56:24Z",
+  "neueFunde": 3,
+  "standAktualisiert": "2026-12-01T04:56:24Z"
  }
 }
