@@ -1,6 +1,148 @@
 {
  "news": [
   {
+   "titel": "CellGemma: Google DeepMind stellt Modell zur Krebstherapie-Forschung vor",
+   "kurz": "Google DeepMind hat CellGemma vorgestellt, ein biologisches Foundation-Modell, das helfen soll, neue Krebstherapien zu finden, indem es virtuell vorhersagt, wie menschliche Zellen auf Medikamente reagieren. Das Modell basiert auf Gemma 4 E4B und soll auf einer einzelnen Workstation-GPU laufen.",
+   "artikel": [
+    "Google DeepMind hat CellGemma vorgestellt, ein biologisches Foundation-Modell. Nach Angaben des Herstellers soll es Forschenden helfen, die Entdeckung neuer Krebstherapien zu beschleunigen. Ein Foundation-Modell ist ein großes, breit trainiertes KI-Modell, das anschließend für bestimmte Aufgaben genutzt werden kann.",
+    "Das Modell soll vorhersagen, wie menschliche Zellen auf Medikamente reagieren. So können Forschende laut Herstellerangabe Tausende Behandlungsstrategien virtuell testen, bevor ein Wirkstoff ins Labor gelangt.",
+    "## Technische Besonderheiten",
+    "CellGemma basiert auf der Gemma-4-E4B-Architektur. Laut Hersteller ist das Modell klein genug, um großflächige virtuelle Screenings schnell und günstig auf einer einzelnen modernen Workstation-GPU auszuführen.",
+    "Statt Gennamen in kleinere Teile zu zerlegen, besitzt CellGemma nach Herstellerangaben fast 20.000 eigene Tokens für menschliche Gene. Ein Token ist dabei eine Recheneinheit, in die ein Modell Text zerlegt. Jede Zelle wird als sogenannte Zellsatz-Darstellung kodiert, also als geordnete Folge ihrer aktiven Gene.",
+    "Für neue Wirkstoffe nutzt CellGemma zusätzlichen biologischen Kontext: bei chemischen Medikamenten die Molekülstruktur, bei Genen und Zytokinen als Zielstrukturen die lokalen Proteinnetzwerke.",
+    "## Fokus auf echte Behandlungseffekte",
+    "Viele Modelle verschwenden laut Herstellerangabe Kapazität auf unveränderte Hintergrundgene oder allgemeine Stressreaktionen. CellGemma erzeugt dagegen eine kompakte Liste der Gene, die gegenüber dem erwarteten Durchschnitt nach oben oder unten abweichen.",
+    "Der Hersteller schreibt, CellGemma sei in der eigenen Studie das einzige Modell, das in allen 32 Benchmark-Auswertungen den Durchschnitt der Population übertroffen habe. Diese Aussage stammt vom Hersteller und ist unabhängig nicht geprüft.",
+    "## Verfügbarkeit",
+    "Laut Projektseite stehen ein Paper, ein Google-Colab-Zugang sowie der Download über Hugging Face bereit. Auf der Seite wird zudem Google AI Edge als Download-Möglichkeit genannt. Auf Hacker News erreichte der Eintrag 505 Punkte."
+   ],
+   "quellen": [
+    {
+     "titel": "CellGemma – Google DeepMind",
+     "url": "https://deepmind.google/models/gemma/cellgemma/"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50726701"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Forschende mit Zugang zu einer leistungsstarken GPU können die Modellgewichte über Hugging Face herunterladen und ausprobieren.",
+    "Interessierte können das Modell über das bereitgestellte Google-Colab-Notebook testen, ohne eigene Hardware einzurichten.",
+    "Privatpersonen haben wenig direkten Nutzen, können aber das Paper lesen, um die Methodik nachzuvollziehen."
+   ],
+   "ausprobieren": {
+    "prompt": "Keine Prompt-Eingabe vorgesehen: CellGemma ist ein Forschungsmodell für Zelldaten, kein Chat-Tool.",
+    "tool": "CellGemma (Google Colab)",
+    "url": "https://deepmind.google/models/gemma/cellgemma/"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Herstellerangabe: Benchmark-Auswertungen mit Übertreffen des Populationsdurchschnitts",
+    "balken": [
+     {
+      "label": "Auswertungen gesamt",
+      "wert": 32,
+      "anzeige": "32"
+     },
+     {
+      "label": "CellGemma übertrifft Durchschnitt",
+      "wert": 32,
+      "anzeige": "alle 32 (laut Hersteller)"
+     }
+    ]
+   },
+   "bereich": "Text",
+   "datum": "2025-01-01",
+   "id": "cellgemma-google-deepmind-stellt-modell-zur-krebstherapie-fo",
+   "hinzugefuegt": "2026-12-02T18:33:18Z"
+  },
+  {
+   "titel": "Google DeepMind stellt CellGemma vor: KI sagt Zellreaktionen auf Wirkstoffe voraus",
+   "kurz": "Google DeepMind hat CellGemma veröffentlicht, ein offenes KI-Modell, das vorhersagt, wie menschliche Zellen auf Medikamente, Immunsignale und CRISPR-Eingriffe reagieren. In einem frühen Labortest half es, Schilddrüsenkrebszellen wieder angreifbar für CAR-T-Zellen zu machen.",
+   "artikel": [
+    "Google DeepMind hat CellGemma vorgestellt, ein neues offenes KI-Modell, das am Computer vorhersagen soll, wie menschliche Zellen auf Wirkstoffe reagieren. Laut den DeepMind-Forschenden Shekoofeh Azizi und Joelle Barral sollen virtuelle Vorab-Tests vieler tausend Substanzen helfen, Laborexperimente gezielter zu planen.",
+    "## Was das Modell berechnet",
+    "Das System berechnet Reaktionen auf chemische Wirkstoffe, auf Zytokine (Botenstoffe des Immunsystems) und auf CRISPR-Genveränderungen. Außerdem kann es Reaktionen auf reale Behandlungen anhand von Tumordaten von Patienten abbilden.",
+    "## Funktionsweise",
+    "CellGemma vergibt für nahezu 20.000 menschliche Gene einen eigenen Token, also eine Recheneinheit für ein Gen. Eine Zelle wird als geordnete Folge ihrer aktiven Gene dargestellt. Das Modell berechnet nicht alle unveränderten Gene, sondern nur jene Genaktivitäten, die nach einem Wirkstoff, einem Immunsignal oder einem CRISPR-Eingriff vom Durchschnitt abweichen.",
+    "Das Modell basiert auf Gemma 4 E4B und ist laut Angaben von DeepMind ein Sechstel so groß wie das bisherige Zellanalyse-Modell mit 27 Milliarden Parametern. Trainiert wurde es mit mehr als 564 Millionen Zellzuständen; es läuft auf einer einzelnen GPU (Grafikprozessor).",
+    "## Erster Test im Labor",
+    "In mehr als einer Million Simulationen fand CellGemma Wirkstoffe, die das Oberflächenprotein GPNMB auf Schilddrüsenkrebszellen verstärken. GPNMB ist ein sogenanntes Zielantigen, also eine Markierung, die das Immunsystem erkennen kann. Durch die Verstärkung konnten gentechnisch veränderte CAR-T-Zellen die zuvor resistenten Tumorzellen im Labor abtöten.",
+    "## Verfügbarkeit",
+    "CellGemma steht unter der offenen Apache-2.0-Lizenz auf Hugging Face, Google Colab und Google AI Studio bereit. Laut Bericht ist das Modell damit auch für akademische Labore nutzbar, die keinen Zugang zu großen Rechenclustern haben. Die Leistungsangaben stammen von Google DeepMind und sind unabhängig nicht überprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior (The Decoder)",
+     "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Forschende an Hochschulen können das offene Modell über Google Colab oder Hugging Face ausprobieren, um Versuche am Computer vorzubereiten.",
+    "Interessierte können die Modellbeschreibung und die Lizenz prüfen, bevor sie CellGemma in eigenen Projekten einsetzen.",
+    "Wer sich für Biotechnologie interessiert, kann die Entwicklung verfolgen, da Google die Ergebnisse als frühe Laborergebnisse beschreibt."
+   ],
+   "ausprobieren": {
+    "prompt": "Nicht zutreffend: CellGemma ist ein Forschungsmodell für Zelldaten und nicht für freie Textprompts.",
+    "tool": "Google AI Studio",
+    "url": "https://aistudio.google.com/"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Laufzeit-Vergleich der Modellgröße (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Bisheriges 27B-Modell",
+      "wert": 27,
+      "anzeige": "27 Mrd. Parameter"
+     },
+     {
+      "label": "CellGemma (Gemma 4 E4B)",
+      "wert": 4.5,
+      "anzeige": "ca. 1/6 der Größe"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "bereich": "Text",
+   "datum": "2026-04-01",
+   "id": "google-deepmind-stellt-cellgemma-vor-ki-sagt-zellreaktionen-",
+   "hinzugefuegt": "2026-12-02T18:33:18Z"
+  },
+  {
+   "titel": "Apple sperrt Entwicklerkonto eines iOS-Entwicklers – seit 69 Tagen ohne menschliche Antwort",
+   "kurz": "Ein unabhängiger iOS-Entwickler berichtet auf Hacker News, dass Apple seine Developer-Mitgliedschaft automatisch gesperrt hat, weil er laut Apple mit „digitalen Vermögenswerten“ zu tun haben könnte. Seit über zwei Monaten gibt es trotz Nachweisen keine Entscheidung und keine Erklärung.",
+   "artikel": [
+    "Ein unabhängiger iOS-Entwickler hat auf Hacker News (Thread „Ask HN“, 701 Punkte) geschildert, dass Apple seine Mitgliedschaft im Apple Developer Program am 22. September 2026 gesperrt hat. Die Begründung in der E-Mail lautete, sein Geschäft könne mit digitalen Vermögenswerten zu tun haben, weil er sich laut Apple in der Russischen Föderation oder in Belarus befinde.",
+    "## Der Hintergrund",
+    "Nach Darstellung des Entwicklers zeigt seine App lediglich öffentliche Wechselkurse, unter anderem für USDT, für Wechselstellen in Argentinien. Die App halte, handle oder berate nicht mit digitalen Vermögenswerten. Er sei argentinischer Staatsbürger mit Wohnsitz in Argentinien. Sein Konto sei jedoch vor Jahren mit russischen Dokumenten angelegt worden, was nach seiner Vermutung eine automatische Prüfung ausgelöst habe.",
+    "## Ausstehende Antwort",
+    "Der Entwickler schickte nach eigenen Angaben am selben Tag alle angeforderten Unterlagen, darunter eine schriftliche Bestätigung, Ausweis, Steuerregistrierung und Staatsbürgerschaftsnachweis. Seitdem habe er keine Entscheidung und keine Erklärung erhalten und keinen namentlich genannten Ansprechpartner. Eine förmliche Mitteilung per E-Mail und Einschreiben sei nach der 14-tägigen Frist unbeantwortet geblieben. Supportanfragen hätten nur automatische Antworten ausgelöst, und der telefonische Support sei für sein Konto nicht mehr verfügbar. Auch eine Auskunftsanfrage nach der DSGVO habe bislang nur eine automatische Antwort erhalten.",
+    "## Einordnung in der Diskussion",
+    "In den Kommentaren wurde die Lage breit diskutiert. Mehrere Nutzer verwiesen darauf, dass Sanktionsregeln so unklar seien, dass Unternehmen im Zweifel streng blockieren. Ein Kommentator riet dazu, ein neues Konto in Argentinien ohne jede Verbindung zu Russland oder Belarus anzulegen. Ob der Fall gelöst wird, ist laut dem Beitrag derzeit offen; eine Lösung durch Apple ist im Thread nicht belegt.",
+    "Fachbegriffe: Ein „Developer-Konto“ ist der Zugang, mit dem Entwickler Apps in Apples App Store veröffentlichen. „USDT“ ist ein sogenannter Stablecoin, also eine Kryptowährung, deren Wert an den US-Dollar gekoppelt ist. „DSGVO“ ist die EU-Datenschutz-Grundverordnung, die Auskunftsrechte über gespeicherte Daten regelt."
+   ],
+   "quellen": [
+    {
+     "titel": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond (Hacker News)",
+     "url": "https://news.ycombinator.com/item?id=50697631"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer ein Entwicklerkonto nutzt, kann seine Unterlagen und Kontaktwege regelmäßig prüfen, damit im Fall einer Sperre schneller reagiert werden kann.",
+    "Betroffene können Auskunftsrechte nach der DSGVO schriftlich geltend machen und die Antwortfristen dokumentieren.",
+    "Entwickler sollten sich bewusst machen, dass Herkunft und frühere Registrierungsdaten eines Kontos bei automatischen Prüfungen eine Rolle spielen können."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-09-22",
+   "id": "apple-sperrt-entwicklerkonto-eines-ios-entwicklers-seit-69-t",
+   "hinzugefuegt": "2026-12-02T18:33:18Z"
+  },
+  {
    "titel": "Amazon stellt Ergo vor: schnelles, günstiges Open-Weights-Modell für Softwareentwicklung",
    "kurz": "Amazon hat Ergo vorgestellt, ein als Open-Weights-Modell veröffentlichtes KI-Modell für Software-Engineering und agentische Arbeitsabläufe. Laut Amazon-Herstellerangaben gehört es zu den schnellsten und günstigsten verfügbaren Modellen.",
    "artikel": [
@@ -26193,7 +26335,7 @@
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI.",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI. Mit OpenGame lassen sich Coding-Agenten wie Claude Code oder Codex als Spielestudio einsetzen.",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
@@ -26281,8 +26423,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-01T23:40:15Z",
-  "neueFunde": 4,
-  "standAktualisiert": "2026-12-01T04:56:24Z"
+  "letzterScan": "2026-12-02T18:33:18Z",
+  "neueFunde": 3,
+  "standAktualisiert": "2026-12-02T18:33:18Z"
  }
 }
