@@ -5313,6 +5313,131 @@
  ],
  "radar": [
   {
+   "titel": "EmbodiVerse: Benchmark prüft, ob Roboter-KI auch unbekannte Körper beherrscht",
+   "kurz": "Ein neuer offener Benchmark namens EmbodiVerse testet Foundation-Modelle für physische KI über 1.000 Aufgaben und 143 verschiedene Körperformen. Er berücksichtigt auch Störungen wie fehlende Konfigurationsdaten, Sensor- und Aktorfehler.",
+   "artikel": [
+    "Bisherige Benchmarks für physische KI konzentrieren sich laut dem Paper auf wenige Roboterplattformen und Tätigkeiten. Dadurch lässt sich schlecht prüfen, wie gut ein System mit ungewohnten Körperformen unter unerwarteten Bedingungen zurechtkommt.",
+    "## Was EmbodiVerse umfasst",
+    "EmbodiVerse besteht aus 1.000 Aufgaben über 143 Embodiments, also Körperformen oder Roboterkonfigurationen. Die Aufgaben stammen aus realen Szenarien und wurden über eine sogenannte Real-to-Sim-Pipeline in Simulationen übertragen, also reale Vorgaben werden digital nachgebaut.",
+    "Über ideale Bedingungen hinaus simuliert der Benchmark Störungen aus dem praktischen Einsatz. Getestet werden die Anpassung an fehlende Konfigurationsinformationen sowie Sensor- und Aktorfehler.",
+    "## Erste Ergebnisse",
+    "Die Autoren berichten von erkennbarem Bewusstsein für die eigene Körperform und von Online-Identifikation bei aktuellen Foundation-Modellen, die Manipulation und Fortbewegung über verschiedene Morphologien ausführen. Zuverlässig und sicher handeln ist laut Paper jedoch noch schwierig, besonders bei präziser Kontaktsteuerung und dauerhafter dynamischer Stabilisierung.",
+    "Der Code des Benchmarks ist als Open Source veröffentlicht. Laut Projektseite soll er als gemeinsame Plattform für die Weiterentwicklung physischer KI in offenen Umgebungen dienen."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: EmbodiVerse",
+     "url": "https://huggingface.co/papers/2612.04362"
+    },
+    {
+     "titel": "arXiv-Paper 2612.04362",
+     "url": "https://arxiv.org/pdf/2612.04362"
+    },
+    {
+     "titel": "Projektseite EmbodiVerse",
+     "url": "https://embodiverse.github.io"
+    },
+    {
+     "titel": "GitHub-Repository EmbodiVerse",
+     "url": "https://github.com/MirroS-Lab/EmbodiVerse"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer an Robotik forscht, kann das offene Repository herunterladen und eigene Modelle gegen die 1.000 Aufgaben testen.",
+    "Man kann die Projektseite und das Paper lesen, um zu verstehen, wo physische KI aktuell an Grenzen stößt.",
+    "Für Lehrzwecke eignet sich der Benchmark als Beispiel, wie Robotik-KI unter Störungen geprüft wird."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Umfang des Benchmarks",
+    "balken": [
+     {
+      "label": "Aufgaben",
+      "wert": 1000,
+      "anzeige": "1.000"
+     },
+     {
+      "label": "Embodiments",
+      "wert": 143,
+      "anzeige": "143"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-03",
+   "kennzahlen": [
+    {
+     "label": "Aufgaben",
+     "wert": "1.000"
+    },
+    {
+     "label": "Embodiments",
+     "wert": "143"
+    }
+   ],
+   "signal": "Der Benchmark prüft Robotik-KI erstmals gezielt auf unbekannte Körperformen und Störungen im Betrieb, wobei die Autoren Schwächen bei präziser Kontaktsteuerung und dynamischer Stabilisierung nennen.",
+   "link": "https://huggingface.co/papers/2612.04362",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "embodiverse-benchmark-pruft-ob-roboter-ki-auch-unbekannte-ko",
+   "hinzugefuegt": "2026-12-03T19:54:12Z"
+  },
+  {
+   "titel": "WireGuard-Projekt reagiert auf KI-Fortschritte in der Kryptografie: Post-Quantum-Schutz und geplantes WireGuard v2",
+   "kurz": "Jason A. Donenfeld, Entwickler von WireGuard, kündigt in einer Mailingliste an, dass das Projekt auf mögliche Durchbrüche in der Kryptoanalyse durch KI reagiert. Kurzfristig empfiehlt er einen 256-Bit-Pre-Shared-Key, langfristig ist eine Version WireGuard v2 in Planung.",
+   "artikel": [
+    "Donenfeld schreibt in der WireGuard-Mailingliste vom 2. Dezember 2026, dass das Projekt von jüngsten Berichten über mathematische Fortschritte durch KI weiß, die die kryptografische Sicherheit betreffen könnten. Das Projekt beobachte die Lage und arbeite an einem Weg nach vorn.",
+    "## Kurzfristige Empfehlung",
+    "Als sofortige Option nennt er den 256-Bit-Pre-Shared-Key (PSK), den WireGuard bereits unterstützt. Wenn sich dieser Schlüssel über einen sicheren Offline-Weg austauschen lässt, hängt die Sicherheit laut Donenfeld nur noch am 256-Bit-ChaCha20-Schlüssel, und dessen Brechen hält er für ausgeschlossen. Lässt sich kein Schlüssel vorab austauschen, können Post-Quantum-Schlüsselaustausche, auch mehrere kombiniert, innerhalb eines bestehenden WireGuard-Tunnels laufen. Das Ergebnis wird dann in den PSK-Platz eingetragen. Laut Donenfeld setzen einige VPN-Anbieter dies bereits ein.",
+    "## Ausblick: WireGuard v2",
+    "Donenfeld hat nach eigenen Worten begonnen, ein Protokoll-Update für WireGuard v2 zu untersuchen. Er betont, dass dies keine Einladung zur Gestaltung in einer Mailingliste sei, sondern eine Information. WireGuard basiert auf sogenannter versionierter Kryptografie, das heißt, Verfahren lassen sich über eine Versionsnummer austauschen, wenn sie gebrochen werden. Die Umsetzung werde jedoch schwierig: Die bisherigen Post-Quantum-Verfahren seien weniger elegant als die Elliptische-Kurven-Kryptografie (ECC), die WireGuard bisher so komfortabel gemacht habe.",
+    "## Einordnung",
+    "Die Nachricht ist eine Ankündigung des Projekts, kein fertiges Release. Konkrete Verfahren für WireGuard v2 nennt Donenfeld nicht. Die Mail verweist zudem auf eine Pressemitteilung der NSA zur Umstellung auf Post-Quanten-Kryptografie."
+   ],
+   "quellen": [
+    {
+     "titel": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth (WireGuard-Mailingliste)",
+     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
+    {
+     "titel": "Hacker-News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50736464"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer einen WireGuard-Tunnel betreibt, kann prüfen, ob der Anbieter oder die eigene Konfiguration einen Pre-Shared-Key nutzt.",
+    "Wer VPN-Dienste vergleicht, kann nach Post-Quanten-Verfahren oder einem PSK-Setup fragen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "wireguard",
+    "zeilen": [
+     "> PresharedKey setzen (256 Bit)",
+     "✓ Vorab-Schlüssel über sicheren Offline-Weg ausgetauscht",
+     "⚠ Ohne Vorab-Schlüssel: PQ-Austausch im Tunnel nötig",
+     "● WireGuard v2 in Planung, noch kein Release"
+    ]
+   },
+   "datum": "2026-12-02",
+   "quelle": "Hacker News",
+   "kennzahlen": [
+    {
+     "label": "Pre-Shared-Key",
+     "wert": "256 Bit"
+    },
+    {
+     "label": "Hacker-News-Punkte",
+     "wert": "974"
+    }
+   ],
+   "signal": "WireGuard-Projekt bereitet sich auf Post-Quanten-Kryptografie vor: kurzfristig 256-Bit-PSK oder PQ-Austausch im Tunnel, langfristig WireGuard v2.",
+   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "linkLabel": "Zur Mailingliste",
+   "id": "wireguard-projekt-reagiert-auf-ki-fortschritte-in-der-krypto",
+   "hinzugefuegt": "2026-12-03T19:54:12Z"
+  },
+  {
    "titel": "Mistral stellt Clipstral vor: offenes multimodales Embedding-Modell",
    "kurz": "Mistral AI hat mit Mistral Multimodal Embed (intern „Clipstral“) sein erstes offenes multimodales Embedding-Modell veröffentlicht. Es bildet Bilder, Videos und Text in einem gemeinsamen Vektorraum ab.",
    "artikel": [
@@ -20347,6 +20472,75 @@
  ],
  "projekte": [
   {
+   "titel": "Forma: schlanke Rust-Alternative zu headless Blender für KI-Agenten",
+   "kurz": "Forma ist ein in reinem Rust geschriebenes 3D-Modellierungswerkzeug, das als Ersatz für headless Blender für KI-Agenten gedacht ist. Laut Projektangaben läuft es als einzelne kleine Binärdatei mit CLI und MCP-Server.",
+   "artikel": [
+    "Das Open-Source-Projekt Forma will 3D-Modellierung für KI-Agenten vereinfachen. Es versteht sich als Neuentwicklung von headless Blender in reiner Rust-Sprache. Laut Readme besteht es aus einer 3D-Engine auf Basis von B-Rep-Modellierung (Begrenzungsflächen-Darstellung eines Körpers), einer Kommandozeile und einem MCP-Server (Schnittstelle, über die KI-Assistenten Werkzeuge aufrufen können).",
+    "## Eigene Sprache statt Python-Skripte",
+    "Modelle beschreibt man in Forma mit einer kompakten deklarativen Pipe-Sprache, zum Beispiel über Ketten wie Box, Fase und Ausschnitt. Statt fester Vertex-Nummern wählt man Kanten und Flächen über Begriffe wie oben oder seitlich. Laut Projektangaben soll das fehleranfällige bpy-Scripting von Blender ersetzt werden.",
+    "## Herstellerangaben zur Größe und Geschwindigkeit",
+    "Der Autor gibt an, dass die native Binärdatei etwa 1,7 bis 1,8 MB groß ist, die WASM-Variante etwa 0,8 MB. Als Vergleich nennt er 953 MB für den Blender-Desktop-Stack. Außerdem nennt er einen Kaltstart von 16,9 ms gegenüber 1.306,8 ms bei Blender sowie eine Erfolgsquote von 95,5 bis 100 Prozent gegenüber 79,1 Prozent bei bpy. Diese Werte stammen vom Projekt selbst und sind nicht unabhängig geprüft.",
+    "## Rendering und Export",
+    "Forma kann ohne Grafikkarte 4-Ansichten-Vorschauen als PNG erzeugen und technische Zeichnungen als SVG. Exportiert werden unter anderem GLB, OBJ, STL, 3MF und STEP. Importiert werden GLB, OBJ und STL.",
+    "## Einsatz",
+    "Das Projekt richtet sich vor allem an Entwickler, die KI-Agenten Zugriff auf 3D-Modellierung geben wollen. Es lässt sich über npm, Cargo oder als MCP-Server in gängige Agenten-Umgebungen einbinden."
+   ],
+   "quellen": [
+    {
+     "titel": "wrong-nebula/forma auf GitHub",
+     "url": "https://github.com/wrong-nebula/forma"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Ein Modell per Textbefehl beschreiben und als GLB oder STL exportieren lassen.",
+    "Eine Vorschau-PNG oder eine SVG-Zeichnung eines Bauteils erzeugen.",
+    "Mit einem KI-Assistenten über den MCP-Server einfache 3D-Teile entwerfen lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg",
+    "tool": "Forma (forma-3d)",
+    "url": "https://github.com/wrong-nebula/forma"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "forma eval",
+    "zeilen": [
+     "> forma eval --strict --out flange.glb --render flange.png",
+     "✓ flange.glb geschrieben",
+     "✓ flange.png geschrieben (4 Ansichten)",
+     "● Status: Export abgeschlossen"
+    ]
+   },
+   "macher": "wrong-nebula (GitHub-Organisation)",
+   "branche": "3D-Modellierung / KI-Agenten-Werkzeuge",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "Rust",
+    "WebAssembly",
+    "MCP",
+    "npm (forma-3d)"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "4.322"
+    },
+    {
+     "label": "Binärgröße nativ (Herstellerangabe)",
+     "wert": "~1,7–1,8 MB"
+    },
+    {
+     "label": "WASM (Herstellerangabe)",
+     "wert": "~0,8 MB"
+    }
+   ],
+   "link": "https://github.com/wrong-nebula/forma",
+   "linkLabel": "Zum Projekt auf GitHub",
+   "id": "forma-schlanke-rust-alternative-zu-headless-blender-fur-ki-a",
+   "hinzugefuegt": "2026-12-03T19:54:12Z"
+  },
+  {
    "titel": "CrowdGPT: Ein KI-Modell, trainiert auf Consumer-GPUs der Community",
    "kurz": "CrowdGPT ist ein community-getriebenes KI-Projekt, das ein gemeinsames Sprachmodell mit den Rechnern von Freiwilligen trainiert, ohne eigene Rechenzentren. Das Projekt wurde auf Hacker News mit 585 Punkten diskutiert.",
    "artikel": [
@@ -26423,8 +26617,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-02T18:33:18Z",
+  "letzterScan": "2026-12-03T19:54:12Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-02T18:33:18Z"
+  "standAktualisiert": "2026-12-03T19:54:12Z"
  }
 }
