@@ -20561,6 +20561,83 @@
  ],
  "projekte": [
   {
+   "titel": "Ex-Apple-Ingenieur baut mit KI den Rechner DrawSolve",
+   "kurz": "James Stryker, Gründer von DrawSolve und ehemaliger Produktdesign-Ingenieur bei Big Tech, hat nach fünf Monaten KI-gestützter Entwicklung einen allgemeinen Ingenieurrechner gestartet, der aus Handskizzen und Textaufgaben Berechnungen ableitet.",
+   "artikel": [
+    "## Ausgangslage",
+    "James Stryker kündigte im April seine Stelle in der Produktentwicklung eines Big-Tech-Unternehmens, um zu prüfen, wie viel nützliche Arbeit ein Mensch mit KI leisten kann. Er bringt über 23 Jahre Erfahrung als Produktdesign-Ingenieur mit, bisher aber kaum Software-Erfahrung; er hatte nur einzelne MATLAB-Rechner geschrieben.",
+    "## Das Projekt",
+    "Ab Juni begann er mit Coding-Agenten einen breiten Ingenieurrechner zu bauen. Laut seinem Beitrag entstanden in fünf Monaten mit über 100 Stunden Wochen mehr als 300.000 Zeilen Code und eine Testsuite, deren Umfang rund drei Viertel des Produkts entspricht. Ziel ist, aus einer Handskizze oder einer Whiteboard-Zeichnung in Minuten Ergebnisse zu liefern, für die seine MATLAB-Werkzeuge Tage brauchten.",
+    "## Erkenntnisse",
+    "Stryker beschreibt, dass KI-Agenten bei Kernlogik stark überfordert sein können: Sie schlagen komplexe Strukturen vor, prüfen aber oft nicht, ob die nötigen Informationen überhaupt vorhanden sind. Die Arbeit mit Agenten fühle sich weniger nach einem Team an, sondern nach dem Wegfall von Routinearbeit und einem Rest aus schweren Entscheidungen. Um Doppelungen und Abweichungen zu verhindern, musste er Systeme aufbauen, die jede Entscheidung dokumentieren und durchsetzen.",
+    "## Veraltete Gerüstteile",
+    "Als Fable 5.2 und Carbon 4 erschienen, konnten sie mehrstufige Abschnitte seiner Pipeline mit einem einzigen agentischen Schritt lösen. Seine 89-stufige, zustandslose Pipeline wurde daraufhin auf 15 Schritte reduziert, mit internen agentischen Schleifen dort, wo sie besser funktionierten. Laut Stryker sind dadurch rund 100.000 Zeilen Code weniger zu pflegen.",
+    "## Einordnung",
+    "Er argumentiert, dass KI eher bessere als billigere Produkte hervorbringt, ähnlich wie CAD-Software in den 90er-Jahren zu mehr Optimierung und Komplexität führte statt zu weniger Ingenieuren. Die Angaben stammen aus seinem eigenen Beitrag und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "5 Months Building With AI – DrawSolve",
+     "url": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50754860"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Lies den Erfahrungsbericht, um zu sehen, wie man Coding-Agenten für ein eigenes Werkzeug strukturiert.",
+    "Teste bei einem eigenen kleinen Rechenproblem, ob ein Agent die nötigen Eingaben erkennt, bevor er loslegt.",
+    "Dokumentiere früh deine Entscheidungen, damit Agenten sie bei späteren Sitzungen nicht still verändern."
+   ],
+   "ausprobieren": {
+    "prompt": "Ich habe eine Handskizze einer Welle mit Lagern. Welche Angaben fehlen dir, um Belastung und Durchbiegung zu berechnen?",
+    "tool": "DrawSolve",
+    "url": "https://drawsolve.com"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "DrawSolve – Projektstand",
+    "zeilen": [
+     "> Skizze und Aufgabe eingeben",
+     "✓ 300.000+ Zeilen Code laut Autor",
+     "⚠ Angaben können unvollständig sein",
+     "- 89 Pipeline-Schritte entfernt",
+     "+ 15 agentische Schritte hinzugefügt",
+     "● Status: gestartet"
+    ]
+   },
+   "tag": "Projekt",
+   "macher": "James Stryker (Gründer & CEO, DrawSolve; ehemals Apple)",
+   "branche": "Ingenieurwesen / Software",
+   "jahr": 2026,
+   "tools": [
+    "Coding-Agenten",
+    "Fable 5.2 (laut Autor)",
+    "Carbon 4 (laut Autor)",
+    "MATLAB (frühere Werkzeuge)"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Entwicklungszeit",
+     "wert": "5 Monate"
+    },
+    {
+     "label": "Codezeilen",
+     "wert": "über 300.000"
+    },
+    {
+     "label": "Pipeline-Schritte",
+     "wert": "von 89 auf 15"
+    }
+   ],
+   "link": "https://drawsolve.com/blog/building-with-ai",
+   "linkLabel": "Originalbeitrag lesen",
+   "id": "ex-apple-ingenieur-baut-mit-ki-den-rechner-drawsolve",
+   "hinzugefuegt": "2026-12-04T19:10:42Z"
+  },
+  {
    "titel": "Forma: schlanke Rust-Alternative zu headless Blender für KI-Agenten",
    "kurz": "Forma ist ein in reinem Rust geschriebenes 3D-Modellierungswerkzeug, das als Ersatz für headless Blender für KI-Agenten gedacht ist. Laut Projektangaben läuft es als einzelne kleine Binärdatei mit CLI und MCP-Server.",
    "artikel": [
@@ -26706,7 +26783,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-04T10:11:49Z",
+  "letzterScan": "2026-12-04T19:10:42Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-03T19:54:12Z"
  }
