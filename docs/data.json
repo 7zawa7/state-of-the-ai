@@ -5313,6 +5313,95 @@
  ],
  "radar": [
   {
+   "titel": "Prelude 9B: Erstes offenes Modell der OpenEuroLLM-Initiative",
+   "kurz": "Das OpenEuroLLM-Konsortium hat mit Prelude 9B ein vollständig offenes, textbasiertes Basismodell veröffentlicht. Es ist als Forschungsgrundlage gedacht und noch kein Chatbot.",
+   "artikel": [
+    "Das OpenEuroLLM-Konsortium hat mit Prelude 9B sein erstes offizielles Modell vorgestellt. Laut Ankündigung handelt es sich um ein dichtes (dense), rein textbasiertes Basismodell und den Auftakt einer neuen Modellfamilie. Alles steht unter der Apache-2.0-Lizenz.",
+    "## Offen von Anfang bis Ende",
+    "Zur Veröffentlichung gehören laut Herstellerangabe das Basismodell, Checkpoints vor und nach dem sogenannten Annealing (einer abschließenden Trainingsphase mit sinkender Lernrate), Zwischenstände des Trainings, die Trainingsdaten, die Trainingskonfiguration und der Code, Trainingslogs sowie Evaluationsergebnisse. Eine instruct-Version ist noch in Arbeit.",
+    "## Technik",
+    "Die Architektur orientiert sich laut Angabe eng am Qwen-3-Aufbau: 36 Schichten, Decoder-only, getrennte Ein- und Ausgabe-Embeddings sowie RoPE für die Positionskodierung. Trainiert wurde auf dem europäischen Supercomputer Leonardo am italienischen CINECA mit 1.024 GPUs und rund 10 Billionen Token. Der eigens trainierte Tokenizer hat 256k Einträge, eine 128k-Variante gibt es ebenfalls. Das Training lief mit 4K Kontextlänge, die laut Herstellerangabe auf 256k Token erweitert wurde.",
+    "## Datenmischung",
+    "Die Trainingsdaten decken 35 Sprachen ab, mit starkem Europa-Schwerpunkt. Quellen sind unter anderem DCLM, Nemotron-CC, FinePDFs, HPLT 3.0 und Starcoder. Die Mischung besteht laut Angabe zu 80 Prozent aus Englisch, Mathematik und Code, die übrigen 20 Prozent verteilen sich auf die anderen Sprachen.",
+    "## Leistung und Grenzen",
+    "Die Hersteller geben an, dass Prelude bei mehrsprachigen Benchmarks wie Belebele oder Global MMLU zu den stärksten offenen Modellen gehört. Auf bereinigten englischen Benchmarks liegt es nach eigenen Angaben im Mittelfeld vergleichbarer, vollständig offener Modelle. Ausführlichere Auswertungen gibt es für Deutsch, Norwegisch und Finnisch.",
+    "Wichtig: Prelude ist ein Basismodell und kein Assistent. Es wurde nicht instruction-tuned, nicht ausgerichtet und nicht sicherheitsgefiltert. Es sagt nur das jeweils nächste Token voraus, hat keinen Ablehnungsmechanismus und keinen Echtzeitzugriff. Der Wissensstand reicht bis Ende 2025. Die Entwickler warnen, dass Flüssigkeit der Sprache nicht mit Richtigkeit gleichzusetzen ist."
+   ],
+   "quellen": [
+    {
+     "titel": "Ankündigung: Prelude 9B (OpenEuroLLM)",
+     "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50749376"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Mit dem Basismodell lassen sich eigene Fine-Tunings für Deutsch oder andere europäische Sprachen als Forschungsgrundlage aufsetzen.",
+    "Die offenen Trainingsdaten und Logs eignen sich, um Trainingsprozesse nachzuvollziehen.",
+    "Eine Chatbot-Nutzung ist laut Hersteller erst nach weiterem Fine-Tuning und Sicherheitsmaßnahmen sinnvoll."
+   ],
+   "quelle": "Hacker News",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "9B"
+    },
+    {
+     "label": "Schichten",
+     "wert": "36"
+    },
+    {
+     "label": "Trainingsdaten",
+     "wert": "ca. 10 Billionen Token"
+    },
+    {
+     "label": "GPUs beim Training",
+     "wert": "1.024"
+    },
+    {
+     "label": "Tokenizer-Größe",
+     "wert": "256k (128k-Variante verfügbar)"
+    },
+    {
+     "label": "Sprachen in den Trainingsdaten",
+     "wert": "35"
+    },
+    {
+     "label": "Kontextlänge",
+     "wert": "4K, erweitert auf 256k"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "Apache 2.0"
+    }
+   ],
+   "signal": "Ein vollständig offenes europäisches Modell mit veröffentlichten Daten und Trainingscode, das bei mehrsprachigen Benchmarks laut Hersteller vorne liegt.",
+   "link": "https://openeurollm.eu/blog/prelude-announcement",
+   "linkLabel": "Ankündigung lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Trainingsdaten nach Anteil (laut Angabe)",
+    "balken": [
+     {
+      "label": "Englisch, Mathe, Code",
+      "wert": 80,
+      "anzeige": "80 %"
+     },
+     {
+      "label": "Andere Sprachen",
+      "wert": 20,
+      "anzeige": "20 %"
+     }
+    ]
+   },
+   "id": "prelude-9b-erstes-offenes-modell-der-openeurollm-initiative",
+   "hinzugefuegt": "2026-12-04T10:11:49Z"
+  },
+  {
    "titel": "EmbodiVerse: Benchmark prüft, ob Roboter-KI auch unbekannte Körper beherrscht",
    "kurz": "Ein neuer offener Benchmark namens EmbodiVerse testet Foundation-Modelle für physische KI über 1.000 Aufgaben und 143 verschiedene Körperformen. Er berücksichtigt auch Störungen wie fehlende Konfigurationsdaten, Sensor- und Aktorfehler.",
    "artikel": [
@@ -26617,8 +26706,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-03T19:54:12Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-04T10:11:49Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-03T19:54:12Z"
  }
 }
