@@ -1,6 +1,46 @@
 {
  "news": [
   {
+   "titel": "Qwen4-35B-A3B: neues Sprach- und Bildmodell auf Hugging Face veröffentlicht",
+   "kurz": "Alibabas Qwen-Team hat das Modell Qwen4-35B-A3B auf Hugging Face bereitgestellt, das Text und Bilder verarbeitet. Die Angaben stammen größtenteils vom Hersteller und von der Modellseite selbst.",
+   "artikel": [
+    "Das Modell Qwen4-35B-A3B steht auf der Plattform Hugging Face bereit. Die Seite listet es als Modell für die Pipeline „image-text-to-text“, also für Eingaben aus Bild und Text mit Textausgabe. Zum Zeitpunkt des Auszugs hatte das Repository 5.001 Likes und 63.617 Downloads und wurde als Trend geführt.",
+    "Die Modellgewichte und Konfigurationsdateien liegen im Format der Bibliothek Transformers vor. Laut Herstellerangabe lässt sich das Modell außerdem mit vLLM und SGLang betreiben; vLLM und SGLang sind Software-Werkzeuge, die große Sprachmodelle effizient auf Servern ausführen. Wer keine eigene Infrastruktur betreiben möchte, kann laut Hersteller die offizielle Qwen-API über Qwen Cloud nutzen.",
+    "## Leistungsangaben",
+    "Die Modellkarte nennt für GPQA Diamond, einen Test mit schwierigen naturwissenschaftlichen Fragen, einen Wert von 86,9 Prozent. Beim Benchmark DeepSWE v1.1, der Software-Entwicklungsaufgaben prüft, werden 61,8 erreicht. Beide Werte stammen aus der Modellkarte des Herstellers und sind nicht unabhängig verifiziert.",
+    "Der Dienst Artificial Analysis hat außerdem für Terminal-Bench 4.1 einen Wert von 21,2 ermittelt. Diese Auswertung stammt nicht vom Hersteller, sondern von einer externen Stelle. Community-Läufe auf dem Physical-Engineering-Test kamen dagegen auf Werte zwischen rund 25 und 28 Prozent.",
+    "## Einordnung",
+    "Die Angaben zur Kontextlänge sind auf der Seite mit bis zu 1.048.576 Token angegeben. Das ist eine Herstellerangabe bzw. eine Angabe der Anbieter, die das Modell über OpenRouter bereitstellen. Ob diese Werte im Alltag gelten, lässt sich aus dem Material nicht beurteilen."
+   ],
+   "quellen": [
+    {
+     "titel": "Qwen/Qwen4-35B-A3B auf Hugging Face",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Entwickler können die Gewichte über Transformers laden und das Modell lokal oder auf eigenen Servern testen.",
+    "Privatpersonen können über einen Anbieter mit Bild- und Textfragen experimentieren, sofern sie die API nutzen möchten.",
+    "Wer Modelle vergleicht, kann die Benchmark-Angaben auf der Modellseite mit unabhängigen Auswertungen gegenüberstellen."
+   ],
+   "bereich": "Text",
+   "datum": "2026-12-03",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Benchmark: GPQA Diamond (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Qwen4-35B-A3B",
+      "wert": 86.9,
+      "anzeige": "86,9 %"
+     }
+    ]
+   },
+   "id": "qwen4-35b-a3b-neues-sprach-und-bildmodell-auf-hugging-face-v",
+   "hinzugefuegt": "2026-12-05T18:43:57Z"
+  },
+  {
    "titel": "CellGemma: Google DeepMind stellt Modell zur Krebstherapie-Forschung vor",
    "kurz": "Google DeepMind hat CellGemma vorgestellt, ein biologisches Foundation-Modell, das helfen soll, neue Krebstherapien zu finden, indem es virtuell vorhersagt, wie menschliche Zellen auf Medikamente reagieren. Das Modell basiert auf Gemma 4 E4B und soll auf einer einzelnen Workstation-GPU laufen.",
    "artikel": [
@@ -26907,7 +26947,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-05T09:52:29Z",
+  "letzterScan": "2026-12-05T18:43:57Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-05T01:51:57Z"
  }
