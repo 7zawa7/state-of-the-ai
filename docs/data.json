@@ -5313,6 +5313,60 @@
  ],
  "radar": [
   {
+   "titel": "Open-Weight-Modelle hinken dem Frontier um etwa 2 bis 6 Monate hinterher",
+   "kurz": "Ein Blogbeitrag von Sebastian Raschka misst anhand des Artificial Analysis Progress Index, wie lange offene Modelle hinter den besten proprietären Modellen liegen. Chinesische und US-amerikanische Spitzenreiter liegen laut dieser Messung etwa drei Monate auseinander.",
+   "artikel": [
+    "Sebastian Raschka hat untersucht, wie weit offene Modelle mit öffentlich verfügbaren Gewichten (sogenannte Open-Weight-Modelle) hinter der proprietären Spitze zurückliegen. Er trägt dafür Daten von Mai 2024 bis Dezember 2026 zusammen. Als Vergleichsmaßstab nutzt er den Artificial Analysis Intelligence Index bzw. dessen Weiterentwicklung, den Artificial Analysis Progress Index v1, weil sich die Bewertungsverfahren zwischen Versionen ändern.",
+    "## So wird der Abstand gemessen",
+    "Für jedes wichtige Open-Weight-Modell nimmt Raschka den Tag, an dem die Gewichte öffentlich wurden. Danach sucht er den ersten Tag, an dem ein öffentlich verfügbares proprietäres Modell denselben Wert erreicht oder übertroffen hat. Die Differenz dieser Daten ergibt den sogenannten Lag zum Veröffentlichungszeitpunkt.",
+    "## Zahlen",
+    "Mehrere Spitzenmodelle lagen zum Start etwa zwei bis sechs Monate zurück. Llama 3.1 405B lag 71 Tage zurück, DeepSeek-R1 130 Tage, Kimi K3 95 Tage und Amazon Ergo 175 Tage. Laut Autor haben Labore ähnliche Werte womöglich schon früher mit nicht veröffentlichten Modellen erreicht.",
+    "## Chinesische und US-Spitze",
+    "Am 3. Dezember 2026 führte Claude Fable 5.2 die proprietäre Spitze mit einem Wert von 368 an. Kimi K3.1 Pro war mit 337 das führende offene Modell insgesamt; dieses Niveau hatte Claude Fable 5.1 bereits 93 Tage früher erreicht. Amazon Ergo führte die US-Open-Weight-Modelle mit 323 Punkten an, ein Niveau, das Claude Fable 5 rund 177 Tage zuvor erreicht hatte. Der Abstand beträgt damit etwa drei Monate zwischen chinesischer und US-Spitze.",
+    "Die Werte stammen aus Raschkas Auswertung und nicht von den Herstellern selbst. Die Zahlen beziehen sich auf einen einzelnen Index und sind damit eine Momentaufnahme."
+   ],
+   "quellen": [
+    {
+     "titel": "How Far Behind Are Open-Weight Models? (Sebastian Raschka)",
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50748168"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer lokal mit Open-Weight-Modellen arbeiten möchte, kann anhand dieser Übersicht abschätzen, wie aktuell die frei verfügbaren Modelle gerade sind.",
+    "Wer Modelle für eigene Projekte auswählt, sollte beachten, dass die Werte auf einem einzelnen Index beruhen und sich zwischen Versionen ändern."
+   ],
+   "quelle": "Hacker News",
+   "datum": "2026-12-03",
+   "kennzahlen": [
+    {
+     "label": "Kimi K3.1 Pro (bestes offenes Modell, Index-Wert)",
+     "wert": "337"
+    },
+    {
+     "label": "Amazon Ergo (bestes US-offenes Modell, Index-Wert)",
+     "wert": "323"
+    },
+    {
+     "label": "Claude Fable 5.2 (proprietäre Spitze, Index-Wert, 3. Dez. 2026)",
+     "wert": "368"
+    },
+    {
+     "label": "Lag DeepSeek-R1 zum Release",
+     "wert": "130 Tage"
+    }
+   ],
+   "signal": "Der Abstand offener Modelle zur proprietären Spitze wird in dieser Messung zwar kleiner beschrieben, bleibt aber bei etwa zwei bis sechs Monaten zum Release.",
+   "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "linkLabel": "Originalbeitrag lesen",
+   "id": "open-weight-modelle-hinken-dem-frontier-um-etwa-2-bis-6-mona",
+   "hinzugefuegt": "2026-12-05T09:52:29Z"
+  },
+  {
    "titel": "Prelude 9B: Erstes offenes Modell der OpenEuroLLM-Initiative",
    "kurz": "Das OpenEuroLLM-Konsortium hat mit Prelude 9B ein vollständig offenes, textbasiertes Basismodell veröffentlicht. Es ist als Forschungsgrundlage gedacht und noch kein Chatbot.",
    "artikel": [
@@ -26853,7 +26907,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-05T01:51:57Z",
+  "letzterScan": "2026-12-05T09:52:29Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-05T01:51:57Z"
  }
