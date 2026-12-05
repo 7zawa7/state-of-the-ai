@@ -20561,6 +20561,76 @@
  ],
  "projekte": [
   {
+   "titel": "mcp-for-blender-pro: KI-Assistent und MCP-Server für Blender",
+   "kurz": "Ein Open-Source-Addon für Blender, das einen KI-Assistenten mit Chatfenster, Szenenwerkzeugen und einem MCP-Server kombiniert. Laut Projektseite unterstützt es mehrere Anbieter, darunter Claude, GPT und Ollama.",
+   "artikel": [
+    "mcp-for-blender-pro ist ein Addon für Blender, das einen KI-Assistenten direkt in das 3D-Programm bringt. Der Assistent kann laut Projektbeschreibung die Szene untersuchen, Objekte erstellen, Materialien ändern, Assets suchen und mehrstufige Arbeitsabläufe ausführen.",
+    "## Chat und Studio-Fenster",
+    "Über ein visuelles Studio-Fenster lassen sich Chat, Szenenobjekte, Viewport-Schnappschüsse, Freigaben und eine Aufgabenliste verwenden. Laut Angaben der Projektseite läuft Studio lokal und authentifiziert Anfragen an Blender.",
+    "## Modelle und Verbindungen",
+    "Das Projekt nennt OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, Ollama sowie eigene Schnittstellen. Modelle mit Werkzeugaufruf-Unterstützung sind laut Beschreibung nötig; bildfähige Modelle können Viewport-Screenshots auswerten.",
+    "## Agententeams",
+    "Für größere Aufgaben gibt es einen Modus mit Manager, Arbeitern und Prüfern. Die Aufgaben laufen laut Projektseite nacheinander ab, damit Szenenänderungen geordnet bleiben. Ein blockierter Schritt erhält einen Korrekturversuch; scheitert auch die zweite Prüfung, stoppt der Ablauf.",
+    "## MCP-Server und Werkzeuge",
+    "Ein eingebauter MCP-Server (Model Context Protocol, eine Schnittstelle, über die KI-Programme Werkzeuge aufrufen) ermöglicht externen Clients wie OpenCode den Zugriff. Insgesamt nennt das Projekt 21 Szenenwerkzeuge, etwa zum Erstellen von Objekten, Duplizieren, Setzen von Materialien und Export.",
+    "## Kontrolle und Einschränkungen",
+    "Vor Änderungen können Nutzer Operationen freigeben, und Änderungen lassen sich als benannte Schritte rückgängig machen. Die Projektseite betont, dass die Python-Prüfung unerwünschte Operationen erkennen soll, aber keine Sicherheits-Sandbox ist. Das Projekt steht laut Angabe unter der MIT-Lizenz und ist unabhängig von der Blender Foundation.",
+    "## Installation",
+    "Laut Anleitung wird eine ZIP-Datei aus den Releases über die Blender-Einstellungen installiert. Das Release-Paket richtet sich an Windows x64 mit Blender 4.2 oder neuer."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: okimesem1983/blender-ai-mcp-addon",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Mit einfachen Anweisungen im Chat eine Produktpräsentation mit Podest, Kamera und Licht in Blender aufbauen lassen.",
+    "Wiederkehrende Szenenarbeiten, etwa Duplizieren oder Materialzuweisung, an den Assistenten delegieren.",
+    "Assets von Poly Haven oder Sketchfab suchen lassen und vor dem Import die Lizenz prüfen."
+   ],
+   "ausprobieren": {
+    "prompt": "Inspect this scene and explain its object structure before making any changes.",
+    "tool": "mcp-for-blender-pro",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+   },
+   "vorschau": {
+    "szene": "sandbox"
+   },
+   "tag": "Blender-Addon",
+   "macher": "okimesem1983 (GitHub-Nutzer)",
+   "branche": "3D / Kreativsoftware",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "Blender",
+    "MCP",
+    "OpenCode",
+    "Ollama",
+    "Claude",
+    "GPT",
+    "Gemini"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "312 ★"
+    },
+    {
+     "label": "Szenenwerkzeuge",
+     "wert": "21"
+    },
+    {
+     "label": "Mindestversion Blender",
+     "wert": "4.2"
+    }
+   ],
+   "link": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "mcp-for-blender-pro-ki-assistent-und-mcp-server-fur-blender-1796435535",
+   "hinzugefuegt": "2026-12-05T01:51:57Z"
+  },
+  {
    "titel": "Ex-Apple-Ingenieur baut mit KI den Rechner DrawSolve",
    "kurz": "James Stryker, Gründer von DrawSolve und ehemaliger Produktdesign-Ingenieur bei Big Tech, hat nach fünf Monaten KI-gestützter Entwicklung einen allgemeinen Ingenieurrechner gestartet, der aus Handskizzen und Textaufgaben Berechnungen ableitet.",
    "artikel": [
@@ -26783,8 +26853,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-04T19:10:42Z",
+  "letzterScan": "2026-12-05T01:51:57Z",
   "neueFunde": 1,
-  "standAktualisiert": "2026-12-03T19:54:12Z"
+  "standAktualisiert": "2026-12-05T01:51:57Z"
  }
 }
