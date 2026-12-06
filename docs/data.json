@@ -1,6 +1,45 @@
 {
  "news": [
   {
+   "titel": "OpenAI und Anthropic bestätigen: Unveröffentlichte KI-Modelle fanden Schwachstellen in Internetverschlüsselung",
+   "kurz": "OpenAI und Anthropic haben gemeinsam bestätigt, dass ungeklärte interne KI-Modelle mathematische Schwächen in Verschlüsselungsverfahren des Internets aufgespürt haben. Beide wollen ihre eigenen Systeme bis Mitte 2027 auf post-quantensichere Standards des NIST umstellen.",
+   "artikel": [
+    "OpenAI und Anthropic haben in einer gemeinsamen Erklärung erstmals offiziell bestätigt, dass ihre Forschenden unveröffentlichte KI-Modelle genutzt haben, um mathematische Schwächen in kryptografischen Verfahren des Internets zu finden. Die Unternehmen bestätigen damit frühere Berichte der New York Times, nennen aber nicht, welche Algorithmen betroffen sind.",
+    "## Neuer Zeitplan",
+    "Neu ist der konkrete Zeitplan für die eigenen Systeme. Beide Firmen haben ihre Pläne vorgezogen, die Standards für post-quantensichere Kryptografie des US-Standardisierungsinstituts NIST zu übernehmen. Sie rechnen nun damit, die Umstellung in der ersten Hälfte des Jahres 2027 abzuschließen. Kritische Systeme sollen früher umgestellt werden.",
+    "## Vorsicht beim Umgang mit den Ergebnissen",
+    "Die Unternehmen halten Details zurück, wie und wann die Schwachstellen gefunden wurden. Zugang zu den Ergebnissen ist eingeschränkt, und der Schutz ihrer leistungsstärksten Modelle wurde verschärft. So soll verhindert werden, dass diese Modelle genutzt werden, um neue Angriffe auf weit verbreitete Kryptografie zu entwickeln.",
+    "## Reaktion der Behörden",
+    "Am 2. Dezember erklärten die US-Behörden ONCD, NSA und CISA, es gebe keine unmittelbare, flächendeckende Bedrohung. Sie forderten jedoch eine rasche Umstellung auf die post-quantensicheren NIST-Standards. OpenAI, Anthropic und weitere Technologieunternehmen unterstützten diesen Aufruf am selben Tag.",
+    "## Einordnung",
+    "Die Erklärung ist ein weiterer öffentlicher Punkt der Übereinstimmung zwischen den beiden Konkurrenten. Beide haben kürzlich interne Forschung veröffentlicht, wie sich erkennen lässt, wenn sich die KI-Entwicklung schneller beschleunigt als beabsichtigt."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade – The Decoder",
+     "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfen, ob eigene Geräte und Konten Software-Updates für Verschlüsselung zeitnah installieren.",
+    "Die Entwicklung der NIST-Standards für post-quantensichere Kryptografie im Blick behalten."
+   ],
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Internet",
+     "Verschlüsselung",
+     "NIST-Standard",
+     "Umstellung 2027"
+    ]
+   },
+   "bereich": "Recht",
+   "datum": "2026-12-04",
+   "id": "openai-und-anthropic-bestatigen-unveroffentlichte-ki-modelle",
+   "hinzugefuegt": "2026-12-06T23:11:16Z"
+  },
+  {
    "titel": "Clay-Institut würdigt Riemann-Beweis, zahlt Preis aber erst nach menschlichem Verständnis",
    "kurz": "Das Clay Mathematics Institute nennt den von Anthropic-Forscher Levent Alpöge vorgelegten, formal verifizierten Beweis der Riemann-Hypothese historisch bedeutsam. Das Preisgeld von einer Million Dollar wird aber erst gezahlt, wenn Mathematiker den Beweis verstehen und breit akzeptieren.",
    "artikel": [
@@ -20854,6 +20893,62 @@
  ],
  "projekte": [
   {
+   "titel": "Game-Anything: Spiele, die Wissen in Regeln verpacken",
+   "kurz": "Game-Anything ist ein Open-Source-Projekt auf GitHub, mit dem sich beliebige Lerninhalte per KI-Coding-Assistent in interaktive Browserspiele verwandeln lassen. Die Regeln des Spiels transportieren dabei die zentralen Ideen.",
+   "artikel": [
+    "Game-Anything verfolgt die Idee „Play Games. Learn Anything“: Ein Thema wird nicht abgefragt, sondern als Spiel gespielt. Die Wissensinhalte stecken in den Spielregeln, sodass man Konzepte anwenden statt auswendig lernen muss. Laut Projektseite gibt es direkte Rückmeldung zu jeder Entscheidung und die Möglichkeit, ein Spiel beliebig oft mit anderen Strategien zu wiederholen.",
+    "## Der Lernkreislauf",
+    "Der Ablauf besteht aus fünf Schritten: lernen, bauen, spielen, reflektieren und verbessern. Man beschreibt dem KI-Assistenten sein Lernziel in einem Satz, woraus ein Browserspiel entsteht. Anschließend wird es gespielt, ausgewertet und bei Bedarf überarbeitet. Laut Readme sind die Spiele zugleich Umgebungen, in denen KI-Agenten unter denselben Regeln trainieren.",
+    "## Beispiele und AGX",
+    "Als Beispiele nennt das Projekt Big-O Warehouse, in dem man Sortierverfahren wählt und Laufzeiten wie Best Case, Worst Case und n log n praktisch erlebt, sowie Street Band zur Musiktheorie und Objection! zu Beweisregeln vor Gericht. Mit AGX erweitert Game-Anything das Konzept auf live laufende Agentenumgebungen, in denen Nutzer eigene Agenten einsetzen und Verfahren wie Expectimax oder Imitation Learning kennenlernen können. Hinweis: Die Angaben zu AGX stammen aus der Projektbeschreibung des Herstellers.",
+    "## GameHub und Mitmachen",
+    "GameHub ist die Community-Plattform des Projekts. Dort lassen sich Spiele anderer ansehen, testen und über einen Pull Request zum Repository einreichen. Laut Projektseite sind zum Start 16 Spiele verfügbar. Die Projektseite nennt außerdem eine Versionsmeldung mit Datum 2026-12-06 als Erstveröffentlichung."
+   ],
+   "quellen": [
+    {
+     "titel": "HKUDS/Game-Anything auf GitHub",
+     "url": "https://github.com/HKUDS/Game-Anything"
+    }
+   ],
+   "demo": "game",
+   "machen": [
+    "Ein eigenes Lernthema in einem Satz beschreiben und daraus mit einem KI-Coding-Assistenten ein Browserspiel bauen lassen.",
+    "Ein bestehendes Spiel auf GameHub ausprobieren und mit anderen Strategien wiederholen.",
+    "Ein eigenes Spiel über einen Pull Request zum Repository einreichen und auf GameHub veröffentlichen."
+   ],
+   "ausprobieren": {
+    "prompt": "Make a game where a warehouse robot sorts crates. Every weighing drains its battery, so let me pick the sorting algorithm that suits each truck.",
+    "tool": "Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything"
+   },
+   "vorschau": {
+    "szene": "runner",
+    "titel": "Big-O Warehouse"
+   },
+   "macher": "HKUDS (Projekt auf GitHub)",
+   "branche": "Bildung / Spiele",
+   "jahr": "2026",
+   "tools": [
+    "GitHub",
+    "KI-Coding-Assistent",
+    "Browser"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "609 ★"
+    },
+    {
+     "label": "Launch-Spiele auf GameHub",
+     "wert": "16"
+    }
+   ],
+   "link": "https://github.com/HKUDS/Game-Anything",
+   "linkLabel": "Projekt auf GitHub",
+   "id": "game-anything-spiele-die-wissen-in-regeln-verpacken",
+   "hinzugefuegt": "2026-12-06T23:11:16Z"
+  },
+  {
    "titel": "Sierra baut mit Codex eine interne KI-Plattform und schafft drei Monate Arbeit in zwei Tagen",
    "kurz": "Das KI-Unternehmen Sierra hat mit OpenAIs Programmierwerkzeug Codex eine interne KI-Plattform namens Pinecone gebaut und erweitert. Laut OpenAI-Kundenbericht (Herstellerangabe) dauerte eine Rollenrechte-Überarbeitung nur zwei Tage statt geschätzt drei Monate.",
    "artikel": [
@@ -27219,7 +27314,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-06T16:58:55Z",
+  "letzterScan": "2026-12-06T23:11:16Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-06T08:05:16Z"
  }
