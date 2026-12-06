@@ -5353,6 +5353,72 @@
  ],
  "radar": [
   {
+   "titel": "MiniMax-M4: Offenes Multimodal-MoE-Modell mit 1M-Token-Kontext angekündigt",
+   "kurz": "MiniMax hat mit MiniMax-M4 ein offenes, nativ multimodales Mixture-of-Experts-Modell vorgestellt, dessen Gewichte laut Repository aber erst noch veröffentlicht werden. Die Angaben stammen vom Hersteller und sind bisher nicht unabhängig geprüft.",
+   "artikel": [
+    "MiniMax hat im GitHub-Repository zu MiniMax-M4 ein neues Sprachmodell vorgestellt. Laut Herstellerangabe handelt es sich um ein offenes Modell mit Open-Weight-Lizenzmodell, das nativ multimodal arbeitet, also Text und weitere Eingabearten gemeinsam verarbeitet. Das Repository vermerkt zugleich, dass die Gewichte erst „bald“ veröffentlicht werden.",
+    "## Architektur und Kennzahlen",
+    "Als Mixture-of-Experts (MoE) bezeichnet man eine Bauweise, bei der pro Token nur ein Teil der Netzwerkparameter aktiv ist. Laut Hersteller hat M4 insgesamt 2,74 Billionen Parameter, von denen 66 Milliarden pro Token aktiv sind. Das Kontextfenster soll 1 Million Token umfassen.",
+    "## Speicher und Inferenz",
+    "Ein zentrales Thema des Technical Reports ist der Speicherbedarf des Key-Value-Caches (KV-Cache), der bei langen Kontexten schnell wächst. Laut Hersteller lagert das System diesen Cache mit der Technik MFlashKV auf SSDs aus, ohne die Latenz spürbar zu verschlechtern. Ergänzend wird die Aufmerksamkeitsvariante MiniMax Sparse Attention 2 (MSA2) genannt.",
+    "Die Hersteller-Angaben zur Effizienz beziehen sich auf den Ascend 950DT-Beschleuniger. Dort soll M4 höheren Durchsatz und niedrigere Latenz erreichen als mehrere kleinere offene Modelle auf einer GB300-Plattform. Solche Vergleiche sind Herstellerangaben und sollten mit unabhängigen Benchmarks abgeglichen werden.",
+    "## Training mit Reinforcement Learning",
+    "Für das Training mit Reinforcement Learning (RL) setzt MiniMax laut eigener Darstellung auf eine Strategie aus Scale-out und Scale-in: Mehrere Spezialmodelle werden parallel trainiert und anschließend über Multi-Teacher On-Policy Distillation (MOPD) in einem einzigen Modell zusammengeführt. Der Hersteller nennt starke Ergebnisse bei langen Coding- und Agentenaufgaben, konkrete Benchmarkwerte enthält der Auszug jedoch nicht.",
+    "Im Repository gibt es einen Kontaktweg für Modellanfragen. Die Diskussion auf Hacker News erreichte zum Zeitpunkt der Erfassung 567 Punkte; das Projekt hatte rund 1.000 Sterne auf GitHub."
+   ],
+   "quellen": [
+    {
+     "titel": "MiniMax-M4 auf GitHub",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+     "titel": "Hacker-News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50747624"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Die Gewichte sind noch nicht verfügbar, daher lässt sich das Modell aktuell nicht selbst ausführen.",
+    "Wer Interesse hat, kann das Repository beobachten und auf die Veröffentlichung der Gewichte und des Technical Reports warten."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Kontextfenster laut Hersteller",
+    "balken": [
+     {
+      "label": "Kontext",
+      "wert": 1,
+      "anzeige": "1M Token"
+     }
+    ]
+   },
+   "quelle": "GitHub",
+   "datum": "<UNKNOWN>",
+   "kennzahlen": [
+    {
+     "label": "Gesamtparameter",
+     "wert": "2,74 Bio."
+    },
+    {
+     "label": "Aktive Parameter pro Token",
+     "wert": "66 Mrd."
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1 Mio. Token"
+    },
+    {
+     "label": "Stars auf GitHub",
+     "wert": "1,0k"
+    }
+   ],
+   "signal": "Ein großes offenes Modell mit angekündigtem Speicher-Offloading auf SSDs; Leistungsangaben sind Herstellerangaben und die Gewichte fehlen noch.",
+   "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "minimax-m4-offenes-multimodal-moe-modell-mit-1m-token-kontex",
+   "hinzugefuegt": "2026-12-06T00:36:08Z"
+  },
+  {
    "titel": "Open-Weight-Modelle hinken dem Frontier um etwa 2 bis 6 Monate hinterher",
    "kurz": "Ein Blogbeitrag von Sebastian Raschka misst anhand des Artificial Analysis Progress Index, wie lange offene Modelle hinter den besten proprietären Modellen liegen. Chinesische und US-amerikanische Spitzenreiter liegen laut dieser Messung etwa drei Monate auseinander.",
    "artikel": [
@@ -26947,7 +27013,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-05T18:43:57Z",
+  "letzterScan": "2026-12-06T00:36:08Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-05T01:51:57Z"
  }
