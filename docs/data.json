@@ -1,6 +1,96 @@
 {
  "news": [
   {
+   "titel": "Clay-Institut würdigt Riemann-Beweis, zahlt Preis aber erst nach menschlichem Verständnis",
+   "kurz": "Das Clay Mathematics Institute nennt den von Anthropic-Forscher Levent Alpöge vorgelegten, formal verifizierten Beweis der Riemann-Hypothese historisch bedeutsam. Das Preisgeld von einer Million Dollar wird aber erst gezahlt, wenn Mathematiker den Beweis verstehen und breit akzeptieren.",
+   "artikel": [
+    "Das Clay Mathematics Institute hat den Beweis der Riemann-Hypothese als „Moment enormer historischer Bedeutung“ bezeichnet. Der Beweis stammt vom Anthropic-Forscher Levent Alpöge und ist formal verifiziert. Das Institut hält die Auszahlung des Millennium-Preises von einer Million Dollar dennoch zurück.",
+    "## Warum die formale Prüfung nicht reicht",
+    "Eine formale Verifikation bedeutet, dass ein Beweis maschinell in einem Beweisassistenten geprüft wurde. Nach Angaben des Instituts reicht das allein nicht aus. Mathematiker müssen den Beweis zusätzlich verstehen, und er muss breite Akzeptanz finden. Die Regeln des Millennium-Preises stammen aus einer Zeit, in der Computer deutlich schwächer waren und formale Beweisprüfung weniger weit entwickelt war. Das Institut betont dennoch, dass es trotz „der dramatisch gestiegenen Leistungsfähigkeit künstlicher Intelligenz“ an seinen Grundsätzen festhält.",
+    "## Geduldige Prüfung",
+    "Das Institut erwartet, dass das Nachvollziehen des Beweises mühsam wird. Es spricht von einer „unhurried review“, also einer ruhigen, nicht gehetzten Prüfung, und sieht darin einen Wert. Zugleich verweist es auf einen weiteren Fall: Im September 2026 reagierte es auf Berichte über eine Lösung des Navier-Stokes-Problems. Auch dieser Beweis wird derzeit geprüft, und das Institut begrüßt, dass Mathematiker ihn vertiefen.",
+    "Das Institut schreibt, man blicke nun darauf, wie das menschliche Verständnis der Riemann-Hypothese erarbeitet wird. Der Beweis ist also korrekt geprüft, aber als anerkannte Lösung des Problems ist er noch nicht bestätigt."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\"",
+     "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+    },
+    {
+     "titel": "Clay Mathematics Institute (Quelle laut Artikel)",
+     "url": "https://www.claymath.org"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Den Verlauf der Diskussion über formale Beweisprüfung und menschliches Verständnis in Fachartikeln oder Podcasts nachverfolgen.",
+    "Die Begriffe „formale Verifikation“ und „Millennium-Preis“ mit eigenen Worten erklären, um das Thema im Unterricht oder im Freundeskreis zu vermitteln."
+   ],
+   "bereich": "Text",
+   "datum": "2026-11-24",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Riemann-Hypothese · Prüfstatus",
+    "zeilen": [
+     "> Beweis: Levent Alpöge (Anthropic)",
+     "✓ Formal verifiziert",
+     "⚠ Menschliches Verständnis ausstehend",
+     "● Preisgeld 1 Mio. $ noch nicht ausgezahlt"
+    ]
+   },
+   "id": "clay-institut-wurdigt-riemann-beweis-zahlt-preis-aber-erst-n",
+   "hinzugefuegt": "2026-12-06T16:58:55Z"
+  },
+  {
+   "titel": "OpenAI-Modell soll Poincaré-Vermutung in vier Dimensionen widerlegt haben",
+   "kurz": "OpenAI behauptet, ein KI-Modell habe die glatte vierdimensionale Poincaré-Vermutung widerlegt. Die Arbeit ist noch nicht unabhängig geprüft, einer der Beweisansätze wurde aber bereits in Lean verifiziert.",
+   "artikel": [
+    "OpenAI erklärt, dass ein eigenes KI-Modell die glatte vierdimensionale Poincaré-Vermutung widerlegt habe. Es handelt sich um ein offenes Problem der Topologie, also der Lehre von Räumen und ihren Verformungen. Die Arbeit umfasst laut Bericht sechs Manuskripte mit Datum vom 4. Dezember, darunter ein Preprint auf alphaXiv.",
+    "Die ursprüngliche Poincaré-Vermutung stammt aus dem Jahr 1904 und betrifft dreidimensionale Räume. Sie gehört zu den Millennium-Preis-Problemen. Grigori Perelman hat sie Anfang der 2000er-Jahre gelöst. OpenAI bezieht sich nun auf den letzten offenen Fall der verallgemeinerten Vermutung.",
+    "## Stand der Prüfung",
+    "Laut Nature wäre damit ein über hundert Jahre alter Abschnitt der Topologie abgeschlossen, sofern das Ergebnis Bestand hat. Eine unabhängige Begutachtung steht noch aus. Der Hamburger Mathematiker Paul Wedrich sagt, dass eines der zwei Argumente des Teams offenbar in Lean verifiziert wurde. Lean ist ein Beweisassistent, also eine Software, die mathematische Beweise maschinell auf Korrektheit prüft.",
+    "Der Stanford-Mathematiker Ciprian Manolescu sagt, die Arbeit beruhe teilweise auf seiner eigenen Forschung, enthalte aber auch neue Ideen. Außerdem berichtet Nature, dass Levent Alpöge, Forscher beim Konkurrenten Anthropic, ähnliche Ergebnisse habe, diese aber noch nicht online veröffentlicht hat. Alpöge ist zudem Autor eines früheren, vorgeschlagenen Beweises der Riemann-Hypothese.",
+    "Wichtig ist: Die Aussagen zu OpenAI sind Herstellerangaben. Ob der Beweis trägt, ist derzeit offen."
+   ],
+   "quellen": [
+    {
+     "titel": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up (The Decoder)",
+     "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Den Preprint auf alphaXiv lesen, um zu sehen, welche Argumente OpenAI selbst vorlegt.",
+    "Die Einordnung durch unabhängige Fachleute abwarten, bevor man die Aussage übernimmt.",
+    "Verfolgen, ob weitere Beweise in Lean verifiziert werden."
+   ],
+   "bereich": "Text",
+   "datum": "2026-12-04",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Beweisstand (qualitativ)",
+    "balken": [
+     {
+      "label": "Vermutung 1904",
+      "wert": 1,
+      "anzeige": "1904"
+     },
+     {
+      "label": "Perelman-Lösung",
+      "wert": 2,
+      "anzeige": "Anfang 2000er"
+     },
+     {
+      "label": "OpenAI-Herstellerangabe",
+      "wert": 3,
+      "anzeige": "Prüfung ausstehend"
+     }
+    ]
+   },
+   "id": "openai-modell-soll-poincar-vermutung-in-vier-dimensionen-wid",
+   "hinzugefuegt": "2026-12-06T16:58:55Z"
+  },
+  {
    "titel": "Qwen4-35B-A3B: neues Sprach- und Bildmodell auf Hugging Face veröffentlicht",
    "kurz": "Alibabas Qwen-Team hat das Modell Qwen4-35B-A3B auf Hugging Face bereitgestellt, das Text und Bilder verarbeitet. Die Angaben stammen größtenteils vom Hersteller und von der Modellseite selbst.",
    "artikel": [
@@ -27129,7 +27219,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-06T08:05:16Z",
+  "letzterScan": "2026-12-06T16:58:55Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-06T08:05:16Z"
  }
