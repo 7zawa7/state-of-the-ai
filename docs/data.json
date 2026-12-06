@@ -5353,6 +5353,49 @@
  ],
  "radar": [
   {
+   "titel": "Freehand: Agent-Software mit Bash-Shell und eigenem Gedächtnis",
+   "kurz": "Forscher von Microsoft und mehreren chinesischen Universitäten haben Freehand vorgestellt, ein Agent-Harness, das dem Sprachmodell fast alle Entscheidungen überlässt. In Tests mit Top-Modellen von OpenAI, Anthropic und Google übertraf es die eigenen Harnesses der Entwickler in allen 11 Vergleichen bei etwa halber Kosten pro Aufgabe.",
+   "artikel": [
+    "## Was ist Freehand?",
+    "Freehand ist ein sogenanntes Agent-Harness, also die Software rund um ein Sprachmodell. Sie schickt dem Modell Kontext, führt dessen Befehle aus und liefert die Ergebnisse zurück. Vergleichbare Werkzeuge sind OpenAI Codex, Claude Code und die Gemini CLI.",
+    "## Der Unterschied zu bisherigen Harnesses",
+    "Anders als viele bisherige Lösungen überlässt Freehand dem Modell nahezu jede Entscheidung. Das Modell erhält eine Bash-Shell, also eine Kommandozeile zum Ausführen von Befehlen, und verwaltet sein Gedächtnis selbst.",
+    "## Ergebnisse laut Fachpresse",
+    "Laut The Decoder schlug Freehand in Tests mit Top-Modellen von OpenAI, Anthropic und Google die jeweiligen Harnesses der Entwickler in allen 11 Vergleichen. Die durchschnittlichen Kosten pro Aufgabe lagen dabei etwa bei der Hälfte. Kleinere Modelle erzielten mit festen Anweisungen sogar höhere Werte.",
+    "Der Artikel verweist auf die sogenannte „Bitter Lesson“ der KI-Forschung, wonach allgemeine Methoden mit viel Rechenleistung langfristig oft spezialisierte Handarbeit übertreffen. Diese Lehre gilt laut Artikel nun auch für die Software, die KI-Agenten steuert.",
+    "## Einordnung",
+    "Die Angaben stammen aus der Berichterstattung von The Decoder und beziehen sich auf die dort beschriebenen Tests. Unabhängige Überprüfungen der Zahlen liegen im vorliegenden Material nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents – The Decoder",
+     "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer eigene KI-Agenten baut, kann verfolgen, ob ein schlankes Harness mit weniger Vorgaben bessere Ergebnisse liefert.",
+    "Entwickler können Kosten pro Aufgabe vergleichen, da Freehand laut Bericht etwa halb so teuer war wie die Harnesses der Entwickler."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Vergleiche mit eigenem Harness, die gewonnen wurden",
+     "wert": "11 von 11"
+    },
+    {
+     "label": "Kosten pro Aufgabe (Herstellerangabe laut Artikel)",
+     "wert": "ca. 50 % des Durchschnitts"
+    }
+   ],
+   "signal": "Freehand gibt dem Sprachmodell viel Entscheidungsfreiheit; laut The Decoder schlägt es die Harnesses der Entwickler bei halben Kosten. Die Zahlen stammen aus Tests der Forscher, nicht aus unabhängiger Prüfung.",
+   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+   "linkLabel": "Artikel bei The Decoder lesen",
+   "id": "freehand-agent-software-mit-bash-shell-und-eigenem-gedachtni",
+   "hinzugefuegt": "2026-12-06T08:05:16Z"
+  },
+  {
    "titel": "MiniMax-M4: Offenes Multimodal-MoE-Modell mit 1M-Token-Kontext angekündigt",
    "kurz": "MiniMax hat mit MiniMax-M4 ein offenes, nativ multimodales Mixture-of-Experts-Modell vorgestellt, dessen Gewichte laut Repository aber erst noch veröffentlicht werden. Die Angaben stammen vom Hersteller und sind bisher nicht unabhängig geprüft.",
    "artikel": [
@@ -20721,6 +20764,79 @@
  ],
  "projekte": [
   {
+   "titel": "Sierra baut mit Codex eine interne KI-Plattform und schafft drei Monate Arbeit in zwei Tagen",
+   "kurz": "Das KI-Unternehmen Sierra hat mit OpenAIs Programmierwerkzeug Codex eine interne KI-Plattform namens Pinecone gebaut und erweitert. Laut OpenAI-Kundenbericht (Herstellerangabe) dauerte eine Rollenrechte-Überarbeitung nur zwei Tage statt geschätzt drei Monate.",
+   "artikel": [
+    "## Ausgangslage",
+    "Sierra entwickelt KI-Agenten, die Firmen wie DIRECTV und Rocket Mortgage bei der Kundenbetreuung unterstützen. Für die eigene Belegschaft baute das Unternehmen eine interne Plattform namens Pinecone, die Mitarbeitenden den Arbeitsalltag erleichtern soll. Ein Ingenieur aus dem Team AI Acceleration setzte dafür Codex ein, sowohl zum Bau der Plattform als auch für Aufgaben innerhalb von Pinecone.",
+    "## Schneller Start mit einem bestehenden Agenten-Gerüst",
+    "Ein sogenanntes Agenten-Harness ist die Software rund um ein KI-Modell, die steuert, wie das Modell Werkzeuge nutzt und Aufgaben abarbeitet. Laut Bericht kann der Bau eines solchen Gerüsts ganze Teams Monate kosten. Sierra band Pinecone deshalb über den Codex App Server an das bestehende Harness an. Eine Cloud-Umgebung mit Agent stand laut Herstellerangabe nach einer Woche.",
+    "## Einsatz im Alltag",
+    "Pinecone wird inzwischen von Teams wie Vertrieb, Personal, Finanzen und Agentenentwicklung genutzt. Die Plattform erstellt Besprechungsnotizen und Tagesordnungen, beantwortet interne Fragen und hilft bei Code-Reviews und Slack-Nachrichten. Drei Monate nach dem internen Start nutzten laut Angaben mehr als 90 Prozent des Unternehmens das Tool.",
+    "## Rollenrechte in zwei Tagen",
+    "Mit wachsender Nutzung wurde eine Rechteverwaltung nötig, die Rollen und Berechtigungen auf der ganzen Plattform durchsetzt. Allen Chen schätzte den Aufwand ohne Codex auf mindestens ein Quartal. Laut Herstellerangabe erledigte er die Überarbeitung mit Codex in zwei Tagen. Codex verteilte Teilaufgaben an Sub-Agenten, die parallele Pull Requests erstellten. Anschließend prüfte ein Orchestrator die Änderungen mit Browser-Werkzeugen und lieferte einen Testbericht. Die Überarbeitung umfasste laut Quelle 80 Berechtigungen und rund 50.000 Zeilen Code."
+   ],
+   "quellen": [
+    {
+     "titel": "Sierra completes 3 months of work in 2 days with Codex (OpenAI)",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer ein eigenes kleines Projekt hat, kann prüfen, ob ein fertiges Agenten-Gerüst den Einstieg beschleunigt, statt alles selbst zu bauen.",
+    "Entwickler können die Arbeitsweise nachvollziehen: erst Plan, dann parallele Umsetzung, dann automatische Prüfung.",
+    "Teams können eigene interne Hilfswerkzeuge für Besprechungsnotizen oder Code-Reviews andenken."
+   ],
+   "ausprobieren": {
+    "prompt": "Erstelle einen Plan für eine Rechteverwaltung mit Rollen und Berechtigungen für meine Web-App und zerlege ihn in unabhängige Teilaufgaben.",
+    "tool": "Codex",
+    "url": "https://openai.com"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Zeitaufwand für die Rollenrechte-Überarbeitung (laut Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Ohne Codex (Schätzung)",
+      "wert": 90,
+      "anzeige": "mind. 1 Quartal"
+     },
+     {
+      "label": "Mit Codex",
+      "wert": 2,
+      "anzeige": "2 Tage"
+     }
+    ]
+   },
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "linkLabel": "Originalbericht bei OpenAI",
+   "macher": "Sierra (Allen Chen, AI Acceleration)",
+   "branche": "Technologie",
+   "jahr": 2026,
+   "tools": [
+    "Codex",
+    "Codex App Server",
+    "Pinecone (interne Plattform)"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Zeit mit Codex (Herstellerangabe)",
+     "wert": "2 Tage"
+    },
+    {
+     "label": "Geschätzte Zeit ohne Codex",
+     "wert": "mind. 1 Quartal"
+    },
+    {
+     "label": "Nutzung drei Monate nach Launch",
+     "wert": "über 90 %"
+    }
+   ],
+   "id": "sierra-baut-mit-codex-eine-interne-ki-plattform-und-schafft-",
+   "hinzugefuegt": "2026-12-06T08:05:16Z"
+  },
+  {
    "titel": "mcp-for-blender-pro: KI-Assistent und MCP-Server für Blender",
    "kurz": "Ein Open-Source-Addon für Blender, das einen KI-Assistenten mit Chatfenster, Szenenwerkzeugen und einem MCP-Server kombiniert. Laut Projektseite unterstützt es mehrere Anbieter, darunter Claude, GPT und Ollama.",
    "artikel": [
@@ -27013,8 +27129,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-06T00:36:08Z",
-  "neueFunde": 1,
-  "standAktualisiert": "2026-12-05T01:51:57Z"
+  "letzterScan": "2026-12-06T08:05:16Z",
+  "neueFunde": 2,
+  "standAktualisiert": "2026-12-06T08:05:16Z"
  }
 }
