@@ -5482,6 +5482,77 @@
  ],
  "radar": [
   {
+   "titel": "Fake-Internet für 17,52 Dollar: Ai2 trainiert kleinen Recherche-Agenten",
+   "kurz": "Das Allen Institute for AI (Ai2) hat DR Tulu 2 vorgestellt, einen Recherche-Agenten mit 4 Milliarden Parametern. Trainiert wurde er in einer selbst gebauten, simulierten Suchumgebung statt im Live-Web.",
+   "artikel": [
+    "Das Allen Institute for Artificial Intelligence (Ai2) hat mit DR Tulu 2 einen Forschungsagenten veröffentlicht, der mit 4 Milliarden Parametern ungewöhnlich klein ist. Parameter sind die gelernten Gewichte eines Modells; mehr Parameter bedeuten meist mehr Kapazität, aber auch höheren Rechenaufwand. Trotz der geringen Größe schlug DR Tulu 2 bei neun von zehn Tests alle anderen offenen Recherche-Agenten, die Ai2 zum Vergleich heranzog, darunter Alibabas Tongyi DeepResearch mit 30 Milliarden Parametern.",
+    "## Simulierte Suche statt Live-Web",
+    "Für das Training brauchte Ai2 keine kommerzielle Suchschnittstelle (Search API). Das Werkzeug DR-Anything erzeugt Übungsaufgaben und eine simulierte Suchumgebung aus einer Dokumentensammlung und wenigen Startbegriffen. Laut Ai2 kostete die Umgebung 17,52 Dollar. Dieselben Trainingsanfragen über eine Such-API hätten dagegen rund 4.548 Dollar gekostet. Für den Vorgänger DR Tulu sollen die API-Gebühren pro Trainingslauf etwa 5.000 Dollar betragen haben.",
+    "## Simulation schlägt Live-Training",
+    "Im Test auf dem echten Web erreichten die in der Simulation trainierten Agenten im Mittel 38,2 Punkte, die im Live-Web trainierten 35,4 Punkte. Die Wartezeit auf Suchergebnisse lag in der Simulation bei durchschnittlich 0,8 Sekunden pro Übungslauf, im Live-Web bei 186 Sekunden. Dadurch waren bis zu 150 Such- und Leseschritte pro Aufgabe möglich, bei manchen früheren offenen Agenten nur 10.",
+    "## Spezialisierung mit wenigen Aufgaben",
+    "Für Finanz- und Wissenschaftsumgebungen reichten laut Bericht jeweils 100 Übungsfragen. In der Finanzumgebung stieg etwa der Wert des Modells im FrontierScience-Research-Benchmark von 28,8 auf 39 Punkte.",
+    "## Einordnung",
+    "Ohne Suche erreichte DR Tulu 2 im Schnitt nur 7,9 Punkte, mit Suche 48,8 Punkte. Laut Fachpresse hängt das Modell also fast vollständig von der Suche ab. Ai2 hat das Modell unter Apache-2.0-Lizenz auf Hugging Face veröffentlicht, zusammen mit Code, Trainingsumgebungen und technischem Bericht. Die Modellkarte empfiehlt für Recherchen eine GPU mit 24 GB Videospeicher."
+   ],
+   "quellen": [
+    {
+     "titel": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+     "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Eigene Dokumentensammlung mit einem Recherche-Agenten durchsuchen, sofern man die Modellkarte und die GPU-Anforderung (24 GB) erfüllt.",
+    "Die veröffentlichten Trainingsumgebungen und den Code als Vorlage für eigene Forschungsagenten nutzen."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Parameter DR Tulu 2",
+     "wert": "4 Mrd."
+    },
+    {
+     "label": "Kosten Simulationsumgebung",
+     "wert": "17,52 $"
+    },
+    {
+     "label": "Kosten vergleichbare Such-API",
+     "wert": "ca. 4.548 $"
+    },
+    {
+     "label": "Punkte Simulation vs. Live-Web",
+     "wert": "38,2 vs. 35,4"
+    },
+    {
+     "label": "Wartezeit Simulation vs. Live-Web",
+     "wert": "0,8 s vs. 186 s"
+    }
+   ],
+   "signal": "Ai2 zufolge (Herstellerangabe) lassen sich Recherche-Agenten günstiger in simulierter Suche trainieren, ohne im Live-Web schlechter abzuschneiden. Die Kosten- und Leistungswerte stammen von Ai2 und sind unabhängig nicht geprüft.",
+   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "linkLabel": "Artikel bei The Decoder lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Punkte im Test auf dem echten Web",
+    "balken": [
+     {
+      "label": "Live-Web trainiert",
+      "wert": 35.4,
+      "anzeige": "35,4"
+     },
+     {
+      "label": "Simulation trainiert",
+      "wert": 38.2,
+      "anzeige": "38,2"
+     }
+    ]
+   },
+   "id": "fake-internet-fur-17-52-dollar-ai2-trainiert-kleinen-recherc",
+   "hinzugefuegt": "2026-12-07T04:18:49Z"
+  },
+  {
    "titel": "Freehand: Agent-Software mit Bash-Shell und eigenem Gedächtnis",
    "kurz": "Forscher von Microsoft und mehreren chinesischen Universitäten haben Freehand vorgestellt, ein Agent-Harness, das dem Sprachmodell fast alle Entscheidungen überlässt. In Tests mit Top-Modellen von OpenAI, Anthropic und Google übertraf es die eigenen Harnesses der Entwickler in allen 11 Vergleichen bei etwa halber Kosten pro Aufgabe.",
    "artikel": [
@@ -20893,6 +20964,84 @@
  ],
  "projekte": [
   {
+   "titel": "Pawn: Schachmodell mit 0,94 Mio. Parametern spielt ohne Suche",
+   "kurz": "Das Open-Source-Projekt „Pawn“ von d3xvn ist ein kleiner Schach-Transformer, der pro Zug nur einen Durchlauf braucht und keine Zugsuche betreibt. Laut Herstellerangabe löst er 74,6 % der Rätsel aus DeepMinds Benchmark.",
+   "artikel": [
+    "Pawn ist ein Schachmodell mit 0,94 Millionen Parametern, das auf GitHub veröffentlicht wurde. Es arbeitet „searchless“, also ohne Baumsuche und ohne Vorausberechnung: Pro Zug wird genau ein Durchlauf des neuronalen Netzes ausgeführt. Ein Transformer ist dabei eine Netzwerkarchitektur, die Zusammenhänge zwischen allen Feldern des Bretts gleichzeitig verarbeitet.",
+    "## Ergebnisse laut Herstellerangabe",
+    "Der Autor gibt an, dass Pawn 74,6 % von DeepMinds Benchmark mit 10.000 Lichess-Rätseln löst. DeepMinds eigenes searchless-Modell mit 9 Mio. Parametern erreicht dort laut dieser Angabe 85,5 %. Für Partien gegen Stockfish 19 mit begrenzter Spielstärke nennt der Autor rund 2109 Elo; er weist selbst darauf hin, dass dieser Wert überhöht ist, weil viele Partien remis durch Dreifachwiederholung enden. Der Wert eignet sich daher nur zum Vergleich eigener Modelle.",
+    "## Training",
+    "Trainiert wurde das Modell von Grund auf auf einem MacBook Pro mit M4 Pro in etwa zehn Stunden. Als Trainingsdaten dienten Stockfish-Bewertungen aus der öffentlichen Lichess-Evaluationsdatenbank. Der Autor nennt außerdem Einschränkungen: Das Modell sieht nur die aktuelle Stellung, erkennt daher keine Wiederholungen und keine 50-Züge-Regel, und Bauern werden immer zur Dame umgewandelt.",
+    "## Einordnung",
+    "Der Vergleich mit anderen Projekten ist laut Autor nur beim DeepMind-Rätseltest direkt vergleichbar, die übrigen Zahlen gelten als grobe Einordnung. Alle Angaben stammen aus dem Repository und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: d3xvn/pawn",
+     "url": "https://github.com/d3xvn/pawn"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Das Modell im Browser ausprobieren, indem man das Repository mit uv lokal startet und die Demo öffnet.",
+    "Die eigenen Rätselergebnisse mit dem Testskript aus dem README nachmessen.",
+    "Den Trainingscode auf eigene Daten anpassen, sofern ein Apple-Silicon-Mac vorhanden ist."
+   ],
+   "ausprobieren": {
+    "prompt": "uv run demo.py",
+    "tool": "Pawn (lokal, GitHub-Repository)",
+    "url": "https://github.com/d3xvn/pawn"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Rätsel gelöst (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "DeepMind searchless (9M)",
+      "wert": 85.5,
+      "anzeige": "85,5 %"
+     },
+     {
+      "label": "Pawn (0,94M)",
+      "wert": 74.6,
+      "anzeige": "74,6 %"
+     }
+    ]
+   },
+   "tag": "Schach-KI",
+   "macher": "d3xvn (GitHub-Nutzer)",
+   "branche": "Schach-KI / Open Source",
+   "jahr": "",
+   "tools": [
+    "MLX",
+    "uv",
+    "Stockfish",
+    "PyTorch-freie Eigenentwicklung"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "0,94 Mio."
+    },
+    {
+     "label": "Rätsel gelöst (Herstellerangabe)",
+     "wert": "74,6 %"
+    },
+    {
+     "label": "Trainingszeit",
+     "wert": "ca. 10 Stunden (M4 Pro)"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "134 ★"
+    }
+   ],
+   "link": "https://github.com/d3xvn/pawn",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "pawn-schachmodell-mit-0-94-mio-parametern-spielt-ohne-suche",
+   "hinzugefuegt": "2026-12-07T04:18:49Z"
+  },
+  {
    "titel": "Game-Anything: Spiele, die Wissen in Regeln verpacken",
    "kurz": "Game-Anything ist ein Open-Source-Projekt auf GitHub, mit dem sich beliebige Lerninhalte per KI-Coding-Assistent in interaktive Browserspiele verwandeln lassen. Die Regeln des Spiels transportieren dabei die zentralen Ideen.",
    "artikel": [
@@ -27314,7 +27463,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-06T23:11:16Z",
+  "letzterScan": "2026-12-07T04:18:49Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-06T08:05:16Z"
  }
