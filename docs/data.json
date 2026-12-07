@@ -5482,6 +5482,136 @@
  ],
  "radar": [
   {
+   "titel": "NSA-Hinweis zu Elliptic-Curve-Kryptografie: Wiederentdeckung eines alten Angriffs?",
+   "kurz": "Ein Blogbeitrag vermutet, dass ein kürzlich von der NSA gemeldeter Angriff auf elliptische Kurven (ECC) eine Neuentdeckung einer seit 2015 bekannten Schwachstelle sein könnte, die durch LLMs wieder auffindbar wurde. Die Behauptung ist eine Spekulation des Autors und nicht durch die NSA bestätigt.",
+   "artikel": [
+    "Die NSA hat laut Blogbeitrag „aktuelle Entdeckungen“ angekündigt, die die Sicherheit mancher heute genutzter kryptografischer Systeme betreffen. Gemeint ist vor allem Elliptic Curve Cryptography (ECC), also Verschlüsselungsverfahren auf Basis elliptischer Kurven. Der Autor betont, dass RSA davon laut NSA-Mitteilung nicht betroffen sei und dass der Fund getrennt von einem Angriff auf gitterbasierte Post-Quanten-Kryptografie (PQC) zu sehen sei.",
+    "## Die Kernthese",
+    "Der Autor vermutet, es handle sich nicht um eine neue Entdeckung, sondern um eine Wiederentdeckung. Es gebe Spekulationen, dass die NSA spätestens seit 2015 eine Schwäche bei ECC kannte, die teure, aber machbare Angriffe auf 256-Bit-Kurven ermöglichte. Laut dem Text könnte eine solche Schwäche inzwischen nicht mehr geheim bleiben, weil LLMs gezeigt hätten, dass sie sie reproduzieren können. Diese Vermutung ist ausdrücklich eine Theorie des Autors.",
+    "## Warum 256-Bit-Kurven betroffen wären",
+    "Der Autor nennt Curve25519 sowie P-256 als verbreitete Standards, etwa in Chrome, Firefox, WireGuard, Signal und WhatsApp. Daraus folgt in seiner Überlegung, dass Geheimdienste der Five Eyes gezielt Internetverkehr entschlüsseln könnten. Die Argumentation stützt sich dabei auf Indizien, etwa die Entscheidung von 2015, P-256 aus der Liste zugelassener Algorithmen zu streichen.",
+    "## Was der Autor als Widerspruch sieht",
+    "Laut Blogbeitrag blieben die CNSA-1.0-Algorithmen von 2015 von der Entdeckung unberührt. Dort gelten für elliptische Kurven 192 Bit (P-384) als Mindeststärke, RSA und klassisches Diffie-Hellman dagegen schon 128 Bit bei 3072-Bit-Moduln. Der Autor hält es für widersprüchlich, dass die NSA 2015 ECC-Systeme ausbremste, aber RSA wieder zuließ. Das ist eine Interpretation des Autors, keine offizielle Begründung.",
+    "## Einordnung",
+    "Der Text ist eine spekulative Analyse mit vielen Vermutungen über Motive der NSA und über Fähigkeiten von KI-Modellen. Belegt sind vor allem die zitierten Dokumente und Aussagen; die Schlussfolgerung über eine bekannte Schwachstelle seit 2015 bleibt unbewiesen. Die Diskussion auf Hacker News erreichte rund 1000 Punkte, was das Interesse zeigt, aber keine Bestätigung ist."
+   ],
+   "quellen": [
+    {
+     "titel": "Did AI rediscover a cryptographic attack NSA had known since 2015? (Blog)",
+     "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+     "titel": "HN-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50762585"
+    },
+    {
+     "titel": "NSA-Pressemitteilung zur Umstellung auf Post-Quanten-Kryptografie",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfen, welche Verschlüsselungsverfahren die eigenen Apps und Geräte nutzen, etwa in den Einstellungen von Browser oder Messenger.",
+    "Aktuelle Sicherheitsmitteilungen von Herstellern und Behörden verfolgen, bevor man Schlüsse zur eigenen Sicherheit zieht."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "CNSA 1.0: Mindeststärke in Bit (laut Blog)",
+    "balken": [
+     {
+      "label": "ECC (P-384)",
+      "wert": 192,
+      "anzeige": "192 Bit"
+     },
+     {
+      "label": "RSA (3072)",
+      "wert": 128,
+      "anzeige": "128 Bit"
+     },
+     {
+      "label": "DH (3072)",
+      "wert": 128,
+      "anzeige": "128 Bit"
+     }
+    ]
+   },
+   "datum": "2026-12-04",
+   "quelle": "Hacker News",
+   "kennzahlen": [
+    {
+     "label": "HN-Punkte",
+     "wert": "1000"
+    },
+    {
+     "label": "CNSA 1.0 Mindeststärke ECC (P-384)",
+     "wert": "192 Bit"
+    },
+    {
+     "label": "CNSA 1.0 Mindeststärke RSA (3072)",
+     "wert": "128 Bit"
+    }
+   ],
+   "signal": "Spekulation über eine seit 2015 bekannte ECC-Schwachstelle; nicht bestätigt, Angaben des Autors sind als Vermutung zu lesen.",
+   "link": "https://an.dywa.ng/ecc.html",
+   "linkLabel": "Zum Blogbeitrag",
+   "id": "nsa-hinweis-zu-elliptic-curve-kryptografie-wiederentdeckung-",
+   "hinzugefuegt": "2026-12-07T15:38:21Z"
+  },
+  {
+   "titel": "Lokale Modelle reichen inzwischen für viele Aufgaben",
+   "kurz": "Ein Entwickler berichtet, dass offene Modelle wie Qwen3.8-27B auf einer 24-GB-Grafikkarte für seine Arbeit ausreichen. Entscheidend seien Kontextfenster, Quantisierung und ein Scheduler, der Agenten nacheinander an die GPU lässt.",
+   "artikel": [
+    "Der Autor Alec Potluri hat sein Claude-Abo nach dem Release von Qwen3.8-27B reduziert. Nach seiner Einschätzung ist dieses offene Modell das erste, das fast alle Aufgaben in seinem Problemfeld löst. Diese Aussage beruht auf persönlichen Eindrücken, nicht auf einer allgemeinen Messung.",
+    "## Was kleine Modelle auszeichnet",
+    "Qwen3.8-27B und das neue Inkling 2 Mini haben laut Artikel gemeinsame Eigenschaften: Quantisierte Versionen laufen auf einer 24-GB-Grafikkarte, unterstützen Bildeingaben und lassen sich mit einem 8-Bit-quantisierten KV-Cache betreiben. Der KV-Cache speichert Zwischenergebnisse des Kontexts; damit werden über 200.000 Token möglich.",
+    "## Quantisierung und Kosten",
+    "Quantisierung verkleinert Modelle, indem Gewichte mit weniger Bits gespeichert werden. Laut Autor verlieren Modelle dabei wenig Intelligenz, solange man nicht unter 4 Bit geht. Die Model-Card von Inkling 2 Mini gibt laut Artikel minimalen Verlust bei 3 Bit an; das ist eine Herstellerangabe. Eine Grafikkarte mit 24 GB liegt laut Autor im Bereich von etwa 1000 Dollar, wenn man auf Geschwindigkeit verzichtet, und er weist darauf hin, dass dies bei aktuellen Hardwarepreisen keine Selbstverständlichkeit ist.",
+    "## Grenzen lokaler Nutzung",
+    "Lokale Modelle antworten langsamer als gehostete Dienste und laufen nicht zuverlässig in vielen parallelen Sitzungen. Der Autor empfiehlt einen Scheduler, in dem Agenten sich um die GPU anstellen. Außerdem sieht er lokale Inferenz als Absicherung für den Fall, dass gehostete Modelle nicht mehr bezahlbar sind."
+   ],
+   "quellen": [
+    {
+     "titel": "Local models are good enough now",
+     "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50783316"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Mit einer 24-GB-Grafikkarte kann man quantisierte Modelle lokal testen, ohne laufende API-Kosten.",
+    "Man kann Aufgaben in kleinere Teilaufgaben zerlegen, damit sie im Kontextfenster von etwa 200.000 Token bleiben.",
+    "Wer viele Agenten nutzt, kann einen einfachen Scheduler einrichten, der Anfragen nacheinander an die GPU schickt."
+   ],
+   "quelle": "Hacker News",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Kontextfenster",
+     "wert": "200.000 Token (Autor: ausreichend für viele Aufgaben)"
+    },
+    {
+     "label": "Grafikkarte",
+     "wert": "24 GB VRAM"
+    },
+    {
+     "label": "Quantisierung",
+     "wert": "Verlust meist gering bis 4 Bit"
+    },
+    {
+     "label": "Kosten GPU (Schätzung Autor)",
+     "wert": "ca. 1000 Dollar"
+    }
+   ],
+   "signal": "Der Autor sieht kleine offene Modelle als realistische Option für lokale Agenten; die Aussagen beruhen auf persönlichen Tests und Herstellerangaben.",
+   "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "linkLabel": "Originalartikel lesen",
+   "id": "lokale-modelle-reichen-inzwischen-fur-viele-aufgaben",
+   "hinzugefuegt": "2026-12-07T15:38:21Z"
+  },
+  {
    "titel": "Fake-Internet für 17,52 Dollar: Ai2 trainiert kleinen Recherche-Agenten",
    "kurz": "Das Allen Institute for AI (Ai2) hat DR Tulu 2 vorgestellt, einen Recherche-Agenten mit 4 Milliarden Parametern. Trainiert wurde er in einer selbst gebauten, simulierten Suchumgebung statt im Live-Web.",
    "artikel": [
@@ -20964,6 +21094,61 @@
  ],
  "projekte": [
   {
+   "titel": "Meshmuse: KI-Assistent und MCP-Brücke für Blender",
+   "kurz": "Meshmuse ist ein Zusatz für Blender, in dem ein lokales oder Cloud-Sprachmodell per Chat Objekte, Materialien und Lichter in die Szene baut. Externe KI-Programme können sich über einen eingebauten MCP-Server mit derselben Szene verbinden.",
+   "artikel": [
+    "Meshmuse ist ein Open-Source-ähnliches Projekt auf GitHub (222 Sterne) von liebridunin1973. Es handelt sich um einen KI-Assistenten, der direkt in Blender läuft. Nutzer beschreiben in einfachen Worten, was sie sehen möchten, etwa einen kleinen Holztisch mit Lampe, und das Modell erstellt die Objekte, Materialien und Lichter Schritt für Schritt.",
+    "## Funktionsweise",
+    "Der Assistent liest die aktuelle Szene, erstellt einen kurzen Plan und führt danach echte Blender-Operationen aus. Vor jeder Änderung wird ein Checkpoint gespeichert, sodass sich Schritte wieder zurücksetzen lassen. Alle Änderungen landen in der normalen Undo-Historie und sind danach von Hand editierbar.",
+    "## MCP-Server",
+    "MCP (Model Context Protocol) ist ein Standard, über den KI-Werkzeuge auf externe Programme zugreifen. Meshmuse startet dafür einen kleinen MCP-Server innerhalb von Blender. Andere KI-Anwendungen, etwa eine Desktop-Chat-App oder ein Agent im Code-Editor, können sich damit verbinden und dieselben Werkzeuge nutzen, unter denselben Berechtigungen.",
+    "## Berechtigungen und Kontrolle",
+    "Jede Werkzeuggruppe lässt sich erlauben, auf Nachfrage stellen oder ganz abschalten. Das Ausführen von Python-Code und das Löschen von Objekten fragen standardmäßig nach einer Bestätigung. Das Rendern in Dateien ist erst nach Freigabe möglich. Ein Aktivitätsprotokoll zeigt jeden Werkzeugaufruf mit Zeit, Quelle und Ergebnis.",
+    "## Installation",
+    "Laut Projektseite richtet sich das Release-Paket an Windows x64 mit Blender 4.2 oder neuer. Die ZIP-Datei wird direkt in Blender über den Erweiterungsdialog installiert. Anschließend wird ein Verbindungsprofil für ein lokales Modell oder einen Cloud-Anbieter mit API-Schlüssel eingerichtet. Blender muss während der Arbeit geöffnet bleiben, da der Assistent die gerade geladene Szene bearbeitet.",
+    "## Einordnung",
+    "Die Angaben stammen aus der Projektbeschreibung auf GitHub. Unabhängige Tests oder Nutzerberichte liegen mir nicht vor. Die Stern-Zahl ist ein Momentwert und sagt nichts über Stabilität oder Sicherheit aus."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: liebridunin1973/meshmuse",
+     "url": "https://github.com/liebridunin1973/meshmuse"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Mit einer kurzen Beschreibung einen Raum oder eine Produktszene in Blender als Grundgerüst aufbauen lassen.",
+    "Die vom Assistenten erzeugten Objekte und Materialien danach per Hand verfeinern.",
+    "Einen externen KI-Client über den MCP-Server an die laufende Blender-Szene anbinden."
+   ],
+   "ausprobieren": {
+    "prompt": "Add a small wooden table with a lamp on it",
+    "tool": "Meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse"
+   },
+   "vorschau": {
+    "szene": "sandbox"
+   },
+   "macher": "liebridunin1973 (GitHub-Account)",
+   "branche": "3D / Blender-Werkzeuge",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "Blender 4.2+",
+    "MCP (Model Context Protocol)",
+    "lokale oder Cloud-Sprachmodelle"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "222"
+    }
+   ],
+   "link": "https://github.com/liebridunin1973/meshmuse",
+   "linkLabel": "Projekt auf GitHub",
+   "id": "meshmuse-ki-assistent-und-mcp-brucke-fur-blender",
+   "hinzugefuegt": "2026-12-07T15:38:21Z"
+  },
+  {
    "titel": "Pawn: Schachmodell mit 0,94 Mio. Parametern spielt ohne Suche",
    "kurz": "Das Open-Source-Projekt „Pawn“ von d3xvn ist ein kleiner Schach-Transformer, der pro Zug nur einen Durchlauf braucht und keine Zugsuche betreibt. Laut Herstellerangabe löst er 74,6 % der Rätsel aus DeepMinds Benchmark.",
    "artikel": [
@@ -27360,7 +27545,7 @@
  ],
  "bereiche": [
   {
-   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Ein Addon (mcp-for-blender-pro) lässt einen KI-Assistenten Objekte bauen und Materialien ändern.",
+   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Mit mcp-for-blender-pro baut ein KI-Assistent Objekte in Blender und ändert Materialien; Meshmuse und Forma bieten ähnliche Brücken.",
    "name": "3D & CAD",
    "reihenfolge": 7,
    "status": "mid",
@@ -27375,7 +27560,7 @@
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI. Mit OpenGame lassen sich Coding-Agenten wie Claude Code oder Codex als Spielestudio einsetzen.",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; Game-Anything verwandelt Lerninhalte per Coding-Assistent in Browserspiele.",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
@@ -27432,7 +27617,7 @@
    "id": "stimme"
   },
   {
-   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. Im Test der Redaktion löste ein Agent eigenständig Sicherheitslücken in PHP, die Wiz bestätigte. Laut Google-Gruppe Threat Intelligence finden Angreifer inzwischen Schwachstellen ohne menschliches Zutun.",
+   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. Laut Google Threat Intelligence finden Angreifer inzwischen Schwachstellen ohne menschliches Zutun; Ai2 trainierte den Recherche-Agenten DR Tulu 2 in simulierter Suchumgebung.",
    "name": "Text & Denken",
    "reihenfolge": 6,
    "status": "ok",
@@ -27463,8 +27648,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-07T04:18:49Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-12-06T08:05:16Z"
+  "letzterScan": "2026-12-07T15:38:21Z",
+  "neueFunde": 3,
+  "standAktualisiert": "2026-12-07T15:38:21Z"
  }
 }
