@@ -5482,6 +5482,138 @@
  ],
  "radar": [
   {
+   "titel": "Qwen4-35B-A3B als GSQ-RCO-GGUF: Non-uniforme Quantisierung für lokale Nutzung",
+   "kurz": "Die ISTA-DASLab-Gruppe stellt vier GGUF-Quantisierungen eines 35-Milliarden-Parameter-MoE-Modells bereit, bei denen jeder Tensor einen eigenen Präzisionstyp erhält. Die Dateien sollen mit einer Größenbeschränkung möglichst wenig Qualität verlieren.",
+   "artikel": [
+    "Die Gruppe DASLab am Institute of Science and Technology Austria hat auf Hugging Face GGUF-Quantisierungen von Qwen4-35B-A3B veröffentlicht. Das Modell ist ein Mixture-of-Experts-Modell mit 35 Milliarden Parametern, von denen pro Token etwa 3 Milliarden aktiv sind. Zusätzlich gibt es eine 20-Milliarden-Parameter-Embedding-Tabelle für n-Gramme.",
+    "## Was ist neu?",
+    "Die Quantisierung ist nicht einheitlich. Während übliche Verfahren allen Gewichtstensoren denselben Typ zuweisen, wählt hier eine gradientenbasierte Suche für jeden Tensor einen eigenen Typ, abhängig von seiner Empfindlichkeit und einer Gesamtgrößenvorgabe. Die Ergebnisse sind trotzdem Standard-GGUF-Dateien.",
+    "## Die Verfahren",
+    "GSQ (Gumbel-Softmax Quantization) ist eine Post-Training-Quantisierung mit skalaren Formaten. RCO (Riemannian Constrained Optimization) verteilt die Quantisierungstypen unter einem Größenbudget. Beide Methoden stammen aus demselben Labor.",
+    "## Varianten",
+    "Es gibt vier Größen: IQ2_S mit 2,75 Bit pro Gewicht (13,39 GB insgesamt), Q2_K_XL mit 3,00 Bit (14,46 GB), IQ3_XXS mit 3,25 Bit (15,54 GB) und IQ3_S mit 3,50 Bit (16,61 GB). Die Angaben zur Gesamtgröße stammen von den Autoren des Repositories.",
+    "Laut Angaben der Autoren erreicht IQ3_XXS 100,2 Prozent und IQ3_S 98,4 Prozent des Durchschnitts des Basismodells über fünf Benchmarks. Die Autoren geben an, dass der Unterschied zwischen beiden im Rauschen liegt. Die Q2_K_XL-Variante verliert laut denselben Angaben 3,2 Punkte gegenüber IQ3_XXS, spart dafür aber 1,1 GB.",
+    "## Technik-Hinweise",
+    "Token-Embedding und n-Gramm-Tabelle sind reine Nachschlagetabellen und bleiben laut Modellkarte unquantisiert beziehungsweise in BF16 oder Q8_0. Die n-Gramm-Tabelle ist 40,96 GB groß (BF16) oder 21,76 GB (Q8_0) und wird laut Beschreibung vom SSD gelesen, nicht aus dem VRAM.",
+    "Die Autoren geben an, dass die Dateien mit llama.cpp genutzt werden können. Die Modellkarte beschreibt zudem einen Vision-Projektor für Bildeingaben mit 0,90 GB."
+   ],
+   "quellen": [
+    {
+     "titel": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF auf Hugging Face",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Die kleinste Variante IQ2_S mit rund 13,4 GB eignet sich laut Angaben für Rechner mit begrenztem Speicher.",
+    "Wer die Qualität priorisiert, kann laut Modellkarte zur IQ3_S-Variante greifen.",
+    "Vor dem Download sollte man die n-Gramm-Tabelle (21,76 bis 40,96 GB) einplanen."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Varianten (Bit pro Gewicht)",
+     "wert": "2,75 / 3,00 / 3,25 / 3,50"
+    },
+    {
+     "label": "Gesamtgröße IQ2_S",
+     "wert": "13,39 GB"
+    },
+    {
+     "label": "Gesamtgröße IQ3_S",
+     "wert": "16,61 GB"
+    },
+    {
+     "label": "Aktive Parameter pro Token",
+     "wert": "3 Mrd. von 35 Mrd."
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1 Mio. Token"
+    }
+   ],
+   "signal": "Herstellerangabe: Die Autoren beschreiben GGUF-Varianten, die nahe am Basismodell bleiben sollen, bei deutlich geringerer Dateigröße. Die Benchmark-Werte sind Angaben der Autoren und nicht unabhängig geprüft.",
+   "link": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "linkLabel": "Modellseite auf Hugging Face",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Dateigröße in GB (Gesamt, laut Modellkarte)",
+    "balken": [
+     {
+      "label": "IQ2_S",
+      "wert": 13.39,
+      "anzeige": "13,39 GB"
+     },
+     {
+      "label": "Q2_K_XL",
+      "wert": 14.46,
+      "anzeige": "14,46 GB"
+     },
+     {
+      "label": "IQ3_XXS",
+      "wert": 15.54,
+      "anzeige": "15,54 GB"
+     },
+     {
+      "label": "IQ3_S",
+      "wert": 16.61,
+      "anzeige": "16,61 GB"
+     }
+    ]
+   },
+   "id": "qwen4-35b-a3b-als-gsq-rco-gguf-non-uniforme-quantisierung-fu",
+   "hinzugefuegt": "2026-12-08T15:59:27Z"
+  },
+  {
+   "titel": "Anthropic: Vor dem KI-Agenten erst prüfen, ob einfacher Code reicht",
+   "kurz": "Anthropic rät Unternehmen in einem Praxisleitfaden, vor dem Bau eines KI-Agenten zu prüfen, ob einfacher Code die Aufgabe schon erledigt. Der Prototyp sei schnell gebaut, der Aufwand stecke vor allem in Systemzugängen, Sicherheitsprüfungen und Freigaben.",
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [],
+   "signal": "Herstellerangabe: Anthropic beschreibt in seinem Leitfaden fünf Phasen für den Weg eines KI-Agenten in den Produktivbetrieb. Ein Prototyp lasse sich in wenigen Tagen bauen, der Weg in die Produktion dauere deutlich länger, besonders in regulierten Branchen.",
+   "artikel": [
+    "Anthropic hat einen praktischen Leitfaden veröffentlicht, wie Unternehmen KI-Agenten vom Einfall bis in den Produktivbetrieb bringen. Grundlage sind nach Angaben des Herstellers die Erfahrungen aus der Zusammenarbeit mit Kundinnen und Kunden. Herstellerangabe: Laut Anthropic lässt sich ein Prototyp in wenigen Tagen bauen, bis zur Produktion vergeht jedoch wesentlich mehr Zeit, besonders in regulierten Branchen.",
+    "## Wo die Zeit verloren geht",
+    "Die größten Zeitfresser sind laut Leitfaden der Zugang zu Systemen, die Durchführung von Sicherheitsprüfungen und die Tests sowie Freigaben durch Fachexpertinnen und Fachexperten. Ein KI-Agent ist ein Programm, das eigenständig Aufgaben in mehreren Schritten bearbeitet.",
+    "## Fünf Phasen und die Vorfrage",
+    "Anthropic schlägt einen Prozess mit fünf Phasen vor: Anwendungsfall priorisieren, Arbeitsablauf analysieren und Architektur entwerfen, Agent bauen und testen, Start freigeben sowie den Agenten langfristig betreiben. Vorab sollen Teams jedoch prüfen, ob einfacher Code die Aufgabe lösen kann.",
+    "## Empfehlungen aus dem Leitfaden",
+    "Akzeptanzkriterien sollen früh festgelegt und Sicherheitsprüfungen früh durchgeführt werden. Zum Testen nutzt Anthropic laut Bericht echte Produktionsdaten statt synthetischer Testfälle und lässt den Agenten parallel zum laufenden System mitlaufen. Vor dem Start sollte ein Verantwortlicher für den laufenden Betrieb benannt werden. Den vollständigen Leitfaden hat Anthropic auf seiner Website veröffentlicht."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+     "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+    },
+    {
+     "titel": "Anthropic (Originalleitfaden)",
+     "url": "https://www.anthropic.com"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Vor einem eigenen KI-Agenten-Projekt prüfen, ob ein einfaches Skript die Aufgabe bereits löst.",
+    "Bei Agenten-Projekten früh Akzeptanzkriterien und Sicherheitsprüfungen festlegen.",
+    "Vor dem Start einen Verantwortlichen für den laufenden Betrieb benennen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Agenten-Leitfaden",
+    "zeilen": [
+     "> Phase 1: Anwendungsfall priorisieren",
+     "✓ Einfacher Code prüfen",
+     "⚠ Zugänge und Sicherheitsprüfung einplanen",
+     "● Status: Leitfaden veröffentlicht"
+    ]
+   },
+   "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+   "linkLabel": "Zum Artikel auf The Decoder",
+   "quelle_typ": "Fachpresse",
+   "id": "anthropic-vor-dem-ki-agenten-erst-prufen-ob-einfacher-code-r",
+   "hinzugefuegt": "2026-12-08T15:59:27Z"
+  },
+  {
    "titel": "Sans AI: Schrift macht Webtexte für KI-Crawler unlesbar",
    "kurz": "Die RMIT University in Australien hat die Schriftart Sans AI entwickelt, die Text für Menschen normal lesbar hält, für KI-Bots beim Auslesen aber nur Zeichensalat liefert. Screenshots bleiben davon unberührt.",
    "artikel": [
@@ -27845,8 +27977,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-08T04:39:02Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-07T15:38:21Z"
+  "letzterScan": "2026-12-08T15:59:27Z",
+  "neueFunde": 2,
+  "standAktualisiert": "2026-12-08T15:59:27Z"
  }
 }
