@@ -5482,6 +5482,60 @@
  ],
  "radar": [
   {
+   "titel": "Sans AI: Schrift macht Webtexte für KI-Crawler unlesbar",
+   "kurz": "Die RMIT University in Australien hat die Schriftart Sans AI entwickelt, die Text für Menschen normal lesbar hält, für KI-Bots beim Auslesen aber nur Zeichensalat liefert. Screenshots bleiben davon unberührt.",
+   "artikel": [
+    "Die australische RMIT University hat Sans AI entwickelt, eine Schriftart, die Texte für Menschen lesbar lässt, sie für KI-Crawler beim Auslesen aber schwer verwertbar macht. Nach Angaben der Universität ersetzt Sans AI jedes Zeichen durch einen zufälligen, verborgenen Code. Nur die Schriftdatei, die für genau dieses Dokument erstellt wurde, zeigt diese Codes als die beabsichtigten Buchstaben an. Wer den zugrunde liegenden Text kopiert oder ausliest, erhält dagegen Zeichensalat.",
+    "## Werkzeuge für Webseiten und PDFs",
+    "RMIT bietet eine Chrome-Erweiterung für Webseiten an. Nutzer markieren Text, wählen per Rechtsklick die Verschlüsselung und veröffentlichen die Seite mit der Webfont. Die Erweiterung ist für alle nutzbar und für RMIT-Mitarbeitende und Studierende kostenlos. Für Drehbücher, Artikel und Bücher im PDF-Format gibt es außerdem einen Konverter, der Zeilenumbrüche und Einrückungen erhält. Laut RMIT laufen Erweiterung und Konverter vollständig auf dem eigenen Rechner. Beim Deinstallieren der Erweiterung werden die lokal gespeicherten Daten gelöscht.",
+    "## Grenzen des Schutzes",
+    "Texterkennungssoftware kann sichtbare Wörter aus Screenshots weiterhin auslesen, der Schutz greift dort also nicht. Die veränderten Zeichencodes können außerdem legitime Nutzungen des Textes stören, etwa Kopieren, Suchen oder maschinelle Übersetzung. Das Ziel von RMIT ist es laut Bericht vor allem, Bots am passiven Auslesen von Texten in großem Umfang zu hindern. Bereits gesammelte, heruntergeladene oder archivierte Kopien werden durch den Wechsel zu Sans AI nicht entfernt. Ist eine Seite aber noch nicht erfasst, soll die Schrift sie vor künftigem Scraping schützen.",
+    "## Einordnung",
+    "Das Projekt ist ein weiteres Beispiel für das Wettrennen zwischen Menschen und KI um Webinhalte. Laut Cloudflare war 2026 das erste Jahr, in dem nichtmenschliche Quellen mehr als die Hälfte des beobachteten Internetverkehrs ausmachten. Diese Angabe stammt vom Dienst selbst und ist nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Sans AI font turns scraped web text into gibberish for AI bots (The Decoder)",
+     "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Eigene Blogtexte oder Gedichte mit der Sans-AI-Schrift veröffentlichen, damit sie für Scraper schwerer auslesbar sind.",
+    "Ein PDF-Manuskript über den Konverter schützen, während Zeilenumbrüche und Einrückungen erhalten bleiben.",
+    "Beachten, dass Screenshots weiterhin lesbar bleiben und bereits kopierte Texte nicht geschützt werden."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-06",
+   "kennzahlen": [
+    {
+     "label": "Zeichen in der Schrift",
+     "wert": "395"
+    },
+    {
+     "label": "Zeichenbreite",
+     "wert": "wie Courier"
+    }
+   ],
+   "signal": "Ein Werkzeug, das Text für Menschen lesbar lässt, für Scraper aber unbrauchbar macht. Die Wirkung hängt davon ab, ob Seiten erfasst wurden, bevor sie geschützt werden.",
+   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+   "linkLabel": "Zum Artikel bei The Decoder",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Sans AI",
+    "zeilen": [
+     "> Text markieren und per Rechtsklick verschlüsseln",
+     "✓ Für Menschen normal lesbar",
+     "⚠ Screenshots bleiben auslesbar",
+     "- Kopier- und Suchfunktionen gestört",
+     "+ Schutz vor künftigem Scraping",
+     "● Status: Chrome-Erweiterung und PDF-Konverter verfügbar"
+    ]
+   },
+   "id": "sans-ai-schrift-macht-webtexte-fur-ki-crawler-unlesbar",
+   "hinzugefuegt": "2026-12-08T04:39:02Z"
+  },
+  {
    "titel": "NSA-Hinweis zu Elliptic-Curve-Kryptografie: Wiederentdeckung eines alten Angriffs?",
    "kurz": "Ein Blogbeitrag vermutet, dass ein kürzlich von der NSA gemeldeter Angriff auf elliptische Kurven (ECC) eine Neuentdeckung einer seit 2015 bekannten Schwachstelle sein könnte, die durch LLMs wieder auffindbar wurde. Die Behauptung ist eine Spekulation des Autors und nicht durch die NSA bestätigt.",
    "artikel": [
@@ -21094,6 +21148,149 @@
  ],
  "projekte": [
   {
+   "titel": "Patchmind: Kostenlose KI für Blender, die nur die markierte Stelle verändert",
+   "kurz": "Patchmind ist ein kostenloses Blender-Add-on, das KI-Änderungen auf eine vom Nutzer gewählte Auswahl beschränkt. Alles außerhalb der Markierung bleibt laut Projektbeschreibung unverändert.",
+   "artikel": [
+    "Patchmind ist ein Blender-Add-on des GitHub-Nutzers onuncapca1973, das mit KI-Bildgenerierung arbeitet, aber nur den gewählten Bereich ändert. Der Name steht für Patchmind: Ein Patch ist hier ein lokaler Eingriff in eine Oberfläche, während der Rest des Modells gesperrt bleibt.",
+    "## Auswahl statt Komplettneuzeichnung",
+    "Viele KI-Werkzeuge für 3D färben das ganze Bild neu, auch Teile, die bereits gefallen. Laut Projektseite geht Patchmind umgekehrt vor: Der Nutzer markiert ein Rechteck, einzelne Flächen oder ein Objekt, beschreibt die Änderung, und nur dieser Teil wird neu erzeugt. Als Beispiel nennt die Seite Moos und feine Risse auf einem Ziegelstein oder eine kleine Warze an einer Fingerspitze.",
+    "## Drei Auswahlmodi",
+    "Region erlaubt das Zeichnen eines Rechtecks, eines Lassos oder eines Pinselstrichs direkt im Viewport und eignet sich für großflächige Partien wie Wände. Part nutzt die im Edit-Modus markierten Flächen und eignet sich für genau umrissene Teile. Object wählt ein ganzes Objekt, etwa eine Jacke, aus. Die Modi lassen sich laut Beschreibung frei kombinieren.",
+    "## Was die KI verändern kann",
+    "Genannt werden Neueinfärbung und Materialwechsel, das Hinzufügen oder Entfernen von Relief wie Narben oder Nieten sowie das Erzeugen neuer Geometrie wie Knöpfe oder Taschen. Jede Änderung wird als eigene Ebene mit Maske, Prompt und Seed gespeichert. Ebenen lassen sich ausblenden, umsortieren oder entfernen, die Originaldaten werden laut Seite nicht überschrieben.",
+    "## Kostenlos, ohne Schlüssel",
+    "Der KI-Dienst ist laut Projektseite im Add-on eingebunden. Ein API-Schlüssel oder Konto ist nach Angaben des Projekts nicht nötig. Die Herstellerangabe lautet, dass nur die ausgewählte Fläche an den Dienst gesendet wird und eine Internetverbindung während der Generierung erforderlich ist. Das Release-Paket richtet sich laut Seite an Windows x64 mit Blender 4.2 oder neuer.",
+    "## Einordnung",
+    "Das Repository hat laut Anzeige 355 Sterne auf GitHub. Die Projektseite nennt weder Entwicklungsstand noch unabhängige Tests der Ergebnisse, daher sind Qualität und Verfügbarkeit des kostenlosen Dienstes nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: onuncapca1973/patchmind-free-api-for-blender",
+     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Eine Jacke auf einer Figur in Blender markieren und per Textbefehl einen neuen Stoff zuweisen.",
+    "Auf einer gekachelten Wand einen kleinen Bereich mit Moos oder Rissen versehen, ohne den Rest zu verändern.",
+    "Eine einzelne Fingerspitze auswählen und eine kleine Warze oder Narbe hinzufügen lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "moss in the brick joints and a few hairline cracks",
+    "tool": "Patchmind (Blender-Add-on)",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "patchmind",
+    "zeilen": [
+     "> Region: Ziegelwand markiert",
+     "> moss in the brick joints and a few hairline cracks",
+     "✓ Nur markierter Bereich verändert",
+     "- Keine Änderungen außerhalb der Maske",
+     "+ Ebene mit Maske, Prompt und Seed gespeichert",
+     "● Status: Projektseite, Herstellerangabe"
+    ]
+   },
+   "tag": "Blender-Add-on",
+   "macher": "onuncapca1973 (GitHub-Nutzer)",
+   "branche": "3D / Blender",
+   "jahr": "",
+   "tools": [
+    "Blender 4.2+",
+    "Patchmind-Add-on",
+    "Hosted KI-Dienst (laut Hersteller kostenlos)"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "355"
+    },
+    {
+     "label": "Blender-Version (Herstellerangabe)",
+     "wert": "4.2 oder neuer"
+    }
+   ],
+   "link": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+   "linkLabel": "Zum Repository",
+   "id": "patchmind-kostenlose-ki-fur-blender-die-nur-die-markierte-st",
+   "hinzugefuegt": "2026-12-08T04:39:02Z"
+  },
+  {
+   "titel": "xpixel-flux2: Pixel-Art in echter 1x-Auflösung mit transparentem Hintergrund",
+   "kurz": "Das Open-Source-Projekt xpixel-flux2 wandelt Bilder in echte 1x-Pixelkunst um und erzeugt transparente RGBA-Sprites auf Basis des Modells FLUX.2-klein-4B. Es läuft laut Angaben des Herstellers auf CUDA-Grafikkarten und auf Apple-Silicon-Macs.",
+   "artikel": [
+    "Das GitHub-Projekt xpixel-flux2 von rhinoc richtet sich an alle, die aus Fotos, 3D-Renderings, Anime-Illustrationen oder flachen Vektorgrafiken Pixelkunst machen wollen. Es nutzt ein kleines LoRA-Gewichtsmodul (etwa 92 MB), das auf das Bildmodell FLUX.2-klein-4B aufgesetzt wird. Ein LoRA ist eine leichtgewichtige Zusatzanpassung, die ein großes Modell auf eine bestimmte Aufgabe spezialisiert, ohne es komplett neu zu trainieren.",
+    "## Was das Projekt verspricht",
+    "Laut Herstellerangabe erzeugt das Werkzeug echte 1x-Pixel ohne Mischfarben und ohne weiche Kanten. Der Hersteller nennt außerdem drei Umrissmodi: ohne Linie, dünne natürliche Linie und 1 Pixel dunkle Linie. Transparenz entsteht direkt im Modell, sodass kein Greenscreen-Freistellen nötig sein soll.",
+    "## Geschwindigkeit und Hardware",
+    "Die Herstellerangaben nennen für eine RTX 3090 etwa 0,30 Sekunden bei 32 Pixeln und 1,00 Sekunde bei 64 Pixeln. Eine Variante mit transparentem Hintergrund brauchte dort 1,73 Sekunden. Auf einem Mac mini M4 mit 16 GB und einer 4-Bit-MLX-Version soll das Modell mit rund 2,18 GB auskommen; die Laufzeit gibt der Hersteller mit 3,4 Sekunden bei 32 Pixeln an.",
+    "## Lizenz und Training",
+    "Der Code steht unter Apache-2.0, die trainierten Gewichte unter CC BY-SA 4.0. Das Repository enthält außerdem eine Trainingspipeline für ein eigenes LoRA auf einer Grafikkarte mit 24 GB. Der Trainingsdatensatz selbst wird nicht mitgeliefert.",
+    "## Einordnung",
+    "Das Projekt hatte zum Zeitpunkt der Erfassung 56 Sterne und 4 Forks auf GitHub. Die Leistungswerte stammen vom Entwickler selbst und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "rhinoc/xpixel-flux2 auf GitHub",
+     "url": "https://github.com/rhinoc/xpixel-flux2"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Du kannst ein Foto oder eine Illustration in ein 64-Pixel-Sprite mit transparentem Hintergrund verwandeln.",
+    "Du kannst mit dem Befehl xpixel eine Bilddatei in eine Pixel-Art-PNG konvertieren.",
+    "Wer einen Mac mit Apple Silicon hat, kann die 4-Bit-MLX-Variante lokal ausprobieren."
+   ],
+   "ausprobieren": {
+    "prompt": "xpixel input.png -o sprite_1x.png --size 64 --outline 2",
+    "tool": "xpixel-flux2",
+    "url": "https://github.com/rhinoc/xpixel-flux2"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "xpixel",
+    "zeilen": [
+     "> xpixel input.png -o sprite_1x.png --size 64 --outline 2",
+     "✓ 64px Pixel-Art erzeugt",
+     "● Herstellerangabe: ca. 1,00 s auf RTX 3090",
+     "+ transparenter Hintergrund (RGBA)"
+    ]
+   },
+   "macher": "rhinoc",
+   "branche": "Bildbearbeitung / Pixel-Art",
+   "jahr": "",
+   "tools": [
+    "FLUX.2-klein-4B",
+    "LoRA",
+    "PyTorch",
+    "MLX",
+    "Hugging Face"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "56"
+    },
+    {
+     "label": "LoRA-Größe",
+     "wert": "~92 MB"
+    },
+    {
+     "label": "Laufzeit 64px (RTX 3090, Herstellerangabe)",
+     "wert": "1,00 s"
+    },
+    {
+     "label": "Speicher MLX 4-Bit (Herstellerangabe)",
+     "wert": "2,18 GB"
+    }
+   ],
+   "link": "https://github.com/rhinoc/xpixel-flux2",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "xpixel-flux2-pixel-art-in-echter-1x-auflosung-mit-transparen",
+   "hinzugefuegt": "2026-12-08T04:39:02Z"
+  },
+  {
    "titel": "Meshmuse: KI-Assistent und MCP-Brücke für Blender",
    "kurz": "Meshmuse ist ein Zusatz für Blender, in dem ein lokales oder Cloud-Sprachmodell per Chat Objekte, Materialien und Lichter in die Szene baut. Externe KI-Programme können sich über einen eingebauten MCP-Server mit derselben Szene verbinden.",
    "artikel": [
@@ -27648,7 +27845,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-07T15:38:21Z",
+  "letzterScan": "2026-12-08T04:39:02Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-07T15:38:21Z"
  }
