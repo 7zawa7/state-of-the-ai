@@ -1,6 +1,82 @@
 {
  "news": [
   {
+   "titel": "Google bringt Nano Banana 3: Bildmodell zerlegt Bilder in Ebenen und exportiert SVG",
+   "kurz": "Google hat mit Nano Banana 3 ein Bildmodell vorgestellt, das fertige Bilder in drei bis sechs bearbeitbare Ebenen zerlegt und editierbare SVG-Dateien exportiert. Das Modell wird weltweit über Google-Dienste sowie einige Drittanbieter ausgerollt.",
+   "artikel": [
+    "Google hat laut Fachmagazin The Decoder mit Nano Banana 3 ein neues Bildmodell veröffentlicht, das nicht nur Bilder aus Textanweisungen erzeugen soll, sondern für die professionelle Bildproduktion gedacht ist. Nach Angaben von Google lassen sich einzelne Objekte, Texte und Hintergründe bearbeiten, ohne das gesamte Bild neu zu generieren.",
+    "## Ebenen und Transparenz",
+    "Das Modell kann ein fertiges Bild in drei bis sechs vollflächige Ebenen aufteilen, etwa in Hintergrund, Objekte und Text. Transparente Hintergründe werden im RGBA-PNG-Format unterstützt, außerdem lassen sich Bilder als bearbeitbare SVG-Grafiken exportieren. Eine Segmentierung soll Bildteile durch Antippen, Skizzieren oder einen Textbefehl isolieren. Laut Entwicklerdokumentation kann auch eine binäre PNG-Maske (Schwarz-Weiß-Datei, die Bereiche für die Bearbeitung festlegt) verwendet werden.",
+    "## Auflösung und Verfügbarkeit",
+    "Nano Banana 3 erzeugt Standardbilder mit 1K, unterstützt native 2K-Ausgabe und kann auf 8K hochskalieren. Laut Google wird das Modell weltweit ausgerollt: In der Gemini-App, in der Google-Suche im KI-Modus sowie in Google Pics, Docs, Slides und Drive für zahlende Abonnenten. Für Entwickler ist es über die API, Google AI Studio und Google Antigravity verfügbar. Unternehmen erhalten es über die Gemini-API für Business.",
+    "## Drittanbieter",
+    "Laut Google kommt das Modell auch zu Adobe Firefly, Figma Weave, ComfyUI und Unreal Engine. Auf der Modellseite von Google DeepMind werden zusätzlich Artlist, Flora AI, Magnific (Freepik), Picsart, Pixelcut und Klipy als Partner genannt.",
+    "## Einordnung und Schwächen",
+    "Die Benchmarks stammen von Google selbst (Herstellerangaben). Dort liegt Nano Banana 3 bei Ebenentrennung und geschichteten SVGs vor dem Vergleichsmodell GPT-Image-2.5, bei Farbkontrolle und Stilisierung dagegen dahinter. Die Modellkarte nennt bekannte Schwächen: kleiner Text kann in 1K-Bildern unscharf wirken, links und rechts werden gelegentlich verwechselt, und Figuren wirken nicht immer konsistent. Im Test von The Decoder wirkte der Fotorealismus des älteren Nano Banana Pro natürlicher."
+   ],
+   "quellen": [
+    {
+     "titel": "Google takes aim at Photoshop with its new Nano Banana 3 image model – The Decoder",
+     "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Bilder in einzelne Ebenen zerlegen, um Hintergrund, Objekte oder Text getrennt zu bearbeiten.",
+    "Freisteller mit transparentem Hintergrund für Sticker oder Logos exportieren.",
+    "Bearbeitbare SVG-Grafiken erzeugen und Texte oder Farben per Hex-Code anpassen."
+   ],
+   "bereich": "Bild",
+   "datum": "2026-07-01",
+   "vorschau": {
+    "szene": "schnitt",
+    "titel": "Nano Banana 3 – Ebenen"
+   },
+   "id": "google-bringt-nano-banana-3-bildmodell-zerlegt-bilder-in-ebe",
+   "hinzugefuegt": "2026-12-09T13:42:25Z"
+  },
+  {
+   "titel": "Anthropic verbietet Kryptoanalyse mit Claude",
+   "kurz": "Anthropic hat seine Nutzungsrichtlinie verschärft: Claude darf nicht mehr zur Kryptoanalyse genutzt werden. Auslöser sind Berichte, wonach KI-Modelle eine Schwachstelle in verbreiteter Internetverschlüsselung gefunden haben.",
+   "artikel": [
+    "Anthropic hat seine Nutzungsrichtlinie angepasst. Es ist nun untersagt, Claude zu verwenden, um Verschlüsselung zu knacken oder die mathematischen Probleme zu lösen, auf denen sie beruht. Kryptoanalyse bezeichnet die Untersuchung von Verschlüsselungsverfahren mit dem Ziel, sie zu brechen.",
+    "## Hintergrund",
+    "Laut der New York Times fanden Modelle von Anthropic und OpenAI eine Schwäche in der elliptischen Kurven-Kryptografie (ECC). Dieses Verfahren schützt unter anderem Kryptowährungen wie Bitcoin, Banktransaktionen und einige Kommunikationsplattformen. Beide Unternehmen sprachen in einer gemeinsamen Erklärung von „Schwächen in Teilen der Kryptografie, die das Internet schützt“. Welche Art von Schwäche genau gefunden wurde, blieb offen.",
+    "Die Zeitung berichtet unter Berufung auf Insider, Anthropic habe die Schwäche im Oktober gefunden, OpenAI sie im November weitgehend nachvollzogen. US-Sicherheitsbehörden befürchten, dass KI eines Tages eine Verschlüsselung brechen könnte, die bisher als praktisch unknackbar gilt.",
+    "## Warnung vor Fehlalarmen",
+    "Anthropic warnt, dass die erweiterten Filter auch erlaubte Arbeit blockieren können, etwa die Entwicklung neuer kryptografischer Verfahren sowie Forschung in Zahlentheorie und Komplexitätstheorie. Laut Changelog sind die Filter bereits für Claude Opus 5.5, Fable 5.2 und Mythos 5.2 aktiv. Anthropic erwartet, dass sie weniger als 0,006 Prozent der Opus-Sitzungen betreffen. Betroffene Anfragen erscheinen in der Kategorie „cryptanalysis“. Falsche Treffer lassen sich in Claude Code mit /feedback melden.",
+    "Erlaubt bleibt laut Richtlinie, Verschlüsselung in Apps einzubauen, nichtkryptografische Quantenalgorithmen zu entwickeln und Fehler in bestehendem Kryptocode zu beheben.",
+    "## Alpöge kündigt neue Ergebnisse an",
+    "Der Anthropic-Mathematiker Levent Alpöge behauptet, er und ein namentlich noch nicht genannter Kollege hätten mit Claude mehrere große Probleme der Zahlentheorie gelöst. Die Liste umfasst acht Themen, darunter einen Beweis einer erweiterten Version der Riemann-Hypothese. Veröffentlicht hat er bisher jedoch nur ein Archiv mit 41 Lean-Dateien, einer Software zur formalen Beweisprüfung. Eine Analyse der Universität Waterloo ergab, dass jede Datei eine Aussage formuliert und mit „sorry“ endet, dem Platzhalter für einen fehlenden Beweis. Alpöge sagt, die Beweise sollen bald folgen.",
+    "Seine frühere Behauptung zur Riemann-Hypothese wurde von der Lean-Community bestätigt, bleibt aber umstritten. Die Clay Mathematics Institute prüft, ob ein KI-gestützter Beweis den Millionenpreis erhalten kann, und betont, dass Menschen den Beweis verstehen müssen."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory (The Decoder)",
+     "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer Verschlüsselung in eigenen Apps einsetzt, darf dies laut Richtlinie weiterhin tun.",
+    "Wer Claude für Kryptoarbeit nutzt, sollte mit Fehlalarmen rechnen und sie über /feedback in Claude Code melden."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-12-06",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claude Code",
+    "zeilen": [
+     "> Kryptoanalyse-Anfrage",
+     "⚠ Kategorie: cryptanalysis",
+     "✓ Erlaubt: Verschlüsselung in Apps",
+     "● Fehlalarm melden: /feedback"
+    ]
+   },
+   "id": "anthropic-verbietet-kryptoanalyse-mit-claude",
+   "hinzugefuegt": "2026-12-09T13:42:25Z"
+  },
+  {
    "titel": "OpenAI und Anthropic bestätigen: Unveröffentlichte KI-Modelle fanden Schwachstellen in Internetverschlüsselung",
    "kurz": "OpenAI und Anthropic haben gemeinsam bestätigt, dass ungeklärte interne KI-Modelle mathematische Schwächen in Verschlüsselungsverfahren des Internets aufgespürt haben. Beide wollen ihre eigenen Systeme bis Mitte 2027 auf post-quantensichere Standards des NIST umstellen.",
    "artikel": [
@@ -5481,6 +5557,82 @@
   }
  ],
  "radar": [
+  {
+   "titel": "MetroMesh: Ganze Stadt-3D-Modelle aus wenigen Luftbildern",
+   "kurz": "Ein Forschungsteam von NAVER AI Lab stellt MetroMesh vor, ein generatives Verfahren, das aus wenigen Luftbildern Stadtmodelle als Mesh erzeugt, ohne für jede Stadt neu zu optimieren. Laut Projektseite ist es in extrem spärlichen Fällen genauer als der beste Vergleichsansatz.",
+   "artikel": [
+    "MetroMesh ist ein Forschungsprojekt zur Rekonstruktion ganzer Städte als 3D-Mesh aus Luftaufnahmen. Bisherige Verfahren optimieren für jede Szene neu und brauchen dafür viele dicht liegende Aufnahmen. Der Ansatz hier setzt stattdessen auf ein generatives Modell, das aus wenigen Ansichten fehlende Bereiche ergänzt.",
+    "## Wie das Verfahren arbeitet",
+    "Die Stadt wird in überlappenden Blöcken erzeugt. Zuerst schätzt das Modell, welche Voxel belegt sind. Voxel sind dreidimensionale Pixel, also würfelförmige Raumzellen. Danach wird innerhalb der belegten Voxel ein texturiertes Mesh erstellt. Zum Schluss werden die Blöcke zu einem vollständigen Modell zusammengesetzt.",
+    "Die Hauptkomponente heißt Masked Voxel Completion. Dabei lernt das Modell, verdeckte Voxel-Bereiche aus den sichtbaren zu rekonstruieren, etwa die Rückseite hoher Gebäude. Ein sogenannter Geo-Semantic-Conditioning-Schritt gibt jedem Block eine feste metrische Größe und Informationen aus Punktwolke und Bildmerkmalen mit.",
+    "## Zahlen aus dem Paper",
+    "Laut Paper-Seite sinkt die Chamfer-Distanz, ein Maß für den Abstand zwischen rekonstruierter und echter Oberfläche, in extrem spärlichen Szenarien um 26 bis 66 Prozent gegenüber dem besten Vergleichsansatz pro Stadt. Die destillierte Variante läuft laut Angabe der Autoren 1,2- bis 2,0-mal schneller als 2DGS, ein Verfahren mit zweidimensionalen Gauß-Splats. Diese Werte stammen aus dem Paper der Autoren und wurden nicht unabhängig geprüft. Getestet wurde an drei Städten, die beim Training nicht vorkamen.",
+    "## Einordnung",
+    "Das Training nutzt echte Luftbilder mit zugehörigen Stadtmodellen, ergänzt um synthetische Daten aus öffentlichen Stadtmodellen. Ein Code-Repository auf GitHub ist laut Hugging-Face-Seite vorhanden, eine Projektseite ebenfalls. Der Eintrag beschreibt einen Forschungsstand, kein fertiges Produkt."
+   ],
+   "quellen": [
+    {
+     "titel": "Paper page - MetroMesh (Hugging Face)",
+     "url": "https://huggingface.co/papers/2612.13005"
+    },
+    {
+     "titel": "MetroMesh auf arXiv",
+     "url": "https://arxiv.org/abs/2612.13005"
+    },
+    {
+     "titel": "MetroMesh Projektseite",
+     "url": "https://metro-mesh.github.io/"
+    },
+    {
+     "titel": "MetroMesh GitHub",
+     "url": "https://github.com/naver-ai/metro-mesh"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Wer Stadtmodelle für Spiele oder Visualisierungen braucht, kann den Code auf GitHub ansehen, sobald er nutzbar ist.",
+    "Wer sich für 3D-Rekonstruktion interessiert, kann das Paper und die Projektseite mit Beispielvideos durchsehen.",
+    "Für den Alltag ist das Verfahren noch Forschung; ein direkter Einsatz für Privatpersonen ist aus dem Material nicht ableitbar."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Chamfer-Distanz (extrem spärlich, Verbesserung laut Paper)",
+    "balken": [
+     {
+      "label": "Bester Vergleich",
+      "wert": 100,
+      "anzeige": "Referenz"
+     },
+     {
+      "label": "MetroMesh",
+      "wert": 66,
+      "anzeige": "bis -66 %"
+     }
+    ]
+   },
+   "tag": "Forschung",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-08",
+   "kennzahlen": [
+    {
+     "label": "Chamfer-Distanz gegenüber bestem Vergleich (extrem spärlich)",
+     "wert": "-26 bis -66 % (laut Paper)"
+    },
+    {
+     "label": "Geschwindigkeit destillierte Variante vs. 2DGS",
+     "wert": "1,2- bis 2,0-mal schneller (laut Paper)"
+    },
+    {
+     "label": "Getestete Städte",
+     "wert": "3 (beim Training unbekannt)"
+    }
+   ],
+   "signal": "Generative 3D-Prior für Stadtmodelle aus wenigen Luftbildern, ohne Optimierung pro Szene; Ergebnisse sind Herstellerangaben der Autoren.",
+   "link": "https://huggingface.co/papers/2612.13005",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "metromesh-ganze-stadt-3d-modelle-aus-wenigen-luftbildern",
+   "hinzugefuegt": "2026-12-09T13:42:25Z"
+  },
   {
    "titel": "Qwen4-35B-A3B als GSQ-RCO-GGUF: Non-uniforme Quantisierung für lokale Nutzung",
    "kurz": "Die ISTA-DASLab-Gruppe stellt vier GGUF-Quantisierungen eines 35-Milliarden-Parameter-MoE-Modells bereit, bei denen jeder Tensor einen eigenen Präzisionstyp erhält. Die Dateien sollen mit einer Größenbeschränkung möglichst wenig Qualität verlieren.",
@@ -28119,8 +28271,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-09T01:45:44Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-09T13:42:25Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-08T15:59:27Z"
  }
 }
