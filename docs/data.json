@@ -21280,6 +21280,148 @@
  ],
  "projekte": [
   {
+   "titel": "sleepytoken: Restkontingent der KI-Tools über Nacht in Projekte verwandeln",
+   "kurz": "Das Open-Source-Werkzeug sleepytoken liest Notizen und Agenten-Sitzungen, wählt ungenutzte Ideen aus und lässt Coding-Agenten sie nachts bauen. Laut Projektseite entstehen dabei keine Zusatzkosten, solange kostenpflichtige Überschreitungen deaktiviert sind.",
+   "artikel": [
+    "sleepytoken ist ein Projekt von erKam Yaman auf GitHub, mit 221 Sternen zum Zeitpunkt der Erfassung. Die Idee: Wer ein KI-Abo hat, verliert das Nutzungskontingent, das am Ende eines Zeitfensters ungenutzt verfällt. Das Werkzeug soll diesen Rest sinnvoll einsetzen.",
+    "## Wie es funktioniert",
+    "Zuerst durchsucht sleepytoken Agenten-Sitzungen, Markdown-Notizen, TODO-Kommentare in Repositories und offene GitHub-Issues. Die gefundenen Ideen werden gewichtet, und ein Agent wählt daraus die Aufgabe für die Nacht aus. Danach wird die Idee in einer Frage-Antwort-Runde zu einer Spezifikation (SPEC.md) ausgearbeitet. Die eigentliche Umsetzung übernehmen Agenten, die parallel arbeiten.",
+    "Erreicht ein Agent sein Limit, übernimmt der nächste die Aufgabe anhand der Notizdatei NOTES.md. Ist das Zeitfenster zurückgesetzt, macht der Agent weiter. Am Morgen liegt ein Bericht vor. Ergebnisse landen auf eigenen Branches, Veröffentlichungen erfolgen laut Projektseite nicht automatisch.",
+    "## Unterstützte Agenten",
+    "Laut README laufen Claude Code, Codex, Gemini CLI, Grok CLI, Cursor, Copilot CLI und weitere Agenten, sofern sie im PATH installiert sind. Jeder läuft im Ordner der jeweiligen Aufgabe im Headless-Modus, also ohne interaktive Oberfläche.",
+    "## Einordnung",
+    "Die Angaben stammen aus der Projektseite und sind nicht unabhängig geprüft. Ob sich die Kontingent-Angaben der Anbieter so verhalten wie beschrieben, lässt sich aus dieser Quelle nicht überprüfen. Auf der Seite wird außerdem betont, dass das Werkzeug mit den vorhandenen Logins arbeitet und keine Fragen stellt, sobald der Lauf gestartet ist."
+   ],
+   "quellen": [
+    {
+     "titel": "erkamyaman/sleepytoken auf GitHub",
+     "url": "https://github.com/erkamyaman/sleepytoken"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Eigene Notizen und offene TODO-Kommentare von einem Agenten vorsortieren lassen, bevor man selbst entscheidet, was umgesetzt wird.",
+    "Mit sleepytoken status prüfen, wie viel Kontingent bei den eigenen Agenten übrig ist, bevor man eine Nacht startet.",
+    "Eine konkrete Aufgabe mit sleepytoken run als Startauftrag formulieren und den Bericht am Morgen auswerten."
+   ],
+   "ausprobieren": {
+    "prompt": "sleepytoken run \"research how every coding agent reports its usage limits\" --until 08:00",
+    "tool": "sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "sleepytoken",
+    "zeilen": [
+     "> sleepytoken status",
+     "✓ claude erkannt",
+     "⚠ codex 56% übrig · Reset 01:40",
+     "● ideas: 60 aus 529 Snippets",
+     "+ grok-adapter (build) gewählt",
+     "✓ 2 done, 1 in progress"
+    ]
+   },
+   "macher": "erKam Yaman",
+   "branche": "Open-Source-Entwicklerwerkzeug",
+   "jahr": "2026",
+   "tools": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "Grok CLI",
+    "Cursor",
+    "Copilot CLI"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "221"
+    }
+   ],
+   "link": "https://github.com/erkamyaman/sleepytoken",
+   "linkLabel": "Zum Repository",
+   "id": "sleepytoken-restkontingent-der-ki-tools-uber-nacht-in-projek",
+   "hinzugefuegt": "2026-12-09T01:45:44Z"
+  },
+  {
+   "titel": "Machina's UGC Studio: Open-Source-Werkstatt für KI-UGC-Werbevideos",
+   "kurz": "Machina's UGC Studio ist ein Open-Source-Projekt auf GitHub, mit dem sich lokal KI-gestützte UGC-Werbevideos im Hochformat 9:16 produzieren lassen. Ergänzt wird es durch vier Agenten-Skills für Analyse, Prompts, Skripte und Schnitt.",
+   "artikel": [
+    "## Was ist das Projekt?",
+    "Machina's UGC Studio ist ein Open-Source-Projekt auf GitHub mit aktuell 198 Sternen. Es beschreibt sich als lokal ausgeführte Produktionsumgebung für KI-generierte UGC-Werbung, also nutzergenerierte Inhalte im Stil von Creator-Videos. Das Repository umfasst eine Dashboard-Anwendung und vier Agenten-Skills.",
+    "## Dashboard und Pipeline",
+    "Das Dashboard läuft lokal auf einer React-19-Oberfläche mit Bun, SQLite und FFmpeg unter der Adresse 127.0.0.1:7777. Es deckt sechs Produktionsstufen ab: Recherche, Skript, Bilder, Clips, Audio und Montage. Laut Projektbeschreibung lassen sich dort etwa Werbeanzeigen aus TikTok, Instagram und Pinterest sammeln und per Gemini-Vision analysieren.",
+    "## Die vier Skills",
+    "Die Skills sind für Agenten gedacht, die SKILL.md-Dateien lesen, etwa Claude Code oder Codex. Ugc-teardown zerlegt Gewinneranzeigen in Transkript, Hook und Tempo. Ugc-ref-prompt erstellt aus Referenzbildern textbasierte Prompts für eigenständige Kreator-Figuren. Ugc-scriptwriter liefert Skripte mit Hooks und Testmatrix. Ugc-montage analysiert Schnittrhythmus, entfernt Totstille, normalisiert die Lautheit auf -14 LUFS und setzt Untertitel.",
+    "## Herstellerangaben und Einordnung",
+    "Die Angaben zu Modellen wie VidLab 1.5, Vidra 3.0 oder Seedance 2.5 stammen laut Repository von den jeweiligen Anbietern und sind nicht unabhängig geprüft. Der Betrieb benötigt eigene API-Schlüssel in einer lokalen .env-Datei; das Projekt wirbt mit fehlender Cloud-Bindung. Die genaue Lizenz war im ausgewerteten Auszug nicht erkennbar.",
+    "## Einsatz",
+    "Das Projekt richtet sich vor allem an Teams, die Werbevideos für Marken testen wollen. Die Dokumentation beschreibt Installation über Bun, ffmpeg und Python sowie optional Remote-Zugriff per Cloudflare-Tunnel oder Docker."
+   ],
+   "quellen": [
+    {
+     "titel": "machina-exm/machinas-ugc-studio auf GitHub",
+     "url": "https://github.com/machina-exm/machinas-ugc-studio"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Eigene Werbe-Clips im 9:16-Format lokal aus Skripten und Referenzbildern erzeugen lassen.",
+    "Gewinneranzeigen mit dem Teardown-Skill in Transkript, Hook und Tempo zerlegen.",
+    "Schnitt, Lautheit und Untertitel für Kurzvideos mit dem Montage-Skill automatisieren."
+   ],
+   "ausprobieren": {
+    "prompt": "Clone https://github.com/machina-exm/machinas-ugc-studio, installiere die 4 Skills aus ./skills/ und starte die Studio-Oberfläche mit bun run dev.",
+    "tool": "Machina's UGC Studio",
+    "url": "https://github.com/machina-exm/machinas-ugc-studio"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "machinas-ugc-studio",
+    "zeilen": [
+     "> bun run setup",
+     "✓ Abhängigkeiten installiert",
+     "⚠ API-Schlüssel in .env eintragen",
+     "+ Skills installiert: 4",
+     "● Studio läuft auf 127.0.0.1:7777"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "Machina (GitHub-Nutzer machina-exm)",
+   "branche": "Werbung / UGC-Produktion",
+   "jahr": null,
+   "tools": [
+    "Bun",
+    "React 19",
+    "SQLite",
+    "FFmpeg",
+    "Gemini",
+    "VidLab",
+    "Apify",
+    "Google Antigravity",
+    "Claude Code",
+    "Codex"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "198"
+    },
+    {
+     "label": "Agenten-Skills",
+     "wert": "4"
+    },
+    {
+     "label": "Produktionsstufen",
+     "wert": "6"
+    }
+   ],
+   "link": "https://github.com/machina-exm/machinas-ugc-studio",
+   "linkLabel": "Zum Repository",
+   "id": "machina-s-ugc-studio-open-source-werkstatt-fur-ki-ugc-werbev",
+   "hinzugefuegt": "2026-12-09T01:45:44Z"
+  },
+  {
    "titel": "Patchmind: Kostenlose KI für Blender, die nur die markierte Stelle verändert",
    "kurz": "Patchmind ist ein kostenloses Blender-Add-on, das KI-Änderungen auf eine vom Nutzer gewählte Auswahl beschränkt. Alles außerhalb der Markierung bleibt laut Projektbeschreibung unverändert.",
    "artikel": [
@@ -27977,7 +28119,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-08T15:59:27Z",
+  "letzterScan": "2026-12-09T01:45:44Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-08T15:59:27Z"
  }
