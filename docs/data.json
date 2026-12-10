@@ -1,6 +1,46 @@
 {
  "news": [
   {
+   "titel": "Black Forest Labs veröffentlicht Flung 8B, ein Sprachmodell nach dem Bildprinzip",
+   "kurz": "Black Forest Labs hat mit Flung 8B sein erstes Sprachmodell vorgestellt, das Text wie ein Bildgenerator aus Rauschen Schritt für Schritt aufbaut. Laut Herstellerangaben erzeugt es bis zu 6,5 Token pro Durchlauf.",
+   "artikel": [
+    "Black Forest Labs, ein Unternehmen aus Freiburg, hat mit Flung 8B sein erstes Sprachmodell veröffentlicht. Der Name verbindet „Flux“ und „Language“. Das Modell arbeitet als sogenanntes Diffusionssprachmodell: Es wendet das Prinzip moderner Bildgeneratoren auf Text an. Ein Bildmodell beginnt mit reinem Rauschen und entfernt es schrittweise, bis ein Bild entsteht. Flung macht dasselbe mit einem ganzen Textabschnitt.",
+    "Die meisten Sprachmodelle schreiben autoregressiv, also von links nach rechts und Token für Token. Ein Token ist dabei ein kleiner Textbaustein, etwa ein Wortteil. Ein Diffusionsmodell bearbeitet dagegen viele Positionen gleichzeitig und kann mehrere Token pro Durchlauf erzeugen. Flung schreibt in Blöcken von 128 Token.",
+    "## Geschwindigkeit und Qualität",
+    "Laut Herstellerangaben erzeugt Flung in der schnellsten Einstellung durchschnittlich 6,5 Token pro Durchlauf. Dabei verliert es weniger Qualität als vergleichbare Diffusionsmodelle. Bei Tests mit kleineren Modellen auf denselben Daten blieb die Qualität bei hoher Geschwindigkeit deutlich stabiler als bei Modellen, die Lücken füllen. Gegenüber größeren autoregressiven Modellen wie OLMo 3 7B liegt Flung laut dem Bericht weiterhin zurück.",
+    "## Training",
+    "Flung wurde nach Herstellerangaben von Grund auf mit rund einer Billion Token aus offenen Datensätzen trainiert. Lediglich den Tokenizer von Qwen3 übernahm das Team. Außerdem wurde nicht die Bildgenerierungs-Einstellung übernommen, sondern die Vektorlänge der Wörter auf einen kleinen Wert festgelegt. Danach wurde das Modell mit Verstärkendem Lernen nachtrainiert. Bei einem Wissenstest sank der Anteil falscher Antworten laut Angaben von 97 auf 34 Prozent.",
+    "Das Modell ist laut Angaben für Forschende auf Hugging Face verfügbar. Ob und wie es sich im Alltag bewährt, lässt sich aus dem vorliegenden Material nicht beurteilen."
+   ],
+   "quellen": [
+    {
+     "titel": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+     "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Forschende können das Modell auf Hugging Face herunterladen und die Diffusionsmethode für Text testen.",
+    "Entwickler können die Geschwindigkeit verschiedener Generierungsschritte im Vergleich zu klassischen Sprachmodellen untersuchen.",
+    "Interessierte können verfolgen, ob sich Bild- und Textgenerierung künftig in einem Modell vereinen."
+   ],
+   "bereich": "Text",
+   "datum": "2026-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Tokens pro Durchlauf (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Flung 8B (schnellste Einstellung)",
+      "wert": 6.5,
+      "anzeige": "6,5 Token"
+     }
+    ]
+   },
+   "id": "black-forest-labs-veroffentlicht-flung-8b-ein-sprachmodell-n",
+   "hinzugefuegt": "2026-12-10T20:18:42Z"
+  },
+  {
    "titel": "OpenAI: Internes Modell verbessert sich mit mehr Rechenzeit bei unbekannten Ingenieursaufgaben",
    "kurz": "OpenAI hat ein internes KI-Modell trainiert, Konstruktionen in Simulationen zu optimieren. Mit mehr Denkzeit stieg der durchschnittliche Wert bei unbekannten Aufgaben von 0,26 auf 0,52.",
    "artikel": [
@@ -5608,6 +5648,78 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Theta: Schweizer Startup trainiert KI-Modell auf den Gewichten von 50.000 neuronalen Netzen",
+   "kurz": "Weight Space Labs aus St. Gallen hat mit Theta ein Modell vorgestellt, das auf den Gewichten von 50.000 anderen KI-Modellen trainiert wurde. Laut Hersteller kann es Netze auf die Hälfte verkleinern, rekonstruieren und neue Netze in einem Test fast dreimal so schnell trainieren.",
+   "artikel": [
+    "Das Schweizer Startup Weight Space Labs aus St. Gallen hat Theta vorgestellt, ein KI-Modell, das auf anderen KI-Modellen trainiert wurde. Es liest deren Gewichte, also die Zahlenwerte, in denen gespeichert ist, was ein trainiertes Netz gelernt hat. Das Team nennt Theta das erste Foundation-Modell für neuronale Netze.",
+    "## Kompression und Rekonstruktion",
+    "Laut Ankündigung des Teams verkleinert Theta ein Netz auf die Hälfte seiner Größe und baut es aus dieser kompakten Form wieder auf. Vergleichbar ist das mit Bildgeneratoren wie Stable Diffusion, die in einem komprimierten Raum arbeiten, statt einzelne Pixel zu verändern. Theta soll einen solchen Raum für neuronale Netze schaffen.",
+    "Trainiert wurde Theta mit 50.000 Modellen, die aus mehr als drei Millionen Uploads auf Hugging Face ausgewählt wurden. Die Auswahl erfolgte über ein eigenes Bewertungssystem, das unter anderem Downloads, Likes und Dokumentationsqualität berücksichtigt. Sehr große Sprachmodelle sind im Trainingsset nicht enthalten; die meisten Modelle haben höchstens drei Milliarden Parameter.",
+    "Theta gibt es in drei Größen mit 200 Millionen, 1 Milliarde und 3 Milliarden Parametern. Das größte Modell brauchte laut Angaben etwa zehn Tage auf einem Server mit acht Nvidia-H100-GPUs. Die größeren Varianten rekonstruieren Netze besser.",
+    "Die Kompression hat einen Preis: Das bekannte Bilderkennungsnetz ResNet-50 erkennt normalerweise drei von vier Testbildern richtig, nach dem Durchlauf durch Theta nur noch drei von fünf. Einige schnelle Nachschärfungsschritte bringen die Genauigkeit laut Team auf etwa zwei Drittel zurück.",
+    "## Training im komprimierten Raum",
+    "Theta ist dafür nicht gebaut, doch das Team nutzt es auch, um neue Netze zu trainieren. Dabei wird die Position eines Netzes im komprimierten Raum verschoben, statt die Gewichte direkt anzupassen. Ein kleines Bildnetz erreichte sein Ziel laut Angaben fast dreimal so schnell wie beim konventionellen Training; bei zwei anderen Netzen war der Effekt deutlich geringer.",
+    "Weight Space Labs hofft, dass Theta irgendwann funktionierende Netze direkt erzeugen kann und konventionelles Training damit weitgehend überflüssig wird. Einen Beleg dafür gibt die Ankündigung bislang nicht. Als Nächstes sollen die Modelle skaliert und für bestimmte Datensätze feinabgestimmt werden. Alle drei Theta-Modelle sind auf Hugging Face verfügbar, Codebeispiele auf GitHub."
+   ],
+   "quellen": [
+    {
+     "titel": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model – The Decoder",
+     "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer mit Open-Source-Modellen arbeitet, kann die drei Theta-Varianten auf Hugging Face ansehen und ausprobieren.",
+    "Entwickler können die auf GitHub bereitgestellten Codebeispiele nutzen, um Kompression und Rekonstruktion nachzuvollziehen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Trainingsgeschwindigkeit, kleines Bildnetz (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Konventionell",
+      "wert": 1,
+      "anzeige": "1×"
+     },
+     {
+      "label": "Theta",
+      "wert": 3,
+      "anzeige": "fast 3×"
+     }
+    ]
+   },
+   "radar": true,
+   "quelle": "Fachpresse",
+   "datum": "2026-11-10",
+   "kennzahlen": [
+    {
+     "label": "Trainingsmodelle",
+     "wert": "50.000 (aus über 3 Mio. Hugging-Face-Uploads ausgewählt)"
+    },
+    {
+     "label": "Theta-Größen",
+     "wert": "200 Mio., 1 Mrd., 3 Mrd. Parameter"
+    },
+    {
+     "label": "Kompression",
+     "wert": "auf die Hälfte der Größe (Herstellerangabe)"
+    },
+    {
+     "label": "Training des größten Modells",
+     "wert": "ca. 10 Tage auf 8× Nvidia H100 (Herstellerangabe)"
+    },
+    {
+     "label": "Trainingsgeschwindigkeit",
+     "wert": "fast 3× schneller in einem Test (Herstellerangabe)"
+    }
+   ],
+   "signal": "Ein Ansatz, der Modelle als Daten behandelt: Gewichte statt Pixel oder Text. Die Ergebnisse sind laut Team vorläufig, der Nutzen für allgemeines Training ist noch nicht belegt.",
+   "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+   "linkLabel": "Zum Artikel bei The Decoder",
+   "id": "theta-schweizer-startup-trainiert-ki-modell-auf-den-gewichte",
+   "hinzugefuegt": "2026-12-10T20:18:42Z"
+  },
   {
    "titel": "AI Engineering Lab: Sammlung von Tutorials und Beispielprojekten zu LLMs, RAG und KI-Agenten",
    "kurz": "Ein GitHub-Repository bündelt Tutorials und Beispielprojekte für Einsteiger bis Fortgeschrittene zu großen Sprachmodellen (LLMs), Retrieval-Augmented Generation (RAG) und KI-Agenten. Das Repository hat laut Seite 119 Sterne.",
@@ -21617,6 +21729,76 @@
  ],
  "projekte": [
   {
+   "titel": "Claude hilft Forscher, Zwergplanet-Kandidaten in öffentlichen Daten zu finden",
+   "kurz": "Ein Forscher nutzte laut Anthropic das KI-Modell Claude, um in öffentlichen Teleskopdaten einen bisher übersehenen Zwergplaneten-Kandidaten zu finden. Ein MIT-Team entdeckte dasselbe Objekt unabhängig davon.",
+   "artikel": [
+    "Öffentliche Archive astronomischer Daten sind riesig, und eine Suche darin dauert ohne Hilfe lange. Laut Angaben von Anthropic gelang es einem Forscher mit dem Modell Claude Fable 5.2, in unter fünf Stunden einen Zwergplaneten-Kandidaten zu finden. Die Suche fand im Band der Milchstraße statt, wo helle Hintergrundsterne das Auffinden schwacher Objekte besonders erschwert.",
+    "## Die Methode",
+    "Claude schrieb laut Bericht eine Auswertung nach dem Prinzip „Shift-and-Stack“. Dabei werden einzelne Bilder entlang von bis zu 25.000 möglichen Bahnen verschoben und übereinandergelegt, sodass schwache Signale sichtbar werden. Erste Hinweise stammten aus Beobachtungen des Weltraumteleskops TESS aus den Jahren 2019 bis 2023. Archivdaten weiterer Teleskope, darunter Pan-STARRS, ZTF sowie das Isaac-Newton- und das Subaru-Teleskop, bestätigten den Fund unabhängig. Die Messungen wurden an das Minor Planet Center übermittelt.",
+    "## Das Objekt",
+    "Das Objekt hat geschätzt 700 bis 900 Kilometer Durchmesser, also etwa ein Drittel von Pluto. Es zählt laut Bericht zu den rund 20 bekanntesten Kandidaten dieser Art. In seinem sonnenfernsten Punkt ist es fast doppelt so weit von der Sonne entfernt wie Pluto. Intern trägt es die Bezeichnung TESS TNO-2.",
+    "## Unabhängige Bestätigung",
+    "Ein MIT-Team unter Leitung von Te Han entdeckte dasselbe Objekt ebenfalls. Die Gruppe nutzte KI-Modelle wie Claude und Codex, um Analysecode zu schreiben und Abbildungen zu erstellen; die Suche selbst sei aber nicht durch die KI gesteuert worden. Zusammen konnten beide Teams die Bahn laut Bericht viermal genauer vermessen.",
+    "## Einordnung",
+    "Der Fall reiht sich in ähnliche Funde ein: Zuvor hatten Hobbyastronomen mit OpenAI-Modellen mögliche Exoplaneten in alten NASA-Daten entdeckt. Der Bericht sieht darin einen Hinweis darauf, dass schnelle KI-Analysen in bestehenden Archiven noch weitere übersehene Entdeckungen ermöglichen könnten.",
+    "Hinweis: Die Angaben zu Leistung und Fund stammen von Anthropic bzw. aus dem Fachbericht und sind Herstellerangaben, soweit nicht unabhängig bestätigt. Zwergplanet ist ein kleiner, runder Himmelskörper, der die Sonne umkreist, aber seine Umgebung nicht von anderen Objekten freigeräumt hat. Ein Kandidat ist ein Objekt, dessen Einstufung noch aussteht."
+   ],
+   "quellen": [
+    {
+     "titel": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data (The Decoder)",
+     "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Forscher oder Hobbyastronomen können öffentliche Archivdaten mit KI-Hilfe gezielt auf übersehene Objekte durchsuchen lassen.",
+    "Wer Bilddaten auswertet, kann sich von einer KI kurze Analyseskripte schreiben lassen, ohne selbst programmieren zu können.",
+    "Interessierte können verfolgen, wie Funde über das Minor Planet Center gemeldet und bestätigt werden."
+   ],
+   "kennzahlen": [
+    {
+     "label": "Durchmesser (geschätzt)",
+     "wert": "700–900 km"
+    },
+    {
+     "label": "Suchdauer",
+     "wert": "unter 5 Stunden"
+    },
+    {
+     "label": "Bahnbestimmung",
+     "wert": "4× genauer (laut Bericht)"
+    }
+   ],
+   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "linkLabel": "Originalartikel lesen",
+   "macher": "Forscher mit Claude Fable 5.2 (Anthropic); unabhängig davon MIT-Team um Te Han",
+   "branche": "Astronomie / KI-Forschung",
+   "jahr": 2026,
+   "tools": [
+    "Claude Fable 5.2",
+    "Claude",
+    "Codex"
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Durchmesser im Vergleich (geschätzt)",
+    "balken": [
+     {
+      "label": "Pluto",
+      "wert": 2377,
+      "anzeige": "ca. 2.377 km"
+     },
+     {
+      "label": "TESS TNO-2",
+      "wert": 800,
+      "anzeige": "700–900 km (geschätzt)"
+     }
+    ]
+   },
+   "id": "claude-hilft-forscher-zwergplanet-kandidaten-in-offentlichen",
+   "hinzugefuegt": "2026-12-10T20:18:42Z"
+  },
+  {
    "titel": "sleepytoken: Restkontingent der KI-Tools über Nacht in Projekte verwandeln",
    "kurz": "Das Open-Source-Werkzeug sleepytoken liest Notizen und Agenten-Sitzungen, wählt ungenutzte Ideen aus und lässt Coding-Agenten sie nachts bauen. Laut Projektseite entstehen dabei keine Zusatzkosten, solange kostenpflichtige Überschreitungen deaktiviert sind.",
    "artikel": [
@@ -28456,7 +28638,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-10T04:39:48Z",
+  "letzterScan": "2026-12-10T20:18:42Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-10T04:39:48Z"
  }
