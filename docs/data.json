@@ -1,6 +1,57 @@
 {
  "news": [
   {
+   "titel": "OpenAI: Internes Modell verbessert sich mit mehr Rechenzeit bei unbekannten Ingenieursaufgaben",
+   "kurz": "OpenAI hat ein internes KI-Modell trainiert, Konstruktionen in Simulationen zu optimieren. Mit mehr Denkzeit stieg der durchschnittliche Wert bei unbekannten Aufgaben von 0,26 auf 0,52.",
+   "artikel": [
+    "OpenAI hat nach eigenen Angaben ein internes KI-Modell entwickelt, das Designs mithilfe von Simulationen verbessert. Das Training umfasste Aufgaben aus der Strömungsmechanik, der Strukturmechanik und der Robotik.",
+    "## Tests mit unbekannten Aufgaben",
+    "Anschließend prüfte OpenAI das Modell mit Aufgaben, die es im Training nicht gesehen hatte. Dazu gehörten die Verringerung des Luftwiderstands eines Autos, der Entwurf eines Fahrradrahmens, der unterschiedlichen Belastungen standhält, sowie eine Roboterhand, die Objekte greifen kann. Eine Simulationssoftware bewertete jedes Design danach, wie gut es die Anforderungen erfüllte.",
+    "## Mehr Rechenzeit, bessere Ergebnisse",
+    "Die Auswertung zeigt: Bekam das Modell mehr Zeit zum Nachdenken (sogenanntes „Reasoning“, also schrittweises Abwägen vor der Antwort), stieg sein durchschnittlicher Wert von 0,26 auf 0,52. Ein Vergleichsmodell namens Astra blieb bei denselben Aufgaben zwischen 0,21 und 0,25.",
+    "OpenAI spricht davon, dass der Ansatz „aufregende Grenzfähigkeiten“ für die nächste Modellgeneration erschließen könne. Diese Einschätzung stammt vom Unternehmen selbst und ist unabhängig nicht überprüft.",
+    "## Offene Fragen",
+    "Unklar bleibt, ob Astra auf vergleichbaren Aufgaben trainiert wurde. Ebenso ist offen, welcher Anteil des Vorsprungs aus dem speziellen Training stammt und welcher aus der zusätzlichen Rechenzeit. Der Bericht selbst liefert dazu keine Antwort."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" – The Decoder",
+     "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer Konstruktionen oder Simulationen nutzt, kann die Idee verfolgen, dass mehr Rechenzeit bei KI-Modellen die Ergebnisse verbessern kann.",
+    "Privatpersonen können den Bericht als Beispiel dafür lesen, wie KI in technischen Bereichen eingesetzt werden soll.",
+    "Wer sich für Forschung interessiert, kann die Ergebnisse mit der Originalquelle vergleichen, bevor er sie übernimmt."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Durchschnittlicher Wert bei unbekannten Aufgaben",
+    "balken": [
+     {
+      "label": "Astra (Vergleich)",
+      "wert": 0.25,
+      "anzeige": "0,21–0,25"
+     },
+     {
+      "label": "Internes Modell, wenig Rechenzeit",
+      "wert": 0.26,
+      "anzeige": "0,26"
+     },
+     {
+      "label": "Internes Modell, mehr Rechenzeit",
+      "wert": 0.52,
+      "anzeige": "0,52"
+     }
+    ]
+   },
+   "bereich": "Text",
+   "datum": "2025-01-01",
+   "id": "openai-internes-modell-verbessert-sich-mit-mehr-rechenzeit-b",
+   "hinzugefuegt": "2026-12-10T04:39:48Z"
+  },
+  {
    "titel": "Google bringt Nano Banana 3: Bildmodell zerlegt Bilder in Ebenen und exportiert SVG",
    "kurz": "Google hat mit Nano Banana 3 ein Bildmodell vorgestellt, das fertige Bilder in drei bis sechs bearbeitbare Ebenen zerlegt und editierbare SVG-Dateien exportiert. Das Modell wird weltweit über Google-Dienste sowie einige Drittanbieter ausgerollt.",
    "artikel": [
@@ -5557,6 +5608,140 @@
   }
  ],
  "radar": [
+  {
+   "titel": "AI Engineering Lab: Sammlung von Tutorials und Beispielprojekten zu LLMs, RAG und KI-Agenten",
+   "kurz": "Ein GitHub-Repository bündelt Tutorials und Beispielprojekte für Einsteiger bis Fortgeschrittene zu großen Sprachmodellen (LLMs), Retrieval-Augmented Generation (RAG) und KI-Agenten. Das Repository hat laut Seite 119 Sterne.",
+   "artikel": [
+    "Das Repository „AI Engineering Lab“ auf GitHub sammelt Lernmaterial zum Bau von KI-Anwendungen. Laut Repository-Beschreibung richtet es sich an Einsteiger, Praktiker und Forschende, die mit LLMs, RAG und KI-Agenten arbeiten wollen.",
+    "## Aufbau nach Schwierigkeitsgrad",
+    "Die Projekte sind in drei Stufen eingeteilt: Einsteiger, Fortgeschrittene und Experten. Die Seite nennt insgesamt mehr als 93 Projekte in der zugrunde liegenden Quellsammlung, verlinkt ist eine Auswahl davon.",
+    "Für Einsteiger gibt es Beispiele zu OCR, also der Texterkennung aus Bildern, etwa mit Llama 3.2 oder Qwen 2.5 VL. Dazu kommen einfache Chat- und RAG-Projekte, bei denen Dokumente durchsucht und per Sprachmodell beantwortet werden. RAG bedeutet, dass ein Modell vor der Antwort passende Textstellen aus eigenen Dokumenten abruft.",
+    "Fortgeschrittene Projekte kombinieren mehrere Bausteine, etwa Agenten, die Aufgaben in Schritten abarbeiten, sowie Sprach- und Audio-Anwendungen. Auch das Model Context Protocol (MCP), ein Standard, über den KI-Systeme an externe Werkzeuge und Datenquellen angebunden werden, taucht hier auf.",
+    "## Fortgeschrittene Themen",
+    "Expertenprojekte behandeln Feinabstimmung (Fine-tuning), also das Nachtrainieren eines Modells auf eigene Daten, komplexe Agentensysteme und Produktionssysteme. Genannt werden unter anderem ein Multi-Agent-Recherche-Projekt und ein NotebookLM-Klon mit RAG, Quellenangaben und Podcasts.",
+    "## Einordnung",
+    "Das Repository steht unter der MIT-Lizenz und nimmt laut README Beiträge in Form von Tutorials, Codeverbesserungen oder Fehlermeldungen an. Die Seite selbst nennt keine Benchmarks oder Leistungsdaten der Projekte; die Angaben beschreiben nur Inhalt und Aufbau der Sammlung."
+   ],
+   "quellen": [
+    {
+     "titel": "AI Engineering Lab auf GitHub",
+     "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Mit den Einsteiger-Beispielen lässt sich ein lokales OCR- oder Dokumenten-Chat-Projekt nachbauen.",
+    "Wer Agenten lernen will, kann die Projekte mit MCP-Anbindung als Vorlage nutzen.",
+    "Die Sammlung eignet sich als Lernpfad vom Python-Grundlagenwissen bis zu produktionsnahen Systemen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "AI Engineering Lab",
+    "zeilen": [
+     "> Start: Einsteiger-Projekt wählen",
+     "✓ Projektverzeichnis öffnen",
+     "⚠ Eigene Anforderungen vor dem Start prüfen",
+     "+ RAG-Workflow hinzugefügt",
+     "● Status: Lernmaterial bereit"
+    ]
+   },
+   "quelle": "GitHub",
+   "datum": "<UNKNOWN>",
+   "kennzahlen": [
+    {
+     "label": "Sterne (GitHub)",
+     "wert": "119"
+    },
+    {
+     "label": "Forks (GitHub)",
+     "wert": "3"
+    },
+    {
+     "label": "Projekte in der Quellsammlung",
+     "wert": "mehr als 93"
+    }
+   ],
+   "signal": "Ein frei zugängliches Lernrepository mit Tutorials zu LLMs, RAG und Agenten, das laut Seite 119 Sterne und 3 Forks hat. Die Projekte sind nach Schwierigkeit gestaffelt, Leistungsdaten nennt die Seite nicht.",
+   "link": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "ai-engineering-lab-sammlung-von-tutorials-und-beispielprojek",
+   "hinzugefuegt": "2026-12-10T04:39:48Z"
+  },
+  {
+   "titel": "OpticsLab: Können LLM-Agenten Laborexperimente durchführen?",
+   "kurz": "Ein neuer Benchmark prüft, ob KI-Agenten im simulierten Optiklabor echte Experimente mit fehlerbehafteten Messgeräten bewältigen. Auch das stärkste getestete Modell löst nur etwa die Hälfte der Aufgaben.",
+   "artikel": [
+    "Große Sprachmodelle (LLMs) werden immer besser im Schlussfolgern und im selbstständigen Handeln als Agenten. Das Team hinter OpticsLab fragt, ob sie damit auch Experimente im Labor durchführen können. Dafür reicht ein korrekter Gedankengang nicht: Antworten müssen am Versuchsaufbau aus verrauschten, unvollkommenen Instrumenten und mit begrenztem Budget gewonnen werden, samt Fehlerangabe.",
+    "## Simulierter Versuchstisch",
+    "OpticsLab ist ein interaktiver Benchmark, der Optik auf dem Labortisch nachbildet. Eine Physik-Engine mit vier Schichten berechnet Strahlführung, Wellenausbreitung, Licht-Materie-Wechselwirkung und Detektion. Zusätzlich werden sechs typische Störungen eingespielt: Fertigungstoleranzen, Halterungsversätze, Spiel in den Stellantrieben, thermische Drift, Detektorrauschen und irreversible optische Schäden.",
+    "## Prüfung ohne LLM-Richter",
+    "Die 20 Themen orientieren sich an veröffentlichten Experimenten, Lehrbüchern und Messnormen. Die Aufgaben entstehen prozedural unter verborgenen physikalischen Zuständen, die als überprüfbare Referenz dienen. So lässt sich deterministisch bewerten, ohne dass ein anderes LLM als Richter auftritt. Von Optik-Fachleuten geprüfte Expertenprotokolle lösen 92 bis 100 Prozent der Instanzen jedes Themas.",
+    "## Ergebnisse",
+    "Der Simulator wurde zudem an echten Labordaten validiert: Mit einer Messung kalibriert, sagte er eine zweite, zurückgehaltene Messung zutreffend voraus. 18 geschlossene und offene Modelle wurden getestet. Das beste, Claude Opus-5.5, besteht unter strenger Kalibrierung nur rund die Hälfte der Aufgaben. Beim schwierigsten Thema, dem Aufbau komplexer Setups von null, erzielt es null Punkte. Kleinere offene Modelle schaffen kaum etwas.",
+    "Fazit der Autoren: Laborexperimente durch KI-Agenten sind noch weit von einer Lösung entfernt. Der Benchmark ist öffentlich über GitHub und eine Rangliste zugänglich."
+   ],
+   "quellen": [
+    {
+     "titel": "OpticsLab: Can LLM Agents Run Laboratory Experiments? (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.13082"
+    },
+    {
+     "titel": "OpticsLab Code und Datensatz (GitHub)",
+     "url": "https://github.com/qhjqhj00/OpticsLab"
+    },
+    {
+     "titel": "OpticsLab Rangliste",
+     "url": "https://runlab.live/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer Agenten-Forschung verfolgt, kann die Rangliste vergleichen, um einzuschätzen, wo Modelle beim Experimentieren stehen.",
+    "Entwickler können den Code und Datensatz von GitHub nutzen, um eigene Agenten an simulierten Optik-Aufgaben zu testen.",
+    "Interessierte können die Befunde als Realitätscheck für Versprechen über KI-gestützte Wissenschaft nutzen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Bestanden unter strenger Kalibrierung (ca.)",
+    "balken": [
+     {
+      "label": "Bestes getestetes Modell (Claude Opus-5.5)",
+      "wert": 50,
+      "anzeige": "rund 50 %"
+     },
+     {
+      "label": "Expertenprotokolle",
+      "wert": 92,
+      "anzeige": "92–100 %"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-09",
+   "kennzahlen": [
+    {
+     "label": "Themen",
+     "wert": "20"
+    },
+    {
+     "label": "Gestörte Komponenten",
+     "wert": "6 Klassen"
+    },
+    {
+     "label": "Getestete Modelle",
+     "wert": "18"
+    },
+    {
+     "label": "Expertenprotokolle gelöst",
+     "wert": "92–100 % je Thema"
+    }
+   ],
+   "signal": "Auch das beste getestete Modell scheitert bei der Hälfte der Laboraufgaben und bei komplexen Aufbauten von Grund auf, was KI-Laborversprechen klar relativiert.",
+   "link": "https://huggingface.co/papers/2612.13082",
+   "linkLabel": "Paper auf Hugging Face ansehen",
+   "id": "opticslab-konnen-llm-agenten-laborexperimente-durchfuhren",
+   "hinzugefuegt": "2026-12-10T04:39:48Z"
+  },
   {
    "titel": "MetroMesh: Ganze Stadt-3D-Modelle aus wenigen Luftbildern",
    "kurz": "Ein Forschungsteam von NAVER AI Lab stellt MetroMesh vor, ein generatives Verfahren, das aus wenigen Luftbildern Stadtmodelle als Mesh erzeugt, ohne für jede Stadt neu zu optimieren. Laut Projektseite ist es in extrem spärlichen Fällen genauer als der beste Vergleichsansatz.",
@@ -28168,7 +28353,7 @@
  ],
  "bereiche": [
   {
-   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Mit mcp-for-blender-pro baut ein KI-Assistent Objekte in Blender und ändert Materialien; Meshmuse und Forma bieten ähnliche Brücken.",
+   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Mit mcp-for-blender-pro und Meshmuse baut ein KI-Assistent Objekte in Blender und ändert Materialien; Forma ist eine schlanke Alternative für KI-Agenten.",
    "name": "3D & CAD",
    "reihenfolge": 7,
    "status": "mid",
@@ -28198,14 +28383,14 @@
    "id": "apps"
   },
   {
-   "maximum": "Fotorealismus, korrekte Schrift im Bild, Bearbeiten per Satz, natives 4K.",
+   "maximum": "Fotorealismus, korrekte Schrift im Bild, Bearbeiten per Satz, natives 4K. Nano Banana 3 zerlegt Bilder in bearbeitbare Ebenen und exportiert SVG.",
    "name": "Bilder",
    "reihenfolge": 2,
    "status": "ok",
    "statusText": "Profi-Niveau",
    "tools": [
     "GPT Image 2.5",
-    "Nano Banana",
+    "Nano Banana 3",
     "Midjourney v8.2",
     "Ideogram 4.5",
     "FLUX"
@@ -28240,7 +28425,7 @@
    "id": "stimme"
   },
   {
-   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. Laut Google Threat Intelligence finden Angreifer inzwischen Schwachstellen ohne menschliches Zutun; Ai2 trainierte den Recherche-Agenten DR Tulu 2 in simulierter Suchumgebung.",
+   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. Ai2s DR Tulu 2 wurde für Recherche in einer simulierten Suchumgebung trainiert; laut Google Threat Intelligence finden Angreifer Schwachstellen inzwischen ohne menschliches Zutun.",
    "name": "Text & Denken",
    "reihenfolge": 6,
    "status": "ok",
@@ -28271,8 +28456,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-09T13:42:25Z",
+  "letzterScan": "2026-12-10T04:39:48Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-08T15:59:27Z"
+  "standAktualisiert": "2026-12-10T04:39:48Z"
  }
 }
