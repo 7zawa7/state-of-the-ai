@@ -1,6 +1,54 @@
 {
  "news": [
   {
+   "titel": "Anthropic startet Claude Duet ohne Warteliste in über 150 Ländern",
+   "kurz": "Anthropic hat seinen proaktiven Arbeitsagenten Claude Duet aus der Testphase geholt und die Warteliste gestrichen. Die App ist in mehr als 150 Ländern verfügbar, im EWR, Großbritannien und der Schweiz allerdings noch nicht.",
+   "artikel": [
+    "Anthropic hat die Forschungsvorschau für Claude Duet beendet und die Warteliste aufgehoben. Duet ist ein Arbeitsagent, der Aufgaben selbstständig angehen soll, statt nur auf einzelne Befehle zu warten. Die eigenständige App ist nun in mehr als 150 Ländern auf iOS, Android, Mac und im Web verfügbar.",
+    "## Funktionen",
+    "Duet überwacht verbundene Dienste wie E-Mail, Kalender und Chats und kann Aufgaben von sich aus starten. Standardmäßig läuft der Agent auf Claude Opus 5.5, laut Anthropic ein Modell, das den Kontext langer, komplexer Projekte zuverlässig verfolgt. Jeden Morgen soll Duet eine kurze Übersicht über Prioritäten, Terminkonflikte und anstehende Gespräche schicken. Im Laufe des Tages markiert es dringende Anfragen und bereitet Entwürfe vor, die der Nutzer freigeben muss.",
+    "Ein Cloud-Browser (eine Arbeitsumgebung im Netz, die auf Anthropics Servern läuft) ermöglicht es dem Agenten, auch weiterzuarbeiten, wenn der Nutzer nicht am Gerät ist. Nutzer können zusehen und jederzeit übernehmen, etwa zum Anmelden oder Bezahlen. Laut Anthropic sieht das Modell die Zugangsdaten dabei nicht.",
+    "## Sicherheit und Nutzungslimits",
+    "Für riskante Schritte wie Zahlungen oder Löschungen soll Duet weiterhin um ausdrückliche Zustimmung bitten. Ein separates Prüfsystem, laut Anthropic ein klassifikatorbasiertes System, das auch Claude und Claude Code schützt, kontrolliert vorab, ob ein Schritt zur Anfrage passt. Weitere Details zu Sicherheit und Datenschutz will Anthropic in den kommenden Tagen veröffentlichen.",
+    "Duet teilt sich die Nutzungslimits mit Claude und Claude Code. Anthropic zufolge kann eine aufwendige Aufgabe wie der Bau eines Finanzmodells deutlich mehr vom Kontingent verbrauchen als ein normaler Chat.",
+    "## Verfügbarkeit",
+    "Derzeit steht der Dienst Pro-, Max-, Ultra- und Team-Abonnenten offen. Unternehmenskunden können über ihren Account-Manager oder den Vertrieb eine private Beta anfragen. Im EWR, in Großbritannien und der Schweiz ist Duet noch nicht verfügbar; Anthropic nennt dafür keinen Zeitplan. Laut dem Fachmagazin The Decoder sind Metas Muse und OpenAIs Dots dort bereits verfügbar."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+     "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Lass Duet deinen Kalender und dein Postfach im Blick behalten und dir morgens eine Prioritätenliste schicken.",
+    "Gib dem Agenten ein größeres Ziel, etwa das Erstellen einer Präsentation, und lass ihn die Schritte selbst abarbeiten.",
+    "Lege feste Regeln fest, wann Duet dich benachrichtigen soll, damit du nicht ständig gestört wirst."
+   ],
+   "ausprobieren": {
+    "prompt": "Prüfe meinen Kalender für morgen, nenne mir Terminkonflikte und entwirf eine kurze Antwort auf die dringendste E-Mail, ohne sie zu senden.",
+    "tool": "Claude Duet",
+    "url": "https://www.anthropic.com"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claude Duet",
+    "zeilen": [
+     "> Morgenbriefing erstellen",
+     "✓ Kalender geprüft",
+     "⚠ Terminkonflikt um 14:00 Uhr",
+     "+ Entwurf für dringende E-Mail hinzugefügt",
+     "● Status: wartet auf Freigabe"
+    ]
+   },
+   "bereich": "Agenten",
+   "datum": "2026-10-22",
+   "tag": "Herstellerangabe",
+   "id": "anthropic-startet-claude-duet-ohne-warteliste-in-uber-150-la",
+   "hinzugefuegt": "2026-12-11T10:22:01Z"
+  },
+  {
    "titel": "Black Forest Labs veröffentlicht Flung 8B, ein Sprachmodell nach dem Bildprinzip",
    "kurz": "Black Forest Labs hat mit Flung 8B sein erstes Sprachmodell vorgestellt, das Text wie ein Bildgenerator aus Rauschen Schritt für Schritt aufbaut. Laut Herstellerangaben erzeugt es bis zu 6,5 Token pro Durchlauf.",
    "artikel": [
@@ -5648,6 +5696,70 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Latentes Wissen in großen Foundation Models: Was Modelle wissen, aber nicht zeigen",
+   "kurz": "Ein neues arXiv-Survey definiert „latentes Wissen“ als Information, die unter bestimmten Aufgaben- und Zugriffsbedingungen nur eingeschränkt ausgedrückt oder genutzt wird. Es ordnet Methoden wie Verhaltensvergleiche, Probes und gezielte Eingriffe ein.",
+   "artikel": [
+    "Große Foundation Models (LFMs) lernen Wissen, das sie nicht immer verlässlich äußern oder verwenden. Ein Beispiel aus dem Paper: Eine umformulierte Frage kann den Abruf eines Fakts stören, und ein Vision-Language-Modell kann eine Bildfrage richtig beantworten, ohne das Bild tatsächlich zu nutzen.",
+    "## Was mit „latentem Wissen“ gemeint ist",
+    "Die Autorinnen und Autoren verstehen darunter gelernte Informationen und Regelmäßigkeiten, deren Ausdruck oder Nutzung unter festgelegten Aufgaben- und Zugriffsbedingungen eingeschränkt ist. Das Paper setzt diesen Begriff in Beziehung zu parametrischem und implizitem Wissen sowie zu „Dark Knowledge“, also dem Wissen, das bei der Destillation von einem Modell an ein anderes weitergegeben wird.",
+    "## Wie das Wissen sichtbar gemacht wird",
+    "Verhaltensvergleiche zeigen, wann sich eine Antwort ändert. Ob sich dadurch auf einen besseren Wissenszugriff schließen lässt, hängt laut Paper davon ab, welche Belege die jeweilige Bedingung liefert. Probes (kleine Auslesemodule auf den versteckten Zuständen) können Information rekonstruieren, die in der Antwort fehlt. Gezielte Eingriffe in Komponenten oder Rechenpfade prüfen, ob das Modell diese Information tatsächlich für seine Entscheidung nutzt.",
+    "## Wiederverwendung und Wissenstransfer",
+    "Wird ein Modell besser, stellt sich die Frage nach der Herkunft der Verbesserung. Ein Prompt kann bbereits vorhandenes Vorwissen aktivieren, ein überwachtes Auslesen kann Teile der Aufgabe lernen, und ein Donor-Modell kann einen itemspezifischen Hinweis liefern. Deshalb prüft das Paper, wie Empfängermodelle auf neuen Eingaben abschneiden, ob sie den Donor zur Inferenz noch brauchen und welche ursprünglichen Fähigkeiten sie behalten.",
+    "## Offene Fragen",
+    "Offen bleibt laut Survey, wie sich schwer verbalisierbares Wahrnehmungs- und Handlungswissen validieren lässt, wie sich bloßes Hervorlocken von echtem neuen Lernen unterscheiden lässt und wie Veränderungen über Architekturen und Updates hinweg nachverfolgt werden können. Für wissenschaftliche Entdeckung, Weltmodelle und Agenten stellt sich die Frage, ob abgeleitete Regelmäßigkeiten unabhängige Tests bestehen und bei Gegenbeispielen revidiert werden können."
+   ],
+   "quellen": [
+    {
+     "titel": "Understanding and Harnessing Latent Knowledge in Large Foundation Models (arXiv / Hugging Face Papers)",
+     "url": "https://huggingface.co/papers/2612.17246"
+    },
+    {
+     "titel": "Projektseite: latentknowledge.org",
+     "url": "https://latentknowledge.org/"
+    },
+    {
+     "titel": "Awesome-Latent-Knowledge (Reading List, GitHub)",
+     "url": "https://github.com/muzishen/Awesome-Latent-Knowledge"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Die Leseliste auf GitHub durchstöbern, um Studien zu latentem Wissen nach Inhalt und Methode zu vergleichen.",
+    "Eigene Modellantworten mit umformulierten Fragen testen, um zu sehen, ob sich die Antwort ändert.",
+    "Bei Bildfragen prüfen, ob ein Vision-Language-Modell das Bild wirklich nutzt, etwa indem man Objekte vertauscht."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-10",
+   "kennzahlen": [
+    {
+     "label": "Upvotes auf Hugging Face",
+     "wert": "77"
+    },
+    {
+     "label": "GitHub-Sterne der Leseliste",
+     "wert": "19"
+    }
+   ],
+   "signal": "Das Paper bündelt verstreute Forschung zu einem Begriff und einem Bewertungsrahmen. Es ist ein Überblick, kein neues Modell und keine Messreihe mit eigenen Ergebnissen.",
+   "link": "https://huggingface.co/papers/2612.17246",
+   "linkLabel": "Paper auf Hugging Face",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "latent-knowledge-survey",
+    "zeilen": [
+     "> Frage: Welcher Seite liegt die Tasse?",
+     "✓ Antwort korrekt",
+     "⚠ Bild wurde evtl. nicht genutzt",
+     "- Objekte vertauscht: Antwort unverändert",
+     "+ Probe liest verborgene Information aus",
+     "● Status: Survey, keine eigenen Benchmarks"
+    ]
+   },
+   "id": "latentes-wissen-in-grosen-foundation-models-was-modelle-wiss",
+   "hinzugefuegt": "2026-12-11T10:22:01Z"
+  },
   {
    "titel": "Theta: Schweizer Startup trainiert KI-Modell auf den Gewichten von 50.000 neuronalen Netzen",
    "kurz": "Weight Space Labs aus St. Gallen hat mit Theta ein Modell vorgestellt, das auf den Gewichten von 50.000 anderen KI-Modellen trainiert wurde. Laut Hersteller kann es Netze auf die Hälfte verkleinern, rekonstruieren und neue Netze in einem Test fast dreimal so schnell trainieren.",
@@ -21729,6 +21841,158 @@
  ],
  "projekte": [
   {
+   "titel": "all-uncensored-ai: Eigene lokale KI per Ein-Befehl-Installation",
+   "kurz": "Das Open-Source-Projekt „uai“ wählt anhand von Grafikkarte, Arbeitsspeicher und freiem Speicher ein passendes unzensiertes KI-Modell aus, installiert es über Ollama und stellt es lokal bereit. Laut Projekt läuft es kostenlos, offline und privat.",
+   "artikel": [
+    "Das GitHub-Projekt 51bodila/all-uncensored-ai (Stand der Quelle: rund 2.900 Sterne) richtet ein lokales KI-Modell auf dem eigenen Computer oder Smartphone ein. Laut Projektbeschreibung ist das Ganze kostenlos, funktioniert offline, braucht kein Konto und setzt auf den Begriff „ohne Ablehnungen“ – gemeint sind Modelle, die harmlose Fragen seltener verweigern als große Cloud-KIs.",
+    "## Was das Werkzeug übernimmt",
+    "Ein Befehl prüft das Gerät, wählt aus vielen bewerteten Modellen das stärkste passende aus und installiert sowie konfiguriert es. Die Anleitung nennt dabei zwei Varianten: unzensierte Modelle und die Originalversionen der Hersteller nebeneinander. Ollama ist ein Programm, mit dem sich KI-Modelle lokal auf dem eigenen Rechner ausführen lassen.",
+    "Ein Kontextfenster bezeichnet die Textmenge, die das Modell gleichzeitig im Gedächtnis behalten kann. Laut Projekt setzt uai dieses Fenster je nach freiem Speicher zwischen 8K und 64K und verhindert so, dass lange Chats den Anfang vergessen.",
+    "## Angaben aus dem Projekt",
+    "Das Projekt nennt eine Messung auf einer RTX 3060 mit 12 GB unter Windows 11 und Ollama 0.40.21. Dort lief das Modell Qwen3.5-9B-heretic-v2 (Q4_K_M) mit 38,5 bis 41 Tokens pro Sekunde und beantwortete 20 von 20 Testfragen. Das ist eine Herstellerangabe des Projekts; Mac, Linux und Smartphones seien laut Quelle noch nicht gemessen. Der Test „uai test“ gilt laut Beschreibung selbst nur als grober Richtwert.",
+    "## Installation und Nutzung",
+    "Die Installation erfolgt über einen Shell-Befehl unter macOS und Linux bzw. einen PowerShell-Befehl unter Windows. Alternativ lässt sich das Repository auch klonen und mit Python starten. Auf dem Smartphone verweist das Projekt auf eine eigene Anleitung mit der kostenlosen App PocketPal AI. Laut Beschreibung gibt es außerdem eine Anbindung an GrokBot, bei der der eigene Rechner nur Textantworten zurückgibt und keine Befehle ausführt."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: 51bodila/all-uncensored-ai",
+     "url": "https://github.com/51bodila/all-uncensored-ai"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Auf dem eigenen Rechner ein lokales Chatmodell einrichten, das offline läuft.",
+    "Mit „uai compare“ zwei Modelle mit derselben Frage vergleichen, um Antworten direkt gegenüberzustellen.",
+    "Auf dem Smartphone das passende Modell über die Anleitung PHONE.md mit PocketPal AI nutzen."
+   ],
+   "ausprobieren": {
+    "prompt": "Richte mit dem Befehl aus dem Projekt-README ein lokales Modell ein und starte danach „uai test“, um die Geschwindigkeit zu prüfen.",
+    "tool": "Ollama",
+    "url": "https://ollama.com"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "uai",
+    "zeilen": [
+     "> uai",
+     "✓ Hardware erkannt",
+     "✓ Modell gewählt",
+     "+ my-ai installiert",
+     "● uai test läuft"
+    ]
+   },
+   "projekt": true,
+   "macher": "51bodila (GitHub-Nutzer; weitere Angaben im Material nicht vorhanden)",
+   "branche": "Open-Source-Werkzeug für lokale KI",
+   "jahr": "",
+   "tools": [
+    "Ollama",
+    "uai",
+    "PocketPal AI",
+    "GrokBot"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "2.900"
+    },
+    {
+     "label": "Testgerät (Herstellerangabe)",
+     "wert": "RTX 3060 12 GB"
+    },
+    {
+     "label": "Geschwindigkeit (Herstellerangabe)",
+     "wert": "38,5–41 Tokens/s"
+    }
+   ],
+   "link": "https://github.com/51bodila/all-uncensored-ai",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "all-uncensored-ai-eigene-lokale-ki-per-ein-befehl-installati",
+   "hinzugefuegt": "2026-12-11T10:22:01Z"
+  },
+  {
+   "titel": "TensorFold: 35B-Sprachmodell offline auf dem iPhone (Vorschau)",
+   "kurz": "Das Open-Source-Projekt TensorFold lässt laut Herstellerangabe ein Qwen4-35B-A3B-Modell komplett auf einem 8-GB-iPhone laufen, mit Sprach- und Textchat ohne Cloud. Gemessen wurde bisher nur auf einem iPhone 16 Pro Max.",
+   "artikel": [
+    "TensorFold for iPhone ist eine Vorschau-App aus dem GitHub-Projekt ThinkOffApp/tensorfold-iphone. Laut Beschreibung des Herstellers führt sie das Sprachmodell Qwen4-35B-A3B in der Variante NVFP4 vollständig auf dem Gerät aus. Sprache wird erkannt, das Modell antwortet und die Antworten werden vorgelesen, ohne Server- oder Cloud-Aufrufe.",
+    "## Wie die Technik funktioniert",
+    "Das Modell hat 35 Milliarden Parameter, von denen pro Schritt nur ein Teil aktiv ist (die Bezeichnung A3B steht für etwa 3 Milliarden aktive Parameter). Die Entwickler streamen nur die gerade benötigten Expertenteile aus dem Flash-Speicher in einen begrenzten Cache von 1536 MB. Laut Angabe bleibt der Spitzenbedarf dadurch bei rund 4,3 GiB. Große Matrizen werden zur Speicherersparnis mit 8 Bit abgelegt; eine formale Qualitätsprüfung dieses Schritts steht laut Projekt noch aus.",
+    "## Gemessene Werte",
+    "Gemessen wurde auf einem iPhone 16 Pro Max mit 8 GB RAM. Bei kühlem Gerät nennt das Projekt 6,0 bis 6,1 Token pro Sekunde für kurze Antworten, im längeren Gespräch 4,2 bis 5,8 Token pro Sekunde. Die Zeit bis zur ersten Antwort liegt laut Angabe bei 3,0 bis 4,1 Sekunden. Das Modell lädt in etwa 4,8 Sekunden. Das Projekt betont, dass diese Werte nur auf diesem einen Gerät gemessen wurden.",
+    "## Lizenz und Einschränkungen",
+    "Die App steht unter AGPL-3.0, die Engine TensorFold unter Apache 2.0 in einem eigenen Repository. Für den Bau mit dem 1536-MB-Cache wird laut Projekt ein Apple-Entitlement für erhöhtes Speicherlimit benötigt, das ein bezahltes Entwicklerkonto voraussetzt. Die Modelldatei hat rund 47 GB."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: ThinkOffApp/tensorfold-iphone",
+     "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer ein iPhone 16 Pro Max besitzt und Entwickler ist, kann den Quellcode bauen und das Modell lokal testen.",
+    "Interessierte können verfolgen, wie große Sprachmodelle mit Flash-Streaming auf Handys laufen könnten.",
+    "Für Sprachchat ohne Internet lohnt sich ein Blick auf die Spracherkennungs- und Sprechkomponenten im Repository."
+   ],
+   "ausprobieren": {
+    "prompt": "Ohne Build: Repository auf GitHub öffnen, README lesen und die Angaben zu Gerät, Speicher und Lizenz prüfen, bevor ein Build versucht wird.",
+    "tool": "GitHub",
+    "url": "https://github.com/ThinkOffApp/tensorfold-iphone"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Token pro Sekunde (kurze Antworten, kühles Gerät, Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Kurze Antwort",
+      "wert": 6.1,
+      "anzeige": "6,1 tok/s"
+     },
+     {
+      "label": "Langes Gespräch (oberer Wert)",
+      "wert": 5.8,
+      "anzeige": "5,8 tok/s"
+     }
+    ]
+   },
+   "tag": "iPhone · Offline-LLM",
+   "macher": "ThinkOffApp",
+   "branche": "Mobile KI / Open Source",
+   "jahr": "2026",
+   "tools": [
+    "Qwen4-35B-A3B (NVFP4)",
+    "TensorFold Engine",
+    "Apple SFSpeechRecognizer",
+    "AVSpeechSynthesizer"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Gerät",
+     "wert": "iPhone 16 Pro Max, 8 GB RAM (nur dieses Gerät getestet)"
+    },
+    {
+     "label": "Expert-Cache",
+     "wert": "1536 MB"
+    },
+    {
+     "label": "Spitzenspeicher",
+     "wert": "ca. 4,3 GiB"
+    },
+    {
+     "label": "Modellgröße",
+     "wert": "46,9 GB"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "App AGPL-3.0, Engine Apache 2.0"
+    }
+   ],
+   "link": "https://github.com/ThinkOffApp/tensorfold-iphone",
+   "linkLabel": "Zum Repository",
+   "id": "tensorfold-35b-sprachmodell-offline-auf-dem-iphone-vorschau",
+   "hinzugefuegt": "2026-12-11T10:22:01Z"
+  },
+  {
    "titel": "Claude hilft Forscher, Zwergplanet-Kandidaten in öffentlichen Daten zu finden",
    "kurz": "Ein Forscher nutzte laut Anthropic das KI-Modell Claude, um in öffentlichen Teleskopdaten einen bisher übersehenen Zwergplaneten-Kandidaten zu finden. Ein MIT-Team entdeckte dasselbe Objekt unabhängig davon.",
    "artikel": [
@@ -28638,8 +28902,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-10T20:18:42Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-10T04:39:48Z"
+  "letzterScan": "2026-12-11T10:22:01Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-11T10:22:01Z"
  }
 }
