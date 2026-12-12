@@ -1,6 +1,103 @@
 {
  "news": [
   {
+   "titel": "OpenAI stellt GPT-6.3 Astra vor: Audio- und Videoverarbeitung direkt im Modell",
+   "kurz": "OpenAI hat GPT-6.3 Astra veröffentlicht, weniger als einen Monat nach dem Vorgänger. Das Modell verarbeitet Ton und Video direkt und kann laut Hersteller über einen Tag eigenständig arbeiten.",
+   "artikel": [
+    "OpenAI hat GPT-6.3 Astra vorgestellt, den direkten Nachfolger von GPT-6.2 Astra, der weniger als einen Monat zuvor erschienen war. Laut OpenAI übertrifft das Modell seinen Vorgänger bei Programmierung, visuellem Design und anspruchsvollen Fachaufgaben. Herstellerangabe: Das Tempo im API-Betrieb liegt laut OpenAI 25 Prozent über dem des Vorgängers.",
+    "## Audio und Video direkt verarbeiten",
+    "Bisherige Modelle nutzten laut OpenAI Hilfswerkzeuge, um Sprache zu transkribieren oder Standbilder aus Videos zu ziehen. GPT-6.3 Astra verarbeitet Ton dagegen direkt als sogenannte Tokens, also als kleinste Dateneinheiten, ähnlich wie Text und Bilder. Dadurch sollen auch Veränderungen im Tonfall oder Hintergrundgeräusche erkannt werden, die in einer Abschrift verloren gehen. Im Benchmark LVBench, der Fragen zu stundenlangen Videos prüft, erreicht das Modell laut OpenAI 90,6 Prozent bei 0,26 Dollar pro Antwort, der Vorgänger 89,5 Prozent bei 5,11 Dollar.",
+    "## Persistenter Modus",
+    "In Codex und der Responses API führt OpenAI einen persistenten Modus ein. Er gibt dem Modell mehr Rechenzeit für eine einzelne Anfrage als \"Max\", die bisher höchste reguläre Aufwandsstufe. Laut OpenAI kann das Modell so stundenlang, teils über einen Tag, selbstständig arbeiten. In internen Tests mit bis zu 24 Stunden Rechenzeit pro Aufgabe stieg der Anteil gelöster offener Mathematikprobleme von 67,3 Prozent auf 78,5 Prozent. Beim internen Benchmark KernelGen 1P (v4) stieg der Wert von 60,8 auf 76,5 Prozent.",
+    "## Unabhängige Einordnung",
+    "Das Analyseunternehmen Artificial Analysis setzt GPT-6.3 Astra im Intelligence Index mit 64 Punkten auf Platz zwei, hinter Claude Fable 5.2 mit 65 Punkten. Pro Aufgabe kostet Astra laut dieser Messung etwa ein Viertel so viel wie Fable. Der persistente Modus liegt dagegen bei 63 Punkten, kostet dreimal so viel wie Max und erzeugt fast doppelt so viele Ausgabe-Tokens. Dort sind die Ergebnisse gemischt: Bei Terminal-Bench-Science fällt der Wert auf 79 Prozent, bleibt aber über den 78 Prozent des Vorgängers."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode – The Decoder",
+     "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Videos mit Ton auswerten lassen, etwa um Fragen zu einer langen Aufnahme zu stellen.",
+    "Längere Programmier- oder Designaufgaben in Codex mit dem persistenten Modus testen, sofern verfügbar.",
+    "Die Preise pro Aufgabe mit dem Vorgängermodell vergleichen, bevor man es im Alltag einsetzt."
+   ],
+   "bereich": "Text",
+   "datum": "2025-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "LVBench: Genauigkeit (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "GPT-6.2 Astra",
+      "wert": 89.5,
+      "anzeige": "89,5 % · 5,11 $"
+     },
+     {
+      "label": "GPT-6.3 Astra",
+      "wert": 90.6,
+      "anzeige": "90,6 % · 0,26 $"
+     }
+    ]
+   },
+   "id": "openai-stellt-gpt-6-3-astra-vor-audio-und-videoverarbeitung-",
+   "hinzugefuegt": "2026-12-12T03:29:53Z"
+  },
+  {
+   "titel": "Midjourney veröffentlicht Bildmodell V9 mit neuem Editor und Web-Oberfläche",
+   "kurz": "Midjourney stellt alle Nutzer auf das neue Bildmodell V9 um, das längere Prompts verarbeitet und Text sowie einfache Diagramme erzeugen kann. Dazu kommen ein 4K-Upscaler, ein Bearbeitungsmodell und eine überarbeitete Web-Oberfläche mit Live-Vorschau.",
+   "artikel": [
+    "Midjourney, ein Anbieter von KI-Bildgeneratoren, bringt mit V9 ein großes Update. Laut Herstellerangaben kommt das neue Modell nun für alle Nutzer zum Einsatz. Es soll deutlich längere und komplexere Prompts (Textanweisungen an die KI) verstehen und feinere Details darstellen.",
+    "## Neue Fähigkeiten",
+    "Nach Angaben des Unternehmens kann V9 nun Schriftzüge, ganze Textabsätze und einfache Diagramme erzeugen. Für anspruchsvollere Aufgaben gibt es einen neuen Modus namens Thinking, der komplexe Anfragen gezielter abarbeiten soll.",
+    "Ein neues Bearbeitungsmodell soll Gesichter und Figuren über mehrere Szenen hinweg konsistenter halten. Ein 4K-Upscaler (Verfahren zur Vergrößerung und Verfeinerung von Bildern) ersetzt die bisherige 2K-Version. Laut Hersteller entsteht dabei mehr Detail, wobei das Ergebnis näher am niedrig aufgelösten Original bleibt.",
+    "## Bekannte Funktionen und Parameter",
+    "V9 übernimmt viele Funktionen von V8.2, etwa Bild-Prompts, Remix und die native Unterstützung von --hd. Neu sind die Parameter --tile x und --tile y, die Muster nur in eine Richtung wiederholen. Der bisherige Parameter --tile wiederholt Muster weiterhin in beide Richtungen.",
+    "Laut Midjourney bleiben bestehende Personalisierungen, Moodboards und sref-Codes (Stilreferenzen) voll kompatibel. Weitere Updates sind für das neue Jahr angekündigt. Wer möchte, kann jederzeit zurück zu V8.2 oder zur alten Web-Oberfläche wechseln.",
+    "## Neue Web-Oberfläche",
+    "Die überarbeitete Website zeigt beim Tippen im Prompt-Feld eine Live-Vorschau der Bilder. Erstellen und Organisieren von Bildern ist nun in derselben Ansicht möglich. Neue Ordner lassen sich teilen und in gemeinsamen Arbeitsbereichen nutzen."
+   ],
+   "quellen": [
+    {
+     "titel": "Midjourney is back with a major V9 update to its AI image generator (The Decoder)",
+     "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Mit den neuen Text- und Diagrammfunktionen lassen sich einfache Poster oder Infografiken direkt generieren.",
+    "Dank Live-Vorschau und Ordnern können Bildideen schneller verfeinert und im Team geteilt werden.",
+    "Mit den Tile-Parametern lassen sich Muster erzeugen, die sich nur horizontal oder nur vertikal wiederholen."
+   ],
+   "ausprobieren": {
+    "prompt": "A minimalist event poster with the headline 'Sommerfest 2026' and a simple bar diagram, flat design, pastel colors --v 9",
+    "tool": "Midjourney",
+    "url": "https://www.midjourney.com"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Anzahl der Tile-Parameter (Muster-Wiederholung)",
+    "balken": [
+     {
+      "label": "--tile (beide Richtungen)",
+      "wert": 1,
+      "anzeige": "1 Richtung: beide"
+     },
+     {
+      "label": "--tile x / --tile y (neu)",
+      "wert": 1,
+      "anzeige": "nur eine Richtung"
+     }
+    ]
+   },
+   "bereich": "Bild",
+   "datum": "2026-04-01",
+   "id": "midjourney-veroffentlicht-bildmodell-v9-mit-neuem-editor-und",
+   "hinzugefuegt": "2026-12-12T03:29:53Z"
+  },
+  {
    "titel": "Anthropic startet Claude Duet ohne Warteliste in über 150 Ländern",
    "kurz": "Anthropic hat seinen proaktiven Arbeitsagenten Claude Duet aus der Testphase geholt und die Warteliste gestrichen. Die App ist in mehr als 150 Ländern verfügbar, im EWR, Großbritannien und der Schweiz allerdings noch nicht.",
    "artikel": [
@@ -5696,6 +5793,83 @@
   }
  ],
  "radar": [
+  {
+   "titel": "TRACE Act: Geplante US-Regeln könnten chinesische offene KI-Modelle treffen",
+   "kurz": "Zwei US-Abgeordnete haben den TRACE Act angekündigt, der Plattformen wie Hugging Face und GitHub zur Registrierung von Nutzern chinesischer Modelle verpflichten könnte. Ein Blogbeitrag wirft dabei Fragen zu Verbindungen mit dem KI-Unternehmen Anthropic auf.",
+   "artikel": [
+    "Am 9. Dezember kündigten die Abgeordneten Josh Gottheimer (Demokrat, New Jersey) und John Moolenaar (Republikaner, Michigan) den TRACE Act an. Laut Pressemitteilung ist er eine Antwort auf chinesische Hacker, die KI einsetzen. Genannt werden Hugging Face und GitHub als Plattformen, die Nutzer von erfassten Modellen und Werkzeugen registrieren müssten.",
+    "## Warum offene Modelle betroffen wären",
+    "Hugging Face zufolge stammt ein Großteil der meistgelikten offenen Modelle aus chinesischen Laboren. Für Qwen zählt die Plattform über 180.000 Ableitungen. Ableitungen sind hier Feinabstimmungen, Destillationen, Zusammenführungen und Quantisierungen, etwa im GGUF-Format. Laut Entwurf würden auch solche Ableitungen unter den Begriff fallen.",
+    "Nach einem Hugging-Face-Bericht vom Sommer gab es 39,6 Millionen monatliche GGUF-Downloads für Qwen, gegenüber 20,8 Millionen für Gemma und 7,5 Millionen für Llama. Diese Zahlen zeigen, wie viele Privatnutzer und unabhängige Entwickler lokal laufende Modelle verwenden.",
+    "## Verbindungen zu Anthropic",
+    "Der Autor des Beitrags listet mehrere Verbindungen auf, die er aus öffentlichen Unterlagen ableitet. Laut Federal-Election-Commission-Einträgen nannten Spender Anthropic als Arbeitgeber und gaben beiden Abgeordneten Spenden, insgesamt laut Beitrag mindestens 45.750 US-Dollar im Wahlzyklus 2025–2026. Anthropic erklärte zudem, die Organisation Public First Action mit insgesamt 40 Millionen Dollar unterstützt zu haben. Diese Organisation warb laut ABC News und einem archivierten Werbetext für Gottheimer.",
+    "Auch politische Kontakte bestehen laut Beitrag schon länger: Anthropic-Mitgründer Jack Clark sprach im Juni 2025 vor dem Ausschuss des Repräsentantenhauses zur KP China, den Moolenaar leitet, und forderte Exportbeschränkungen für bestimmte Modellgewichte. Gottheimer lobte im Mai 2026 laut eigenem Büro Anthropic für geänderte Regeln beim Teilen von Sicherheitsbefunden, nachdem er zuvor einen Brief an CEO Dario Amodei geschrieben hatte.",
+    "## Einordnung",
+    "Der Beitrag selbst betont, dass der genaue Umfang der Regeln von noch ausstehenden Schwellenwerten und Festlegungen des Handelsministeriums abhängt. Zudem stellt er die Verbindungen als Hinweise dar, nicht als bewiesene Absicht. Ob der Gesetzentwurf so beschlossen wird, ist nach den vorliegenden Informationen offen."
+   ],
+   "quellen": [
+    {
+     "titel": "Dario Amodei wants to destroy open LLMs through the TRACE Act? (Substack)",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50852005"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfe, welche Modelle du lokal nutzt, und ob deren Herkunft oder Lizenz betroffen sein könnte.",
+    "Verfolge den Gesetzgebungsprozess, bevor du Entscheidungen über Modellwahl triffst.",
+    "Lies die Originaldokumente zu Spenden und Entwurf selbst nach, bevor du Schlüsse ziehst."
+   ],
+   "quelle": "Hacker News",
+   "datum": "2026-12-11",
+   "kennzahlen": [
+    {
+     "label": "Hacker-News-Punkte",
+     "wert": "1858"
+    },
+    {
+     "label": "Qwen-Ableitungen auf Hugging Face",
+     "wert": "über 180.000"
+    },
+    {
+     "label": "Monatliche GGUF-Downloads Qwen",
+     "wert": "39,6 Mio."
+    },
+    {
+     "label": "Zugesagte Unterstützung Public First Action",
+     "wert": "40 Mio. US-Dollar"
+    }
+   ],
+   "signal": "Ein geplantes US-Gesetz könnte offene chinesische KI-Modelle und ihre Ableitungen regulieren; der Beitrag verknüpft das mit Spenden und Lobbyarbeit von Anthropic, was er als Hinweise, nicht als Beweise darstellt.",
+   "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "linkLabel": "Originalbeitrag lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Monatliche GGUF-Downloads (Hugging Face, Sommerbericht)",
+    "balken": [
+     {
+      "label": "Llama",
+      "wert": 7.5,
+      "anzeige": "7,5 Mio."
+     },
+     {
+      "label": "Gemma",
+      "wert": 20.8,
+      "anzeige": "20,8 Mio."
+     },
+     {
+      "label": "Qwen",
+      "wert": 39.6,
+      "anzeige": "39,6 Mio."
+     }
+    ]
+   },
+   "id": "trace-act-geplante-us-regeln-konnten-chinesische-offene-ki-m",
+   "hinzugefuegt": "2026-12-12T03:29:53Z"
+  },
   {
    "titel": "Latentes Wissen in großen Foundation Models: Was Modelle wissen, aber nicht zeigen",
    "kurz": "Ein neues arXiv-Survey definiert „latentes Wissen“ als Information, die unter bestimmten Aufgaben- und Zugriffsbedingungen nur eingeschränkt ausgedrückt oder genutzt wird. Es ordnet Methoden wie Verhaltensvergleiche, Probes und gezielte Eingriffe ein.",
@@ -28902,8 +29076,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-11T10:22:01Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-12T03:29:53Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-11T10:22:01Z"
  }
 }
