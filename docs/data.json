@@ -22015,6 +22015,75 @@
  ],
  "projekte": [
   {
+   "titel": "Mozilla findet mit GPT-6 Cyber 146 Firefox-Bugs in rund drei Wochen",
+   "kurz": "Mozilla hat mit einem agentischen Workflow auf Basis von GPT-6 Cyber in etwa drei Wochen Tests 146 Fehler im aktuellen Firefox-Code gefunden, 17 davon mit hohem Schweregrad. Die Befunde werden danach von Mozilla-Ingenieuren geprüft und behoben.",
+   "artikel": [
+    "Mozilla hat GPT-6 Cyber eingesetzt, um neue Sicherheitslücken im Firefox-Browser zu finden, den das Unternehmen seit Jahrzehnten absichert. Laut Mozilla wurden in rund drei Wochen Tests am aktuellen Firefox-Code 146 Bugs gemeldet, davon 17 mit hohem Schweregrad. Diese Angaben stammen von Mozilla bzw. aus der Kundengeschichte von OpenAI.",
+    "## Aufbau des Workflows",
+    "Das Team baute einen sogenannten agentischen Workflow: Ein KI-Agent untersucht den Firefox-Code, prüft vermutete Schwachstellen mit Mozillas Fuzzing-Werkzeugen und erstellt reproduzierbare Testfälle sowie Lösungsvorschläge. Fuzzing bedeutet, dass Programme mit vielen zufälligen oder veränderten Eingaben getestet werden, um Abstürze aufzuspüren. Als Grundlage dient ein dünner Python-Wrapper um das Codex SDK, der die Abläufe steuert.",
+    "Jeder Prüfpunkt läuft in einer eigenen virtuellen Maschine. Ein erster Agent entwickelt Theorien zu möglichen Schwachstellen und testet sie. Ein Fund muss eine deterministische Prüfung bestehen, etwa einen Testfall, der Firefox zum Absturz bringt. Ein zweiter Agent kontrolliert, ob der Fund gültig ist, unter anderem ob der erste Agent den Code verändert hat, um den Absturz auszulösen, und bewertet die Schwere anhand von Mozillas Bedrohungsmodell.",
+    "## Menschliche Prüfung",
+    "Ein Browser-Ingenieur bewertet die Belege und prüft, ob der Patch das eigentliche Problem löst und nicht nur den gezeigten Absturz. Danach geht die Korrektur an einen zweiten Ingenieur zur Prüfung. Mozilla nutzt außerdem Rückmeldungen aus Bugzilla, Slack und Code-Reviews, um wiederkehrende Probleme in den Vorschlägen zu verbessern.",
+    "## Varianten-Scans und Ausblick",
+    "Neben neuen Funden hilft das Werkzeug auch, bekannte Probleme einzuordnen. In einem Durchlauf nutzte Mozilla 198 Ziele aus hochkritischen Fehlern von 2023 und fand 14 neue Bugs, davon drei mit hohem Schweregrad. Mozilla plant, die Patch-Vorschläge zu verbessern und das Scannen neuer Code-Änderungen auszubauen."
+   ],
+   "quellen": [
+    {
+     "titel": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs (OpenAI)",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer eigene Software betreibt, kann prüfen, ob ähnliche KI-gestützte Sicherheitsscans für Open-Source-Projekte oder eigene Codebasen sinnvoll sind.",
+    "Entwickler können aus dem Beispiel lernen, wie ein zweistufiges Prüfverfahren mit automatischen Tests und menschlicher Begutachtung aufgebaut ist.",
+    "Anwender von Firefox können nach den Sicherheitsupdates suchen, die Mozilla in seinen Versionen ausliefert."
+   ],
+   "projekte": null,
+   "macher": "Mozilla (Firefox), mit OpenAI",
+   "branche": "Technologie",
+   "jahr": 2026,
+   "tools": [
+    "GPT-6 Cyber",
+    "Codex SDK",
+    "Mozillas Fuzzing-Tools"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Gefundene Bugs in ca. drei Wochen",
+     "wert": "146"
+    },
+    {
+     "label": "Davon hoher Schweregrad",
+     "wert": "17"
+    },
+    {
+     "label": "Varianten-Scan: neue Bugs",
+     "wert": "14"
+    }
+   ],
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "linkLabel": "Zur Kundengeschichte bei OpenAI",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Gefundene Bugs (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Varianten-Scan",
+      "wert": 14,
+      "anzeige": "14"
+     },
+     {
+      "label": "Gesamt in drei Wochen",
+      "wert": 146,
+      "anzeige": "146"
+     }
+    ]
+   },
+   "id": "mozilla-findet-mit-gpt-6-cyber-146-firefox-bugs-in-rund-drei",
+   "hinzugefuegt": "2026-12-12T18:49:58Z"
+  },
+  {
    "titel": "all-uncensored-ai: Eigene lokale KI per Ein-Befehl-Installation",
    "kurz": "Das Open-Source-Projekt „uai“ wählt anhand von Grafikkarte, Arbeitsspeicher und freiem Speicher ein passendes unzensiertes KI-Modell aus, installiert es über Ollama und stellt es lokal bereit. Laut Projekt läuft es kostenlos, offline und privat.",
    "artikel": [
@@ -29076,8 +29145,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-12T03:29:53Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-11T10:22:01Z"
+  "letzterScan": "2026-12-12T18:49:58Z",
+  "neueFunde": 1,
+  "standAktualisiert": "2026-12-12T18:49:58Z"
  }
 }
