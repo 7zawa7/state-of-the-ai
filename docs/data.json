@@ -5794,6 +5794,216 @@
  ],
  "radar": [
   {
+   "titel": "OpenFace: Archiv für offene KI-Modelle über BitTorrent",
+   "kurz": "OpenFace ist laut eigener Website ein dauerhaftes Archiv für offene KI-Modelle und Datensätze, das über BitTorrent und HTTP-Spiegel verteilt wird. Das Projekt hat auf Hacker News 991 Punkte erhalten.",
+   "artikel": [
+    "OpenFace stellt sich als permanentes Archiv für offene KI-Modelle und Datensätze vor. Nach Angaben der Website werden die Dateien über BitTorrent-v2-Schwärme, HTTP-WebSeeds und Spiegel bereitgestellt, die sich als Ersatz für die Hugging-Face-Schnittstelle (HF_ENDPOINT) einbinden lassen. Die Projektseite nennt die Lizenz MIT und beschreibt den Dienst als nicht-kommerziell.",
+    "## Verteilung ohne zentrale Speicherung",
+    "Laut Herstellerangabe speichert OpenFace selbst nur Metadaten. Die eigentlichen Gewichte liegen verteilt bei freiwilligen Teilnehmern, die Kopien seeden. Die Website beziffert die laufenden Kosten für den Server mit etwa 40 bis 50 Dollar pro Monat, die Speicherung der Modelle selbst mit null Dollar. Das ist eine Angabe der Betreiber und nicht unabhängig geprüft.",
+    "## Prüfung und Katalog",
+    "Die Dateien werden laut Website per SHA-256 geprüft. Ein Katalog zeigt, wie viele aktive Kopien jedes Archiv hat. Archive mit weniger als drei Kopien gelten als gefährdet, solche mit zehn oder mehr als gesichert. Dafür gibt es eine Priorisierung nach Stufen, wobei Stufe 0 als „Noah's Ark“ bezeichnet wird.",
+    "## Einordnung",
+    "Die Website nennt zudem Werkzeuge, mit denen Nutzer vorhandene Gewichte aus Programmen wie Ollama oder LM Studio teilen können, ohne zusätzlichen Speicherplatz zu belegen. Die Seite selbst war bei der Erfassung größtenteils noch als Ladeanzeige dargestellt, daher sind Umfang und tatsächliche Zahl der Archive aus dem Material nicht belastbar ersichtlich. Die 991 Punkte auf Hacker News sind eine Momentaufnahme der Community-Resonanz."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenFace – Startseite",
+     "url": "https://openface.co/"
+    },
+    {
+     "titel": "Hacker News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50850418"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Du kannst über das CLI ein Modell mit SHA-256-Prüfung in deinen Hugging-Face-Cache laden.",
+    "Du kannst vorhandene Gewichte aus Ollama oder LM Studio teilen, ohne doppelten Speicherplatz zu verbrauchen.",
+    "Du kannst als Freiwilliger einen Teil deiner Festplatte zur Verfügung stellen, um gefährdete Archive zu sichern."
+   ],
+   "ausprobieren": {
+    "prompt": "openface pull --hf-cache Qwen/Qwen3-0.6B-FP8 --seed",
+    "tool": "OpenFace CLI",
+    "url": "https://openface.co/"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "openface pull",
+    "zeilen": [
+     "> openface pull --hf-cache Qwen/Qwen3-0.6B-FP8 --seed",
+     "✓ SHA-256 geprüft",
+     "● Download über BitTorrent + WebSeed",
+     "+ In ~/.cache/huggingface/hub abgelegt"
+    ]
+   },
+   "quelle": "Hacker News",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "HN-Punkte",
+     "wert": "991"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "MIT"
+    },
+    {
+     "label": "Server-Kosten (Herstellerangabe)",
+     "wert": "ca. 40–50 $/Monat"
+    },
+    {
+     "label": "Gefährdet / gesichert",
+     "wert": "<3 Kopien / 10+ Kopien"
+    }
+   ],
+   "signal": "Ein Community-Projekt setzt auf verteilte Speicherung offener Modelle, um Verlust durch zentrale Ausfälle zu vermeiden. Die Angaben zu Kosten und Schutz stammen vom Betreiber selbst.",
+   "link": "https://openface.co/",
+   "linkLabel": "openface.co",
+   "id": "openface-archiv-fur-offene-ki-modelle-uber-bittorrent",
+   "hinzugefuegt": "2026-12-13T07:45:43Z"
+  },
+  {
+   "titel": "ACE Music V1 Flash: Ganze Songs lokal in Echtzeit erzeugen",
+   "kurz": "Das offene Musikmodell ACE-Music-V1-Flash erzeugt aus einer Beschreibung und optionalen Liedtexten komplette Songs auf dem eigenen Rechner. Laut Hersteller ist es schneller als die Wiedergabe und erreicht in den eigenen Vergleichen die höchsten Werte unter den offenen Modellen.",
+   "artikel": [
+    "Das Modell ACE-Music-V1-Flash ist laut Hersteller die für lokale Ausführung trainierte Variante von ACE Music v1. Aus einer Beschreibung und optionalen Liedtexten entstehen Songs von bis zu zehn Minuten Länge, mit 48 kHz Stereo, auf Deutsch oder in 30 Sprachen gesungen oder rein instrumental.",
+    "## Geschwindigkeit",
+    "Der Hersteller gibt an, dass der Song schon während der Erzeugung hörbar wird. Erste Audiodaten sollen nach 4,4 Sekunden auf einer RTX 5090 und nach 10,7 Sekunden auf einem M5 Max vorliegen. Ein 3 Minuten und 40 Sekunden langer Song sei in 55 Sekunden fertig. Laut Herstellerangabe ist jede gemessene Maschine schneller als die Wiedergabe, von 8-fach auf einer RTX 5090 bis 1,2-fach auf einer 16-GB-Radeon.",
+    "## Technik",
+    "Das Sprachmodell basiert auf Qwen3.5 2B und wurde zu einem sogenannten Looped Transformer umgebaut. Dabei werden die mittleren 8 von 32 Schichten standardmäßig zweimal pro Token durchlaufen. Ein Draft-Modell namens DSpark schlägt mehrere Tokens gleichzeitig vor, die das Sprachmodell dann prüft. Ein DiT (Diffusions-Transformer) und ein Decoder wandeln die Tokens in Audio um, jeweils in Fenstern von 30,72 Sekunden.",
+    "## Eigene Vergleiche",
+    "In den vom Hersteller veröffentlichten Tests auf WildSongBench (192 Prompts) erreicht Flash den höchsten Gesamtwert unter den offenen Modellen mit 83,28. Nur Mureka 9 liegt mit 83,94 höher, startet aber laut Angabe erst nach 16 Sekunden. Diese Ergebnisse stammen vom Hersteller selbst und sind nicht unabhängig geprüft.",
+    "## Hardware",
+    "Laut Hersteller reicht Hardware von Apple Silicon, NVIDIA, AMD, Vulkan oder CPU bis hinunter zu einem Laptop mit 8 GB GPU-Speicher. Die Installation benötigt laut Anleitung etwa 13 GB Speicherplatz. Das Modell ist auf Hugging Face als offene Gewichte verfügbar, und es gibt zudem eine Web-Seite und ein Kommandozeilenprogramm."
+   ],
+   "quellen": [
+    {
+     "titel": "ACE-Music/ACE-Music-V1-Flash auf Hugging Face",
+     "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    }
+   ],
+   "demo": "musik",
+   "machen": [
+    "Eigene Songs aus einer kurzen Beschreibung erzeugen und mit eigenen Liedtexten testen.",
+    "Die Noten im ABC-Format ansehen und die Melodie oder Akkorde gezielt ändern.",
+    "Einen bestehenden Song als Vorlage geben und coveren lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "Ein fröhlicher Akustik-Pop-Song über einen Sommermorgen am See, mit Gitarre und Chor",
+    "tool": "acemusic",
+    "url": "https://acemusic.ai"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "WildSongBench: Gesamtindex (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Mureka 9",
+      "wert": 83.94,
+      "anzeige": "83,94"
+     },
+     {
+      "label": "Flash",
+      "wert": 83.28,
+      "anzeige": "83,28"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Maximale Songlänge",
+     "wert": "10 Minuten, 48 kHz Stereo"
+    },
+    {
+     "label": "Erste Audiodaten (RTX 5090)",
+     "wert": "4,4 s (Herstellerangabe)"
+    },
+    {
+     "label": "Speicherbedarf GPU",
+     "wert": "ab 8 GB"
+    },
+    {
+     "label": "Downloadgröße Modelle",
+     "wert": "ca. 13 GB Speicher nötig"
+    },
+    {
+     "label": "Downloads",
+     "wert": "1251"
+    }
+   ],
+   "signal": "Ein offenes Musikmodell, das laut Hersteller auf Consumer-Hardware schneller als Echtzeit läuft. Alle Leistungsangaben stammen vom Hersteller und sind nicht unabhängig geprüft.",
+   "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "linkLabel": "Modellseite auf Hugging Face",
+   "id": "ace-music-v1-flash-ganze-songs-lokal-in-echtzeit-erzeugen",
+   "hinzugefuegt": "2026-12-13T07:45:43Z"
+  },
+  {
+   "titel": "Molmo 3: Offenes Modell versteht räumliche 3D-Zusammenhänge",
+   "kurz": "Das Allen Institute for AI (Ai2) hat Molmo 3 veröffentlicht, ein offenes Vision-Modell mit 4 und 8 Milliarden Parametern. Es schätzt Entfernungen und Flächenausrichtungen genauer als einige größere kommerzielle Modelle, laut Ai2-Angaben.",
+   "artikel": [
+    "Das Allen Institute for AI (Ai2) hat Molmo 3 vorgestellt, ein offenes Vision-Modell, das räumliche Beziehungen in Bildern erfassen soll. Laut Fachpresse gibt es Versionen mit 4 und 8 Milliarden Parametern (die Parameter sind die gelernten Gewichte eines Modells). Code, Modellgewichte und Trainingsdaten sind frei verfügbar.",
+    "## Entfernungen und Flächen",
+    "Viele heutige Vision-Modelle erkennen, was auf einem Foto zu sehen ist, liegen aber oft daneben, wenn es um Abstände oder die Ausrichtung einer Fläche geht. Molmo 3 schätzt Entfernungen in Metern und bestimmt, in welche Richtung Flächen zeigen. Außerdem ordnet es Punkte zwischen verschiedenen Kameraperspektiven zu und erkennt, wenn ein Punkt in einer Ansicht verdeckt ist.",
+    "Laut dem technischen Bericht von Ai2 liegen Molmo 3s Entfernungsschätzungen für einzelne Punkte in 83 Prozent der Fälle nahe am tatsächlichen Wert. Gemini 4 Argon kommt laut Ai2 auf 62 Prozent. Hersteller- bzw. Ai2-Angaben: Diese Werte stammen aus den Angaben des Labors und sind nicht unabhängig geprüft.",
+    "## Einschränkungen",
+    "Bei Objekterkennung und dem Ausschneiden von Objekten aus Bildern liegt laut Ai2 weiterhin Gemini 4 Argon vorn, ebenso wie SAM 3. Bei Fragen zu räumlichen Beziehungen ist Molmo 3 das beste offene Modell, einige kommerzielle Modelle schneiden aber besser ab.",
+    "## Robotersteuerung und DoPoints",
+    "Ai2 hat Molmo 3 auch als Grundlage für eine Robotersteuerung getestet. Bei schwierigen Aufgaben mit viel räumlichem Verständnis erzielten Roboter mit Molmo 3 laut Ai2 deutlich mehr Erfolge. Die Funktion DoPoints zeigt Schritt für Schritt auf einem Foto, wo und wie ein Gerät bedient wird, etwa mit Pfeilen für Drücken oder Ziehen."
+   ],
+   "quellen": [
+    {
+     "titel": "Molmo 3 brings open-source 3D spatial understanding to compact vision models (The Decoder)",
+     "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Modellgewichte und Code von Hugging Face bzw. GitHub herunterladen und mit eigenen Fotos ausprobieren.",
+    "Im Ai2 Playground die 8B-Version testen, etwa um Entfernungen auf Bildern schätzen zu lassen.",
+    "Die DoPoints-Funktion nutzen, um sich Bedienschritte eines Geräts auf einem Foto erklären zu lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "Wie weit ist das Objekt auf diesem Foto ungefähr von der Kamera entfernt, und in welche Richtung zeigt die Oberfläche des Tisches?",
+    "tool": "Ai2 Playground",
+    "url": "https://playground.allenai.org"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Entfernungsschätzung einzelner Punkte (Anteil nahe am Wert, laut Ai2)",
+    "balken": [
+     {
+      "label": "Gemini 4 Argon",
+      "wert": 62,
+      "anzeige": "62 %"
+     },
+     {
+      "label": "Molmo 3",
+      "wert": 83,
+      "anzeige": "83 %"
+     }
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "4 Mrd. und 8 Mrd."
+    },
+    {
+     "label": "Entfernungsschätzung (Ai2-Benchmark)",
+     "wert": "83 % vs. 62 % (Gemini 4 Argon)"
+    }
+   ],
+   "signal": "Offenes Modell mit 3D-Verständnis, dessen Angaben vom Labor selbst stammen und noch unabhängig zu prüfen sind.",
+   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "molmo-3-offenes-modell-versteht-raumliche-3d-zusammenhange",
+   "hinzugefuegt": "2026-12-13T07:45:43Z"
+  },
+  {
    "titel": "TRACE Act: Geplante US-Regeln könnten chinesische offene KI-Modelle treffen",
    "kurz": "Zwei US-Abgeordnete haben den TRACE Act angekündigt, der Plattformen wie Hugging Face und GitHub zur Registrierung von Nutzern chinesischer Modelle verpflichten könnte. Ein Blogbeitrag wirft dabei Fragen zu Verbindungen mit dem KI-Unternehmen Anthropic auf.",
    "artikel": [
@@ -22015,6 +22225,81 @@
  ],
  "projekte": [
   {
+   "titel": "Awesome ChatGPT Trading: Quant-Lernpfad oder KI-Agenten-Desk in einem Repo",
+   "kurz": "Ein offenes GitHub-Repository mit zwei Wegen: Quant-Trading von Grund auf lernen oder mit einem Team aus KI-Trading-Agenten Papier- oder Live-Trading auf Alpaca vorbereiten. Laut Repo laufen beide Wege mit ChatGPT und Codex.",
+   "artikel": [
+    "## Zwei Wege in einem Repo",
+    "Das Projekt »awesome-chatgpt-trading« auf GitHub bietet zwei Einstiegspfade. Der erste ist ein Kurs, der Quant-Trading von null vermittelt: eine Lernkarte, ein 30-Tage-Plan, 44 Strategien aus veröffentlichter Forschung, 13 lauffähige Backtests und 100 ChatGPT-Prompts. Der zweite Pfad heißt »Desk«. Dort soll GPT-6.3 Astra als zentrales Modell auf drei Open-Source-Repos aufsetzen: Vibe-Trading, TradingAgents und ai-hedge-fund.",
+    "## Was der Desk tut",
+    "Das Modell formuliert eine Handelsidee, Vibe-Trading testet sie per Backtest, ein Gremium aus Bulle und Bär diskutiert sie, und ein Richter-Modell entscheidet über GO, GO SMALLER oder NO-GO inklusive Einstieg, Stopp, zwei Zielen und Positionsgröße. Harte Risikoregeln in Python können einen Trade nur abschwächen, nie lockern. Laut Repo laufen Papierorders über Alpaca; der Live-Handel ist standardmäßig deaktiviert und muss bewusst eingeschaltet werden.",
+    "## Einordnung",
+    "Die Begriffe sind im Repo als Fachbegriffe gedacht: Backtest meint die Prüfung einer Strategie an historischen Daten, Papierhandel (Paper Trading) bedeutet Simulation ohne echtes Geld. Das Repo selbst betont, dass es keine Finanzberatung ist. Die Angaben zu GPT-6.3 Astra, etwa 67,3 % auf Terminal-Bench 4.1 bei 4,40 $ pro Aufgabe, sind Herstellerangaben und wurden nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "51bodila/awesome-chatgpt-trading auf GitHub",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Den Lernpfad mit dem 30-Tage-Plan durchgehen, um Sharpe-Ratio und Backtests zu verstehen.",
+    "Eine eigene Handelsidee mit einem der enthaltenen Backtest-Beispiele auf historischen Daten prüfen.",
+    "Im Papierhandel ausprobieren, wie ein Agenten-Desk Trades bewertet, ohne echtes Geld einzusetzen."
+   ],
+   "ausprobieren": {
+    "prompt": "Open github.com/51bodila/awesome-chatgpt-trading and read its README and AGENTS.md. Ask me one question first: do I want to learn quant trading from zero, or trade now with the repo's trading agents? Then guide me step by step through the path I pick.",
+    "tool": "ChatGPT",
+    "url": "https://chatgpt.com"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "codex",
+    "zeilen": [
+     "> Say hi",
+     "✓ AGENTS.md gelesen",
+     "⚠ Hinweis: Live-Trading ist standardmäßig aus",
+     "● Frage: lernen (A) oder jetzt handeln (B)?"
+    ]
+   },
+   "tag": "Projekt",
+   "macher": "51bodila (GitHub-Nutzer)",
+   "branche": "Finanzen / Trading",
+   "jahr": "",
+   "tools": [
+    "GPT-6.3 Astra",
+    "Vibe-Trading",
+    "TradingAgents",
+    "OpenAI Agents SDK",
+    "ai-hedge-fund",
+    "Alpaca",
+    "ChatGPT",
+    "Codex"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "918 ★"
+    },
+    {
+     "label": "Strategien",
+     "wert": "44"
+    },
+    {
+     "label": "Backtests",
+     "wert": "13"
+    },
+    {
+     "label": "ChatGPT-Prompts",
+     "wert": "100"
+    }
+   ],
+   "link": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "linkLabel": "Repository auf GitHub",
+   "id": "awesome-chatgpt-trading-quant-lernpfad-oder-ki-agenten-desk-",
+   "hinzugefuegt": "2026-12-13T07:45:43Z"
+  },
+  {
    "titel": "Mozilla findet mit GPT-6 Cyber 146 Firefox-Bugs in rund drei Wochen",
    "kurz": "Mozilla hat mit einem agentischen Workflow auf Basis von GPT-6 Cyber in etwa drei Wochen Tests 146 Fehler im aktuellen Firefox-Code gefunden, 17 davon mit hohem Schweregrad. Die Befunde werden danach von Mozilla-Ingenieuren geprüft und behoben.",
    "artikel": [
@@ -29145,8 +29430,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-12T18:49:58Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-13T07:45:43Z",
+  "neueFunde": 4,
   "standAktualisiert": "2026-12-12T18:49:58Z"
  }
 }
