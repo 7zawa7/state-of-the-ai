@@ -22225,6 +22225,71 @@
  ],
  "projekte": [
   {
+   "titel": "FDE-Cookbook: 30 KI-Systemdesign-Rezepte für Forward Deployed Engineers",
+   "kurz": "Ein GitHub-Repository von Priyanka Vergadia zeigt, wie man als Forward Deployed Engineer (FDE) arbeitet: mit 30 Systemdesign-Rezepten für KI, jeweils mit lauffähiger App. Das Projekt ist als 30-Tage-Serie im Dezember angelegt.",
+   "artikel": [
+    "Das Repository „fde-cookbook“ von Priyanka Vergadia auf GitHub richtet sich an Entwicklerinnen und Entwickler, die den Beruf des Forward Deployed Engineer (FDE) erlernen wollen. Ein FDE arbeitet direkt beim Kunden vor Ort oder eng mit ihm zusammen und setzt technische Lösungen dort um. Das Projekt verbindet diese Technik mit Kundenkommunikation.",
+    "## Aufbau des Projekts",
+    "Das Cookbook ist in Teile gegliedert: Technik, Soft Skills, Vorbereitung auf Interviews und einen Fahrplan über 90 Tage. Kern sind 30 Rezepte, die jeweils eine Interviewfrage beantworten. Die Antwort folgt sieben Schritten, und eine App setzt diese Schritte in Code um. Die Rezepte sind in fünf Bereiche gegliedert, etwa Wissenssysteme, Agenten, Serving sowie Latenz und Kosten, Evaluierung und Sicherheit sowie Praxiseinsätze.",
+    "## Stand der Serie",
+    "Laut Repository sind 13 der 30 Rezepte bereits veröffentlicht. Die übrigen sollen bis zum 30. Dezember nach und nach erscheinen. Zu jedem Rezept gibt es eine Anleitung, die bereits veröffentlichten Rezepte haben die vollständige Ausarbeitung.",
+    "## Ausprobieren",
+    "Laut Readme genügt für die erste App ein Python-Aufruf ab Version 3.9. Ein API-Schlüssel ist nicht nötig und es muss nichts installiert werden. Die Autorin selbst gibt an, dass sie das Konzept für GitHub Copilot aufgebaut hat. Das ist eine Angabe der Autorin und nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: priyankavergadia/fde-cookbook",
+     "url": "https://github.com/priyankavergadia/fde-cookbook"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Ein Rezept lesen und die zugehörige App ohne API-Schlüssel lokal starten.",
+    "Die sieben Antwortschritte auf eine eigene Systemdesign-Frage anwenden."
+   ],
+   "ausprobieren": {
+    "prompt": "cd apps/01-answer-framework && python3 app.py",
+    "tool": "fde-cookbook (GitHub)",
+    "url": "https://github.com/priyankavergadia/fde-cookbook"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "fde-cookbook",
+    "zeilen": [
+     "> cd apps/01-answer-framework",
+     "> python3 app.py",
+     "✓ App gestartet",
+     "● Status: 13 von 30 Rezepten veröffentlicht"
+    ]
+   },
+   "tag": "Code",
+   "macher": "Priyanka Vergadia",
+   "branche": "KI-Engineering / Bildung",
+   "jahr": "2025",
+   "tools": [
+    "Python",
+    "GitHub"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "133"
+    },
+    {
+     "label": "Rezepte",
+     "wert": "30"
+    },
+    {
+     "label": "Veröffentlicht",
+     "wert": "13"
+    }
+   ],
+   "link": "https://github.com/priyankavergadia/fde-cookbook",
+   "linkLabel": "Zum Repository",
+   "id": "fde-cookbook-30-ki-systemdesign-rezepte-fur-forward-deployed",
+   "hinzugefuegt": "2026-12-13T23:12:01Z"
+  },
+  {
    "titel": "Awesome ChatGPT Trading: Quant-Lernpfad oder KI-Agenten-Desk in einem Repo",
    "kurz": "Ein offenes GitHub-Repository mit zwei Wegen: Quant-Trading von Grund auf lernen oder mit einem Team aus KI-Trading-Agenten Papier- oder Live-Trading auf Alpaca vorbereiten. Laut Repo laufen beide Wege mit ChatGPT und Codex.",
    "artikel": [
@@ -29327,7 +29392,7 @@
  ],
  "bereiche": [
   {
-   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Mit mcp-for-blender-pro und Meshmuse baut ein KI-Assistent Objekte in Blender und ändert Materialien; Forma ist eine schlanke Alternative für KI-Agenten.",
+   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Mit mcp-for-blender-pro und Meshmuse baut ein KI-Assistent Objekte in Blender und ändert Materialien; Patchmind begrenzt KI-Änderungen in Blender auf eine markierte Auswahl. MetroMesh erzeugt Stadtmodelle",
    "name": "3D & CAD",
    "reihenfolge": 7,
    "status": "mid",
@@ -29357,7 +29422,7 @@
    "id": "apps"
   },
   {
-   "maximum": "Fotorealismus, korrekte Schrift im Bild, Bearbeiten per Satz, natives 4K. Nano Banana 3 zerlegt Bilder in bearbeitbare Ebenen und exportiert SVG.",
+   "maximum": "Fotorealismus, korrekte Schrift im Bild, Bearbeiten per Satz, natives 4K. Nano Banana 3 zerlegt Bilder in bearbeitbare Ebenen und exportiert SVG; Midjourney V9 erzeugt Text und einfache Diagramme.",
    "name": "Bilder",
    "reihenfolge": 2,
    "status": "ok",
@@ -29365,14 +29430,14 @@
    "tools": [
     "GPT Image 2.5",
     "Nano Banana 3",
-    "Midjourney v8.2",
+    "Midjourney v9",
     "Ideogram 4.5",
     "FLUX"
    ],
    "id": "bild"
   },
   {
-   "maximum": "Komplette Songs mit Gesang in jedem Genre, bis etwa 8 Minuten, mit Einzelspuren. Suno ergänzt seine Songs jetzt um passende Bilder und kurze Videoclips (Feature Visuals).",
+   "maximum": "Komplette Songs mit Gesang in jedem Genre, bis etwa 8 Minuten, mit Einzelspuren. Suno ergänzt seine Songs jetzt um passende Bilder und kurze Videoclips (Feature Visuals). ACE-Music-V1-Flash erzeugt ganze Songs lokal und schneller als die Wiedergabe.",
    "name": "Musik",
    "reihenfolge": 3,
    "status": "ok",
@@ -29380,7 +29445,8 @@
    "tools": [
     "Suno v6",
     "ElevenLabs Music",
-    "Stable Audio 3"
+    "Stable Audio 3",
+    "ACE Music V1 Flash"
    ],
    "id": "musik"
   },
@@ -29399,7 +29465,7 @@
    "id": "stimme"
   },
   {
-   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. Ai2s DR Tulu 2 wurde für Recherche in einer simulierten Suchumgebung trainiert; laut Google Threat Intelligence finden Angreifer Schwachstellen inzwischen ohne menschliches Zutun.",
+   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. GPT-6.3 Astra verarbeitet Ton und Video direkt und kann laut Hersteller über einen Tag eigenständig arbeiten; Ai2s DR Tulu 2 wurde für Recherche in einer simulierten Suchumgebung trainiert.",
    "name": "Text & Denken",
    "reihenfolge": 6,
    "status": "ok",
@@ -29409,7 +29475,7 @@
     "Claude Mythos 5.2",
     "Gemini 4 Argon",
     "Claude Opus 5.5",
-    "GPT-6.1 Sol"
+    "GPT-6.3 Astra"
    ],
    "id": "text"
   },
@@ -29430,8 +29496,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-13T07:45:43Z",
-  "neueFunde": 4,
-  "standAktualisiert": "2026-12-12T18:49:58Z"
+  "letzterScan": "2026-12-13T23:12:01Z",
+  "neueFunde": 1,
+  "standAktualisiert": "2026-12-13T23:12:01Z"
  }
 }
