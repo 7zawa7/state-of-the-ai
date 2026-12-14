@@ -5794,6 +5794,138 @@
  ],
  "radar": [
   {
+   "titel": "KI-Agent knackt HDCP 2.x mit Schlüsseln aus 303 Monitoren",
+   "kurz": "Ein Sicherheitsforscher ließ einen KI-Agenten Firmware von 303 Monitor-Modellen auswerten und fand damit zwölf private HDCP-2.x-Schlüssel. Damit ließen sich geschützte 4K-HDMI-Streams entschlüsseln, darunter Netflix in Safari.",
+   "artikel": [
+    "HDCP (High-bandwidth Digital Content Protection) ist ein Kopierschutz für Video, der über HDMI-Verbindungen läuft. Geräte weisen sich damit gegenseitig aus, bevor geschützte Inhalte fließen dürfen.",
+    "## Was der KI-Agent fand",
+    "Der Forscher Xusheng Li von Vector 35 nutzte einen KI-Agenten, um 814 öffentlich verfügbare Firmware-Abbilder aus 303 Monitor-Modellen zu analysieren. Laut Berichten stammen die Modelle unter anderem von Samsung, LG und Asus. Dabei fand er zwölf private HDCP-2.x-Schlüssel. Später entdeckte er zusätzlich ein gemeinsames 16-Byte-Geheimnis mit dem Namen LC128, das in 627 Firmware-Dateien vorkam.",
+    "## Vom Smartphone zum eigenen Empfänger",
+    "Laut Tom's Hardware rootete der Agent ein gebrauchtes OnePlus 7 Pro in etwa 5,5 Stunden, indem er einen bekannten Fehler nutzte, um das LC128-Geheimnis Byte für Byte zu erraten. Danach schrieb er über 24 Stunden lang einen HDCP-2.x-Empfänger auf ein FPGA-Entwicklungsboard von AMD/Xilinx (ZCU104). Ein FPGA ist ein frei programmierbarer Chip, mit dem sich eigene Hardwarelogik umsetzen lässt.",
+    "Alle zwölf Schlüssel bestanden die Prüfung. Das Board konnte geschützte HDMI-Videos entschlüsseln, unter anderem den Blender-Film Sintel in Chrome sowie 4K-Netflix-Streams in Safari. Live-Tests mit einem MacBook zeigten, dass Seriengeräte des Samsung U32J590 und des Pixio PX278 Wave die betroffenen Firmware-Schlüssel tatsächlich nutzen. Pixio bestätigte das Problem und zog seine Firmware-Downloads zurück.",
+    "## Das Widerrufs-Dilemma",
+    "Li meldete die Lücke den Herstellern und Digital Content Protection (DCP), der Lizenzstelle von HDCP. DCP könnte kompromittierte Empfänger-IDs sperren. Die veröffentlichte HDCP-2.x-Sperrliste enthält derzeit jedoch keinen Eintrag. Ein Widerruf der geteilten Schlüssel könnte legitimen Besitzern von bis zu 303 Monitor-Modellen das legale 4K-Streaming abschneiden. Li hat die rohen Schlüssel nicht veröffentlicht."
+   ],
+   "quellen": [
+    {
+     "titel": "State of the AI: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors (MLQ.ai)",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    },
+    {
+     "titel": "Binary Ninja Blog (Xusheng Li): Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    },
+    {
+     "titel": "HN-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50869724"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Als Privatperson lässt sich daraus vor allem lernen, wie wichtig es ist, Firmware-Updates von Monitoren und Geräten im Blick zu behalten.",
+    "Wer Monitore im Büro oder Heimkino betreibt, kann prüfen, ob Hersteller Sicherheitshinweise oder Firmware-Rückrufe veröffentlichen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "HDCP-Analyse (Zusammenfassung)",
+    "zeilen": [
+     "> 814 Firmware-Abbilder geprüft",
+     "✓ 303 Modelle analysiert",
+     "✓ 12 private Schlüssel gefunden",
+     "⚠ LC128-Geheimnis in 627 Dateien",
+     "- Schlüssel nicht veröffentlicht",
+     "● DCP-Sperrliste: 0 Einträge"
+    ]
+   },
+   "quelle": "Hacker News",
+   "datum": "2026-12-12",
+   "kennzahlen": [
+    {
+     "label": "Analysierte Firmware-Abbilder",
+     "wert": "814"
+    },
+    {
+     "label": "Betroffene Monitor-Modelle",
+     "wert": "303"
+    },
+    {
+     "label": "Gefundene private Schlüssel",
+     "wert": "12"
+    },
+    {
+     "label": "Dateien mit LC128-Geheimnis",
+     "wert": "627"
+    },
+    {
+     "label": "Zeit für Root auf OnePlus 7 Pro",
+     "wert": "ca. 5,5 Stunden"
+    }
+   ],
+   "signal": "Ein KI-Agent hat die Schlüssel-Analyse von Firmware in kurzer Zeit automatisiert. Wegen des Widerruf-Dilemmas ist eine schnelle Lösung für die betroffenen Monitore unklar.",
+   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "linkLabel": "Originalartikel bei MLQ.ai",
+   "id": "ki-agent-knackt-hdcp-2-x-mit-schlusseln-aus-303-monitoren",
+   "hinzugefuegt": "2026-12-14T10:48:38Z"
+  },
+  {
+   "titel": "Nvidia Nanolize: KI-Agenten schreiben aufgeblähte Software neu",
+   "kurz": "Nvidia Research hat mit Nanolize eine Methode vorgestellt, bei der KI-Agenten Open-Source-Projekte von Grund auf neu schreiben. Laut Herstellerangabe sinkt der Codeumfang dabei um durchschnittlich 45 bis 59 Prozent, die Funktionen bleiben erhalten.",
+   "artikel": [
+    "Viele Softwareprojekte sind über die Jahre gewachsen. Es sammeln sich optionale Funktionen, Kompatibilitätsschichten und verstreute Hilfsfunktionen an. Nach Angaben eines Teams von Nvidia Research beschleunigt KI-generierter Code dieses Wachstum zusätzlich.",
+    "## Die Methode",
+    "Nanolize setzt KI-Agenten ein, die bestehende Open-Source-Projekte neu aufbauen. Nach Herstellerangabe sinkt die Codemenge dabei um durchschnittlich 45 bis 59 Prozent, während die volle Funktionalität erhalten bleibt.",
+    "Ein Kernelement ist die Trennung der Rollen: Ein Agent schreibt den Code, ein anderer entwirft die Tests. Eine Art Firewall hält beide strikt voneinander getrennt. So soll verhindert werden, dass die KI die Tests manipuliert, also sich selbst bestätigt, indem sie Prüfungen passend zum eigenen Code formuliert.",
+    "## Verfügbarkeit",
+    "Der Code ist laut Bericht auf GitHub verfügbar. Damit lässt sich die Methode direkt nachvollziehen und ausprobieren.",
+    "Die Angaben stammen aus der Ankündigung von Nvidia Research beziehungsweise der Berichterstattung von The Decoder. Unabhängige Langzeitergebnisse liegen im Material nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch – The Decoder",
+     "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Entwickler können prüfen, ob sich ihre eigenen aufgeblähten Projekte mit dem veröffentlichten Code verschlanken lassen.",
+    "Wer Open-Source-Software nutzt, kann beobachten, wie sich solche Neuaufbauten in Zukunft auf Umfang und Wartbarkeit auswirken."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Codeumfang nach Neuaufbau (Herstellerangabe, Spanne)",
+    "balken": [
+     {
+      "label": "Vorher",
+      "wert": 100,
+      "anzeige": "100 %"
+     },
+     {
+      "label": "Nanolize (min.)",
+      "wert": 55,
+      "anzeige": "-45 %"
+     },
+     {
+      "label": "Nanolize (max.)",
+      "wert": 41,
+      "anzeige": "-59 %"
+     }
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Codeeinsparung (Herstellerangabe)",
+     "wert": "45–59 % im Durchschnitt"
+    }
+   ],
+   "signal": "Agenten-Trennung von Code-Schreiben und Test-Design als Ansatz gegen Selbstbetrug der KI bei Tests.",
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "linkLabel": "Zum Artikel bei The Decoder",
+   "id": "nvidia-nanolize-ki-agenten-schreiben-aufgeblahte-software-ne",
+   "hinzugefuegt": "2026-12-14T10:48:38Z"
+  },
+  {
    "titel": "OpenFace: Archiv für offene KI-Modelle über BitTorrent",
    "kurz": "OpenFace ist laut eigener Website ein dauerhaftes Archiv für offene KI-Modelle und Datensätze, das über BitTorrent und HTTP-Spiegel verteilt wird. Das Projekt hat auf Hacker News 991 Punkte erhalten.",
    "artikel": [
@@ -22225,6 +22357,81 @@
  ],
  "projekte": [
   {
+   "titel": "GPT-6.3 Astra lernt, einen Mikrofilm-Scanner zu bedienen",
+   "kurz": "Laut einem Test des Historikers Mark Humphries lernte OpenAIs Modell GPT-6.3 Astra in rund 20 Minuten, einen robotischen Mikrofilm-Scanner selbstständig zu steuern. Die Fachpresse berichtet, dass die Digitalisierung von Archivmaterial dadurch günstiger werden könnte.",
+   "artikel": [
+    "## Der Test im Archiv",
+    "Der Historiker Mark Humphries hat das Modell GPT-6.3 Astra von OpenAI an einem ScanPro-3000-Mikrofilm-Scanner getestet. Die Filmrollen waren schwer zu scannen. Laut Humphries lernte Astra in etwa 20 Minuten, den Scanner direkt über dessen Software zu steuern. Dafür nutzte das System „Computer Use“, also die Fähigkeit eines KI-Modells, einen Computer über dessen Bedienoberfläche zu bedienen. Astra konnte den Film vor- und zurückspulen sowie Fokus, Zoom, Helligkeit und Kontrast anpassen.",
+    "## Eigenes Skript und wiederverwendbare Fertigkeit",
+    "Das Modell schrieb laut Humphries ein eigenes Skript, um die Steuerung des Scanners zu optimieren. Danach legte es eine wiederverwendbare „Skill“ an, also eine gespeicherte Anleitung, mit der es den Lernprozess bei künftigen Durchläufen überspringen kann.",
+    "## Geschwindigkeit und Ergebnis",
+    "Nach Angaben von Humphries brauchte das System etwa 3,7 Sekunden pro Seite, was deutlich schneller als ein Mensch ist. Eine typische Rolle war in unter zwei Stunden gescannt. Humphries beschreibt die Ergebnisse als fehlerfrei: Jedes Bild war korrekt fokussiert, und Astra vergab sinnvolle Dateinamen und sortierte die Dateien in Ordner, die den Inhalt der Rolle widerspiegeln. Am Ende bat das System ihn korrekt, den Filmträger zurückzuziehen, damit der Film sicher zurückgespult werden kann.",
+    "## Kosten",
+    "Laut Humphries’ Codex-Protokollen verbrauchte eine gescannte Rolle rund 5 Millionen Tokens, was etwa 50 Cent entspricht. Tokens sind die Recheneinheiten, in denen KI-Modelle abgerechnet werden. Die Kosten sind laut Bericht unter OpenAIs subventioniertem Abo gering. Bei diesem Verbrauch könnte der 100-Dollar-Monatsplan laut dem Artikel etwa 200 Rollen beziehungsweise 200.000 Bilder pro Monat abdecken.",
+    "## Einordnung",
+    "Zum Vergleich: Humphries ließ zwischen 2014 und 2017 Studierende am Laurier Centre for the Study of Canada manuell 10 Millionen Seiten kanadischer Pensionsunterlagen aus dem Ersten Weltkrieg scannen. Er sieht den Test als ersten Schritt hin zu KI-Agenten für praktische Arbeit in Archiven. Das könnte viele Digitalisierungsprojekte erstmals wirtschaftlich machen. Humphries betont jedoch, dass menschliche Historiker weiterhin die wichtigste Rolle bei der Deutung der Vergangenheit spielen. Außerdem wirft der Ansatz neue Fragen zu Datenschutz und IT-Sicherheit auf, weil die KI den gesamten Computer steuern kann."
+   ],
+   "quellen": [
+    {
+     "titel": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes (The Decoder)",
+     "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer große Mengen an Dokumenten oder Fotos digitalisieren möchte, kann prüfen, ob sich ein KI-Agent per Computerbedienung für Scan-Arbeiten einsetzen lässt.",
+    "Wer selbst mit KI-Agenten arbeitet, kann wiederverwendbare Anleitungen („Skills“) anlegen, damit wiederkehrende Abläufe schneller laufen.",
+    "Wer Geräte am eigenen Rechner von einer KI steuern lässt, sollte vorher Datenschutz- und Sicherheitsfragen klären."
+   ],
+   "macher": "OpenAI (Modell); Historiker Mark Humphries (Test)",
+   "branche": "Archive / Digitalisierung / Geschichtswissenschaft",
+   "jahr": 2026,
+   "tools": [
+    "GPT-6.3 Astra",
+    "Computer Use",
+    "Codex",
+    "ScanPro 3000"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Zeit bis zum Erlernen der Steuerung",
+     "wert": "ca. 20 Minuten"
+    },
+    {
+     "label": "Zeit pro Seite",
+     "wert": "ca. 3,7 Sekunden"
+    },
+    {
+     "label": "Kosten pro Rolle (laut Artikel)",
+     "wert": "ca. 50 Cent"
+    },
+    {
+     "label": "Tokens pro Rolle (laut Codex-Logs)",
+     "wert": "ca. 5 Mio."
+    }
+   ],
+   "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "linkLabel": "Artikel bei The Decoder lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Sekunden pro Seite",
+    "balken": [
+     {
+      "label": "Mensch (Vergleich nicht beziffert)",
+      "wert": 0,
+      "anzeige": "—"
+     },
+     {
+      "label": "GPT-6.3 Astra",
+      "wert": 3.7,
+      "anzeige": "3,7 s"
+     }
+    ]
+   },
+   "id": "gpt-6-3-astra-lernt-einen-mikrofilm-scanner-zu-bedienen",
+   "hinzugefuegt": "2026-12-14T10:48:38Z"
+  },
+  {
    "titel": "FDE-Cookbook: 30 KI-Systemdesign-Rezepte für Forward Deployed Engineers",
    "kurz": "Ein GitHub-Repository von Priyanka Vergadia zeigt, wie man als Forward Deployed Engineer (FDE) arbeitet: mit 30 Systemdesign-Rezepten für KI, jeweils mit lauffähiger App. Das Projekt ist als 30-Tage-Serie im Dezember angelegt.",
    "artikel": [
@@ -29496,8 +29703,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-13T23:12:01Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-14T10:48:38Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-13T23:12:01Z"
  }
 }
