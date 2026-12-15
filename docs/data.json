@@ -1,6 +1,53 @@
 {
  "news": [
   {
+   "titel": "DeepSeek V4.1-Flash-1214: Parallele Tool-Aufrufe sollen Agenten beschleunigen",
+   "kurz": "DeepSeek hat sein offenes Modell V4.1-Flash aktualisiert. Parallele Tool-Aufrufe sollen Agenten schneller arbeiten lassen, doch das Modell liegt bei Benchmarks weiterhin deutlich hinter proprietären Spitzenmodellen zurück.",
+   "artikel": [
+    "DeepSeek hat eine aktualisierte Version seines offenen Modells V4.1-Flash veröffentlicht, das unter dem Namen V4.1-Flash-1214 läuft. Das Modell ist laut Hersteller über die Website, die App und die API verfügbar. Die Gewichte stehen auf Hugging Face und ModelScope bereit, sowie Repository und Gewichte unter der MIT-Lizenz.",
+    "## Schnellere Agenten",
+    "Die wichtigste Neuerung ist die Geschwindigkeit. Laut DeepSeek kann das Modell mehrere Werkzeuge gleichzeitig aufrufen, statt sie nacheinander abzuarbeiten. Das soll Zwischenschritte und Wartezeiten verringern. Ein Tool-Aufruf ist dabei die Aktion, mit der ein KI-Modell etwa eine Suche oder eine Funktion auslöst. Die Gesamtlänge der Ausgabe soll laut Hersteller etwa der des Vorgängers entsprechen.",
+    "## Benchmarks",
+    "In den Herstellerangaben zeigt das Modell deutliche Zuwächse. Bei Terminal-Bench 4.1 erreicht V4.1-Flash-1214 61,1 Punkte, der Vorgänger 39,2. Im Tsinghua-Benchmark THU-ResearchMath, einem privaten Test mit 65 Forschungsmathematik-Aufgaben, steigt der Wert von 42,7 auf 65,7. Dennoch liegt das Modell laut The Decoder bei mehreren Tests hinter den führenden proprietären Modellen zurück, und der Abstand wächst teilweise. Diese Werte sind Herstellerangaben.",
+    "## Computersteuerung und Selbstverbesserung",
+    "DeepSeek beschreibt außerdem, dass das Modell einen Computer über längere Zeiträume steuern kann, wenn passende Agenten-Frameworks, Berechtigungen und klare Anweisungen vorliegen. Für 3D-Szenen aus Videos soll es mit wenigen Referenzen auskommen. Zudem nennt das Unternehmen Fortschritte bei Kernel-Entwicklung und Framework-Design, die für das eigene Training wichtig sind. Details dazu fehlen laut Ankündigung.",
+    "## Preise und API",
+    "Der Modellname in der API lautet deepseek-flash. Ältere Namen werden weiterhin akzeptiert, die damit verbundenen Modelle sind jedoch eingestellt und laufen nun über V4.1-Flash-1214 zum bestehenden Flash-Tarif. Laut Herstellerangaben liegen die Preise in einigen Fällen weiter deutlich unter denen westlicher Anbieter. Zusätzlich veröffentlicht DeepSeek Deepseek-recipe, eine Sammlung von Rust-Bibliotheken mit Python-Bindings, die Anfragen zwischen API-Formaten und dem internen Format übersetzt."
+   ],
+   "quellen": [
+    {
+     "titel": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+     "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Entwickler können das Modell über die API mit dem Namen deepseek-flash testen, etwa für Agenten mit mehreren Werkzeugen.",
+    "Wer lokal experimentieren möchte, kann die Gewichte laut Ankündigung auf Hugging Face herunterladen.",
+    "Privatpersonen können das Modell über die DeepSeek-Website oder App ausprobieren."
+   ],
+   "bereich": "Agenten",
+   "datum": "2026-12-14",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Terminal-Bench 4.1 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "V4.1-Flash-1017",
+      "wert": 39.2,
+      "anzeige": "39,2"
+     },
+     {
+      "label": "V4.1-Flash-1214",
+      "wert": 61.1,
+      "anzeige": "61,1"
+     }
+    ]
+   },
+   "id": "deepseek-v4-1-flash-1214-parallele-tool-aufrufe-sollen-agent",
+   "hinzugefuegt": "2026-12-15T08:00:34Z"
+  },
+  {
    "titel": "OpenAI stellt GPT-6.3 Astra vor: Audio- und Videoverarbeitung direkt im Modell",
    "kurz": "OpenAI hat GPT-6.3 Astra veröffentlicht, weniger als einen Monat nach dem Vorgänger. Das Modell verarbeitet Ton und Video direkt und kann laut Hersteller über einen Tag eigenständig arbeiten.",
    "artikel": [
@@ -5793,6 +5840,130 @@
   }
  ],
  "radar": [
+  {
+   "titel": "AuxGeoWAM: Geometrie als Zusatzaufgabe für Roboter-Policies",
+   "kurz": "Ein Forschungsteam der Tsinghua University stellt AuxGeoWAM vor, eine Methode, die Robotermodelle beim Greifen und Platzieren über einen Hilfszweig mit 3D-Geometrie trainiert. Im Betrieb wird dieser Zweig wieder entfernt.",
+   "artikel": [
+    "Sogenannte World Action Models (WAMs) lernen Roboter-Manipulation, indem sie gleichzeitig vorhersagen, wie die Szene visuell aussieht, und Handlungen erzeugen. Das Problem: Das Nachbilden des Aussehens erzwingt nicht, dass die relativen 3D-Positionen von Greifer, Objekt und Zielort stimmen. Schon ein Tiefenfehler von wenigen Zentimetern kann dazu führen, dass ein Objekt verfehlt oder falsch abgelegt wird.",
+    "## Der Ansatz",
+    "AuxGeoWAM ergänzt das Modell um einen Hilfszweig, einen sogenannten Diffusion Transformer für Geometrie. Dieser entrauscht aktuelle und zukünftige XYZ-Punktkarten, also Bilder, in denen jeder Pixel eine 3D-Koordinate trägt, und stützt sich dabei auf die visuellen Merkmale des Grundmodells. Eine feste, asymmetrische Aufmerksamkeit sorgt dafür, dass die Geometrie die visuellen Merkmale lesen kann, die Policy aber nie auf die Geometrie-Tokens zugreift. So fließen geometrische Gradienten ins Grundmodell zurück, ohne dass der Hilfszweig später nötig wäre.",
+    "Für die Untersuchung nutzen die Autoren in der Simulation Ground-Truth-Tiefe, also exakte statt geschätzter Tiefenwerte, damit Schätzfehler die Ergebnisse nicht verfälschen. Beim Einsatz wird der Zweig entfernt, sodass die ursprünglichen Eingaben und die Inferenzarchitektur unverändert bleiben und keine genauen Geometriedaten zur Laufzeit gebraucht werden.",
+    "## Ergebnisse",
+    "Laut den Autoren erreicht AuxGeoWAM 99,25 % Erfolg auf LIBERO und 93,17 % auf RoboTwin 2.0. Auf LIBERO-Plus übertrifft die auf LIBERO trainierte Policy den Vergleichswert Fast-WAM-Joint um 6,35 Prozentpunkte, ohne zusätzliche Anpassung. In vier realen Pick-and-Place-Aufgaben liegt die Erfolgsquote bei 75,0 %, 22,5 Prozentpunkte über der stärksten getesteten Vergleichsmethode. Dies sind Angaben der Autoren aus dem Paper, nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.21728"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Wer Roboter-Lernen erforscht, kann den Ansatz mit den veröffentlichten Benchmarks LIBERO und RoboTwin vergleichen.",
+    "Entwickler können prüfen, ob sich ein Hilfszweig für Geometrie auch in eigenen Manipulationsaufgaben lohnt.",
+    "Interessierte können das Paper lesen, um zu verstehen, warum Tiefenfehler beim Greifen so schwer wiegen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfolgsquote LIBERO (Angabe der Autoren)",
+    "balken": [
+     {
+      "label": "AuxGeoWAM",
+      "wert": 99.25,
+      "anzeige": "99,25 %"
+     }
+    ]
+   },
+   "tag": "Robotik",
+   "quelle": "arXiv",
+   "datum": "2026-12-14",
+   "kennzahlen": [
+    {
+     "label": "LIBERO Erfolg (Autorenangabe)",
+     "wert": "99,25 %"
+    },
+    {
+     "label": "RoboTwin 2.0 Erfolg (Autorenangabe)",
+     "wert": "93,17 %"
+    },
+    {
+     "label": "Reale Pick-and-Place-Aufgaben (Autorenangabe)",
+     "wert": "75,0 %"
+    }
+   ],
+   "signal": "Geometrische Zusatzsupervision verbessert Roboter-Policies, ohne dass Geometriedaten im Betrieb nötig sind. Die Werte stammen von den Autoren.",
+   "link": "https://huggingface.co/papers/2612.21728",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "auxgeowam-geometrie-als-zusatzaufgabe-fur-roboter-policies",
+   "hinzugefuegt": "2026-12-15T08:00:34Z"
+  },
+  {
+   "titel": "ByteDance Seed3D 3.0: 3D-Objekte mit 4K-Geometrie und 8K-Texturen",
+   "kurz": "ByteDance stellt laut eigenen Angaben Seed3D 3.0 vor, ein KI-Modell, das 3D-Objekte mit bis zu 4K-Geometrie und 8K-Texturen erzeugt. Ein API-Zugang ist angekündigt, Preise und Starttermin sind noch offen.",
+   "artikel": [
+    "ByteDance hat laut eigener Aussage das Modell Seed3D 3.0 vorgestellt. Es erzeugt 3D-Objekte mit bis zu 4K-Geometrie und 8K-Texturen und soll für Produktionsabläufe wie industrielles Design und physikalische Simulationen gedacht sein. Herstellerangabe: Diese Leistungswerte stammen von ByteDance selbst.",
+    "## Detailstufen und Referenzbilder",
+    "Nutzer können zwischen fünf Detailstufen wählen, vom ersten Entwurf bis zu einem Modell, das sich für den 3D-Druck eignet. Mit einem bis sechs Referenzbildern lassen sich Form, Farben und Muster steuern. Das Modell erzeugt außerdem Materialien, die auf Licht realistisch reagieren sollen.",
+    "## Interne Tests",
+    "ByteDance berichtet von internen Tests mit 120 Fachleuten. Demnach schnitt Seed3D 3.0 bei Geometrie und Texturen besser ab als die anderen Modelle, die im Test verglichen wurden. Auch diese Angabe ist eine Herstellerangabe und lässt sich unabhängig nicht prüfen.",
+    "## Zerlegung in Bauteile und Robotik",
+    "Komplexe Objekte werden laut ByteDance in Teile zerlegt, deren Oberfläche jeweils geschlossen ist. Diese Teile lassen sich einzeln bearbeiten und wieder passgenau einsetzen. KI-Agenten können dann Masse, Reibung und Gelenke ergänzen und Simulationsmodelle erzeugen, die für Robotertests bereit sind. Als Simulationsmodell bezeichnet man dabei eine vereinfachte digitale Nachbildung, an der physikalisches Verhalten berechnet wird.",
+    "## Grenzen",
+    "Laut ByteDance hat das Modell noch Schwächen bei Gesichtern, sehr kleiner Schrift und Modellen mit wenigen Polygonen. Polygone sind die Dreiecks- oder Vielecksflächen, aus denen ein 3D-Modell besteht. Am Ende fehlt noch eine Funktion für einfache Modelle.",
+    "## Zugang",
+    "Testen lässt sich Seed3D 3.0 über die Plattform Jimeng. Eine API soll über Volcengine angeboten werden, einen Starttermin und Preise nannte ByteDance jedoch nicht. Drittanbieter wie Scenario führen das Modell laut Artikel bereits für API-Zugriff auf."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+     "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Mit einem bis sechs Referenzbildern eine eigene Form mit gewünschten Farben und Mustern als 3D-Modell erzeugen lassen.",
+    "Ein Modell in einer der fünf Detailstufen für den 3D-Druck vorbereiten lassen.",
+    "Die Teile eines erzeugten Objekts einzeln bearbeiten, sofern der Zugang über Jimeng verfügbar ist."
+   ],
+   "ausprobieren": {
+    "prompt": "Erzeuge ein 3D-Modell einer Vase mit Blumenmuster nach dem beigefügten Referenzbild, Detailstufe für den 3D-Druck.",
+    "tool": "Jimeng",
+    "url": "https://jimeng.jianying.com/"
+   },
+   "vorschau": {
+    "szene": "logo",
+    "titel": "Seed3D 3.0"
+   },
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Geometrie (Herstellerangabe)",
+     "wert": "bis 4K"
+    },
+    {
+     "label": "Texturen (Herstellerangabe)",
+     "wert": "bis 8K"
+    },
+    {
+     "label": "Detailstufen",
+     "wert": "5"
+    },
+    {
+     "label": "Referenzbilder",
+     "wert": "1 bis 6"
+    },
+    {
+     "label": "Interne Testgruppe (Herstellerangabe)",
+     "wert": "120 Fachleute"
+    }
+   ],
+   "signal": "Ein chinesischer Konzern zielt mit einem 3D-Modell auf Produktion, Simulation und Robotertests. Ob die Leistungsangaben stimmen, zeigen erst unabhängige Tests.",
+   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "bytedance-seed3d-3-0-3d-objekte-mit-4k-geometrie-und-8k-text",
+   "hinzugefuegt": "2026-12-15T08:00:34Z"
+  },
   {
    "titel": "KI-Agent knackt HDCP 2.x mit Schlüsseln aus 303 Monitoren",
    "kurz": "Ein Sicherheitsforscher ließ einen KI-Agenten Firmware von 303 Monitor-Modellen auswerten und fand damit zwölf private HDCP-2.x-Schlüssel. Damit ließen sich geschützte 4K-HDMI-Streams entschlüsseln, darunter Netflix in Safari.",
@@ -22357,6 +22528,75 @@
  ],
  "projekte": [
   {
+   "titel": "Freefall: Open-Source-Sprach- und Bildschirm-Agent für macOS",
+   "kurz": "Freefall ist ein Open-Source-Projekt für macOS, das per Sprache gesteuert wird und den Bildschirm sieht. Es arbeitet mit verschiedenen KI-Modellen und wird auf GitHub als Alternative zu OpenAI Skydive beworben.",
+   "artikel": [
+    "Freefall ist ein Sprach- und Bildschirm-Agent für macOS. Nutzer sprechen mit dem Programm, und es führt Aktionen auf dem Rechner aus, etwa Klicks, Tastatureingaben oder Scrollen. Laut Projektseite ist es die „#1 open-source alternative to OpenAI Skydive“; diese Formulierung ist eine Eigenangabe des Entwicklers und nicht unabhängig geprüft.",
+    "## Funktionsweise",
+    "Der Bildschirm wird laufend erfasst, wobei nur veränderte Bilder verschickt werden. Parallel nimmt das Programm die Stimme auf. Ein größeres Planungsmodell schreibt Befehle zeilenweise, und jede Zeile wird ausgeführt, sobald sie vollständig ist. Ein schnelles Entscheidungsmodell beantwortet eng begrenzte Fragen, etwa ob ein Satz an den Agenten gerichtet ist oder ob ein Schritt erledigt ist.",
+    "## Modelle und Sicherheit",
+    "Freefall funktioniert mit OpenAI, Anthropic, Google Gemini, OpenRouter oder lokalen Modellen, etwa über Ollama oder LM Studio. Standardmäßig läuft es im Probelauf-Modus (Dry-run), in dem Befehle nur angezeigt und nicht ausgeführt werden. Mit Esc zweimal lässt sich alles stoppen, und Mausbewegungen oder Tastatureingaben pausieren den Agenten. Eine Sicherheitsprüfung fragt bei riskanten Aktionen wie Senden oder Löschen nach einer Bestätigung.",
+    "## Installation",
+    "Vorausgesetzt werden macOS 14 oder neuer, die Command Line Tools und Python 3.11 oder neuer. Über make app wird eine App gebaut; beim ersten Start fragt sie drei Berechtigungen ab und kann mit dem Demo-Modell ohne API-Schlüssel getestet werden. Der API-Schlüssel wird laut Dokumentation im Anmelde-Schlüsselbund (Keychain) gespeichert.",
+    "Der GitHub-Eintrag zeigt zum Zeitpunkt der Erfassung 510 Sterne und sechs Commits. Das Projekt ist damit noch jung; Leistungs- und Stabilitätsaussagen sind in der Quelle nicht belegt."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Mit Sprachbefehlen kleine Aufgaben am Mac erledigen lassen, etwa im Browser suchen, wobei vorher ein Probelauf ohne Eingriffe möglich ist.",
+    "Mit einem lokalen Modell über Ollama oder LM Studio testen, ob ein Agent ohne Cloud-Anbindung nützlich ist.",
+    "Den Quellcode lesen, um zu verstehen, wie Bildschirm, Stimme und Sicherheitsprüfung zusammenspielen."
+   ],
+   "ausprobieren": {
+    "prompt": "freefall run --dry-run --text \"search for Jev in the browser\"",
+    "tool": "Freefall (Kommandozeile)",
+    "url": "https://github.com/walidboulanouar/freefall"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "freefall",
+    "zeilen": [
+     "> freefall run --dry-run --text \"search for Jev in the browser\"",
+     "✓ Befehle geplant",
+     "⚠ Dry-run: nichts wird ausgeführt",
+     "● Status: Probelauf aktiv"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "walidboulanouar",
+   "branche": "Software / KI-Agenten",
+   "jahr": "",
+   "tools": [
+    "macOS",
+    "Python",
+    "OpenAI",
+    "Anthropic",
+    "Google Gemini",
+    "OpenRouter",
+    "Ollama",
+    "LM Studio"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "510"
+    },
+    {
+     "label": "Commits",
+     "wert": "6"
+    }
+   ],
+   "link": "https://github.com/walidboulanouar/freefall",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "freefall-open-source-sprach-und-bildschirm-agent-fur-macos",
+   "hinzugefuegt": "2026-12-15T08:00:34Z"
+  },
+  {
    "titel": "GPT-6.3 Astra lernt, einen Mikrofilm-Scanner zu bedienen",
    "kurz": "Laut einem Test des Historikers Mark Humphries lernte OpenAIs Modell GPT-6.3 Astra in rund 20 Minuten, einen robotischen Mikrofilm-Scanner selbstständig zu steuern. Die Fachpresse berichtet, dass die Digitalisierung von Archivmaterial dadurch günstiger werden könnte.",
    "artikel": [
@@ -29599,7 +29839,7 @@
  ],
  "bereiche": [
   {
-   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. Mit mcp-for-blender-pro und Meshmuse baut ein KI-Assistent Objekte in Blender und ändert Materialien; Patchmind begrenzt KI-Änderungen in Blender auf eine markierte Auswahl. MetroMesh erzeugt Stadtmodelle",
+   "maximum": "Texturierte Modelle aus Foto oder Text in unter einer Minute, CAD-Teile direkt für den Drucker. ByteDance Seed3D 3.0 erzeugt 3D-Objekte mit 4K-Geometrie und 8K-Texturen (API angekündigt, Preise offen); MetroMesh erzeugt Stadtmodelle aus wenigen Luftbildern.",
    "name": "3D & CAD",
    "reihenfolge": 7,
    "status": "mid",
@@ -29608,13 +29848,13 @@
     "Meshy",
     "Tripo",
     "Hunyuan 3D",
-    "text-to-cad",
-    "mcp-for-blender-pro"
+    "Seed3D 3.0",
+    "text-to-cad"
    ],
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; Game-Anything verwandelt Lerninhalte per Coding-Assistent in Browserspiele.",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; Nvidia Nanolize schreibt aufgeblähte Open-Source-Projekte mit KI-Agenten neu (laut Herstellerangabe rund 45 % weniger Code).",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
@@ -29644,7 +29884,7 @@
    "id": "bild"
   },
   {
-   "maximum": "Komplette Songs mit Gesang in jedem Genre, bis etwa 8 Minuten, mit Einzelspuren. Suno ergänzt seine Songs jetzt um passende Bilder und kurze Videoclips (Feature Visuals). ACE-Music-V1-Flash erzeugt ganze Songs lokal und schneller als die Wiedergabe.",
+   "maximum": "Komplette Songs mit Gesang in jedem Genre, bis etwa 8 Minuten, mit Einzelspuren. ACE Music V1 Flash erzeugt ganze Songs lokal und laut Hersteller schneller als die Wiedergabe; Suno ergänzt Songs um Bilder und kurze Videoclips.",
    "name": "Musik",
    "reihenfolge": 3,
    "status": "ok",
@@ -29703,8 +29943,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-14T10:48:38Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-13T23:12:01Z"
+  "letzterScan": "2026-12-15T08:00:34Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-15T08:00:34Z"
  }
 }
