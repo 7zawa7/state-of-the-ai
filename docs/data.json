@@ -1,6 +1,90 @@
 {
  "news": [
   {
+   "titel": "Google erweitert Gemini-App für Mac: Computer Use auch für kostenlose Konten",
+   "kurz": "Google hat laut eigener Ankündigung mehrere kostenlose Updates für seine Gemini-Apps auf Mac und Windows veröffentlicht. Auf dem Mac kann die KI nun auch in kostenlosen Konten Aufgaben im Hintergrund erledigen.",
+   "artikel": [
+    "Google hat vier kostenlose Aktualisierungen für seine Gemini-Apps auf Mac und Windows angekündigt. Herzstück ist die Funktion „Computer Use“, die auf dem Mac nun auch kostenlosen Konten zur Verfügung steht. Gemeint ist damit, dass die KI am Computer Aufgaben selbstständig ausführt, etwa die Bearbeitung von Web-Formularen, den Vergleich von Versandangeboten oder das Bearbeiten von Fotos.",
+    "Der entscheidende Unterschied: Diese Aufgaben laufen im Hintergrund. Bildschirm und Mauszeiger bleiben dadurch für den Nutzer frei. Laut Google erfolgt die Ankündigung einen Tag nach „Skydive“, einer neuen Computer-Use-Funktion von OpenAI.",
+    "## Weitere Neuerungen",
+    "Auf dem Mac lässt sich Gemini außerdem direkt mit Apple Mail, Notizen, Erinnerungen, Kalender und Nachrichten verbinden. Zudem kann die Mac-App laut Google Notizen, CSV-Dateien oder Ordner in Dokumente, Präsentationen und Web-Apps umwandeln, die neben dem Chat laufen.",
+    "Unter Windows hat Google ein Mini-Chat-Fenster eingeführt, das sich mit der Tastenkombination Alt+G öffnet. Zusätzlich gibt es Optionen, geöffnete Fenster zu teilen und auf lokale Ordner in einer sogenannten Sandbox zuzugreifen. Eine Sandbox ist eine abgeschottete Umgebung, in der Programme getrennt vom restlichen System laufen.",
+    "## Verfügbarkeit",
+    "Mini-Chat, Fensterfreigabe und Dateierstellung im Mac-Chat werden laut Google weltweit ausgerollt. Der Ordnerzugriff ist dagegen nicht im Europäischen Wirtschaftsraum, in der Schweiz, im Vereinigten Königreich und in Nigeria verfügbar. Computer Use startet auf Englisch in den USA, Indien, Japan und Korea. Die Apple-Integrationen starten auf Englisch nur in den USA.",
+    "Die Angaben stammen aus der Ankündigung von Google und der Berichterstattung von The Decoder; eine unabhängige Prüfung der Funktionen liegt nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "Google opens background Computer Use to free Gemini Mac users (The Decoder)",
+     "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Kostenlose Gemini-Nutzer am Mac können Formulare oder Fotobearbeitung an die KI abgeben, während sie am Rechner weiterarbeiten.",
+    "Mit dem Windows-Mini-Chat (Alt+G) lassen sich Fragen schnell stellen, ohne das aktuelle Fenster zu verlassen.",
+    "Notizen oder CSV-Dateien können in kleine Dokumente, Präsentationen oder Web-Apps umgewandelt werden (nur in den genannten Ländern für Computer Use)."
+   ],
+   "bereich": "Agenten",
+   "datum": "2026-06-26",
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Mac: Computer Use",
+     "Mail & Kalender",
+     "Windows: Alt+G",
+     "Ordner-Zugriff"
+    ]
+   },
+   "id": "google-erweitert-gemini-app-fur-mac-computer-use-auch-fur-ko",
+   "hinzugefuegt": "2026-12-16T03:38:02Z"
+  },
+  {
+   "titel": "Kling 4.5 Preview: Videos von 3 bis 45 Sekunden in einem Durchgang",
+   "kurz": "Der Videoanbieter Kling AI hat eine Vorschau seines neuen Modells Kling 4.5 veröffentlicht. Es erzeugt Clips von 3 bis 45 Sekunden Länge in einem Schritt, inklusive Dialogen mit Lippensynchronisation und Musik.",
+   "artikel": [
+    "Kling AI hat eine Vorschau seines neuen Videomodells Kling 4.5 gestartet. Alle Abonnenten können sie im Web und auf dem Desktop nutzen, eine mobile App soll bald folgen. Laut Herstellerangabe erstellt das Modell Videos mit 3 bis 45 Sekunden Länge aus Text oder Bildern in einem einzigen Durchgang. Prompts dürfen bis zu 16.000 Tokens lang sein; Tokens sind dabei die Textbausteine, die ein Modell verarbeitet.",
+    "## Verbesserungen laut Hersteller",
+    "Das Unternehmen gibt an, dass das Modell schnelle Bewegungen, komplexe Kamerafahrten und die Physik einer Szene deutlich besser darstellt. Zusätzlich entstehen stereofone Musik, Soundeffekte und Dialoge mit Lippensynchronisation in dutzenden Sprachen sowie weiteren Dialekten und Akzenten.",
+    "## Modi für Geschäftskunden und Testphase",
+    "Über die API können Firmenkunden den sogenannten Precision Mode nutzen. Er soll das Modell enger an ein festes Skript oder Storyboard binden. Der Draft Mode erlaubt es, Ideen günstiger in 480p zu testen, bevor das fertige Video in 1080p erzeugt wird. Zum Start der Einführungswoche gibt es laut Anbieter Rabatte von bis zu 50 Prozent.",
+    "## Preise laut Anbieter",
+    "Die Angaben des Herstellers lauten: ab 0,014 US-Dollar pro Sekunde für 480p-Entwürfe und ab 0,072 US-Dollar pro Sekunde für 1080p-Videos. Die Preise sind Herstellerangaben und können sich ändern.",
+    "Der Artikel stammt aus der Fachpresse (The Decoder); die Informationen beruhen überwiegend auf Angaben von Kling AI selbst."
+   ],
+   "quellen": [
+    {
+     "titel": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass (The Decoder)",
+     "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Kurze Videoclips mit Dialog und Musik aus einer Textbeschreibung erstellen.",
+    "Mit dem Draft Mode günstig in 480p Ideen testen, bevor die finale 1080p-Version entsteht.",
+    "Mit einer festen Szenenbeschreibung eigene Kurzfilme oder Werbeclips vorab skizzieren."
+   ],
+   "ausprobieren": {
+    "prompt": "Eine Sprecherin erklärt in einer Küche bei Sonnenaufgang ein Rezept, Kamera fährt langsam heran, Hintergrundmusik und Vogelgezwitscher",
+    "tool": "Kling AI",
+    "url": "https://klingai.com"
+   },
+   "bereich": "Video",
+   "datum": "2026-10-19",
+   "vorschau": {
+    "szene": "stadt",
+    "badges": [
+     "3–45 s",
+     "1080p",
+     "Ton"
+    ],
+    "dauer": "0:45"
+   },
+   "tag": "Kling 4.5 Preview",
+   "id": "kling-4-5-preview-videos-von-3-bis-45-sekunden-in-einem-durc",
+   "hinzugefuegt": "2026-12-16T03:38:02Z"
+  },
+  {
    "titel": "DeepSeek V4.1-Flash-1214: Parallele Tool-Aufrufe sollen Agenten beschleunigen",
    "kurz": "DeepSeek hat sein offenes Modell V4.1-Flash aktualisiert. Parallele Tool-Aufrufe sollen Agenten schneller arbeiten lassen, doch das Modell liegt bei Benchmarks weiterhin deutlich hinter proprietären Spitzenmodellen zurück.",
    "artikel": [
@@ -5840,6 +5924,63 @@
   }
  ],
  "radar": [
+  {
+   "titel": "DeepSeek V4.1 Flash 1214 führt Hacking-Benchmark von Blackbox Arena an",
+   "kurz": "Laut Blackbox Arena löst das offene Modell DeepSeek V4.1 Flash 1214 die meisten von 100 Hacking-Aufgaben und ist zugleich das günstigste der getesteten Modelle. Die Ergebnisse stammen aus einer Fachpresse-Meldung und Herstellerangaben zu Kosten und Geschwindigkeit.",
+   "artikel": [
+    "DeepSeek hat mit seinem neuen Modell V4.1 Flash 1214 im Ranking von Blackbox Arena den ersten Platz belegt. Blackbox Arena hat 20 Konfigurationen getestet. Das Modell ist ein sogenanntes Open-Weights-Modell, dessen trainierte Gewichte öffentlich verfügbar sind.",
+    "## Ergebnisse im Test",
+    "In einer neutralen Testumgebung löste das Modell 37 von 100 Aufgaben, davon 28 schon beim ersten Versuch. Vor ihm lagen laut Bericht Amazons Ergo 1.0 und Anthropics Claude Opus 5 nicht. Die stärksten Ergebnisse erzielte es bei der Zugriffskontrolle sowie bei Authentifizierung und Sitzungsverwaltung. Laut Bericht lehnte das Modell aus Sicherheitsgründen keine einzige Anfrage ab.",
+    "## Kosten und Geschwindigkeit",
+    "Pro gelöster Aufgabe kostete der Lauf laut Blackbox Arena 1,08 Dollar, das ist der niedrigste Wert im Ranking. Die Geschwindigkeit wird mit 228,2 Tokens pro Sekunde angegeben. Diese Zahlen stammen aus dem Test beziehungsweise sind Herstellerangaben und wurden nicht unabhängig überprüft.",
+    "## Einordnung",
+    "Im Bericht heißt es, das Modell sei auch bei den meisten Cybersicherheitstests vor Modellen wie K3.1 Pro, GLM 5.4 und MiniMax M4 gelandet, und laufe auf weniger leistungsstarker Hardware. Die offene Frage lautet, wer stärker profitiert: Angreifer oder Verteidiger. Der Bericht vermutet eher Angreifer, weil sie solche Modelle sofort einsetzen können, während Verteidiger bekannte Schwachstellen erst finden und beheben müssen."
+   ],
+   "quellen": [
+    {
+     "titel": "Deepseek's newest model beat rivals on hacking performance and price – The Decoder",
+     "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer Sicherheitstests selbst durchführt, kann die veröffentlichten Ranking-Ergebnisse als Vergleich zu anderen Modellen heranziehen.",
+    "Privatpersonen können die Kostenangabe pro gelöster Aufgabe als Orientierung nutzen, sollten aber beachten, dass sie aus einem Test stammt.",
+    "Sicherheitsverantwortliche können prüfen, wie schnell eigene Systeme gegen bekannte Schwachstellen gehärtet werden."
+   ],
+   "datum": "2026-12-14",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Gelöste Aufgaben",
+     "wert": "37 von 100"
+    },
+    {
+     "label": "Kosten pro Lösung",
+     "wert": "1,08 $"
+    },
+    {
+     "label": "Geschwindigkeit (Herstellerangabe/Test)",
+     "wert": "228,2 Tokens/s"
+    }
+   ],
+   "signal": "Offene Modelle holen bei Cyber-Fähigkeiten schnell auf und sind deutlich günstiger – laut Bericht spricht das eher für Angreifer.",
+   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+   "linkLabel": "Originalartikel lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Gelöste Hacking-Aufgaben (von 100)",
+    "balken": [
+     {
+      "label": "Flash-1214",
+      "wert": 37,
+      "anzeige": "37"
+     }
+    ]
+   },
+   "id": "deepseek-v4-1-flash-1214-fuhrt-hacking-benchmark-von-blackbo",
+   "hinzugefuegt": "2026-12-16T03:38:02Z"
+  },
   {
    "titel": "AuxGeoWAM: Geometrie als Zusatzaufgabe für Roboter-Policies",
    "kurz": "Ein Forschungsteam der Tsinghua University stellt AuxGeoWAM vor, eine Methode, die Robotermodelle beim Greifen und Platzieren über einen Hilfszweig mit 3D-Geometrie trainiert. Im Betrieb wird dieser Zweig wieder entfernt.",
@@ -29943,8 +30084,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-15T08:00:34Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-16T03:38:02Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-15T08:00:34Z"
  }
 }
