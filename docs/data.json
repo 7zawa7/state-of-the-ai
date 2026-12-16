@@ -5925,6 +5925,128 @@
  ],
  "radar": [
   {
+   "titel": "360°-JEPA: Panoramabilder mit Latent Prediction verbessern",
+   "kurz": "Ein Forschungspapier zeigt, dass vortrainierte visuelle Encoder mit einem einfachen Vorhersageziel an 360°-Panoramen angepasst werden können. Die Methode verbessert Segmentierung und Tiefenschätzung, ohne die Inferenzkosten zu verändern.",
+   "artikel": [
+    "Vortrainierte Bildmodelle wie DINOv3 verlieren laut den Autoren deutlich an Leistung, sobald Panoramen gekippt sind und Objekte am Äquator in die polaren Bereiche der equirectangularen Projektion gestreckt werden. Das Team um Yao Zhang fragt deshalb, ob einfache Vision Transformer (ViTs) allein durch Latent Prediction lernen können, mit 360°-Geometrie umzugehen.",
+    "## Der Kern der Methode",
+    "Bei einer reinen 3D-Rotation auf einer Kugel werden Oberflächen nicht verdeckt und die Tiefe spielt keine Rolle. Jede Blickrichtung behält ihre physikalische Identität, nur ihre Position im 2D-Gitter verändert sich. Das Verfahren nutzt diese exakte Strahlzuordnung. Der Encoder soll Repräsentationen vorhersagen, die ein sogenannter Momentum-Teacher entlang der passenden Strahlen liefert. Das Ziel kann als kontinuierliche Embeddings oder als gelernte Prototypverteilungen formuliert werden. Latent Prediction bedeutet hier, dass das Modell Merkmale im Repräsentationsraum vorhersagt statt Pixel zu rekonstruieren.",
+    "## Was die Autoren berichten",
+    "Laut Paper braucht ein Durchlauf über 85.000 unlabeled Panoramen etwa 1,5 GPU-Stunden und lässt die Inferenzkosten unverändert. Bei DINOv3-L verdoppelt sich nach Angaben der Autoren mehr als die polare semantische Erhaltung, und die Tiefengenauigkeit steigt um über 10 Punkte. Ablationen zeigen, dass vor allem das Vorhersagen bereits sichtbarer Strahlen über gedrehte Frames den Großteil des Gewinns bringt, weil es projektionsbedingte Merkmalsdrift unterdrückt. Über 15 von 16 getesteten Backbones verbesserte sich die Segmentierung bei gedrehten Bildern. Über sechs DINOv3-Größen von 21 Millionen bis 6,7 Milliarden Parameter erreichen die Autoren 54,98 mIoU aufrecht und 54,49 mIoU gedreht.",
+    "## Datensätze und Benchmark",
+    "Mit 360RepBench veröffentlichen die Autoren einen Benchmark, der eingefrorene Repräsentationen über 14 Tracks bewertet. Zusätzlich gibt es PanoEnhance-10K mit 30.000 gepaarten Panoramen für Entrauschen, Entfernen von Regen und Dunst. Die Angaben stammen aus dem Paper und dem Hugging-Face-Beitrag der Autoren und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: 360°-JEPA",
+     "url": "https://huggingface.co/papers/2612.22573"
+    },
+    {
+     "titel": "arXiv: 360°-JEPA",
+     "url": "https://arxiv.org/abs/2612.22573"
+    },
+    {
+     "titel": "Projektseite 360-JEPA",
+     "url": "https://deepcybo-physai.github.io/360-JEPA"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Panoramafotos aus eigenen 360°-Aufnahmen mit vortrainierten Modellen auswerten, sofern Code und Gewichte veröffentlicht werden.",
+    "Die Projektseite und das Paper lesen, um zu verstehen, wie sich gekippte Panoramen auf Bildmodelle auswirken.",
+    "Den Datensatz PanoEnhance-10K für eigene Experimente zu Entrauschen oder Entfernen von Regen nutzen, falls er verfügbar ist."
+   ],
+   "radar": true,
+   "quelle": "arXiv",
+   "datum": "2026-12-14",
+   "kennzahlen": [
+    {
+     "label": "Unlabeled Panoramen (ein Durchlauf)",
+     "wert": "85.000"
+    },
+    {
+     "label": "GPU-Stunden (Herstellerangabe der Autoren)",
+     "wert": "1,5"
+    },
+    {
+     "label": "Parameter Spanne DINOv3",
+     "wert": "21 Mio. bis 6,7 Mrd."
+    },
+    {
+     "label": "mIoU aufrecht / gedreht (Autorenangabe)",
+     "wert": "54,98 / 54,49"
+    }
+   ],
+   "signal": "Ein Vorhersageziel auf Basis von Strahlen könnte vortrainierte Bildmodelle für Panoramen nutzbar machen, ohne spezialisierte Architekturen. Die Ergebnisse stammen von den Autoren selbst und sind noch nicht unabhängig bestätigt.",
+   "link": "https://huggingface.co/papers/2612.22573",
+   "linkLabel": "Hugging Face Paper-Seite",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "mIoU bei gedrehten Panoramen (Autorenangabe)",
+    "balken": [
+     {
+      "label": "Gedreht, ohne Methode (Basis nicht im Material genannt)",
+      "wert": 41.43,
+      "anzeige": "—"
+     },
+     {
+      "label": "Mit 360°-JEPA (DINOv3 größte Variante)",
+      "wert": 54.49,
+      "anzeige": "54,49"
+     }
+    ]
+   },
+   "id": "360-jepa-panoramabilder-mit-latent-prediction-verbessern",
+   "hinzugefuegt": "2026-12-16T14:55:18Z"
+  },
+  {
+   "titel": "JiT-World: Eine Welt, die mitwächst, während man sich darin bewegt",
+   "kurz": "Ein Forschungspapier von Tencent ARC stellt JiT-World vor, ein Weltmodell, bei dem Coding-Agenten 3D-Boxen schreiben und ein Videomodell daraus die Bilder erzeugt. Die Version ist laut Autoren qualitativ noch schwach.",
+   "artikel": [
+    "Das Paper \"Just-in-Time Worlds\" beschreibt eine Welt, die nicht vorab komplett festgelegt wird, sondern dort entsteht, wohin sich der Nutzer bewegt. Neue Bereiche sollen rechtzeitig vor dem Eintreffen des Nutzers bereitstehen, auf Eingaben reagieren und auch außerhalb des Sichtfelds weiterlaufen.",
+    "## Zwei Ansätze, zwei Schwächen",
+    "Videomodelle erzeugen realistische Details, speichern aber keinen expliziten Weltzustand, der Veränderungen dauerhaft festhält. Coding-Agenten können dagegen explizite Welten aufbauen und aktualisieren, kommen aber nicht praktisch dazu, jede Oberfläche und Bewegung in Echtzeit zu modellieren.",
+    "## Boxen statt Meshes",
+    "Ein früherer Ansatz nutzte grobe Meshes oder Tiefenkarten als Zwischenschritt. Die Autoren nennen dabei Probleme: teure Paardaten aus Meshes und echten Videos, fehlende Standards für Detailgrad und schlecht abgegrenzte Proxys sowie zu langsames Erstellen der Meshes. Das JiT-World-Team wechselte deshalb zu einem anderen Zwischenformat: 3D-Boxen. Der Agent legt nur fest, was in der Welt existiert und wo, und baut die Welt abschnittsweise beim Bewegen des Nutzers auf. Beim Erzeugen werden die Boxen unter der Kamera in 2D-Boxen projiziert und dem Videomodell übergeben.",
+    "Laut Paper lassen sich so Trainingsdaten aus echten Videos gewinnen, statt teurer Paare aus ungetexturierten Meshes. Erscheinung, geometrische Feinheiten und Bewegung übernimmt das Videomodell. Eine Box hat eine klar definierte Grenze, sodass das Modell nicht raten muss, was es übernehmen oder verändern soll. Beim Streaming senken Boxen laut Autoren Token-Kosten und Latenz deutlich.",
+    "## Grenzen",
+    "Die Autoren schreiben, das Modell skaliere ihrer Einschätzung nach gut. Mit begrenzten Ressourcen fällt die Qualität der aktuellen Version aber noch zurück; ein späteres Neutraining auf Basis von Wan ist möglich. Die Arbeit sehe sich selbst als Baseline für neue Spielparadigmen, nicht als fertiges Produkt. Die Leistungsangaben stammen von den Autoren selbst; unabhängige Tests liegen nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.22951"
+    },
+    {
+     "titel": "JiT-World Projektseite",
+     "url": "https://volcverse.github.io/JiT-World/"
+    },
+    {
+     "titel": "JiT-World Code (GitHub)",
+     "url": "https://github.com/TencentARC/JiT-World"
+    }
+   ],
+   "demo": "game",
+   "machen": [
+    "Den Code auf GitHub ansehen, um zu verstehen, wie Agent und Videomodell zusammenspielen.",
+    "Die Projektseite mit Beispielen durchsehen, um die aktuelle Qualität einzuschätzen.",
+    "Das Modell von Hugging Face herunterladen, sofern man mit Videomodellen experimentieren möchte."
+   ],
+   "vorschau": {
+    "szene": "sandbox",
+    "titel": "JiT-World"
+   },
+   "tag": "Weltmodell",
+   "quelle": "Hugging Face",
+   "datum": "2025-12-30",
+   "kennzahlen": [],
+   "signal": "Agent-Boxen als Zwischenschicht zwischen Coding-Agent und Videomodell: Das Paper nennt Vorteile bei Trainingsdaten, Token-Kosten und Latenz, gibt aber selbst zu, dass die Qualität noch hinterherhinkt. Alle Leistungsangaben sind Herstellerangaben der Autoren von Tencent ARC.",
+   "link": "https://huggingface.co/papers/2612.22951",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "jit-world-eine-welt-die-mitwachst-wahrend-man-sich-darin-bew",
+   "hinzugefuegt": "2026-12-16T14:55:18Z"
+  },
+  {
    "titel": "DeepSeek V4.1 Flash 1214 führt Hacking-Benchmark von Blackbox Arena an",
    "kurz": "Laut Blackbox Arena löst das offene Modell DeepSeek V4.1 Flash 1214 die meisten von 100 Hacking-Aufgaben und ist zugleich das günstigste der getesteten Modelle. Die Ergebnisse stammen aus einer Fachpresse-Meldung und Herstellerangaben zu Kosten und Geschwindigkeit.",
    "artikel": [
@@ -22669,6 +22791,70 @@
  ],
  "projekte": [
   {
+   "titel": "openpilot 1.0: Fahrassistenz lernt Lenken, Gas und Bremsen aus einem Modell",
+   "kurz": "Der Open-Source-Fahrassistent openpilot ist laut Hersteller comma.ai in Version 1.0 erschienen. Steuerung von Lenkung, Gas und Bremse kommt erstmals aus einem einzigen, Ende-zu-Ende trainierten Fahrmodell.",
+   "artikel": [
+    "comma.ai hat openpilot 1.0 vorgestellt, zehn Jahre nach dem Start der Version 0.1 Alpha. Die Software rüstet laut Hersteller die Fahrassistenz in Autos nach, die bereits in der Garage stehen. Dafür wird eine Hardware namens comma four genutzt, die sich nach Herstellerangabe in etwa fünf Minuten an das Auto anschließen lässt.",
+    "## Lernen durch Beobachten",
+    "Ende-zu-Ende bedeutet hier, dass ein neuronales Netz direkt aus Eingangsdaten (Video) die Steuerbefehle ableitet, ohne handgeschriebene Regeln. Laut comma.ai wurde das Modell aus 10 Millionen Minuten menschlichen Fahrens trainiert. Die Trainingsfrage lautet sinngemäß, wie ein Mensch bei einem gegebenen Video lenken und beschleunigen würde. Regeln etwa für Ampeln, Spurhaltung oder langsameres Fahren in Kurven wurden nicht einzeln programmiert; laut Hersteller lernte das System sie selbst.",
+    "## Aufmerksamkeit des Fahrers",
+    "Laut Hersteller kann openpilot bei einem aufmerksamen Fahrer stundenlang fahren, ohne dass die Assistenz abschaltet. Ein kamerabasiertes Überwachungssystem prüft die Aufmerksamkeit. Neu in Version 1.0 ist eine Schlaferkennung, die auch aktiv ist, wenn openpilot nicht eingeschaltet ist.",
+    "## Fahrzeugunterstützung und Offenheit",
+    "Laut Herstellerangabe unterstützt openpilot 335 Fahrzeuge von 26 Marken, darunter Toyota, Hyundai, Ford und Rivian. Das Projekt ist laut comma.ai offen: Forschung, Datensätze und Code sind öffentlich, und die Software darf kostenlos genutzt, geforkt und ausgeliefert werden. Laut Hersteller war openpilot die erste Ende-zu-Ende-Fahrstrategie, die realen Nutzern ausgeliefert wurde: Lenkung 2021, Beschleunigung in der Beta 2022, nun beides in Version 1.0.",
+    "Laut Herstellerangabe erreicht openpilot auf einem Fahrbenchmark von NVIDIA eine Spitzenleistung im Vergleich zu offenen Fahrmodellen wie NVIDIA Alpamayo und Qwen-Drive. Die Angaben stammen vom Hersteller und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Introducing openpilot 1.0 – comma.ai Blog",
+     "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50909348"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Auf einem kompatiblen Auto mit comma four die Fahrassistenz nachrüsten, sofern das Fahrzeug unterstützt wird.",
+    "Den öffentlichen Code und die Forschung von comma.ai studieren oder eine eigene Fork bauen.",
+    "Die Liste unterstützter Fahrzeuge prüfen, bevor man Hardware kauft."
+   ],
+   "vorschau": {
+    "szene": "logo",
+    "titel": "openpilot 1.0"
+   },
+   "tag": "Open Source",
+   "macher": "comma.ai",
+   "branche": "Automobil / autonomes Fahren",
+   "jahr": 2026,
+   "tools": [
+    "openpilot",
+    "comma four"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Unterstützte Fahrzeuge (Herstellerangabe)",
+     "wert": "335 von 26 Marken"
+    },
+    {
+     "label": "Trainingsdaten (Herstellerangabe)",
+     "wert": "10 Mio. Minuten menschliches Fahren"
+    },
+    {
+     "label": "Releases (Herstellerangabe)",
+     "wert": "102"
+    },
+    {
+     "label": "GitHub-Sterne (Herstellerangabe)",
+     "wert": "64k"
+    }
+   ],
+   "link": "https://blog.comma.ai/openpilot1.0/",
+   "linkLabel": "Release-Blog lesen",
+   "id": "openpilot-1-0-fahrassistenz-lernt-lenken-gas-und-bremsen-aus",
+   "hinzugefuegt": "2026-12-16T14:55:18Z"
+  },
+  {
    "titel": "Freefall: Open-Source-Sprach- und Bildschirm-Agent für macOS",
    "kurz": "Freefall ist ein Open-Source-Projekt für macOS, das per Sprache gesteuert wird und den Bildschirm sieht. Es arbeitet mit verschiedenen KI-Modellen und wird auf GitHub als Alternative zu OpenAI Skydive beworben.",
    "artikel": [
@@ -30068,14 +30254,14 @@
    "id": "text"
   },
   {
-   "maximum": "Bis zu 15 Sekunden pro Clip mit Ton und Lippensynchronität. Längere Filme entstehen im Schnitt. Google Genie 4 erzeugt interaktive Welten mit Echtzeit-Änderungen und Audio (nur für zahlende Ultra-Kunden).",
+   "maximum": "Bis zu 15 Sekunden pro Clip mit Ton und Lippensynchronität. Kling 4.5 (Vorschau) erzeugt laut Anbieter Clips von 3 bis 45 Sekunden in einem Durchgang. Google Genie 4 erzeugt interaktive Welten mit Echtzeit-Änderungen und Audio (nur für zahlende Ultra-Kunden).",
    "name": "Video",
    "reihenfolge": 1,
    "status": "mid",
    "statusText": "Kurz: ja",
    "tools": [
     "Gemini Omni 1.2 Flash",
-    "Kling 4.0",
+    "Kling 4.5",
     "Veo 3.1",
     "Seedance 2.x",
     "Runway Gen-4.5"
@@ -30084,8 +30270,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-16T03:38:02Z",
+  "letzterScan": "2026-12-16T14:55:18Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-15T08:00:34Z"
+  "standAktualisiert": "2026-12-16T14:55:18Z"
  }
 }
