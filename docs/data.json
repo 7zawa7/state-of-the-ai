@@ -1,6 +1,51 @@
 {
  "news": [
   {
+   "titel": "Physical Intelligence stellt Robotermodell π1 vor: Aufgaben von fast sieben Minuten",
+   "kurz": "Das Robotik-Startup Physical Intelligence hat sein neues Modell π1 vorgestellt, das Bewegungsdaten zusammen mit Sprache, Bildern und Video lernt. In internen Tests bewältigte es Aufgaben von knapp sieben Minuten Dauer, der Vorgänger schaffte 39 Sekunden.",
+   "artikel": [
+    "Das Robotik-Startup Physical Intelligence hat ein neues Robotermodell namens π1 vorgestellt. Nach Angaben des Unternehmens ist es das erste Modell dieser Art, das gleichzeitig auf Bewegungen, Sprache, Bilder und Video trainiert wurde.",
+    "## Was das Modell leisten soll",
+    "Die meisten bisherigen Robotik-KI-Systeme beherrschen einzelne Aufgaben, etwa das Falten eines Hemds oder das Schälen von Gemüse. Physical Intelligence will mit π1 längere, mehrstufige Abläufe angehen, zum Beispiel das Auspacken von Einkäufen, das Kochen oder das Zusammenbauen von Kabelbäumen. Ein Foundation Model ist dabei ein großes Basismodell, das für viele unterschiedliche Aufgaben vorab trainiert wird.",
+    "## Die Zahlen",
+    "Laut Herstellerangabe erreichte π1 in internen Tests eine sogenannte Task Horizon von knapp sieben Minuten. Der Begriff beschreibt, wie lange ein System eine Aufgabe am Stück zuverlässig ausführen kann. Der Vorgänger kam dabei auf 39 Sekunden. Da es sich um interne Tests handelt, sind diese Ergebnisse nicht unabhängig überprüft.",
+    "## Offene Frage für die Branche",
+    "Der Artikel wirft die Frage auf, ob ein spezialisiertes Modell wie π1 mit schnellen universellen KI-Agenten konkurrieren kann. Als Beispiel wird OpenAIs Skydive genannt. Eine Antwort darauf gibt der Beitrag nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon (The Decoder)",
+     "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer sich für Robotik interessiert, kann die Entwicklung solcher Modelle verfolgen, da sie zeigen, wohin KI in der echten Welt geht.",
+    "Entwickler könnten prüfen, sobald Zugang verfügbar ist, wie gut sich solche Modelle für eigene Robotikprojekte eignen.",
+    "Privatpersonen haben derzeit keinen direkten Nutzen, da der Artikel kein nutzbares Tool beschreibt."
+   ],
+   "bereich": "Agenten",
+   "datum": "2025-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Task Horizon in Sekunden (interne Tests, Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Vorgänger",
+      "wert": 39,
+      "anzeige": "39 Sek."
+     },
+     {
+      "label": "π1",
+      "wert": 417,
+      "anzeige": "knapp 7 Min."
+     }
+    ]
+   },
+   "id": "physical-intelligence-stellt-robotermodell-1-vor-aufgaben-vo",
+   "hinzugefuegt": "2026-12-17T15:43:10Z"
+  },
+  {
    "titel": "KI kostet in den USA noch keine Jobs, sagt Anthropic",
    "kurz": "Eine Wirtschaftsanalyse von Anthropic sieht die Produktivität in KI-stark betroffenen Branchen deutlich wachsen, während Arbeitslosigkeit und Löhne sich bislang kaum verändern. Verschiebungen zeigen sich aber bei Tätigkeiten, Einstellungen und Studienfächern.",
    "artikel": [
@@ -23251,6 +23296,142 @@
  ],
  "projekte": [
   {
+   "titel": "KI findet ältestes bekanntes Shakespeare-Gerichtsdokument von 1593",
+   "kurz": "Ein Forscher fand mit den KI-Modellen Claude und GPT in der Datenbank Glyph Machina ein bisher unbekanntes Gerichtsdokument aus dem Jahr 1593. Es verschiebt den frühesten bekannten Kontakt zwischen Shakespeare und dem Schauspieler Richard Burbage um eineinhalb Jahre nach vorn.",
+   "artikel": [
+    "Ein Forscher hat mithilfe der KI-Modelle Claude und GPT ein bisher unbekanntes Gerichtsdokument über William Shakespeare aus dem Jahr 1593 gefunden. Die Fundstelle ist die digitale Datenbank Glyph Machina. Die Entdeckung wurde auf der Plattform Res Obscura veröffentlicht.",
+    "## Worum es in dem Dokument geht",
+    "Laut Bericht wurden Shakespeare und der Schauspieler Richard Burbage gemeinsam wegen einer Schuld von 40 Pfund verklagt. Als Grund wird vermutlich die Schließung der Theater wegen der Pest genannt. Mit diesem Fund rückt die früheste bekannte Verbindung zwischen beiden um eineinhalb Jahre nach vorn.",
+    "## Wie die Suche funktionierte",
+    "Glyph Machina legt über alte englische Rechtsakten eine durchsuchbare Texterkennung (OCR, also maschinell ausgelesener Text). Handschriften werden dabei oft verzerrt erkannt, weshalb normale Suchen scheitern. Die KI schrieb eigenen Code, prüfte Hunderte Namensvarianten wie „Scakespere“ und grenzte in einer Stunde 54.132 Zeilen auf 39 Treffer ein. Außerdem übersetzte sie die lateinischen Passagen.",
+    "## Bestätigung und Einordnung",
+    "Forschende und Archivare der UC Berkeley, der Folger Shakespeare Library und des britischen Nationalarchivs bestätigten den Fund. Die KI stieß zudem auf eine Klage aus dem Jahr 1594, die zwei britische Shakespeare-Forscher bereits untersuchten. Der Autor betont, dass KI Datensuchen stark beschleunigt, menschliches Fachwissen aber unersetzlich bleibt."
+   ],
+   "quellen": [
+    {
+     "titel": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records (The Decoder)",
+     "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Historikerinnen und Hobby-Genealogen können digitalisierte Archivbestände mit KI-Hilfe nach Namen und Schreibvarianten durchsuchen lassen.",
+    "Wer mit alten Handschriften arbeitet, sollte Ergebnisse der KI immer von Fachleuten prüfen lassen, da menschliche Expertise laut Bericht unersetzlich bleibt."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Glyph Machina – Suche",
+    "zeilen": [
+     "> Suche: Shakespeare (Namensvarianten)",
+     "✓ 54.132 Zeilen durchsucht",
+     "✓ 39 Treffer in einer Stunde",
+     "● Fund: Gerichtsdokument 1593"
+    ]
+   },
+   "projekte": true,
+   "macher": "Ein nicht namentlich genannter Forscher (Veröffentlichung auf Res Obscura)",
+   "branche": "Geisteswissenschaften / Archivwesen",
+   "jahr": 2026,
+   "tools": [
+    "Claude (Herstellerangabe: Claude Fable 5.2)",
+    "GPT (Herstellerangabe: GPT-Astra)",
+    "Glyph Machina"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Durchsuchte Zeilen",
+     "wert": "54.132"
+    },
+    {
+     "label": "Treffer",
+     "wert": "39"
+    },
+    {
+     "label": "Zeitaufwand",
+     "wert": "ca. 1 Stunde"
+    },
+    {
+     "label": "Verschiebung des frühesten Kontakts",
+     "wert": "eineinhalb Jahre"
+    }
+   ],
+   "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "ki-findet-altestes-bekanntes-shakespeare-gerichtsdokument-vo",
+   "hinzugefuegt": "2026-12-17T15:43:10Z"
+  },
+  {
+   "titel": "Offener deutscher Kurs: „Zhang Gunguns AI-Skill-Tree“ mit 107 Videolektionen",
+   "kurz": "Das Projekt ist ein kostenloser, chinesischsprachiger Einsteigerkurs über KI mit 107 animierten Videolektionen in 8 Lernstufen. Materialien wie Skripte, Untertitel, Übungen und Quellcode sind auf GitHub offen verfügbar.",
+   "artikel": [
+    "Das Repository zarockfat/zhanggungun-ai-course stellt die Lernreihe „Zhang Gungun's AI Skill Tree“ bereit, eine Sammlung von 107 kostenlosen Videolektionen auf Chinesisch. Der Autor ist Zhang Gungun (GitHub-Name @zarockfat). Die Lektionen sind als Animationen gestaltet und dauern insgesamt etwa 3 Stunden und 15 Minuten.",
+    "## Aufbau des Kurses",
+    "Der Kurs gliedert sich in acht Stufen. Sie beginnen mit dem Verständnis von KI (Folgen 1 bis 10) und führen über den Umgang mit KI-Werkzeugen und Prompt Engineering, also dem gezielten Formulieren von Anweisungen an ein Sprachmodell, zu praktischen Anwendungen. Weitere Stufen behandeln Wissensdatenbanken, Automatisierung, KI-Agenten und schließlich Programmierung sowie Produktentwicklung (Folgen 97 bis 107). Eine Wissensdatenbank ist hier eine Sammlung eigener Dokumente, die einem Modell als Grundlage für Antworten dient.",
+    "## Material und Nutzung",
+    "Zu jeder Lektion gibt es ein Skript und Untertitel. Ab Folge 11 kommen Übungskarten hinzu. Das Repository enthält außerdem den Quellcode der Animationen und des Players. Die Webseite kommt ohne Registrierung aus; der Fortschritt wird nur im jeweiligen Browser gespeichert. Laut Projektangaben wurde die Vertonung mit KI-generierter Stimme erstellt, und die Beispiele sowie Software-Oberflächen sind als didaktische Darstellungen gedacht.",
+    "## Einordnung",
+    "Das Projekt ist nach den Angaben im Repository ein Lernangebot und keine Software-Anwendung im engeren Sinn. Fortgeschrittene Werkzeuge, die im Kurs vorkommen, können eigene Konten oder Entwicklungsumgebungen erfordern. Das Repository steht unter der MIT-Lizenz für den Programmcode; für Kursinhalte und Videos gelten laut README gesonderte Angaben."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: zarockfat/zhanggungun-ai-course",
+     "url": "https://github.com/zarockfat/zhanggungun-ai-course"
+    },
+    {
+     "titel": "Online-Kurs (Webseite des Projekts)",
+     "url": "https://zarockfat.github.io/zhanggungun-ai-course/"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Die Lektionen kostenlos ansehen und sich Schritt für Schritt in KI-Grundlagen einarbeiten.",
+    "Die Übungskarten ab Folge 11 nutzen, um Gelerntes praktisch auszuprobieren.",
+    "Den Quellcode oder die Skripte herunterladen und für eigene Lehrvideos als Vorlage verwenden."
+   ],
+   "vorschau": {
+    "szene": "stadt",
+    "badges": [
+     "107 Folgen",
+     "8 Stufen",
+     "3:15 h"
+    ],
+    "dauer": "3:15"
+   },
+   "tag": "Bildung · Open Source",
+   "macher": "Zhang Gungun (@zarockfat)",
+   "branche": "Bildung / KI-Lernen",
+   "jahr": "",
+   "tools": [
+    "GitHub",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Folgen",
+     "wert": "107"
+    },
+    {
+     "label": "Lernstufen",
+     "wert": "8"
+    },
+    {
+     "label": "Gesamtdauer",
+     "wert": "ca. 3 h 15 min"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "22"
+    }
+   ],
+   "link": "https://github.com/zarockfat/zhanggungun-ai-course",
+   "linkLabel": "Zum Repository",
+   "id": "offener-deutscher-kurs-zhang-gunguns-ai-skill-tree-mit-107-v",
+   "hinzugefuegt": "2026-12-17T15:43:10Z"
+  },
+  {
    "titel": "OpenTV: Open-Source-Alternative zu Higgsfield und LibTV für Kurzdramen",
    "kurz": "OpenTV ist ein Open-Source-Projekt auf GitHub, das KI-gestützte Erstellung von Kurzdramen und Motion Comics mit über 200 Vorlagen ermöglicht. Laut Projektbeschreibung ist es eine Alternative zu den kommerziellen Studios Higgsfield und LibTV.",
    "artikel": [
@@ -30857,7 +31038,7 @@
    "id": "text"
   },
   {
-   "maximum": "Bis zu 15 Sekunden pro Clip mit Ton und Lippensynchronität. Kling 4.5 (Vorschau) erzeugt laut Anbieter Clips von 3 bis 45 Sekunden in einem Durchgang. Google Genie 4 erzeugt interaktive Welten mit Echtzeit-Änderungen und Audio (nur für zahlende Ultra-Kunden).",
+   "maximum": "Bis zu 45 Sekunden pro Clip mit Ton und Lippensynchronität (Kling 4.5, Vorschau, laut Anbieter). PixVerse-Omni soll 90-Sekunden-Clips nativ in 2K erzeugen (laut Hersteller); Google Genie 4 erzeugt interaktive Welten mit Audio (nur für Ultra-Kunden).",
    "name": "Video",
    "reihenfolge": 1,
    "status": "mid",
@@ -30873,8 +31054,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-17T08:55:19Z",
+  "letzterScan": "2026-12-17T15:43:10Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-16T14:55:18Z"
+  "standAktualisiert": "2026-12-17T15:43:10Z"
  }
 }
