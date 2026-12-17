@@ -6137,6 +6137,213 @@
  ],
  "radar": [
   {
+   "titel": "StreamDuo: Zwei Lehrer-Modelle sollen Videoverständnis mit Gedächtnis und Echtzeit verbinden",
+   "kurz": "Forschende stellen StreamDuo vor, ein Verfahren für Streaming-Videoverständnis, bei dem ein Modell Vergangenes erinnert, ohne die Gegenwart aus den Augen zu verlieren. Laut Paper-Seite erreicht die 8B-Variante 74,51 % auf OVO-Bench und 83,31 % auf StreamingBench.",
+   "artikel": [
+    "Streaming-Videoverständnis bedeutet, dass ein multimodales großes Sprachmodell (MLLM) Fragen zu einem endlosen Videostrom beantworten soll, und zwar mit einem festen Speicherbudget. Viele Ansätze komprimieren und durchsuchen dafür frühere Bilder. Eine einfache Vergleichsbasis, die nur die letzten Frames verwendet, kann jedoch mit solchen aufwendigen Gedächtnissystemen mithalten. Das stellt den Nutzen des historischen Gedächtnisses infrage.",
+    "## Ein Konflikt zwischen Vergangenheit und Gegenwart",
+    "Die Autorinnen und Autoren beschreiben einen grundsätzlichen Zielkonflikt: Wird der visuelle Verlauf behalten, verbessert sich das Erinnern an lang Zurückliegendes, gleichzeitig stört dies aber die Wahrnehmung in Echtzeit. Kompakte Bildbeschreibungen (Captions) fassen vergangene Ereignisse knapp zusammen, ohne die Aufmerksamkeit zu verwässern. Rohe Bilder der letzten Momente bewahren dagegen feine visuelle Details für die aktuelle Wahrnehmung.",
+    "## So funktioniert StreamDuo",
+    "StreamDuo arbeitet mit zwei Sichtweisen auf privilegierte Information. Ein „History-Lehrer“ stützt sich auf kompakte Beschreibungen und ist auf das Erinnern spezialisiert. Ein „Realtime-Lehrer“ nutzt die jüngsten Frames und ist auf die Wahrnehmung der Gegenwart ausgerichtet. Mit On-Policy-Selbstdistillation (ein Verfahren, bei dem das Modell aus den Ausgaben seiner eigenen aktuellen Version lernt) werden beide Anleitungen in ein einziges Schüler-Modell übertragen. Dabei entscheidet ein evidenzbasiertes Routing, welcher Lehrer im jeweiligen Fall maßgeblich ist.",
+    "## Ergebnisse und Einordnung",
+    "Laut den Angaben der Autorinnen und Autoren übertrifft StreamDuo die stärksten Vergleichsverfahren mit reinen Recent-Frame-Ansätzen, Streaming-Gedächtnismodellen und Online-Video-Agenten auf OVO-Bench und StreamingBench deutlich. Die 8B-Version erreicht dort 74,51 % beziehungsweise 83,31 %. Diese Werte sind Herstellerangaben der Forschenden und noch nicht unabhängig geprüft. Veröffentlicht werden laut Seite der Code, Modelle mit 4B und 8B Parametern sowie 56.081 Trainingsfragen mit Lehrer-Zuordnung."
+   ],
+   "quellen": [
+    {
+     "titel": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation (arXiv / Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.26075"
+    },
+    {
+     "titel": "StreamDuo Projektseite",
+     "url": "https://polyu-vclab.github.io/StreamDuo-page/"
+    },
+    {
+     "titel": "StreamDuo GitHub-Repository",
+     "url": "https://github.com/PolyU-VCLab/StreamDuo"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer an Videoanalyse forscht, kann Code und Trainingsdaten von StreamDuo nutzen, um die Ergebnisse nachzuvollziehen.",
+    "Entwicklerinnen und Entwickler können die veröffentlichten 4B- und 8B-Modelle als Ausgangspunkt für eigene Experimente mit Videofragen testen.",
+    "Interessierte können die Projektseite lesen, um zu verstehen, warum Vergangenheit und Gegenwart im Modell gegeneinander arbeiten können."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "StreamDuo-8B auf den Benchmarks (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "OVO-Bench",
+      "wert": 74.51,
+      "anzeige": "74,51 %"
+     },
+     {
+      "label": "StreamingBench",
+      "wert": 83.31,
+      "anzeige": "83,31 %"
+     }
+    ]
+   },
+   "tag": "Streaming-Video",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-16",
+   "kennzahlen": [
+    {
+     "label": "StreamDuo-8B, OVO-Bench (Herstellerangabe)",
+     "wert": "74,51 %"
+    },
+    {
+     "label": "StreamDuo-8B, StreamingBench (Herstellerangabe)",
+     "wert": "83,31 %"
+    },
+    {
+     "label": "Veröffentlichte Trainingsfragen",
+     "wert": "56.081"
+    },
+    {
+     "label": "Modellgrößen",
+     "wert": "4B und 8B"
+    }
+   ],
+   "signal": "Ein Gedächtnis hilft nur, wenn es die Wahrnehmung der Gegenwart nicht stört. StreamDuo trennt beides über zwei Lehrer-Sichtweisen.",
+   "link": "https://huggingface.co/papers/2612.26075",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "streamduo-zwei-lehrer-modelle-sollen-videoverstandnis-mit-ge",
+   "hinzugefuegt": "2026-12-17T23:29:10Z"
+  },
+  {
+   "titel": "Lorikeet: Ein Modell für Panorama-Fotografie, -Wahrnehmung und -Bearbeitung",
+   "kurz": "Lorikeet ist ein multimodales Modell, das nach Angaben der Autoren 13 Aufgaben aus dem Panorama-Bereich in einem einzigen Framework vereint. Es kann direkt mit unverbundenen Dual-Fisheye-Aufnahmen von Consumer-Kameras arbeiten.",
+   "artikel": [
+    "Consumer-Kameras mit zwei Fisheye-Objektiven machen Panoramaaufnahmen einfach. Bisherige Abläufe verlangen aber meist, dass die Bilder zuerst zusammengesetzt (gestitcht) werden, bevor getrennte Modelle sie weiterverarbeiten. Diese Modelle müssen dabei jeweils selbst mit typischen Panorama-Eigenschaften umgehen, etwa der horizontalen Durchgängigkeit und der geometrischen Verzerrung.",
+    "Einige Panoramamodelle decken zwar mehrere Aufgaben ab, arbeiten aber mit bereits zusammengesetzten Equirectangular-Projektionen (ERP), also flachen Karten eines 360-Grad-Bildes. Das Zusammensetzen der Dual-Fisheye-Aufnahmen bleibt dabei ein eigener Schritt, und die Aufgabenvielfalt ist begrenzt.",
+    "## Ansatz",
+    "Lorikeet löst Panoramaaufgaben über promptgesteuerte Generierung auf einer ERP-Leinwand. Für Sprachaufgaben erzeugt es textuelle Beschreibungen, die über verschiedene Blickrichtungen hinweg konsistent bleiben sollen. Laut Abstract funktionieren alle Aufgaben und beide Eingabeformate im selben Framework, ohne aufgabenspezifische Ausgabeköpfe oder Adapter.",
+    "Die Autoren haben außerdem einen Datensatz für gemeinsames Training mehrerer Aufgaben erstellt. Nach ihren Angaben liegt die Leistung auf eigenem Testset und öffentlichen Benchmarks auf dem Niveau spezialisierter Modelle. Code, Modell und Datensatz sollen veröffentlicht werden.",
+    "Hinweis: Alle Leistungsangaben stammen aus der Selbstdarstellung der Autoren und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.26249"
+    },
+    {
+     "titel": "Projektseite",
+     "url": "https://oceanwzy.github.io/Lorikeet/"
+    },
+    {
+     "titel": "GitHub-Repository",
+     "url": "https://github.com/iuiuJaon/Lorikeet"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Aus Aufnahmen einer Dual-Fisheye-Kamera ohne manuelles Zusammensetzen ein Panorama erzeugen, sobald Code und Modell veröffentlicht sind.",
+    "Panoramabilder per Textanweisung gezielt bearbeiten, sofern das Modell in dieser Form verfügbar wird.",
+    "Den angekündigten Code und Datensatz nutzen, um eigene Panorama-Workflows zu testen."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-16",
+   "kennzahlen": [
+    {
+     "label": "Vereinte Aufgaben",
+     "wert": "13"
+    },
+    {
+     "label": "Upvotes auf Hugging Face",
+     "wert": "14"
+    },
+    {
+     "label": "GitHub-Sterne (Stand Quelle)",
+     "wert": "38"
+    }
+   ],
+   "signal": "Ein Modell statt getrennter Werkzeuge für Stitching, Wahrnehmung und Bearbeitung von 360-Grad-Bildern, inklusive unverbundener Dual-Fisheye-Eingaben. Die Leistungsangaben stammen von den Autoren.",
+   "link": "https://huggingface.co/papers/2612.26249",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "lorikeet-ein-modell-fur-panorama-fotografie-wahrnehmung-und-",
+   "hinzugefuegt": "2026-12-17T23:29:10Z"
+  },
+  {
+   "titel": "AuraWorld: Agent baut und verbessert Code-Welten selbst",
+   "kurz": "AuraWorld ist ein Agent-Rahmenwerk, in dem Coding-Agenten eine Welt als ausführbaren Code schreiben und den Renderer dafür schrittweise verbessern. Laut Paper-Seite übertrifft es bestehende Modelle in mehreren von LLM-Evaluatoren bewerteten Kennzahlen.",
+   "artikel": [
+    "## Worum es geht",
+    "Bei code-getriebenen Weltmodellen schreibt ein Coding-Agent eine Welt als ausführbares Programm. Grobe Proxy-Videos aus diesem Programm dienen einem Video-Diffusionsmodell als Vorlage, das daraus realistischere Bilder rendert. AuraWorld setzt den Agenten genau in die Mitte dieses Prozesses: Er soll die Welt beobachten, überarbeiten und dem gewünschten Design treuer machen.",
+    "## Ablauf",
+    "Ausgehend von einem einzigen Referenzbild baut der Agent zunächst eine ausführbare Welt mit geprüften Aufgaben-Proxys. Danach trainiert er einen leichtgewichtigen, weltspezifischen Adapter über mehrere Runden. In jeder Runde erzeugt der aktuelle Renderer Paare aus Proxy und Video, die ein Reviewer und ein Proposer prüfen und reparieren. So entsteht ein Trainingsdatensatz. Schwächen aus der jeweiligen Runde bestimmen, welche schwierigeren Aufgaben folgen.",
+    "## Ergebnisse laut Autoren",
+    "Die Autoren geben an, dass ihre Werte mit LLM-Evaluatoren gemessen wurden. Gegenüber drei code-getriebenen Basismodellen soll AuraWorld im Mittel 14,55 Punkte mehr bei der Steuerungstreue und 8,04 Punkte mehr im Gesamtscore erreichen. Gegenüber LingBot-World 2.0 nennen sie ein Plus von 10,69 Punkten im Gesamtscore bei interaktiven Videomodellen. Nach Runde 2 soll der Renderer 14,65 Punkte mehr Steuerungstreue haben als das vortrainierte H3. Dies sind Herstellerangaben der Autoren und nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Das Projekt steht als Paper auf arXiv und Hugging Face, Code liegt laut Seite auf GitHub. Die Seite nennt 33 Upvotes und 45 GitHub-Sterne. Eine praktische Nutzung für Privatpersonen ist aus dem Material nicht ersichtlich; es handelt sich um Forschung."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: AuraWorld",
+     "url": "https://huggingface.co/papers/2612.26709"
+    },
+    {
+     "titel": "Projektseite AuraWorld",
+     "url": "https://auraworld-project.github.io/"
+    },
+    {
+     "titel": "GitHub: NoizAI/AuraWorld",
+     "url": "https://github.com/NoizAI/AuraWorld"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Die Forschungsarbeit und den Code auf GitHub lesen, um den Ansatz nachzuvollziehen.",
+    "Die Projektseite mit Videobeispielen ansehen, um die Ergebnisse einzuschätzen.",
+    "Das Konzept auf eigene Welt-Experimente mit Coding-Agenten übertragen, sofern der Code dafür genutzt werden kann."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-16",
+   "kennzahlen": [
+    {
+     "label": "Steuerungstreue gegenüber Code-Baselines (Mittel, Herstellerangabe)",
+     "wert": "+14,55 Punkte"
+    },
+    {
+     "label": "Gesamtscore gegenüber Code-Baselines (Mittel, Herstellerangabe)",
+     "wert": "+8,04 Punkte"
+    },
+    {
+     "label": "Gesamtscore gegenüber LingBot-World 2.0 (Herstellerangabe)",
+     "wert": "+10,69 Punkte"
+    },
+    {
+     "label": "Steuerungstreue nach Runde 2 gegenüber H3 (Herstellerangabe)",
+     "wert": "+14,65 Punkte"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "45"
+    }
+   ],
+   "signal": "Ein Agent übernimmt nicht nur das Schreiben, sondern auch das Prüfen und Nachbessern seiner eigenen Welt-Renderings. Die Zahlen stammen von den Autoren und beruhen auf LLM-Evaluatoren.",
+   "link": "https://huggingface.co/papers/2612.26709",
+   "linkLabel": "Paper auf Hugging Face",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Gesamtscore-Plus gegenüber LingBot-World 2.0 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "LingBot-World 2.0",
+      "wert": 0,
+      "anzeige": "Basis"
+     },
+     {
+      "label": "AuraWorld",
+      "wert": 10.69,
+      "anzeige": "+10,69 Punkte"
+     }
+    ]
+   },
+   "id": "auraworld-agent-baut-und-verbessert-code-welten-selbst",
+   "hinzugefuegt": "2026-12-17T23:29:10Z"
+  },
+  {
    "titel": "PixVerse-Omni: Videomodell soll 90-Sekunden-Clips in 2K erzeugen",
    "kurz": "Der Hersteller PixVerse stellt PixVerse-Omni vor, ein Modell, das laut eigener Angabe als erstes Videomodell 90-Sekunden-Videos nativ in 2K erzeugen kann. Text, Bilder und Videoreferenzen werden über eine einzige Architektur verarbeitet.",
    "artikel": [
@@ -31084,8 +31291,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-17T20:00:08Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-17T23:29:10Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-17T15:43:10Z"
  }
 }
