@@ -1,6 +1,36 @@
 {
  "news": [
   {
+   "titel": "Anthropic veröffentlicht hunderte KI-generierte Biologie-Hypothesen",
+   "kurz": "Anthropic stellt im Programm „Claude Conjectures“ hunderte von KI-Agenten erzeugte Hypothesen aus der Biologie zur Verfügung und lobt 120.000 US-Dollar Preisgeld für Forschende aus, die sie überprüfen. Die Idee wird als Test dafür gesehen, ob Sprachmodelle eigenständig sinnvolle Forschung anstoßen können.",
+   "artikel": [
+    "Anthropic hat im Rahmen seines Programms „Claude Conjectures“ hunderte Hypothesen aus der Biologie veröffentlicht, die von KI-Agenten erstellt wurden. Forschende sollen diese Ideen testen; dafür sind insgesamt 120.000 US-Dollar Preisgeld ausgelobt. Die Vorschläge reichen laut Bericht von ungewöhnlichen Merkmalen bei Korallen über eine mögliche neue Aminosäure bis zu neuen Ansätzen für die Genbearbeitung.",
+    "## Wie die Agenten arbeiten",
+    "Die KI-Agenten durchsuchen wissenschaftliche Fachartikel und öffentlich verfügbare Rohdaten. Dabei analysieren sie DNA-Abschnitte von bis zu 64.000 Buchstaben Länge und vergleichen die dreidimensionalen Strukturen von Proteinen. Anthropic behauptet, die Agenten könnten Forschungsideen selbstständig entwickeln und in jeder Phase des Forschungsprozesses mitwirken. Laut Anthropic handelt es sich dabei um eine Herstellerangabe, die nicht unabhängig geprüft ist.",
+    "## Skepsis und Einordnung",
+    "Kritiker verweisen häufig darauf, dass KI kaum eigenständige Ideen liefere. Modelle griffen vor allem auf ihre Trainingsdaten zurück und kombinierten bestehende Ansätze neu. Die von Anthropic zitierten Wissenschaftler äußern sich optimistischer: KI könne übersehene Muster in großen Datensätzen finden und Fragen zu Organismen aufwerfen, die bisher kaum untersucht sind. Nicht jede Hypothese sei überraschend, und die zugrunde liegenden Mechanismen müssten im Labor bestätigt werden.",
+    "Der Stanford-Bioingenieur Michael Fischbach sieht in den Hypothesen einen neuen Partner für Wissenschaftler. Die Biologin Amy Herbert von der University of Chicago betont, dass sich die Planung und Durchführung von Experimenten vorerst nicht ändere. Anders als in der Mathematik erfordere das Testen biologischer Hypothesen aufwendige Laborarbeit.",
+    "## Anthropic geht tiefer in die Biowissenschaften",
+    "Anthropic hatte bereits zuvor Schritte im Gesundheits- und Biologiebereich unternommen. Im Januar 2026 startete das Unternehmen „Claude for Healthcare“, das laut Anthropic HIPAA-konform sei; HIPAA ist ein US-Datenschutzstandard für Gesundheitsdaten. Im August 2026 nutzte Anthropic Claude nach eigenen Angaben, um die Proteinentwicklung für Medikamente zu automatisieren, wobei das Modell offene Werkzeuge wie AlphaFold orchestrierte. Zudem baut das Unternehmen in der Region San Francisco ein eigenes Biologielabor, in dem Claude Roboter weitgehend ohne menschliche Eingriffe steuern soll."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic publishes hundreds of AI-generated biology hypotheses – The Decoder",
+     "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Forschende mit Laborzugang können die veröffentlichten Hypothesen prüfen und sich um das Preisgeld bewerben.",
+    "Interessierte können verfolgen, wie sich KI-gestützte Forschung in der Biologie entwickelt.",
+    "Wer selbst mit Daten arbeitet, kann prüfen, ob ähnliche KI-Agenten auf eigene Fragestellungen angewendet werden könnten."
+   ],
+   "bereich": "Agenten",
+   "datum": "2026-09-22",
+   "id": "anthropic-veroffentlicht-hunderte-ki-generierte-biologie-hyp",
+   "hinzugefuegt": "2026-12-17T20:00:08Z"
+  },
+  {
    "titel": "Physical Intelligence stellt Robotermodell π1 vor: Aufgaben von fast sieben Minuten",
    "kurz": "Das Robotik-Startup Physical Intelligence hat sein neues Modell π1 vorgestellt, das Bewegungsdaten zusammen mit Sprache, Bildern und Video lernt. In internen Tests bewältigte es Aufgaben von knapp sieben Minuten Dauer, der Vorgänger schaffte 39 Sekunden.",
    "artikel": [
@@ -31054,8 +31084,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-17T15:43:10Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-17T20:00:08Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-17T15:43:10Z"
  }
 }
