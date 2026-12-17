@@ -1,6 +1,54 @@
 {
  "news": [
   {
+   "titel": "KI kostet in den USA noch keine Jobs, sagt Anthropic",
+   "kurz": "Eine Wirtschaftsanalyse von Anthropic sieht die Produktivität in KI-stark betroffenen Branchen deutlich wachsen, während Arbeitslosigkeit und Löhne sich bislang kaum verändern. Verschiebungen zeigen sich aber bei Tätigkeiten, Einstellungen und Studienfächern.",
+   "artikel": [
+    "Vier Jahre nach dem Durchbruch großer Sprachmodelle zeichnet eine neue Wirtschaftsanalyse von Anthropic ein gemischtes Bild. Die Produktivität wächst in Branchen mit hoher KI-Exposition deutlich schneller als im übrigen Markt, Arbeitslosigkeit und Löhne zeigen dagegen kaum Veränderungen.",
+    "## Produktivität steigt stärker",
+    "Für die Analyse kombinierten die Autoren öffentliche US-Wirtschaftsdaten mit eigenen Umfragen und anonymisierten Nutzungsdaten von Claude. Sie gruppierten 63 Branchen und verschiedene Berufe danach, wie oft Menschen Claude für typische Aufgaben dieser Bereiche bereits nutzen. Laut Studie erzeugen Beschäftigte in stark exponierten Branchen wie Datenverarbeitung, Software und Banken heute über 20 Prozent mehr pro Stunde als Ende 2022. In wenig exponierten Branchen wie Transport und Einzelhandel sind es nur 3 Prozent. Anthropic betont, dass KI wahrscheinlich nicht der einzige Grund für diese Lücke ist. Homeoffice lasse sich als Erklärung ausschließen, da der Anteil der Heimarbeitenden seit 2021 stabil geblieben oder gesunken sei.",
+    "Vorsichtig schätzt Anthropic, dass KI seit 2025 0,3 bis 1 Prozentpunkt zum jährlichen US-Produktivitätswachstum beigetragen hat. Eine direkte Hochrechnung aus den Branchenunterschieden würde dagegen 4,4 Prozentpunkte ergeben, was deutlich mehr ist als Zeitersparnis-Angaben der Beschäftigten oder Unternehmensumfragen nahelegen.",
+    "## Arbeitsmarkt bisher ohne klaren KI-Effekt",
+    "Die US-Arbeitslosenquote liegt laut offiziellen Daten bei 4,0 Prozent. Seit dem Ende der Pandemie hat sich der Abstand zwischen stark und schwach exponierten Berufen weder bei der Arbeitslosigkeit noch bei den realen Löhnen verändert. Nur bei jungen Hochschulabsolventen aus stark exponierten Fächern deuten einige Studien auf einen schwächeren Arbeitsmarkt hin. Anthropic führt das unter anderem darauf zurück, dass KI bislang vor allem einzelne Aufgaben übernimmt und nicht ganze Berufe.",
+    "In einer Umfrage unter rund 650 Beschäftigten im April und Oktober 2026 stieg der Anteil derer, die KI einen großen Produktivitätsgewinn zuschreiben, in stark exponierten Berufen von 73 auf 84 Prozent. Im Schnitt schätzten die Befragten im Oktober, dass KI 44 Prozent ihrer Aufgaben komplett allein erledigen könnte, im April waren es 36 Prozent. Rund 10 Prozent glaubten, ihren eigenen Job innerhalb von zwölf Monaten zu verlieren, bei den Kolleginnen und Kollegen auf Nachwuchsebene sahen 34 Prozent dieses Risiko.",
+    "## Verschiebungen bei Tätigkeiten und Studienwahl",
+    "In Interviews mit 58 Firmenkunden zeigte sich, dass KI eher klar abgrenzbare Teilaufgaben ersetzt, die sich leicht auslagern lassen, als komplexe Rollen. Einige Unternehmen hatten Verträge mit Dienstleistern im Ausland etwa im Kundenservice bereits reduziert. Außerhalb von IT, Recht und Bildung nutzen Beschäftigte Claude häufiger für Software- und Programmieraufgaben als für ihr Kerngeschäft. Im Vertrieb entfielen 34 Prozent der arbeitsbezogenen Gespräche auf technische Aufgaben, nur 6 Prozent auf Vertriebsarbeit selbst. Anthropic weist darauf hin, dass nur private Konten ausgewertet wurden.",
+    "Auch bei der Studienwahl zeigt sich ein Wandel: Laut Daten des National Student Clearinghouse sind die Einschreibungen in Informatik und verwandten Fächern an vierjährigen US-Hochschulen seit dem Höchststand 2024 um fast 20 Prozent gesunken, nachdem sie zwischen 2017 und 2024 um 54 Prozent gewachsen waren. Gleichzeitig stiegen die Zahlen in Gesundheit und Ingenieurwesen."
+   ],
+   "quellen": [
+    {
+     "titel": "AI isn't killing US jobs yet, Anthropic says (The Decoder)",
+     "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer im Beruf mit KI arbeitet, kann prüfen, welche eigenen Teilaufgaben sich an Claude delegieren lassen.",
+    "Wer über Studienwahl nachdenkt, findet in den Daten einen Hinweis darauf, wie Hochschul-Einschreibungen auf Jobaussichten reagieren.",
+    "Wer die Analyse vertiefen will, kann laut Artikel die monatlich veröffentlichten Economic-Index-Daten von Anthropic auf Hugging Face herunterladen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Produktivitätsgewinn pro Stunde seit Ende 2022",
+    "balken": [
+     {
+      "label": "Wenig exponiert (Transport, Einzelhandel)",
+      "wert": 3,
+      "anzeige": "+3 %"
+     },
+     {
+      "label": "Stark exponiert (Daten, Software, Banken)",
+      "wert": 20,
+      "anzeige": "+20 %"
+     }
+    ]
+   },
+   "bereich": "Text",
+   "datum": "2026-10-01",
+   "id": "ki-kostet-in-den-usa-noch-keine-jobs-sagt-anthropic",
+   "hinzugefuegt": "2026-12-17T08:55:19Z"
+  },
+  {
    "titel": "Google DeepMind stellt Gemini Titanium für Cyberabwehr vor",
    "kurz": "Google DeepMind hat Gemini Titanium vorgestellt, ein auf Cybersicherheit spezialisiertes KI-Modell. Laut Google fanden fünf Sicherheitsforscher damit in 48 Stunden über 100 bisher unbekannte Schwachstellen, und der Zugang ist vorerst auf geprüfte Organisationen beschränkt.",
    "artikel": [
@@ -6013,6 +6061,79 @@
   }
  ],
  "radar": [
+  {
+   "titel": "PixVerse-Omni: Videomodell soll 90-Sekunden-Clips in 2K erzeugen",
+   "kurz": "Der Hersteller PixVerse stellt PixVerse-Omni vor, ein Modell, das laut eigener Angabe als erstes Videomodell 90-Sekunden-Videos nativ in 2K erzeugen kann. Text, Bilder und Videoreferenzen werden über eine einzige Architektur verarbeitet.",
+   "artikel": [
+    "PixVerse-Omni ist ein Forschungspapier mit Vorstellung eines Videomodells vom Hersteller PixVerse. Nach Angaben der Autoren ist es das erste Videomodell, das 90-Sekunden-Videos nativ in 2K erzeugt. Eine einzige Architektur übernimmt Erzeugung und Bearbeitung aus Text, Bildern und gemischten Referenzen, ohne dass für jede Aufgabe ein eigenes Spezialmodell angesteuert wird.",
+    "## Technik",
+    "Für sehr lange Videokontexte mit über einer Million Tokens kommt laut Papier eine sogenannte Sparse Attention zum Einsatz, also eine Aufmerksamkeitsberechnung, bei der nur ausgewählte Tokens miteinander Informationen austauschen. Zusätzlich wählt Pix-MoE für jedes visuelle Token passende Experten aus; Mixture-of-Experts bedeutet, dass nur ein Teil des Netzes pro Eingabe aktiv rechnet. Ein Zwei-Zweig-Design soll lokale Details und globale Kohärenz gleichzeitig erhalten, bei bis zu 99 % Attention-Sparsity.",
+    "Die Autoren geben an, dass die Inferenz-Pipeline mit hardwarenahen Sparse-Kerneln und NVFP4-Experten arbeitet, also einem reduzierten Zahlenformat. Laut Herstellerangabe sinkt der Rechenaufwand im Betrieb dadurch um etwa 60 % gegenüber der Vollpräzisions-Basislinie, bei gehaltener Audiovisuell-Qualität.",
+    "## Steuerung",
+    "Nach Angaben des Herstellers unterstützt das Modell bis zu 40 Einstellungen mit zeitlicher Steuerung im Sub-Sekunden-Bereich. Als Referenzen akzeptiert es bis zu 30 Bilder, 5 Videoclips und 5 Audioclips. Auch gesprochene Sprache in mehreren Sprachen und Textdarstellung im Bild werden genannt.",
+    "## Bewertung",
+    "Laut Papier liegt PixVerse V7, unter dem das Modell gelistet ist, am 15. Dezember in den Artificial-Analysis-Ranglisten in beiden Text-zu-Video-Kategorien auf Platz eins. Eine eigene Bewertungsmethode namens V-Pitfalls soll physikalische Plausibilität und Ereignisabfolgen prüfen; hier gibt es laut Angabe ebenfalls die besten Werte. Diese Ergebnisse stammen aus den Angaben der Autoren und sind unabhängig nicht geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation (Hugging Face)",
+     "url": "https://huggingface.co/papers/2612.25958"
+    },
+    {
+     "titel": "PixVerse-Omni Projektseite",
+     "url": "https://pixverse.ai/en/blog/pixverse-omni-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generation/"
+    },
+    {
+     "titel": "GitHub: DAGroup-PKU/PixVerse-Omni",
+     "url": "https://github.com/DAGroup-PKU/PixVerse-Omni"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Mehrere Referenzbilder und kurze Clips kombinieren, um Figuren oder Produkte über eine längere Szene konsistent zu halten.",
+    "Einen Storyboard-Text mit mehreren Einstellungen schreiben und das Modell die Abfolge in einem Durchgang erzeugen lassen.",
+    "Eigene Musik- oder Sprachaufnahmen als Audioreferenz hinzufügen, um Ton und Video zusammen zu gestalten."
+   ],
+   "ausprobieren": {
+    "prompt": "Eine Kaffeerösterei am Morgen: Nahaufnahme von frischen Bohnen, dann ein Barista, der einen Espresso einschenkt, Kamerafahrt durch das Café, Sprecherstimme auf Deutsch.",
+    "tool": "PixVerse",
+    "url": "https://pixverse.ai/"
+   },
+   "vorschau": {
+    "szene": "schnitt",
+    "titel": "90 s · 2K · bis 40 Einstellungen"
+   },
+   "tag": "Forschung",
+   "quelle": "arXiv",
+   "datum": "2026-12-16",
+   "kennzahlen": [
+    {
+     "label": "Videolänge (Herstellerangabe)",
+     "wert": "90 Sekunden"
+    },
+    {
+     "label": "Auflösung (Herstellerangabe)",
+     "wert": "2K"
+    },
+    {
+     "label": "Einstellungen (Herstellerangabe)",
+     "wert": "bis 40"
+    },
+    {
+     "label": "Referenzen (Herstellerangabe)",
+     "wert": "30 Bilder, 5 Videos, 5 Audios"
+    },
+    {
+     "label": "Rechenkosten (Herstellerangabe)",
+     "wert": "ca. 60 % weniger"
+    }
+   ],
+   "signal": "Laut Autoren ein Modell für Text-, Bild- und Multimodal-Eingaben ohne getrennte Spezialmodelle; die Ranglistenplätze sind Herstellerangaben.",
+   "link": "https://huggingface.co/papers/2612.25958",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "pixverse-omni-videomodell-soll-90-sekunden-clips-in-2k-erzeu",
+   "hinzugefuegt": "2026-12-17T08:55:19Z"
+  },
   {
    "titel": "ChatGPT und Claude behalten persönliche Daten oft trotz Vergessen-Bitte",
    "kurz": "Ein neuer Test zeigt, dass ChatGPT und Claude vergessene persönliche Daten in späteren Chats wieder verwenden. Das Problem liegt laut Quelle eher an der Speicherung und dem Abruf von Erinnerungen als am Modell selbst.",
@@ -23130,6 +23251,83 @@
  ],
  "projekte": [
   {
+   "titel": "OpenTV: Open-Source-Alternative zu Higgsfield und LibTV für Kurzdramen",
+   "kurz": "OpenTV ist ein Open-Source-Projekt auf GitHub, das KI-gestützte Erstellung von Kurzdramen und Motion Comics mit über 200 Vorlagen ermöglicht. Laut Projektbeschreibung ist es eine Alternative zu den kommerziellen Studios Higgsfield und LibTV.",
+   "artikel": [
+    "## Was ist OpenTV?",
+    "OpenTV ist ein Open-Source-Projekt auf GitHub, das sich als lokale Alternative zu den kommerziellen Plattformen Higgsfield und LibTV versteht. Laut Projektbeschreibung richtet es sich an die Produktion von Kurzdramen (Short Dramas) und Motion Comics, also animierten Comic-Geschichten. Das Repository hatte zum Zeitpunkt des Auszugs 732 Sterne.",
+    "## Vorlagen und Workflows",
+    "Nach Angaben des Projekts stehen mehr als 210 Vorlagen für Kurzdramen, Motion Comics, Lip-Sync-Werbung und A/B-Tests bereit. Die Vorlagen lassen sich laut Beschreibung mit wenigen Klicks anpassen, etwa Besetzung, Kunststil, Stimmen und Sprachen.",
+    "## Anbindung an Coding-Agenten",
+    "OpenTV soll mit mehr als 20 Coding-Agenten zusammenarbeiten, darunter Claude Code, Codex und DeepSeek. Die Werkzeuge werden über sogenannte MCP-Tools angebunden; MCP (Model Context Protocol) ist ein Standard, über den KI-Assistenten externe Werkzeuge nutzen können. Laut Projekt stehen 41 solcher Tools bereit.",
+    "## Modelle und Kosten",
+    "Herstellerangaben des Projekts zufolge lassen sich lokale Modelle ohne Kosten und andere Modelle zu etwa einem Zehntel der Produktionskosten einsetzen. Das Projekt nennt außerdem Modelle wie MiniMax H3, HappyWan und MAGI-2 für Bild- und Videoerzeugung. Diese Angaben stammen vom Projekt selbst und sind nicht unabhängig geprüft.",
+    "## Verteilung",
+    "Laut Projektseite eignen sich die erzeugten Dramen für Plattformen wie ReelShort, DramaBox, PineDrama, Hongguo und TikTok. Auch Untertitel und Synchronisationen in mehreren Sprachen werden genannt. Eine Garantie für Reichweite oder Umsatz gibt das Material nicht.",
+    "## Installation",
+    "Laut Anleitung gibt es eine Desktop-App für macOS, Windows und Linux sowie den Weg über den Quellcode mit Node.js und FFmpeg. Ein Zugang ist über BYOK (eigener API-Schlüssel) ohne Anmeldung möglich."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub – nexu-io/opentv",
+     "url": "https://github.com/nexu-io/opentv"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Eigene Kurzdrama-Ideen mit den mitgelieferten Vorlagen als Ausgangspunkt umsetzen.",
+    "Mit einem vorhandenen Coding-Agenten wie Claude Code Videoprojekte steuern.",
+    "Ein Storyboard in mehrere Sprachen vertonen und mit Untertiteln exportieren."
+   ],
+   "macher": "nexu-io (GitHub-Organisation)",
+   "branche": "KI-Video / Kurzdramen",
+   "jahr": "",
+   "tools": [
+    "Claude Code",
+    "Codex",
+    "DeepSeek",
+    "FFmpeg",
+    "MCP"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "732"
+    },
+    {
+     "label": "Vorlagen",
+     "wert": "210+"
+    },
+    {
+     "label": "MCP-Tools",
+     "wert": "41"
+    },
+    {
+     "label": "Coding-Agenten",
+     "wert": "20+ (Herstellerangabe)"
+    }
+   ],
+   "link": "https://github.com/nexu-io/opentv",
+   "linkLabel": "Zum Repository auf GitHub",
+   "ausprobieren": {
+    "prompt": "Use OpenTV MCP tools and opentv://skills/short-drama to create a 9:16 cyberpunk mystery short drama with locked character & style consistency.",
+    "tool": "OpenTV",
+    "url": "https://github.com/nexu-io/opentv"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "opentv setup",
+    "zeilen": [
+     "> npm run setup -- --host codex",
+     "✓ Host konfiguriert",
+     "✓ Skills installiert",
+     "● MCP-Handshake prüfen: npm run mcp:check"
+    ]
+   },
+   "id": "opentv-open-source-alternative-zu-higgsfield-und-libtv-fur-k",
+   "hinzugefuegt": "2026-12-17T08:55:19Z"
+  },
+  {
    "titel": "OpenDesign TV: Open-Source-Studio für KI-Kurzdramen und Motion Comics",
    "kurz": "OpenDesign TV ist ein quelloffenes, lokal laufendes Werkzeug zum Erstellen von Kurzdramen und Motion Comics mit KI. Laut Projektseite bietet es über 200 Vorlagen, die sich per Klick anpassen lassen.",
    "artikel": [
@@ -30675,8 +30873,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-17T02:44:07Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-17T08:55:19Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-16T14:55:18Z"
  }
 }
