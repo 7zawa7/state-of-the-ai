@@ -6137,6 +6137,87 @@
  ],
  "radar": [
   {
+   "titel": "Mistral 5 Nano Preview: 95,2 Mrd. Parameter, nur 6,7 Mrd. aktiv",
+   "kurz": "Mistral stellt mit dem Preview-Modell „Mistral 5 Nano“ (Teil der NemoChonk-Familie) ein offenes Mixture-of-Experts-Modell vor, das laut Hersteller auf einer einzelnen GPU laufen soll. Die Angaben stammen vom Hersteller und von Artificial Analysis.",
+   "artikel": [
+    "Mistral hat auf Hugging Face das Preview-Modell „Mistral 5 Nano“ aus der NemoChonk-Familie veröffentlicht. Laut Herstellerangabe handelt es sich um ein Mixture-of-Experts-Modell (MoE, also ein Modell, bei dem pro Anfrage nur ein Teil der Experten-Netzwerke rechnet) mit 95,2 Mrd. Parameter insgesamt und 6,7 Mrd. aktiven Parametern.",
+    "## Technische Eckdaten",
+    "Herstellerangaben zufolge genügt eine einzelne GPU vom Typ H100 oder H200 (FP8) für den Betrieb. Das Kontextfenster umfasst 1 Mio. Tokens, die Präzision ist MXFP4. Das Modell verarbeitet Text und Bilder als Eingabe und gibt Text aus. Der Reasoning-Aufwand lässt sich pro Anfrage auf Low, High oder Max stellen, Standard ist High.",
+    "## Benchmarks laut Artificial Analysis",
+    "In dem von Artificial Analysis veröffentlichten Intelligence Index v5.0.2 erreicht das Modell bei Max-Einstellung 35,7 Punkte. Die verglichenen Modelle Inkling 2 Small (30,7), Qwen4 35B A3B (24,7) und Qwen3.8-Flash-Next (28,2) liegen darunter. Im Coding Agent Index erzielt Nano 31,1 Punkte; das größere GLM-5.3-Flash kommt auf 36,8. Im Cyber Index v1 (vorläufig) liegt Nano bei 64,4, GLM-5.3-Flash bei 49,9. Für Inkling 2 Small und die beiden Qwen-Modelle hat Artificial Analysis dort noch keine Werte veröffentlicht.",
+    "## Einordnung",
+    "Die Angaben stammen größtenteils vom Hersteller und wurden von Artificial Analysis erhoben. Mistral empfiehlt das eigene vLLM-Fork als Inferenzweg, das Repository gilt dabei als Referenzimplementierung. Laut Modellkarte ist das Modell nicht für medizinische Diagnosen oder Rechtsberatung ohne menschliche Prüfung gedacht. Die Lizenz ist eine „Mistral 5 Ecosystem Open-Weight License“."
+   ],
+   "quellen": [
+    {
+     "titel": "mistralai/NemoChonk-Nano-95B-A7B-Preview auf Hugging Face",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Entwickler können das Modell laut Hersteller lokal auf einer einzelnen H100 oder H200 betreiben und feinabstimmen.",
+    "Wer lange Dokumente oder Agenten-Sitzungen verarbeitet, kann das 1-Mio.-Token-Kontextfenster nutzen.",
+    "Mit dem Reasoning-Regler lässt sich pro Anfrage zwischen schneller Antwort (Low) und gründlicherem Denken (Max) wählen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Intelligence Index (Artificial Analysis v5.0.2)",
+    "balken": [
+     {
+      "label": "Qwen4 35B A3B",
+      "wert": 24.7,
+      "anzeige": "24,7"
+     },
+     {
+      "label": "Qwen3.8-Flash-Next",
+      "wert": 28.2,
+      "anzeige": "28,2"
+     },
+     {
+      "label": "Inkling 2 Small",
+      "wert": 30.7,
+      "anzeige": "30,7"
+     },
+     {
+      "label": "Mistral 5 Nano (Max)",
+      "wert": 35.7,
+      "anzeige": "35,7"
+     }
+    ]
+   },
+   "tag": "Open Weights",
+   "quelle": "Hugging Face",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Parameter gesamt",
+     "wert": "95,2 Mrd. (Herstellerangabe)"
+    },
+    {
+     "label": "Aktive Parameter",
+     "wert": "6,7 Mrd. (Herstellerangabe)"
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1 Mio. Tokens (Herstellerangabe)"
+    },
+    {
+     "label": "Hardware",
+     "wert": "1x H100 oder 1x H200 (FP8) (Herstellerangabe)"
+    },
+    {
+     "label": "Intelligence Index",
+     "wert": "35,7 (Artificial Analysis)"
+    }
+   ],
+   "signal": "Trending auf Hugging Face mit 859 Likes. Die Angaben zu Leistung und Hardware stammen größtenteils vom Hersteller; die Benchmarks sind von Artificial Analysis erhoben, wobei der Cyber Index nur vorläufig ist.",
+   "link": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "linkLabel": "Modellseite ansehen",
+   "id": "mistral-5-nano-preview-95-2-mrd-parameter-nur-6-7-mrd-aktiv",
+   "hinzugefuegt": "2026-12-18T02:38:11Z"
+  },
+  {
    "titel": "StreamDuo: Zwei Lehrer-Modelle sollen Videoverständnis mit Gedächtnis und Echtzeit verbinden",
    "kurz": "Forschende stellen StreamDuo vor, ein Verfahren für Streaming-Videoverständnis, bei dem ein Modell Vergangenes erinnert, ohne die Gegenwart aus den Augen zu verlieren. Laut Paper-Seite erreicht die 8B-Variante 74,51 % auf OVO-Bench und 83,31 % auf StreamingBench.",
    "artikel": [
@@ -23533,6 +23614,171 @@
  ],
  "projekte": [
   {
+   "titel": "Broken Sky: Ein MMO, das mit KI-Agenten gebaut wurde",
+   "kurz": "World of Oldcraft: The Broken Sky ist ein Online-MMO in Unreal Engine 5.9, dessen Entwicklung laut Autor größtenteils von KI-Agenten getragen wurde. Der Quellcode ist auf GitHub offen zugänglich und kann gespielt, durchsucht und erweitert werden.",
+   "artikel": [
+    "Das Projekt „World of Oldcraft: The Broken Sky“ ist ein Online-MMO, das in der Unreal Engine 5.9 entsteht. Laut Projektseite wurde es mit KI-Agenten gebaut. Der Code liegt öffentlich auf GitHub, die Lizenz des Codes ist MIT.",
+    "## Spielwelt und Umfang",
+    "Der Spieler erwacht im Bauerndorf Dawnglade am Rand eines Risses. Die Projektseite nennt 37 Quests von Stufe 1 bis 10, sechs Völker und fünf Klassen sowie 56 Waffen und Rüstungsteile. Es gibt einen dedizierten Multiplayer-Server mit Gruppen, Chat und Gilden; alleine spielen ist ebenfalls möglich.",
+    "## Entwicklung mit Agenten",
+    "Laut Autor entstand eine erste Version in etwa acht Tagen nahezu allein durch einen KI-Agenten, bei rund 12,66 Milliarden Tokens. Eine zweite Version wurde danach mit mehreren Agenten überarbeitet, die nach Angaben des Autors rund um die Uhr Fehler behoben. Die Projektseite nennt für die zweite Version 49,5 Milliarden Tokens. Diese Zahlen sind Herstellerangaben des Autors und nicht unabhängig überprüft.",
+    "Ein Token ist eine kleine Texteinheit, nach der KI-Modelle abgerechnet werden. Laut Projektseite standen den Tokens der ersten Version API-Preise von etwa 6.528 Dollar gegenüber, bei der zweiten Version etwa 22.000 Dollar. Auch diese Angaben stammen vom Autor selbst.",
+    "## Arbeitsweise",
+    "Ein Spieler meldet ein Problem mit Screenshot. Ein Agent macht daraus eine Aufgabe mit Schritten, ein zweiter Agent setzt sie in einer eigenen Projektkopie um. Ein weiteres Modell prüft Code und Bilder, am Ende entscheidet eine Person. Eine Datei namens AGENTS.md beschreibt den Aufbau des Projekts für Coding-Agenten.",
+    "## Mitmachen",
+    "Der Autor lädt zu Pull Requests ein. Für den Einstieg werden kleine Aufgaben wie das Korrigieren eines Questhinweises oder das Verbessern einer Übersetzung genannt. Der Autor bittet darum, größere Ideen vorab als Issue zu melden."
+   ],
+   "quellen": [
+    {
+     "titel": "witnesstodark/broken-sky auf GitHub",
+     "url": "https://github.com/witnesstodark/broken-sky"
+    },
+    {
+     "titel": "The Broken Sky auf itch.io",
+     "url": "https://witnesstodark.itch.io/the-broken-sky"
+    }
+   ],
+   "demo": "game",
+   "machen": [
+    "Das Spiel auf itch.io kostenlos ausprobieren, sofern dort verfügbar, und Fehler mit Ort und Video melden.",
+    "Eine kleine Aufgabe wie einen Questhinweis oder eine Übersetzung über einen Pull Request verbessern.",
+    "Den Quellcode mit einem Coding-Agenten lesen und eigene Änderungen für das eigene Projekt testen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Tokens laut Projektseite (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Version 1",
+      "wert": 12.66,
+      "anzeige": "12,66 Mrd."
+     },
+     {
+      "label": "Version 2",
+      "wert": 49.5,
+      "anzeige": "49,5 Mrd."
+     }
+    ]
+   },
+   "tag": "Spiel · KI-Agenten",
+   "macher": "Stefan Vaskevich",
+   "branche": "Spiele / Open Source",
+   "jahr": 2026,
+   "tools": [
+    "Unreal Engine 5.9",
+    "Claude",
+    "Codex",
+    "Blender",
+    "Tripo",
+    "Higgsfield"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "191"
+    },
+    {
+     "label": "Quests",
+     "wert": "37"
+    },
+    {
+     "label": "Völker / Klassen",
+     "wert": "6 / 5"
+    },
+    {
+     "label": "Waffen und Rüstungen",
+     "wert": "56"
+    }
+   ],
+   "link": "https://github.com/witnesstodark/broken-sky",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "broken-sky-ein-mmo-das-mit-ki-agenten-gebaut-wurde",
+   "hinzugefuegt": "2026-12-18T02:38:11Z"
+  },
+  {
+   "titel": "NanoSkydive: Ein minimaler Desktop-Agent aus rund 900 Zeilen Python",
+   "kurz": "NanoSkydive ist ein kleines Open-Source-Projekt auf GitHub, das zwei fertige Vision-Modelle in einer kurzen Schleife verbindet, um Desktop, Webseiten oder einen Roboterarm zu steuern. Es ist eine nachgebaute, abgespeckte Version von OpenAI Skydive.",
+   "artikel": [
+    "NanoSkydive ist eine schlanke Nachbildung von Skydive, einer Funktion, die OpenAI laut Projekttext am 14.12.2026 in der ChatGPT-Mac-App gestartet hat. Man beschreibt, was man möchte, und ein Vision-Modell, das den Bildschirm betrachtet, klickt, tippt und navigiert. Das Projekt läuft unter macOS und Linux.",
+    "## Aufbau",
+    "Der Kern besteht aus etwa 900 Zeilen Python in den Dateien nano.py und desktop.py. Es gibt keine eigene App und nichts wird trainiert. Die Autoren nennen Freefall als ersten offenen Skydive-Klon, der laut Angabe rund 21.000 Zeilen Python und Swift umfasst.",
+    "Zwei fertige Vision-Modelle laufen hinter einem OpenAI-kompatiblen Streaming-Endpunkt. Das Entscheidungsmodell erhält einen Screenshot und liefert Befehle wie Klick- oder Tippaktionen. Das Anweisungsmodell prüft das Ergebnis und entscheidet, ob die Aufgabe erledigt ist oder der nächste Schritt geplant wird. Jede Zeile der Antwort wird ausgeführt, sobald sie geschrieben wird.",
+    "## Herstellerangaben",
+    "Laut Projekttext liegt die erste Aktion nach etwa 1 bis 1,5 Sekunden vor, und eine Anfrage an eine echte App kostet laut Angabe ungefähr 0,01 bis 0,02 US-Dollar im Standard-Prioritätstarif. Diese Werte stammen aus den Angaben der Autoren und wurden hier nicht unabhängig geprüft.",
+    "Sicherheit: Ohne den Schalter --live sendet das Programm einen Screenshot an das Modell, zeigt die geplanten Aktionen nur an und sendet keine Eingaben. Unter macOS braucht das Terminal die Rechte für Bildschirmaufnahme und Bedienungshilfen. Unter Linux startet run_x.sh eine eigene virtuelle Anzeige, sodass der eigene Desktop unberührt bleibt. Wayland-Sitzungen können laut Projekt nicht direkt gesteuert werden.",
+    "## Umgebungen",
+    "Eine Umgebung ist eine kleine Python-Klasse mit observe() für den Blick und act() für die Ausführung. So laufen Desktop, Browser (headless Chrome) und ein Roboterarm in MuJoCo unter derselben Schleife. Im Projekt sind Demos für einen Mac-Kalender, Safari und einen Roboterarm enthalten."
+   ],
+   "quellen": [
+    {
+     "titel": "TianyuCodings/NanoSkydive auf GitHub",
+     "url": "https://github.com/TianyuCodings/NanoSkydive"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Mit dem Befehl --env playground lässt sich das Projekt ohne Risiko für den eigenen Desktop in einer abgeschotteten Webseite ausprobieren.",
+    "Wer einen Mac oder Linux-Rechner hat, kann mit --live eine einzelne App wie den Taschenrechner steuern lassen, wobei nur deren Fenster gesehen und bedient wird.",
+    "Wer Lust auf eigene Experimente hat, kann nach dem Muster einer kurzen Klasse eine eigene Umgebung bauen."
+   ],
+   "ausprobieren": {
+    "prompt": "uv run nano.py --env playground --set scene=calc --set 'goal={\"result\": 84}' \"what is 12 times 7? use the calculator\"",
+    "tool": "NanoSkydive",
+    "url": "https://github.com/TianyuCodings/NanoSkydive"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "nano.py",
+    "zeilen": [
+     "> what is 12 times 7? use the calculator",
+     "● Status: Entscheidungsmodell aktiv",
+     "✓ Erfolg: Ergebnis 84 erreicht",
+     "⚠ Warnung: ohne --live werden keine Eingaben gesendet"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "TianyuCodings",
+   "branche": "Open-Source-Software / KI-Agenten",
+   "jahr": 2026,
+   "tools": [
+    "Python",
+    "uv",
+    "OpenRouter",
+    "mss",
+    "pynput",
+    "xdotool",
+    "Xvfb",
+    "MuJoCo",
+    "headless Chrome"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "143 ★"
+    },
+    {
+     "label": "Kerncode",
+     "wert": "ca. 900 Zeilen Python"
+    },
+    {
+     "label": "Vergleich Freefall",
+     "wert": "ca. 21.000 Zeilen Python und Swift"
+    },
+    {
+     "label": "Erste Aktion (Herstellerangabe)",
+     "wert": "ca. 1–1,5 s"
+    },
+    {
+     "label": "Kosten pro Anfrage (Herstellerangabe)",
+     "wert": "ca. 0,01–0,02 $"
+    }
+   ],
+   "link": "https://github.com/TianyuCodings/NanoSkydive",
+   "linkLabel": "Zum Projekt auf GitHub",
+   "id": "nanoskydive-ein-minimaler-desktop-agent-aus-rund-900-zeilen-",
+   "hinzugefuegt": "2026-12-18T02:38:11Z"
+  },
+  {
    "titel": "KI findet ältestes bekanntes Shakespeare-Gerichtsdokument von 1593",
    "kurz": "Ein Forscher fand mit den KI-Modellen Claude und GPT in der Datenbank Glyph Machina ein bisher unbekanntes Gerichtsdokument aus dem Jahr 1593. Es verschiebt den frühesten bekannten Kontakt zwischen Shakespeare und dem Schauspieler Richard Burbage um eineinhalb Jahre nach vorn.",
    "artikel": [
@@ -31291,7 +31537,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-17T23:29:10Z",
+  "letzterScan": "2026-12-18T02:38:11Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-17T15:43:10Z"
  }
