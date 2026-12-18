@@ -1,6 +1,53 @@
 {
  "news": [
   {
+   "titel": "Google stellt Gemini Helium vor: schnelles, günstiges Modell für Alltagsarbeit und Agenten",
+   "kurz": "Google hat Gemini Helium weltweit gestartet, ein schnelles und günstiges KI-Modell für Routineaufgaben, Programmierung und parallel arbeitende Agenten. Laut Herstellerangaben erreicht es bei höchster Denkstufe den Wert von Claude Opus 5.5 im Artificial Analysis Intelligence Index zu etwa einem Drittel der Kosten.",
+   "artikel": [
+    "Google hat das neue Modell Gemini Helium weltweit veröffentlicht. Es ist für Routineabläufe und Softwareentwicklung gedacht und kann als Subagent parallel zu anderen KI-Agenten arbeiten. Außerdem ist Helium das Standardmodell des neuen Gemini-Agenten. Das Kontextfenster umfasst 1 Million Tokens. Tokens sind die kleinen Texteinheiten, in denen Modelle rechnen und abgerechnet werden.",
+    "## Preis und Leistung",
+    "Laut Google kostet Helium 1,50 US-Dollar pro Million Eingabe-Tokens und 7,50 US-Dollar pro Million Ausgabe-Tokens. Pro Token ist es damit genauso teuer wie das kurz zuvor vorgestellte Gemini 4 Hydrogen, das Google als langsamer und teurer einordnet. Die Denkstufe steuert, wie lange das Modell vor einer Antwort nachdenkt. Auf der Standardstufe erreicht Helium laut Herstellerangaben den Wert, den Hydrogen auf höchster Stufe erreicht, und braucht dafür gut 40 Prozent weniger Ausgabe-Tokens.",
+    "Im Artificial Analysis Intelligence Index v5.1 erreicht Helium auf höchster Stufe 55 Punkte und liegt damit gleichauf mit Claude Opus 5.5. Pro Aufgabe kostet es laut dem Index 3,80 US-Dollar statt 11,99 US-Dollar. GPT-6.2 Sol ist mit 1,14 US-Dollar pro Aufgabe noch günstiger, erreicht dort aber 54 Punkte.",
+    "## Programmierung und Agenten",
+    "Google positioniert Helium für Softwareentwicklung und Werkzeugaufrufe, die auf großen Modellen zu langsam oder zu teuer wären. Im Code Arena: WebDev erreicht es laut Google 1.755 Punkte, Hydrogen 1.699. Beim SWE-sweep, der Fehlersuche in ganzen Softwareprojekten misst, kommt Helium auf 9,1 Prozent gegenüber 5,3 Prozent bei Hydrogen. In der Kommandozeile von Google Antigravity steigt der Wert mit parallelen Subagenten auf 18,9 Prozent, Hydrogen erreicht 13,5 Prozent.",
+    "## Benchmarks und Schwächen",
+    "Bei langen Eingaben zwischen 256.000 und 1 Million Tokens legt Helium im GraphWalks-Test von 58,5 auf 86,8 Prozent zu. Auf dem Agents' Last Exam erreicht es 74,3 Prozent, Hydrogen 67,3 Prozent. Beim AA-Omniscience-Test steigt die Halluzinationsrate auf höchster Stufe dagegen von 8 auf 18 Prozent. Laut den Testautoren spiegeln diese Werte nicht zwingend den Alltag wider.",
+    "Alle genannten Ergebnisse sind Herstellerangaben von Google bzw. Messungen des Artificial Analysis Index und können sich bei unabhängigen Tests anders darstellen."
+   ],
+   "quellen": [
+    {
+     "titel": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents – The Decoder",
+     "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Entwickler können Helium für Code-Änderungen und Routineaufgaben über die API testen, die Google als günstigere Option anbietet.",
+    "Wer lange Dokumente hat, kann prüfen, ob das große Kontextfenster von 1 Million Tokens für Zusammenfassungen oder Querprüfungen reicht.",
+    "Privatpersonen können den Gemini-Agenten ausprobieren, dessen Standardmodell Helium ist."
+   ],
+   "bereich": "Text",
+   "datum": "2026-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Ergebnis Artificial Analysis Index v5.1 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Gemini 4 Hydrogen",
+      "wert": 50,
+      "anzeige": "50 Punkte"
+     },
+     {
+      "label": "Gemini Helium",
+      "wert": 55,
+      "anzeige": "55 Punkte"
+     }
+    ]
+   },
+   "id": "google-stellt-gemini-helium-vor-schnelles-gunstiges-modell-f",
+   "hinzugefuegt": "2026-12-18T23:30:20Z"
+  },
+  {
    "titel": "Microsoft zieht Frist für quantensichere Verschlüsselung auf Ende 2027 vor",
    "kurz": "Microsoft will kritische Produkte und Dienste bis Ende 2027 auf stärkere, quantensichere Verschlüsselung umstellen, statt wie geplant 2029. Als Grund nennt der Konzern neue Erkenntnisse führender KI-Labore, wonach KI neue Angriffe auf heutige Verschlüsselung finden könnte.",
    "artikel": [
@@ -6242,6 +6289,130 @@
   }
  ],
  "radar": [
+  {
+   "titel": "PopAct: Open-Source-Studio für 3D-Produktvideos mit KI-Agenten",
+   "kurz": "PopAct ist ein Open-Source-Studio, in dem KI-Agenten über MCP eine erste Schnittfassung von 3D-Produktvideos entwerfen. Die Kamera lässt sich danach von Hand feinjustieren, und die 3D-Vorschau dient als Referenz für KI-Videomodelle.",
+   "artikel": [
+    "PopAct ist ein Open-Source-Projekt von manycore-research auf GitHub, das derzeit 16 Sterne hat. Es handelt sich um ein 3D-Produktvideo-Studio: Man lädt ein 3D-Modell im Format .glb, und MCP-kompatible Coding-Agenten wie Claude Code, Codex oder WorkBuddy entwerfen die erste Fassung der Einstellungen.",
+    "## Kamera von Hand nachjustieren",
+    "Wenn eine Einstellung nicht passt, lässt sich die Kamera direkt im 3D-Viewport verschieben oder das Timing anpassen. Anschließend kann der Agent im selben Chat weiterarbeiten und dabei genau die gesetzte Einstellung übernehmen, während andere Einstellungen unverändert bleiben.",
+    "## Keine Videogenerierung im eigentlichen Sinn",
+    "Die Projektbeschreibung betont, dass PopAct kein Videogenerierungsmodell ist. Die 3D-Vorschau wird stattdessen als Referenz in ein Videomodell wie Seedance eingespeist, wenn Beleuchtung oder Look gestaltet werden sollen. Als MCP (Model Context Protocol) gilt eine Schnittstelle, über die KI-Agenten Werkzeuge der Anwendung steuern können.",
+    "## Export und Betrieb",
+    "Laut Dokumentation rendert das Programm lokal stille H.264-Videos als MP4 oder MOV in 480p, 720p oder 1080p bei 30 fps sowie PNG-Einzelbilder. Ebenfalls exportierbar sind .o3studio-Projektpakete und ein .glb für Blender, C4D, Unity oder Rhino. Die Kernfunktionen laufen laut Angabe lokal und ohne Login. Optionale Generierungs-APIs von Drittanbietern werden direkt über den jeweiligen Anbieter abgerechnet.",
+    "## Hinweise zur Installation",
+    "Die Desktop-App ist laut Projektseite für macOS (Apple Silicon und Intel) und Windows x64 verfügbar. Die Hersteller geben an, dass das macOS-Build nicht von Apple notarisiert ist und die Windows-Installer unsigniert sind, weshalb Sicherheitswarnungen beim ersten Start auftreten können."
+   ],
+   "quellen": [
+    {
+     "titel": "PopAct auf GitHub",
+     "url": "https://github.com/manycore-research/PopAct"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Ein eigenes .glb-Produktmodell laden und per Agent eine erste Kameraeinstellung entwerfen lassen.",
+    "Kamerawinkel und Timing im Viewport von Hand korrigieren, ohne die ganze Szene neu zu erzeugen.",
+    "Die 3D-Vorschau als Referenz für ein KI-Videomodell exportieren, um Beleuchtung oder Look zu gestalten."
+   ],
+   "vorschau": {
+    "szene": "logo",
+    "titel": "PopAct"
+   },
+   "quelle": "GitHub",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "16"
+    },
+    {
+     "label": "Maximale Dateigröße .glb",
+     "wert": "500 MiB"
+    },
+    {
+     "label": "Exportauflösungen",
+     "wert": "480p, 720p, 1080p bei 30 fps"
+    }
+   ],
+   "signal": "Ein kleines Open-Source-Projekt, das 3D-Produktvisualisierung mit KI-Agenten über MCP verbindet. Die Angaben stammen vom Projekt selbst und sind nicht unabhängig geprüft.",
+   "link": "https://github.com/manycore-research/PopAct",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "popact-open-source-studio-fur-3d-produktvideos-mit-ki-agente",
+   "hinzugefuegt": "2026-12-18T23:30:20Z"
+  },
+  {
+   "titel": "SceneCompiler: Räumliches Schlussfolgern in Videos mit weniger Tokens",
+   "kurz": "Das Forschungsprojekt SceneCompiler beantwortet Fragen zu räumlichen Beziehungen in Videos, indem es nur die für die Frage nötigen Teile der Szene als einfaches 3D-Modell aufbaut. Laut Quelle erreicht es bessere Genauigkeit als die direkte Videoauswertung bei etwa einem Drittel der Inferenzkosten.",
+   "artikel": [
+    "## Worum es geht",
+    "Viele Sprachmodelle mit Bildverarbeitung können Fragen zu Videos beantworten, bei räumlichen Fragen wie Abständen oder Lagen von Objekten ist das aber aufwendig. Die Informationen verteilen sich über viele Blickwinkel und Zeitpunkte. Ein Modell muss die passenden Beobachtungen finden und in ein gemeinsames Bezugssystem bringen. Wenn es das ganze Video verarbeitet, verbraucht es viele Tokens, obwohl viele Einzelbilder kaum neue räumliche Information liefern.",
+    "## Der Ansatz",
+    "SceneCompiler arbeitet ohne zusätzliches Training. Zu einer Frage wählt das System einige wenige Bilder aus, die die relevanten Objekte und ihre Umgebung zeigen. Daraus baut es eine vereinfachte, ausführbare 3D-Szene. Diese rendert es aus Perspektiven, die die gefragte Beziehung sichtbar machen, und gibt die Renderings an ein Vision-Language-Modell (VLM), also ein Modell, das Bilder und Text gemeinsam verarbeitet.",
+    "## Ergebnisse laut Paper",
+    "Die Autoren testen mit GPT-, Gemini- und Qwen-Modellen auf den Benchmarks ReVSI und MMSI-Video-Bench. Nach Angaben der Autoren liegt die Genauigkeit über der direkten Videoauswertung, bei rund einem Drittel der Gesamtkosten der Inferenz. Gegenüber den stärksten getesteten trainingsfreien Methoden erreicht das Verfahren laut Paper ähnliche oder höhere Genauigkeit bei einem Bruchteil der Kosten.",
+    "## Einordnung",
+    "Die Zahlen stammen aus dem Paper der Autoren und sind nicht unabhängig geprüft. Das Projekt steht auf Hugging Face mit 18 Upvotes; auf GitHub hat das Repository laut Seite 17 Sterne. Die auf der Projektseite genannte Angabe „sechstel der gewichteten Tokenkosten“ ist eine Herstellerangabe der Autoren und wird hier nur als solche wiedergegeben."
+   ],
+   "quellen": [
+    {
+     "titel": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos (arXiv 2612.26210)",
+     "url": "https://huggingface.co/papers/2612.26210"
+    },
+    {
+     "titel": "Projektseite SceneCompiler",
+     "url": "https://visionary-laboratory.github.io/SceneCompiler/"
+    },
+    {
+     "titel": "GitHub: Visionary-Laboratory/SceneCompiler",
+     "url": "https://github.com/Visionary-Laboratory/SceneCompiler"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Forschende können das Verfahren mit dem veröffentlichten Code auf eigene Videofragen zu räumlichen Beziehungen testen.",
+    "Entwickler von Video-KI können prüfen, ob eine gezielte Auswahl weniger Bilder die Token-Kosten senken kann.",
+    "Privatpersonen haben aus dem Eintrag allein keinen direkten Nutzen, da das Projekt ein Forschungscode ist."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Kosten der Inferenz (laut Paper, relativ)",
+    "balken": [
+     {
+      "label": "Direkte Videoauswertung",
+      "wert": 3,
+      "anzeige": "3x"
+     },
+     {
+      "label": "SceneCompiler",
+      "wert": 1,
+      "anzeige": "1x (ca. 1/3)"
+     }
+    ]
+   },
+   "tag": "Forschung",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-18",
+   "kennzahlen": [
+    {
+     "label": "Kosten gegenüber direkter Videoauswertung (laut Paper)",
+     "wert": "ca. 1/3"
+    },
+    {
+     "label": "Upvotes auf Hugging Face",
+     "wert": "18"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "17"
+    }
+   ],
+   "signal": "Trainingsfreie Methode, die Tokenkosten für räumliches Videoverständnis laut Autoren deutlich senkt; Ergebnisse sind Eigenangaben des Papers.",
+   "link": "https://huggingface.co/papers/2612.26210",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "scenecompiler-raumliches-schlussfolgern-in-videos-mit-wenige",
+   "hinzugefuegt": "2026-12-18T23:30:20Z"
+  },
   {
    "titel": "Mistral 5 Flash Preview: Open-Weight-Modell mit 422 Mrd. Parametern für Agenten und Coding",
    "kurz": "Mistral hat mit „Mistral 5 Flash Preview“ (Teil der NemoChonk-Familie) ein Mixture-of-Experts-Modell auf Hugging Face veröffentlicht. Laut Hersteller liegt der Fokus auf agentischen und Coding-Aufgaben.",
@@ -32021,7 +32192,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-18T19:59:01Z",
+  "letzterScan": "2026-12-18T23:30:20Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-18T19:59:01Z"
  }
