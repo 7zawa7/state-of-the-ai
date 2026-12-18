@@ -6194,6 +6194,76 @@
  ],
  "radar": [
   {
+   "titel": "Recurva: Werkzeug für rekursive Selbstverbesserung von KI",
+   "kurz": "Ein Forschungsteam stellt Recurva vor, eine Infrastruktur, um rekursive Selbstverbesserung (RSI) von KI-Algorithmen zu entwerfen, auszuführen und zu prüfen. Die Fallstudie Harness^2 steigert die Reproduktionsrate auf CyberGym deutlich, zeigt bei Harvey LAB aber keinen signifikanten Gewinn.",
+   "artikel": [
+    "Rekursive Selbstverbesserung (RSI) beschreibt KI-Systeme, die nicht nur ihre Aufgabenleistung steigern, sondern auch den Mechanismus, der spätere Verbesserungen hervorbringt. In der Praxis ist dieser rekursive Effekt laut dem Paper selten explizit. Reine Leistungsgewinne zeigen nicht, ob ein System besser ist oder nur ein besserer Verbesserer.",
+    "## Die Idee: verschachtelte Schleifen",
+    "Recurva setzt auf ein algorithmenunabhängiges Protokoll aus verschachtelten Schleifen. Jede Schicht bildet eine in sich geschlossene Selbstverbesserungsschleife. Eine äußere Schicht optimiert den Verbesserungsmechanismus darunter und bewertet jeden Kandidaten, indem sie die innere Schleife ausführt. Dabei werden sichtbares Feedback (X) und versiegelte Held-out-Bewertung (Y) getrennt, ergänzt durch Ressourcenbuchhaltung, unveränderliche Snapshots und persistente Ereignisprotokolle.",
+    "## Fallstudie und Befund",
+    "Als Beispiel wurde der Algorithmus Harness^2 auf Recurva umgesetzt. Er hob die Reproduktionsrate auf CyberGym von 28,47 % auf 42,87 %. Bei Harvey LAB blieb der Gewinn dagegen ohne statistische Signifikanz, unter anderem weil dort kein objektives Online-Feedback vorliegt und der Ausgangswert kaum Spielraum lässt. Ein A/B-Test einer Held-out-Regel zeigte, dass der Filterschwellenwert innerhalb des Messrauschens liegt und die inneren Updates sichtbares Feedback überanpassen, ohne auf Held-out-Aufgaben zu generalisieren.",
+    "Die Autoren wollen Recurva als Open Source veröffentlichen. Die Angaben stammen aus dem Paper und der Hugging-Face-Seite; die Zahlen sind Ergebnisse der Autoren und noch nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Paper: Recurva – Explicit Recursive Self-Improvement via Nested Loops (Hugging Face)",
+     "url": "https://huggingface.co/papers/2612.29132"
+    },
+    {
+     "titel": "arXiv 2612.29132",
+     "url": "https://arxiv.org/abs/2612.29132"
+    },
+    {
+     "titel": "GitHub: LARK-AI-Lab/Recurva",
+     "url": "https://github.com/LARK-AI-Lab/Recurva"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer RSI-Experimente plant, kann das Protokoll mit getrennten Feedback- und Held-out-Daten als Vorlage nutzen.",
+    "Forschende können Verbesserungsläufe mit Snapshots und Ereignisprotokollen nachvollziehbar dokumentieren.",
+    "Interessierte können den angekündigten Open-Source-Code abwarten und selbst prüfen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "CyberGym: Reproduktionsrate (laut Autoren)",
+    "balken": [
+     {
+      "label": "Vorher",
+      "wert": 28.47,
+      "anzeige": "28,47 %"
+     },
+     {
+      "label": "Mit Harness^2",
+      "wert": 42.87,
+      "anzeige": "42,87 %"
+     }
+    ]
+   },
+   "tag": "Forschung",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-17",
+   "kennzahlen": [
+    {
+     "label": "CyberGym Reproduktionsrate (Autorenangabe)",
+     "wert": "28,47 % → 42,87 %"
+    },
+    {
+     "label": "Harvey LAB",
+     "wert": "kein signifikanter Gewinn"
+    },
+    {
+     "label": "Hugging-Face-Upvotes",
+     "wert": "43"
+    }
+   ],
+   "signal": "Ein Paper versucht, Selbstverbesserung von KI-Systemen überprüfbar zu machen, statt sie nur zu behaupten. Die Ergebnisse sind von den Autoren selbst berichtet.",
+   "link": "https://huggingface.co/papers/2612.29132",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "recurva-werkzeug-fur-rekursive-selbstverbesserung-von-ki",
+   "hinzugefuegt": "2026-12-18T15:25:32Z"
+  },
+  {
    "titel": "PEAR-Go: Roboter-Agenten lernen effizienter mit weniger Trainingskosten",
    "kurz": "Forschende stellen PEAR-Go vor, eine Nachtrainingsmethode für Roboter-Agenten, die laut Paper die Trainingskosten um über 80 Prozent senkt und gleichzeitig die Erfolgsquote auf LIBERO steigert. Code, Modell und Datensatz sind laut Autoren offen verfügbar.",
    "artikel": [
@@ -23751,6 +23821,74 @@
  ],
  "projekte": [
   {
+   "titel": "Awesome Free AI: Eine Liste aller kostenlosen KI-Dienste auf GitHub",
+   "kurz": "Das GitHub-Projekt „awesome-free-ai“ sammelt laut eigener Angabe 169 kostenlose KI-Dienste an einem Ort, darunter LLM-APIs, Chat-Apps, Bildgeneratoren und kostenlose GPUs. Jeder Eintrag nennt Limits, den Haken und die Quelle.",
+   "artikel": [
+    "Das Projekt „awesome-free-ai“ auf GitHub versteht sich als Sammlung aller kostenlosen KI-Angebote an einer Stelle. Laut Repository-Beschreibung gehören dazu kostenlose LLM-APIs, Chat-Apps, Coding-Agenten, Generatoren für Bilder, Video und Audio sowie kostenlose GPUs und Guthaben-Programme.",
+    "## Was jeder Eintrag enthält",
+    "Zu jedem Dienst stehen laut Projekt drei Dinge: was kostenlos ist, der sogenannte Haken (also die Einschränkung oder Bedingung) und ein Link zur Quelle. Außerdem wird das Datum der letzten Prüfung angegeben. Die Zahlen stammen nach eigener Aussage von der Preis- oder Limit-Seite des Anbieters.",
+    "## Prüfung und Aktualisierung",
+    "Laut Projektseite prüft ein Bot jeden Tag, ob Dienste und APIs erreichbar sind. Nach drei Fehlern in Folge wird ein Eintrag als nicht erreichbar markiert. Eine Person liest die Nutzungsbedingungen mindestens alle 60 Tage erneut. Ältere Einträge gelten als nicht verifiziert.",
+    "## Zusätzliche Werkzeuge",
+    "Die Webseite erlaubt die Suche nach Name, Modell oder Aufgabe, mit Filtern etwa für „keine Kreditkarte“ oder „OpenAI-kompatibel“. Ein CLI und ein MCP-Server sollen die Liste auch aus dem Terminal oder einem KI-Client durchsuchbar machen. Als Gateway-Projekt nennt das Repository 9RouterX, das kostenlose LLM-APIs hinter einem OpenAI-kompatiblen Endpunkt bündelt. OpenAI-kompatibel bedeutet, dass Programme, die die OpenAI-Schnittstelle nutzen, damit ohne große Änderungen arbeiten können."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: yanstd888/awesome-free-ai",
+     "url": "https://github.com/yanstd888/awesome-free-ai"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Du kannst gezielt nach einem kostenlosen Bild-, Video- oder Audiogenerator suchen, ohne jede Plattform einzeln durchzuschauen.",
+    "Du kannst die Limits und Einschränkungen eines Dienstes vor der Anmeldung vergleichen.",
+    "Du kannst die Liste im Terminal oder über einen MCP-kompatiblen KI-Client durchsuchen lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "npx awesome-free-ai search \"video\"",
+    "tool": "awesome-free-ai CLI",
+    "url": "https://github.com/yanstd888/awesome-free-ai"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "awesome-free-ai",
+    "zeilen": [
+     "> npx awesome-free-ai search \"video\"",
+     "✓ Suche im Katalog abgeschlossen",
+     "⚠ Kostenlose Angebote ändern sich: Limits vorher prüfen",
+     "● 169 Dienste im Katalog"
+    ]
+   },
+   "tag": "Projekt",
+   "macher": "yanstd888",
+   "branche": "Open Source / KI-Werkzeuge",
+   "jahr": "2026",
+   "tools": [
+    "GitHub",
+    "npm",
+    "MCP-Server",
+    "9RouterX"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Dienste laut Katalog",
+     "wert": "169"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "51 ★"
+    },
+    {
+     "label": "Von einer Person geprüft",
+     "wert": "163"
+    }
+   ],
+   "link": "https://github.com/yanstd888/awesome-free-ai",
+   "linkLabel": "Zum Repository",
+   "id": "awesome-free-ai-eine-liste-aller-kostenlosen-ki-dienste-auf-",
+   "hinzugefuegt": "2026-12-18T15:25:32Z"
+  },
+  {
    "titel": "Broken Sky: Ein MMO, das mit KI-Agenten gebaut wurde",
    "kurz": "World of Oldcraft: The Broken Sky ist ein Online-MMO in Unreal Engine 5.9, dessen Entwicklung laut Autor größtenteils von KI-Agenten getragen wurde. Der Quellcode ist auf GitHub offen zugänglich und kann gespielt, durchsucht und erweitert werden.",
    "artikel": [
@@ -31674,7 +31812,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-18T08:51:42Z",
+  "letzterScan": "2026-12-18T15:25:32Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-17T15:43:10Z"
  }
