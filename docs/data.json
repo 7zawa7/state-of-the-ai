@@ -1,6 +1,55 @@
 {
  "news": [
   {
+   "titel": "Microsoft zieht Frist für quantensichere Verschlüsselung auf Ende 2027 vor",
+   "kurz": "Microsoft will kritische Produkte und Dienste bis Ende 2027 auf stärkere, quantensichere Verschlüsselung umstellen, statt wie geplant 2029. Als Grund nennt der Konzern neue Erkenntnisse führender KI-Labore, wonach KI neue Angriffe auf heutige Verschlüsselung finden könnte.",
+   "artikel": [
+    "Microsoft plant, seine kritischen Produkte und Dienste bis Ende 2027 auf quantensichere und hybride Kryptografie umzustellen. Ursprünglich war dafür das Jahr 2029 vorgesehen. Das berichtet The Decoder unter Berufung auf einen Beitrag im Sicherheitsblog von Microsoft.",
+    "## Warum der Zeitplan schneller wird",
+    "Als Begründung nennt Microsoft aktuelle Befunde führender KI-Labore. Demnach kann KI neue Angriffe auf die mathematischen Grundlagen der Kryptografie finden. Dadurch steige das Risiko, dass eine kritische Schwachstelle in heutigen Algorithmen entdeckt wird, die als klassische Kryptografie bezeichnet werden. Hybride Verfahren kombinieren klassische und quantensichere Algorithmen. Eine genauere Zeitleiste will Microsoft Ende Januar 2027 veröffentlichen.",
+    "## Gemeinsamer Standard angestrebt",
+    "Microsoft tritt außerdem der Post-Quantum Cryptography Alliance der Linux Foundation bei. Ziel ist ein Standard, mit dem Unternehmen Verschlüsselungsalgorithmen durch eine Konfigurationsänderung wechseln können, ohne einzelne Anwendungen neu schreiben zu müssen.",
+    "## Andere Anbieter ziehen nach",
+    "Laut The Decoder gibt es mehrere Hinweise, dass Verschlüsselung unter Druck gerät. Der Mathematiker Kaiyi Zhang von der Tsinghua University gibt an, mit OpenAIs Modell GPT-6.3 Astra einen theoretischen Angriff auf die elliptische Kurven-Kryptografie entwickelt zu haben. Dieses Verfahren schützt unter anderem Bitcoin und Webverkehr. Der Ansatz sei für echte Angriffe noch zu langsam, Experten warnen jedoch, KI könne ihn beschleunigen. OpenAI und Anthropic bestätigten zudem, dass ihre unveröffentlichten Modelle Schwachstellen in einem Teil der im Internet genutzten Verschlüsselung fanden. Beide Labore wollen ihre eigenen Systeme bis Mitte 2027 auf die Post-Quantum-Standards des NIST umstellen.",
+    "Google setzt eine noch frühere Frist. Ab dem 15. März 2027 will Chrome bestimmte TLS-Zertifikate nicht mehr vertrauen. Betreiber betroffener Websites sehen dann eine vollseitige Warnung und sollen bis dahin neue Zertifikate einer anderen Zertifizierungsstelle beziehen. Google empfiehlt außerdem, Serverschlüssel zu ersetzen und den hybriden Schlüsselaustausch einzuführen.",
+    "## Behörden warnen",
+    "Anfang Dezember warnten NSA, CISA und das Office of the National Cyber Director vor Risiken, die KI-Modelle für heutige Verschlüsselungssysteme darstellen. Sie forderten einen sofortigen Umstieg auf quantensichere Verfahren. Die Behörden sagen, die Bedrohung sei nicht unmittelbar. Nach Angaben der NSA sammeln Angreifer aber bereits verschlüsselte Daten, um sie später zu entschlüsseln.",
+    "Hinweis: Die Angaben zu Zeitplänen stammen von Microsoft, Google und den genannten Behörden bzw. Laboren und sind deren eigene Aussagen."
+   ],
+   "quellen": [
+    {
+     "titel": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks (The Decoder)",
+     "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfen, welche eigenen Geräte, Konten und Dienste heute noch klassische Verschlüsselung nutzen, um einen Überblick über Handlungsbedarf zu bekommen.",
+    "Bei Anbietern nachfragen oder in deren Sicherheitsinformationen nachsehen, ob und wann sie auf quantensichere Verfahren umstellen.",
+    "Wichtige Passwörter und Zugänge mit Zwei-Faktor-Authentifizierung absichern, solange sich die Verschlüsselungslandschaft verändert."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-12-05",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Frist für quantensichere Umstellung (Jahre)",
+    "balken": [
+     {
+      "label": "Ursprünglich geplant",
+      "wert": 2029,
+      "anzeige": "2029"
+     },
+     {
+      "label": "Neue Frist (Microsoft)",
+      "wert": 2027,
+      "anzeige": "Ende 2027"
+     }
+    ]
+   },
+   "id": "microsoft-zieht-frist-fur-quantensichere-verschlusselung-auf",
+   "hinzugefuegt": "2026-12-18T19:59:01Z"
+  },
+  {
    "titel": "Mistral 5 Nano und Flash: Zwei offene Modelle mit Fokus auf Effizienz",
    "kurz": "Mistral AI hat in der Preview die Modellfamilie Mistral 5 vorgestellt, bestehend aus den Modellen Nano und Flash. Entwickelt wurden sie gemeinsam mit NVIDIA, und sie sollen bei geringer Größe eine sehr hohe Leistung bieten.",
    "artikel": [
@@ -6193,6 +6242,166 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Mistral 5 Flash Preview: Open-Weight-Modell mit 422 Mrd. Parametern für Agenten und Coding",
+   "kurz": "Mistral hat mit „Mistral 5 Flash Preview“ (Teil der NemoChonk-Familie) ein Mixture-of-Experts-Modell auf Hugging Face veröffentlicht. Laut Hersteller liegt der Fokus auf agentischen und Coding-Aufgaben.",
+   "artikel": [
+    "Mistral hat auf Hugging Face das Modell „mistralai/NemoChonk-Flash-422B-A24B-Preview“ veröffentlicht, intern „Mistral 5 Flash Preview“ genannt. Es gehört zur NemoChonk-Familie und ist als Preview gekennzeichnet. Laut Herstellerangaben soll es ein gutes Gleichgewicht aus Spitzenintelligenz, Geschwindigkeit und Kosten für produktive KI-Anwendungen bieten.",
+    "Das Modell nutzt eine Mixture-of-Experts-Architektur (MoE): Dabei sind insgesamt 422,1 Mrd. Parameter vorhanden, aktiv pro Anfrage sind jedoch nur 24,1 Mrd. Laut Hersteller ist es damit kleiner als vergleichbare Open-Weight-Modelle der Spitzenklasse. Das Kontextfenster umfasst 1 Mio. Token, also sehr lange Dokumente oder ausgedehnte Agenten-Sitzungen.",
+    "## Stärken und Einsatz",
+    "Herstellerangaben zufolge ist das Modell besonders stark bei agentischen Aufgaben und beim Programmieren, etwa bei mehrstufiger Werkzeugnutzung und langen Aufgaben. Eingaben sind Text und Bild, Ausgabe ist Text. Über den Parameter „Reasoning Effort“ (low, high, max; Standard: high) lässt sich pro Anfrage zwischen Antwortzeit und Genauigkeit abwägen. Laut Hersteller ist das Modell nicht für medizinische Diagnosen oder Rechtsberatung ohne menschliche Prüfung gedacht.",
+    "## Benchmarks laut Artificial Analysis",
+    "Im Artificial Analysis Intelligence Index v5.0.2 erreicht Mistral 5 Flash Preview (Max) 40,4 Punkte, DeepSeek V4.1 Flash 1214 (Max) 40,6, GLM-5.3 31,3 und Amazon Ergo 38,0. Im Coding Agent Index liegt das Modell bei 43,1 Punkten, DeepSeek bei 40,1; das Mistral-Ergebnis wurde im Harness „Mistral Vibe“ gemessen. Im Cyber Index (Vorabversion) erreicht es 65,0 Punkte. Diese Werte stammen aus Vergleichen der Analyseplattform, nicht aus unabhängiger Prüfung durch uns.",
+    "## Hardware und Betrieb",
+    "Laut Angaben benötigt das Modell 8xH100, 4xH200, 2xB200 oder 2xB300. Der empfohlene Weg ist ein von Mistral gepflegter vLLM-Fork. Die Lizenz heißt „Mistral 5 Ecosystem Open-Weight License“."
+   ],
+   "quellen": [
+    {
+     "titel": "mistralai/NemoChonk-Flash-422B-A24B-Preview auf Hugging Face",
+     "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Lokal oder auf eigenen Servern testen, sofern die benötigte Hardware (z. B. 8xH100) verfügbar ist.",
+    "Mit einem Coding-Assistenten oder Agenten-Workflow ausprobieren, etwa mehrstufige Programmieraufgaben.",
+    "Die Benchmark-Angaben der Hersteller und der Analyseplattform mit eigenen Aufgaben gegenprüfen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Intelligence Index (Artificial Analysis)",
+    "balken": [
+     {
+      "label": "GLM-5.3",
+      "wert": 31.3,
+      "anzeige": "31,3"
+     },
+     {
+      "label": "Amazon Ergo",
+      "wert": 38.0,
+      "anzeige": "38,0"
+     },
+     {
+      "label": "Mistral 5 Flash Preview",
+      "wert": 40.4,
+      "anzeige": "40,4"
+     }
+    ]
+   },
+   "tag": "Open Weights",
+   "quelle": "Hugging Face",
+   "datum": "2025-01-01",
+   "kennzahlen": [
+    {
+     "label": "Parameter gesamt",
+     "wert": "422,1 Mrd."
+    },
+    {
+     "label": "Aktive Parameter",
+     "wert": "24,1 Mrd."
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1 Mio. Token"
+    },
+    {
+     "label": "Eingabe",
+     "wert": "Text und Bild"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "Mistral 5 Ecosystem Open-Weight License"
+    }
+   ],
+   "signal": "Laut Hersteller ein Open-Weight-Modell der Spitzenklasse mit Fokus auf Agenten und Coding; die Benchmarks stammen überwiegend aus Analyseplattformen und sind als solche zu werten.",
+   "link": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "linkLabel": "Modellseite auf Hugging Face",
+   "id": "mistral-5-flash-preview-open-weight-modell-mit-422-mrd-param",
+   "hinzugefuegt": "2026-12-18T19:59:01Z"
+  },
+  {
+   "titel": "ARC-AGI-3D: Benchmark prüft Aufgaben aus abstrakten Zielen in simulierten 3D-Umgebungen",
+   "kurz": "Ein neuer, physikbasierter Benchmark testet, ob KI-Agenten abstrakte Ziele über visuelle Interaktion in 3D-Szenen umsetzen können. Der beste Agent löst 45,8 % der Varianten, Menschen 88,1 %.",
+   "artikel": [
+    "Der Benchmark ARC-AGI-3D umfasst 12 simulierte 3D-Umgebungen, fünf Domänen und 48 Aufgaben auf den Stufen L1 bis L4. Jede Aufgabe gibt es in einer Standard- und einer abstrakten Formulierung, insgesamt 96 Varianten mit gleichen Startbedingungen. Geprüft werden unter anderem Regelerkennung, Planung, Gedächtnis und unerwartete Ereignisse.",
+    "## Zwei Steuerungsmodi",
+    "Der High-Level-Track trennt die kognitive Entscheidung von der Motorik: Der Agent bekommt zwei Ansichten, diskrete Navigation und posenbasierte Interaktion, wobei ein Energiebudget gilt. Der Native-Track dagegen bietet eine standardisierte offene Schnittstelle für Basis, Gelenke, Greifer und Sensoren von fünf simulierten Robotern, mit kontaktreicher Physik.",
+    "## Ergebnisse",
+    "Im High-Level-Track löste der beste Agent 44 von 96 unabhängigen Varianten, also 45,8 %. Die 20 menschlichen Testpersonen erreichten 846 von 960 Versuchen, also 88,1 %. Visuelle Exploration verringert die Abstraktionslücke am Anfang, doch stärkere Agenten verlieren weiterhin bei der Ausführung. Bei unerwarteten Notfällen gelang nur 4 von 240 Versuchen eine Lösung.",
+    "## Native-Track",
+    "Für den Native-Track wurde die Lösbarkeit der 48 Aufgaben mit festen Startpositionen über eine bevorzugte Zustandswiedergabe auf dem Roboter Quanta X1 Pro/G bestätigt, laut Autoren inklusive Stabilität und deformierbarer Netze. Autonome visuomotorische Tests bleiben laut Paper ein offenes Feld.",
+    "## Einordnung",
+    "Die Autoren sehen die große Lücke vor allem bei Notfällen und bei der Umsetzung im Kontext. Der Benchmark ist damit vor allem ein Prüfstand für Forschung an Agenten, nicht ein fertiges Produkt."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: ARC-AGI-3D",
+     "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+     "titel": "Projektseite (Herstellerangabe: InfRec / Cardinal AI Lab)",
+     "url": "https://www.cardinal-agi.com/benchmark/arc-agi-3d"
+    },
+    {
+     "titel": "GitHub-Repository",
+     "url": "https://github.com/Tulirous/ARC-AGI-3D"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Die Aufgaben und Varianten im GitHub-Repository ansehen, um zu verstehen, wie Agenten getestet werden.",
+    "Eigene abstrakte Ziele formulieren und prüfen, wie gut ein vorhandener Agent sie in einer Simulation umsetzt."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfolgsquote auf dem High-Level-Track (Herstellerangabe der Autoren)",
+    "balken": [
+     {
+      "label": "Bester Agent",
+      "wert": 45.8,
+      "anzeige": "45,8 %"
+     },
+     {
+      "label": "Mensch",
+      "wert": 88.1,
+      "anzeige": "88,1 %"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-17",
+   "kennzahlen": [
+    {
+     "label": "Szenen",
+     "wert": "12"
+    },
+    {
+     "label": "Aufgaben",
+     "wert": "48"
+    },
+    {
+     "label": "Varianten",
+     "wert": "96"
+    },
+    {
+     "label": "Bester Agent (High-Level)",
+     "wert": "45,8 % (44/96)"
+    },
+    {
+     "label": "Menschen (High-Level)",
+     "wert": "88,1 % (846/960)"
+    },
+    {
+     "label": "Notfälle gelöst",
+     "wert": "4/240"
+    }
+   ],
+   "signal": "Ein Benchmark zeigt eine große Lücke zwischen KI-Agenten und Menschen bei abstrakten Aufgaben in 3D, besonders bei unerwarteten Ereignissen.",
+   "link": "https://huggingface.co/papers/2612.28817",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "arc-agi-3d-benchmark-pruft-aufgaben-aus-abstrakten-zielen-in",
+   "hinzugefuegt": "2026-12-18T19:59:01Z"
+  },
   {
    "titel": "Recurva: Werkzeug für rekursive Selbstverbesserung von KI",
    "kurz": "Ein Forschungsteam stellt Recurva vor, eine Infrastruktur, um rekursive Selbstverbesserung (RSI) von KI-Algorithmen zu entwerfen, auszuführen und zu prüfen. Die Fallstudie Harness^2 steigert die Reproduktionsrate auf CyberGym deutlich, zeigt bei Harvey LAB aber keinen signifikanten Gewinn.",
@@ -31812,8 +32021,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-18T15:25:32Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-12-17T15:43:10Z"
+  "letzterScan": "2026-12-18T19:59:01Z",
+  "neueFunde": 3,
+  "standAktualisiert": "2026-12-18T19:59:01Z"
  }
 }
