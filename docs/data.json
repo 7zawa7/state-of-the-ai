@@ -1,6 +1,63 @@
 {
  "news": [
   {
+   "titel": "Mistral 5 Nano und Flash: Zwei offene Modelle mit Fokus auf Effizienz",
+   "kurz": "Mistral AI hat in der Preview die Modellfamilie Mistral 5 vorgestellt, bestehend aus den Modellen Nano und Flash. Entwickelt wurden sie gemeinsam mit NVIDIA, und sie sollen bei geringer Größe eine sehr hohe Leistung bieten.",
+   "artikel": [
+    "Mistral AI hat die Vorschau (Preview) der Modellfamilie Mistral 5 veröffentlicht, intern auch „NemoChonks“ genannt. Nach Angaben des Herstellers handelt es sich um zwei offene Modelle, die bei kleiner Größe und niedrigen Kosten eine Leistung auf Spitzenniveau erreichen sollen. Die Entwicklung erfolgte in enger Zusammenarbeit mit NVIDIA.",
+    "## Nano und Flash im Überblick",
+    "Mistral 5 Nano hat laut Herstellerangaben 95 Milliarden Parameter, davon sind 7 Milliarden aktiv (Parameter sind die gelernten Gewichte eines Modells; „aktiv“ bedeutet, dass bei jeder Anfrage nur ein Teil davon rechnet). Das Modell lässt sich auf einer einzelnen NVIDIA-Hopper-GPU betreiben. Flash hat 422 Milliarden Parameter, davon 24 Milliarden aktiv. Laut Hersteller liegt Flash im Artificial Analysis Intelligence Index bei 40,4 Punkten.",
+    "## Einordnung im Vergleich",
+    "Laut Mistral entspricht Flash der Leistung aktueller Modelle von DeepSeek, GLM und Qwen, ist dabei aber deutlich kleiner. Im Artificial-Analysis-Index belegen Flash und Nano zwei der fünf Spitzenplätze unter den offenen Modellen. Der Index ist eine Sammelwertung aus Tests zu Wissensarbeit, Programmierung, Naturwissenschaften und Allgemeinwissen. Die Angaben stammen vom Hersteller und sind nicht unabhängig geprüft.",
+    "## Programmierung und Agenten",
+    "Mistral berichtet außerdem über interne Tests mit 200 eigenen, zusammengeführten Pull Requests aus dem Monorepo des Unternehmens. Demnach löste Flash 77 Prozent dieser Aufgaben, Devstral 2 kam auf 6 Prozent. Zudem nennt Mistral einen eigenen Benchmark mit 301 mehrstufigen Aufgaben, bei dem Flash 45 Prozentpunkte über Mistral Large 4 liegen soll.",
+    "## Preise und Lizenz",
+    "Flash kostet in der Preview laut Hersteller 0,21 US-Dollar pro Million Eingabe-Token und 0,60 Dollar pro Million Ausgabe-Token. Nano kostet 0,105 beziehungsweise 0,30 Dollar. Die Modelle stehen unter der Mistral Ecosystem Open-Weight 5 License, die auf der MIT-Lizenz basiert. Laut Mistral ist die Nutzung frei, außer man verdient damit viel Geld, etwa als Modell-Anbieter oder großes Unternehmen."
+   ],
+   "quellen": [
+    {
+     "titel": "Mistral 5. Nano and Flash (Mistral AI)",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50940325"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Die Gewichte von Hugging Face herunterladen und lokal testen, sofern die Hardware passt.",
+    "Die Modelle über OpenRouter oder die Mistral-Plattform ausprobieren, ohne eigene Infrastruktur.",
+    "Die Preview-Modelle in Mistral Vibe nutzen, was für bezahlte Nutzer vorgesehen ist."
+   ],
+   "ausprobieren": {
+    "prompt": "Erkläre mir den Unterschied zwischen einem Modell mit 95 Milliarden Parametern und 7 Milliarden aktiven Parametern in einfachen Worten.",
+    "tool": "Mistral AI",
+    "url": "https://mistral.ai"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Artificial Analysis Intelligence Index (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Mistral 5 Nano (95B)",
+      "wert": 35.6,
+      "anzeige": "35,6"
+     },
+     {
+      "label": "Mistral 5 Flash (422B)",
+      "wert": 40.4,
+      "anzeige": "40,4"
+     }
+    ]
+   },
+   "tag": "Preview",
+   "bereich": "Text",
+   "datum": "2026-12-17",
+   "id": "mistral-5-nano-und-flash-zwei-offene-modelle-mit-fokus-auf-e",
+   "hinzugefuegt": "2026-12-18T08:51:42Z"
+  },
+  {
    "titel": "Anthropic veröffentlicht hunderte KI-generierte Biologie-Hypothesen",
    "kurz": "Anthropic stellt im Programm „Claude Conjectures“ hunderte von KI-Agenten erzeugte Hypothesen aus der Biologie zur Verfügung und lobt 120.000 US-Dollar Preisgeld für Forschende aus, die sie überprüfen. Die Idee wird als Test dafür gesehen, ob Sprachmodelle eigenständig sinnvolle Forschung anstoßen können.",
    "artikel": [
@@ -6136,6 +6193,86 @@
   }
  ],
  "radar": [
+  {
+   "titel": "PEAR-Go: Roboter-Agenten lernen effizienter mit weniger Trainingskosten",
+   "kurz": "Forschende stellen PEAR-Go vor, eine Nachtrainingsmethode für Roboter-Agenten, die laut Paper die Trainingskosten um über 80 Prozent senkt und gleichzeitig die Erfolgsquote auf LIBERO steigert. Code, Modell und Datensatz sind laut Autoren offen verfügbar.",
+   "artikel": [
+    "Roboter-Agenten (RUAs) steuern Roboter mithilfe allgemeiner Reasoning-Modelle, also Sprachmodellen, die Schritt für Schritt nachdenken. Trainiert werden sie häufig mit Verstärkendem Lernen (Reinforcement Learning), bei dem ein Signal belohnt, ob eine Aufgabe gelungen ist. Diese Belohnung ist binär: Erfolg oder Misserfolg. Laut den Autoren ist genau das teuer, weil sie zwei Schwächen hat.",
+    "## Zwei Schwächen der binären Belohnung",
+    "Erstens unterscheidet sie nicht zwischen Fehlversuchen, die knapp am Ziel scheitern, und solchen, die gar keinen Fortschritt machen. Zweitens macht sie keinen Unterschied zwischen Erfolgen mit kurzer und solchen mit langer Überlegung. PEAR-Go setzt an beiden Punkten an.",
+    "## Die drei Bausteine",
+    "Atomic-Task Training zerlegt Demonstrationen in kurze, überprüfbare Teilaufgaben. So lässt sich jeder Schritt einzeln bewerten. Das Thinking Allowance Reward zieht einen Erfolg nur dann Punkte ab, wenn pro Schritt mehr nachgedacht wird als ein festgelegtes Budget erlaubt. Bei der Ausführung kürzt Action-aware Context Dropping den Kontext, indem es Überlegungen und Bilder abgeschlossener Teilaufgaben entfernt.",
+    "## Zahlen laut Paper",
+    "Auf dem LIBERO-Benchmark sinken laut Paper die Trainingskosten um mehr als 80 Prozent und die Inferenz-Token-Kosten um 78 Prozent. Die Erfolgsquote steigt dabei von 73,4 auf 76,5 Prozent. Beim Zero-Shot-Test auf RoboLab, also ohne zusätzliches Training für diese Umgebung, sinken die Token-Kosten um 80 Prozent, und die Erfolgsquote steigt von 20,4 auf 26,8 Prozent. Dabei handelt es sich um Angaben der Autoren, die nicht unabhängig geprüft wurden.",
+    "## Einordnung",
+    "Der Beitrag ist vor allem für Forschende interessant, die Roboter-Agenten trainieren. Ein direkt nutzbares Werkzeug für Privatpersonen liegt nicht vor. Auf der Hugging-Face-Seite wird das Paper mit 34 Upvotes geführt."
+   ],
+   "quellen": [
+    {
+     "titel": "PEAR-Go auf Hugging Face (Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.29072"
+    },
+    {
+     "titel": "arXiv-Paper PEAR-Go",
+     "url": "https://arxiv.org/pdf/2612.29072"
+    },
+    {
+     "titel": "PEAR-Go Projektseite",
+     "url": "https://czg1225.github.io/PEAR-Go-Project-Page/"
+    },
+    {
+     "titel": "PEAR-Go Code auf GitHub",
+     "url": "https://github.com/czg1225/PEAR-Go"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Forschende können den offenen Code und Datensatz auf GitHub und Hugging Face für eigene Experimente mit Roboter-Agenten nutzen.",
+    "Wer sich mit Robotersteuerung beschäftigt, kann die Idee der Teilaufgaben mit überprüfbaren Zwischenschritten auf eigene Projekte übertragen.",
+    "Interessierte können das offene Modell auf Hugging Face herunterladen und die Ergebnisse auf LIBERO nachvollziehen."
+   ],
+   "quelle": "arXiv",
+   "datum": "2026-12-17",
+   "kennzahlen": [
+    {
+     "label": "Trainingskosten (LIBERO, laut Paper)",
+     "wert": "-über 80 %"
+    },
+    {
+     "label": "Inferenz-Token-Kosten (LIBERO, laut Paper)",
+     "wert": "-78 %"
+    },
+    {
+     "label": "Erfolgsquote LIBERO (laut Paper)",
+     "wert": "73,4 % → 76,5 %"
+    },
+    {
+     "label": "Erfolgsquote RoboLab Zero-Shot (laut Paper)",
+     "wert": "20,4 % → 26,8 %"
+    }
+   ],
+   "signal": "Kostensenkung beim Training von Roboter-Agenten bei gleichzeitig besserer Erfolgsquote, laut Autoren.",
+   "link": "https://huggingface.co/papers/2612.29072",
+   "linkLabel": "Paper auf Hugging Face ansehen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfolgsquote LIBERO (laut Paper)",
+    "balken": [
+     {
+      "label": "Vorher",
+      "wert": 73.4,
+      "anzeige": "73,4 %"
+     },
+     {
+      "label": "PEAR-Go",
+      "wert": 76.5,
+      "anzeige": "76,5 %"
+     }
+    ]
+   },
+   "id": "pear-go-roboter-agenten-lernen-effizienter-mit-weniger-train",
+   "hinzugefuegt": "2026-12-18T08:51:42Z"
+  },
   {
    "titel": "Mistral 5 Nano Preview: 95,2 Mrd. Parameter, nur 6,7 Mrd. aktiv",
    "kurz": "Mistral stellt mit dem Preview-Modell „Mistral 5 Nano“ (Teil der NemoChonk-Familie) ein offenes Mixture-of-Experts-Modell vor, das laut Hersteller auf einer einzelnen GPU laufen soll. Die Angaben stammen vom Hersteller und von Artificial Analysis.",
@@ -31537,8 +31674,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-18T02:38:11Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-18T08:51:42Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-17T15:43:10Z"
  }
 }
