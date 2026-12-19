@@ -1,6 +1,44 @@
 {
  "news": [
   {
+   "titel": "ChatGPT sieht, hört und spricht gleichzeitig: GPT-Live-1.2 ersetzt Advanced Voice Mode",
+   "kurz": "OpenAI hat mit GPT-Live-1.2 ein Sprachmodell vorgestellt, das Live-Video direkt verarbeitet und auf Kamera- oder Bildschirminhalte in Echtzeit reagiert. Das Modell ersetzt den bisherigen Advanced Voice Mode und kommt zusätzlich mit 15 neuen Stimmen.",
+   "artikel": [
+    "OpenAI hat GPT-Live-1.2 vorgestellt, ein Sprachmodell, das Live-Video nativ verarbeitet. Es ersetzt den Advanced Voice Mode, den OpenAI nach eigenen Angaben eingestellt hat. Der Vorgänger GPT-Live-1 konnte bereits gleichzeitig zuhören und sprechen; die neue Version erweitert das auf Video.",
+    "## Sehen, hören und sprechen in Echtzeit",
+    "Während eines Sprachgesprächs verarbeitet das Modell laufend Audio sowie einzelne Bilder von der Smartphone-Kamera oder einem geteilten Bildschirm. Es entscheidet selbst, ob es direkt antwortet oder anspruchsvollere Denkaufgaben an die größeren Frontier-Modelle von OpenAI weitergibt. Laut OpenAI soll die Unterhaltung dadurch ohne die typischen Pausen auskommen, die beim abwechselnden Sprechen entstehen. Ein Modell mit „Full-Duplex“ kann also gleichzeitig Ein- und Ausgabe verarbeiten.",
+    "## Anwendungsbeispiele und Kontrolle",
+    "OpenAI nennt unter anderem das Erkennen von Pflanzen, das Übersetzen von Speisekarten oder Schildern sowie Hilfe beim Möbelaufbau oder bei der Fehlersuche an einem Gerät. Die Kamera bleibt laut OpenAI aus, solange der Nutzer Live-Video nicht ausdrücklich aktiviert. Außerdem lässt sich der Smartphone-Bildschirm teilen, etwa um sich in neuen Apps oder Formularen zurechtzufinden.",
+    "## Verfügbarkeit",
+    "GPT-Live-1.2 ist laut Herstellerangabe jetzt das Standard-Sprachmodell in ChatGPT für Nutzer der Pläne Plus, Pro, Business und Enterprise, auch in den iOS- und Android-Apps. Kostenlose Nutzer und Go-Nutzer erhalten die verkleinerte Variante GPT-Live-1.2 Quip. ChatGPT bekommt außerdem 15 neue Stimmen, insgesamt 41 Stimmen in 11 Sprachen. Entwickler können das Modell einschließlich Full-Duplex-Video über die API nutzen.",
+    "## Grenzen",
+    "OpenAI räumt ein, dass das Modell bei Live-Video noch Fehler macht. Es kann schnelle Bewegungen übersehen, kleinen Text falsch lesen oder behaupten, ein Schritt sei erledigt, obwohl er übersprungen wurde. Nutzer sollten Anleitungen daher Schritt für Schritt prüfen. Laut Herstellerangabe verbessert OpenAI die Zuverlässigkeit weiter."
+   ],
+   "quellen": [
+    {
+     "titel": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time – The Decoder",
+     "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+    }
+   ],
+   "demo": "stimme",
+   "machen": [
+    "Mit der Kamera ein Gerät zeigen und sich bei der Fehlersuche Schritt für Schritt anleiten lassen.",
+    "Auf Reisen Speisekarten oder Schilder live übersetzen lassen.",
+    "Den Bildschirm teilen, um sich in neue Apps oder Formulare einarbeiten zu lassen."
+   ],
+   "bereich": "Stimme",
+   "datum": "2026-07-08",
+   "vorschau": {
+    "szene": "moe",
+    "titel": "Stimmen in ChatGPT: 41 von 41 aktiv",
+    "gesamt": 41,
+    "aktiv": 41
+   },
+   "tag": "Herstellerangabe",
+   "id": "chatgpt-sieht-hort-und-spricht-gleichzeitig-gpt-live-1-2-ers",
+   "hinzugefuegt": "2026-12-19T02:31:17Z"
+  },
+  {
    "titel": "Google stellt Gemini Helium vor: schnelles, günstiges Modell für Alltagsarbeit und Agenten",
    "kurz": "Google hat Gemini Helium weltweit gestartet, ein schnelles und günstiges KI-Modell für Routineaufgaben, Programmierung und parallel arbeitende Agenten. Laut Herstellerangaben erreicht es bei höchster Denkstufe den Wert von Claude Opus 5.5 im Artificial Analysis Intelligence Index zu etwa einem Drittel der Kosten.",
    "artikel": [
@@ -6289,6 +6327,82 @@
   }
  ],
  "radar": [
+  {
+   "titel": "OpenCode ersetzt Electron durch Rust-Laufzeit Rune",
+   "kurz": "Die Desktop-App von OpenCode läuft laut Hersteller nicht mehr auf Electron, sondern auf der Rust-basierten Laufzeit Rune, mit deutlich geringerem Ressourcenbedarf. Das Thema erreichte auf Hacker News 1020 Punkte.",
+   "artikel": [
+    "OpenCode hat in Version 2.6.0 die Desktop-Anwendung und die eingebettete Web-Oberfläche von Electron und SolidJS auf eine neue Laufzeit namens Rune umgestellt. Electron ist ein Framework, mit dem sich Desktop-Programme mit Web-Technik bauen lassen; es bringt einen eingebetteten Chromium-Browser mit. Laut Herstellerangaben enthält Rune zum Start kein Chromium mehr.",
+    "## Leistung und Größe",
+    "Der Hersteller gibt an, dass die Anwendung bis zu 100-mal schneller sein kann, im Windows-Taskmanager mit rund 40 MB CPU- und 90 MB GPU-Speicher auskommt und Installer bis zu 40 Prozent kleiner sind. Dabei handelt es sich um Herstellerangaben, die nicht unabhängig geprüft wurden. Bestehende Installationen sollen automatisch auf die neue Version migriert werden.",
+    "## Auswirkungen für Nutzer",
+    "Die gleiche App ist laut Changelog auch im Browser verfügbar. Für GUI-Plugins gilt eine Umstellung: Sie müssen auf das neue Plugin-System Psychoscript angepasst werden, Server- und TUI-Einstiegspunkte bleiben funktionsfähig. Der Browser-Download wird im Hintergrund auf rund 134 bis 186 MB geschätzt und lässt sich abschalten. Die Web-Oberfläche setzt neuere Browser voraus, etwa Chrome oder Edge 137+ und Safari 27+.",
+    "## Einordnung",
+    "Der Eintrag stammt aus dem offiziellen Changelog von OpenCode; die Diskussion auf Hacker News liefert Reaktionen der Community, deren Inhalt hier nicht ausgewertet wurde. Die Angaben zu Geschwindigkeit und Speicher beruhen ausschließlich auf den Aussagen des Herstellers."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenCode Changelog v2.6.0: Goodbye Electron",
+     "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50936753"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer OpenCode Desktop nutzt, kann die neue Version installieren und den Speicherverbrauch im eigenen System vergleichen.",
+    "Wer eigene GUI-Plugins gebaut hat, sollte die Imports auf @opencode/plugin/gui-experimental/* umstellen.",
+    "Wer die App ohne Installation nutzen möchte, kann die Browser-Version verwenden."
+   ],
+   "ausprobieren": {
+    "prompt": "Installiere die aktuelle OpenCode-Desktop-Version und prüfe im Task-Manager den Speicherverbrauch.",
+    "tool": "OpenCode",
+    "url": "https://opencode.ai"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Speicherbedarf laut Hersteller (Windows-Taskmanager)",
+    "balken": [
+     {
+      "label": "Electron-Version",
+      "wert": 100,
+      "anzeige": "Referenz"
+     },
+     {
+      "label": "Rune (Herstellerangabe)",
+      "wert": 40,
+      "anzeige": "ab 40 MB CPU / 90 MB GPU"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "quelle": "Hacker News",
+   "datum": "2026-05-01",
+   "kennzahlen": [
+    {
+     "label": "Geschwindigkeit",
+     "wert": "bis zu 100x (Herstellerangabe)"
+    },
+    {
+     "label": "Speicher CPU/GPU",
+     "wert": "ab 40 MB / 90 MB (Herstellerangabe)"
+    },
+    {
+     "label": "Installergröße",
+     "wert": "bis zu 40 % kleiner (Herstellerangabe)"
+    },
+    {
+     "label": "Browser-Engine-Download",
+     "wert": "ca. 134–186 MB"
+    }
+   ],
+   "signal": "Hersteller ersetzt Electron durch eine Rust-basierte Laufzeit; Community-Interesse laut 1020 HN-Punkten.",
+   "link": "https://opencode.ai/changelog/v2.6.0",
+   "linkLabel": "Zum Changelog",
+   "id": "opencode-ersetzt-electron-durch-rust-laufzeit-rune",
+   "hinzugefuegt": "2026-12-19T02:31:17Z"
+  },
   {
    "titel": "PopAct: Open-Source-Studio für 3D-Produktvideos mit KI-Agenten",
    "kurz": "PopAct ist ein Open-Source-Studio, in dem KI-Agenten über MCP eine erste Schnittfassung von 3D-Produktvideos entwerfen. Die Kamera lässt sich danach von Hand feinjustieren, und die 3D-Vorschau dient als Referenz für KI-Videomodelle.",
@@ -32192,8 +32306,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-18T23:30:20Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-19T02:31:17Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-18T19:59:01Z"
  }
 }
