@@ -6328,6 +6328,85 @@
  ],
  "radar": [
   {
+   "titel": "Inworld STT-1.5: Sprache-zu-Text mit 58 ms für Voice Agents",
+   "kurz": "Inworld AI hat Realtime STT-1.5 veröffentlicht, ein Streaming-Modell für Sprachagenten, das laut Herstellerangaben 34 % weniger Wortfehler im Englischen macht. Kosten: 0,10 US-Dollar pro Audiostunde auf allen Tarifen.",
+   "artikel": [
+    "Inworld AI hat Realtime STT-1.5 vorgestellt, ein Streaming-Modell für Sprach-zu-Text (Speech-to-Text), das für Sprachagenten gedacht ist, etwa Telefon-Bots, Lernassistenten oder Begleit-Apps. Es ist der Nachfolger von Realtime STT-1 und wird laut Fachpresse am 17. Dezember 2026 gestartet.",
+    "## Fehlerquote und Erkennung",
+    "Laut Herstellerangaben sinkt die Wortfehlerrate (WER, Anteil falsch erkannter Wörter) bei englischer Alltagssprache von 3,85 % auf 2,53 %. Auch in acht getesteten Bedingungen schneidet das Modell besser ab als der Vorgänger; bei Sprachaufnahmen aus Parlamentsreden sind es 15 % weniger Fehler. Auf FLEURS-Daten verbesserten sich 28 Sprachen, darunter Mazedonisch um 54 %, bei Französisch nur um 2 %.",
+    "## Turn Detection mit SAVA",
+    "Zum Modell gehört SAVA, ein Turn-Detection-Modell (erkennt, wann eine Person ihren Redebeitrag beendet) mit 25,5 Millionen Parametern unter Apache-2.0-Lizenz. SAVA gibt pro 40-ms-Abschnitt zwei Wahrscheinlichkeiten aus: ob Sprache vorliegt und ob der Beitrag beendet ist. Laut Herstellerangaben erkennt es bei AMI-Besprechungsaufnahmen 48 % der Redeenden innerhalb von 500 ms, eine reine Stillezeit-Regel nur unter 5 %.",
+    "## Geschwindigkeit",
+    "Inworld nennt 58 ms bis zum finalen Transkript, gemessen von der unabhängigen Plattform Coval. Dieser Wert bezieht sich auf die Zeit nach dem Sprechende im Coval-Aufbau. Mit aktivem SAVA lieferte Inworlds eigene Demo das finale Ergebnis erst 0,8 s nach dem letzten Wort. Die Stichprobe ist klein, da das Modell erst kurz verfügbar ist.",
+    "## Halluzinationen in Stille",
+    "In 400 Aufnahmen ohne Sprache lieferte STT-1.5 auf 6 % der Clips Wörter, Whisper large-v3 auf 26 %. Bei reiner Stille war der Unterschied noch deutlicher. Lachen, Husten und Atmen bleiben jedoch schwierig: Auf 21 % dieser Clips entstanden trotzdem Wörter.",
+    "## Preis",
+    "Der Preis für On-Demand-STT sank von 0,15 auf 0,10 US-Dollar pro Stunde, für Streaming, Dateien und Async gleich. Diarisierung und Voice Profile werden separat abgerechnet."
+   ],
+   "quellen": [
+    {
+     "titel": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour (MarkTechPost)",
+     "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/"
+    }
+   ],
+   "demo": "stimme",
+   "machen": [
+    "Sprachbot für Telefon oder Kundenservice mit schneller Antwortzeit testen.",
+    "Eigene Sprach-App bauen, die bei Pausen zuverlässig erkennt, wann man fertig gesprochen hat.",
+    "Transkripte von Audiodateien für wenige Cent pro Stunde erstellen lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "Transkribiere diese Audiodatei mit Speaker-Diarisierung und Wortzeitstempeln.",
+    "tool": "Inworld STT Playground",
+    "url": "https://inworld.ai"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Wortfehlerrate Konversationsenglisch (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "STT-1",
+      "wert": 3.85,
+      "anzeige": "3,85 %"
+     },
+     {
+      "label": "STT-1.5",
+      "wert": 2.53,
+      "anzeige": "2,53 %"
+     }
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "2026-12-19",
+   "kennzahlen": [
+    {
+     "label": "Wortfehlerrate Konversationsenglisch (Herstellerangabe)",
+     "wert": "2,53 % (vorher 3,85 %)"
+    },
+    {
+     "label": "Zeit bis finales Transkript (Coval)",
+     "wert": "57–59 ms"
+    },
+    {
+     "label": "Preis pro Audiostunde",
+     "wert": "0,10 US-Dollar"
+    },
+    {
+     "label": "SAVA-Parameter",
+     "wert": "25,5 Mio."
+    },
+    {
+     "label": "Unterstützte Sprachen",
+     "wert": "30"
+    }
+   ],
+   "signal": "Herstellerangaben und Coval-Messungen zeigen geringere Fehlerraten und Latenz bei Sprachagenten. Die Daten sind laut Quelle noch dünn, da das Modell erst kurz verfügbar ist; Vergleiche sind nur richtungsweisend.",
+   "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "inworld-stt-1-5-sprache-zu-text-mit-58-ms-fur-voice-agents",
+   "hinzugefuegt": "2026-12-19T18:42:51Z"
+  },
+  {
    "titel": "NoModem: LTE-Mobilfunk mit einem 5-Dollar-ESP32-S3 ohne Modem und SIM-Karte",
    "kurz": "Ein Open-Source-Projekt macht aus dem Wi-Fi-Funkteil eines ESP32-S3 ein LTE-Gerät, das sich per SoftSIM-Profil ins Mobilfunknetz einbucht. Laut Projekt gibt es zusätzlich einen reinen Empfangs-Zellscanner, der nicht sendet.",
    "artikel": [
@@ -24600,6 +24679,88 @@
  ],
  "projekte": [
   {
+   "titel": "Bob: 3D-Engine für KI-Agenten in einer 1,02-MB-Datei",
+   "kurz": "Bob ist ein 3D-Modellierungs-, Beleuchtungs- und Path-Tracing-Werkzeug, das für KI-Agenten gebaut ist. Laut Projektseite besteht es aus einer einzigen Datei von 1,02 MB und soll bei einem Benchmark bis zu 497-mal schneller sein als Blender.",
+   "artikel": [
+    "Bob ist eine 3D-Engine für KI-Agenten: Man beschreibt einem Coding-Agenten, was man möchte, der Agent schreibt ein kurzes Bob-Skript und liefert am Ende ein Modell, ein Bild oder ein Video. Das Projekt steht als Open-Source-Repository auf GitHub mit 873 Sternen.",
+    "## Aufbau und Funktionsweise",
+    "Bob besteht laut Readme aus einer statischen Binärdatei von 1.023.280 Bytes ohne Abhängigkeiten. Die gesamte Skriptsprache soll auf einen Bildschirm passen. Jedes Bauteil meldet Prüfwerte zurück, etwa ob es ein geschlossener Körper ist, wie viele Löcher es hat, welches Volumen es besitzt und ob zwei Teile fast, aber nicht verbunden aneinanderliegen. So kann der Agent eigene Fehler erkennen und korrigieren.",
+    "Gerendert wird mit einem CPU-Path-Tracer, der laut Readme HDRI- und physikalische Himmel, Glas, Metalle und Subsurface Scattering unterstützt. Path-Tracing bedeutet, dass Lichtwege durch die Szene simuliert werden, um realistische Bilder zu erzeugen.",
+    "## Geschwindigkeit: Herstellerangaben",
+    "Der Entwickler gibt an, dass Bob auf seinem eigenen 31-teiligen Benchmark-Set bis zu 497-mal schneller ist als Blender, im Schnitt 220-mal. Gegenüber dem Werkzeug Sculta soll es bis zu 2,9-mal schneller sein. Dabei handelt es sich um Herstellerangaben aus dem eigenen Benchmark, die nicht unabhängig geprüft wurden.",
+    "## Ausgabe und Bedienung",
+    "Ergebnisse können als PNG-Bild, GIF oder Video sowie als GLB-, STL- oder OBJ-Datei exportiert werden. Bob lässt sich über die Shell oder als MCP-Server nutzen. Laut Readme läuft es nativ auf Linux; auf macOS und Windows wird es über Docker beziehungsweise WSL betrieben."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Ein Ding wie einen Wandhalter für ein 25-mm-Rohr beschreiben und als STL zum 3D-Drucken exportieren lassen.",
+    "Eine Produktszene mit Kamera und Licht als PNG oder kurzes GIF rendern lassen.",
+    "Ein erzeugtes GLB-Modell in Blender öffnen und von Hand weiterbearbeiten."
+   ],
+   "ausprobieren": {
+    "prompt": "Install Bob from github.com/bndrwe/bob and render a white ceramic coffee mug on a walnut table as a GLB I can open in Blender.",
+    "tool": "Bob",
+    "url": "https://github.com/Bndrwe/bob"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Geschwindigkeit gegenüber Blender (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Blender (Basis)",
+      "wert": 1,
+      "anzeige": "1x"
+     },
+     {
+      "label": "Bob (Schnitt)",
+      "wert": 220,
+      "anzeige": "220x"
+     },
+     {
+      "label": "Bob (Maximum)",
+      "wert": 497,
+      "anzeige": "497x"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "macher": "Bndrwe (GitHub-Nutzer)",
+   "branche": "3D-Modellierung / Rendering",
+   "jahr": "",
+   "tools": [
+    "Bob",
+    "Blender",
+    "MCP",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Dateigröße",
+     "wert": "1,02 MB"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "873"
+    },
+    {
+     "label": "Geschwindigkeit ggü. Blender (Schnitt, Herstellerangabe)",
+     "wert": "220x"
+    }
+   ],
+   "link": "https://github.com/Bndrwe/bob",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "bob-3d-engine-fur-ki-agenten-in-einer-1-02-mb-datei",
+   "hinzugefuegt": "2026-12-19T18:42:51Z"
+  },
+  {
    "titel": "Awesome Free AI: Eine Liste aller kostenlosen KI-Dienste auf GitHub",
    "kurz": "Das GitHub-Projekt „awesome-free-ai“ sammelt laut eigener Angabe 169 kostenlose KI-Dienste an einem Ort, darunter LLM-APIs, Chat-Apps, Bildgeneratoren und kostenlose GPUs. Jeder Eintrag nennt Limits, den Haken und die Quelle.",
    "artikel": [
@@ -32591,7 +32752,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-19T14:30:39Z",
+  "letzterScan": "2026-12-19T18:42:51Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-18T19:59:01Z"
  }
