@@ -6328,6 +6328,143 @@
  ],
  "radar": [
   {
+   "titel": "NoModem: LTE-Mobilfunk mit einem 5-Dollar-ESP32-S3 ohne Modem und SIM-Karte",
+   "kurz": "Ein Open-Source-Projekt macht aus dem Wi-Fi-Funkteil eines ESP32-S3 ein LTE-Gerät, das sich per SoftSIM-Profil ins Mobilfunknetz einbucht. Laut Projekt gibt es zusätzlich einen reinen Empfangs-Zellscanner, der nicht sendet.",
+   "artikel": [
+    "Das Projekt NoModem zeigt, dass ein Mikrocontroller für rund fünf Dollar LTE-Mobilfunk übernehmen kann. Der ESP32-S3 hat eigentlich nur Wi-Fi und Bluetooth. Hier wird sein Funkteil als Software-Defined Radio (SDR) genutzt, also als Funkempfänger und -sender, dessen Signalverarbeitung in Software läuft. Der Chip liest die rohen I/Q-Samples ein, also die Funkwelle als Zahlenreihe, und gibt berechnete I/Q-Samples wieder aus.",
+    "## Der Stack auf dem Chip",
+    "Die LTE-Signalverarbeitung und die Protokolle sind für den S3 geschrieben und nutzen laut Projekt Teile von srsRAN, einer quelloffenen LTE-Software. Statt einer SIM-Karte wird ein SoftSIM verwendet, also ein Profil als Datei, das mit onomondo-uicc läuft. Das Ergebnis ist eine normale ESP-IDF-Netzwerkschnittstelle: Das Board meldet sich im Mobilfunknetz an, bekommt eine IP-Adresse, und man nutzt einfache UDP- und TCP-Sockets wie bei Wi-Fi.",
+    "## Was man braucht",
+    "Laut Projekt genügen ein ESP32-S3 und ein SoftSIM-Profil, etwa von Monogoto, mit dem getestet wurde, oder von Onomondo. Ein Entwicklerboard mit USB-Anschluss ist am einfachsten. Der Zellscanner läuft ohne SoftSIM und lauscht nur. Das Verbinden dagegen sendet auf lizenzierten Frequenzen und ist laut Projekt nur für Testlabore gedacht.",
+    "## Herausforderungen",
+    "Ein Handy hat einen Modem-Chip, der LTE in dedizierter Hardware abwickelt. Hier übernimmt ein Mikrocontroller mit zwei 240-MHz-Kernen und 512 KB internem RAM diese Aufgaben. LTE läuft in 1-ms-Schritten, eine Antwort muss exakt 4 ms nach dem Uplink-Slot gesendet werden. Der Quarz des Boards weicht einige ppm ab, was für LTE zu viel ist; die Software misst und korrigiert das anhand des Turmsignals.",
+    "## Stand der Tests",
+    "Laut Projektangaben meldeten sich bei den letzten Tests 24 von 24 Läufen mit dem SoftSIM an, erhielten eine IP-Adresse und tauschten DNS-, UDP- und TCP-Verkehr aus. Die Funkseite war dabei immer eine Laborzelle, die mit dem Kernnetz eines Betreibers verbunden war, nie ein öffentlicher Funkmast.",
+    "## Einordnung",
+    "Die Angaben stammen aus dem GitHub-Repository und der Diskussion auf Hacker News. Unabhängige Prüfungen liegen nicht vor. Auf dem Board läuft außerdem ein Zellscanner, der nur empfängt. Laut Projekt verrät ein Scan jedoch Standortdaten wie Zell-ID, Gebietscode und Betreiber, weshalb man Scans vor dem Veröffentlichen unkenntlich machen sollte."
+   ],
+   "quellen": [
+    {
+     "titel": "NoModem auf GitHub (Herstellerangabe des Projekts)",
+     "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+     "titel": "Hacker-News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50947421"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Mit einem ESP32-S3-Board und dem Zellscanner lassen sich Mobilfunkzellen in der eigenen Umgebung nur empfangend anzeigen.",
+    "Wer Sensoren oder IoT-Geräte ohne Wi-Fi bauen will, kann das Projekt als Ausgangspunkt für Mobilfunkanbindung prüfen.",
+    "Für eigene Scans sollte man Zell-ID und Betreiberdaten vor einer Veröffentlichung entfernen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "lte> scan",
+    "zeilen": [
+     "> lte> scan 1",
+     "✓ 2140.0 MHz PCI 37 · 10 MHz",
+     "✓ 2655.0 MHz PCI 402 · 20 MHz",
+     "⚠ 2145.0 MHz: kein SIB1 (schwach?)",
+     "● 4 Zellen gefunden, 455 s"
+    ]
+   },
+   "radar": true,
+   "quelle": "Hacker News",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Hardware",
+     "wert": "ESP32-S3, laut Projekt rund 5 Dollar"
+    },
+    {
+     "label": "Taktung Kerne",
+     "wert": "2 × 240 MHz"
+    },
+    {
+     "label": "RAM",
+     "wert": "512 KB intern"
+    },
+    {
+     "label": "I/Q-Rate Ausgabe",
+     "wert": "40 MS/s DAC"
+    },
+    {
+     "label": "Tests",
+     "wert": "24 von 24 Läufen erfolgreich (Herstellerangabe)"
+    }
+   ],
+   "signal": "Hoch",
+   "link": "https://github.com/jonathanmuller/NoModem",
+   "linkLabel": "Zum Repository",
+   "id": "nomodem-lte-mobilfunk-mit-einem-5-dollar-esp32-s3-ohne-modem",
+   "hinzugefuegt": "2026-12-19T14:30:39Z"
+  },
+  {
+   "titel": "Anthropic stellt Rattle vor: Programmiersprache mit formaler Verifikation bis auf Maschinenebene",
+   "kurz": "Anthropic hat Rattle veröffentlicht, eine an Rust angelehnte Forschungssprache, die die Korrektheit von Programmen bis hinunter zum ausführbaren Maschinencode formal beweisen soll. Rattle ist ausdrücklich nicht für den produktiven Einsatz gedacht.",
+   "artikel": [
+    "Anthropic hat Rattle als Forschungsvorschau veröffentlicht. Rattle ist eine Programmiersprache, die sich an Rust orientiert. Ihr Ziel ist es, zu zeigen, wie Software sicher entwickelt werden kann, wenn KI-Modelle den größten Teil des Codes schreiben. Das Projekt ist auf GitHub verfügbar.",
+    "## Formale Verifikation",
+    "Formale Verifikation bedeutet, dass sich mathematisch beweisen lässt, dass ein Programm bestimmte Bedingungen erfüllt. In Rattle reicht dieser Nachweis bis zum ausführbaren Maschinencode. Dafür nutzt die Sprache ein System namens AnTT, in dem Bedingungen und mathematische Beweise für den Code geschrieben und geprüft werden. Anders als bei gewöhnlichen Sprachen gehört der Beweis also direkt zur Entwicklung.",
+    "## Technische Angaben des Herstellers",
+    "Laut Anthropic sollen geänderte Codeteile in unter 100 Millisekunden neu kompiliert werden, wenn nur betroffene Teile aktualisiert werden. Außerdem seien Debug-Builds zehnmal schneller als die von Rust. Diese Werte stammen von Anthropic selbst und wurden hier nicht unabhängig geprüft.",
+    "Als Machbarkeitsnachweis liefert Anthropic ein schnelles Datenkompressionsprogramm und ein formal verifiziertes CPU-Modell mit, auf dem Linux und Doom laufen.",
+    "## Grenzen",
+    "Anthropic betont, dass Rattle noch nicht produktionsreif ist. Das System wurde nach Angaben des Unternehmens keinem Sicherheitsaudit unterzogen und hat bekannte Lücken. Die Verifikation stützt sich außerdem auf Annahmen, etwa dass die CPU und der Linux-Kernel fehlerfrei sind. Zum Bauen von Rattle wird zudem eine nicht verifizierte Rust-Toolchain benötigt.",
+    "Auch wenn Rattle nicht weiterentwickelt wird, liefert das Projekt nach Angaben von Anthropic Grundlagenarbeit sowie spezielle „Agent Skills“-Anleitungen. Damit sollen zunehmend leistungsfähige KI-Modelle helfen können, komplexe Beweise zu formalisieren."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+     "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+    },
+    {
+     "titel": "GitHub: Rattle (Anthropic)",
+     "url": "https://github.com/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer sich für sichere Programmierung interessiert, kann die Projektdokumentation auf GitHub lesen, um das Verifikationskonzept nachzuvollziehen.",
+    "Entwickler können die beigelegten Agent-Skills-Anleitungen als Beispiel für die Formalisierung von Beweisen mit KI-Modellen prüfen.",
+    "Rattle eignet sich als Lernobjekt, nicht als Werkzeug für produktive Software, da Anthropic die Sprache ausdrücklich nicht dafür vorsieht."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "rattle – Forschungsvorschau",
+    "zeilen": [
+     "> Ziel: Korrektheit bis zum Maschinencode",
+     "✓ Formale Beweise mit AnTT",
+     "⚠ Kein Sicherheitsaudit durchgeführt",
+     "+ Kompilierung geänderter Teile unter 100 ms (Herstellerangabe)",
+     "● Status: nicht für Produktion vorgesehen"
+    ]
+   },
+   "datum": "2026-10-23",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Neukompilierung geänderter Teile (Herstellerangabe)",
+     "wert": "unter 100 ms"
+    },
+    {
+     "label": "Debug-Builds im Vergleich zu Rust (Herstellerangabe)",
+     "wert": "10× schneller"
+    },
+    {
+     "label": "Status",
+     "wert": "Forschungsvorschau, nicht für Produktion"
+    }
+   ],
+   "signal": "Anthropic zeigt, wie KI-geschriebener Code künftig mathematisch nachweisbar sicher sein könnte. Das Projekt ist aber eine Forschungsarbeit mit bekannten Lücken und ohne Sicherheitsaudit.",
+   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "anthropic-stellt-rattle-vor-programmiersprache-mit-formaler-",
+   "hinzugefuegt": "2026-12-19T14:30:39Z"
+  },
+  {
    "titel": "Layer-Entfernung: Modelle testen Reparatur durch In-Context-Learning",
    "kurz": "Ein arXiv-Paper schlägt vor, Transformer-Blöcke nicht nach dem Schaden vor der Reparatur, sondern danach auszuwählen, wie stark ihr Wegfall die In-Context-Learning-Fähigkeit schwächt. Laut Autoren verbessert das die Qualität nach der Reparatur bei kleinem Rechenaufwand.",
    "artikel": [
@@ -32454,7 +32591,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-19T08:26:41Z",
+  "letzterScan": "2026-12-19T14:30:39Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-18T19:59:01Z"
  }
