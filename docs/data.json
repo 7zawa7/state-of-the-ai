@@ -6328,6 +6328,154 @@
  ],
  "radar": [
   {
+   "titel": "Layer-Entfernung: Modelle testen Reparatur durch In-Context-Learning",
+   "kurz": "Ein arXiv-Paper schlägt vor, Transformer-Blöcke nicht nach dem Schaden vor der Reparatur, sondern danach auszuwählen, wie stark ihr Wegfall die In-Context-Learning-Fähigkeit schwächt. Laut Autoren verbessert das die Qualität nach der Reparatur bei kleinem Rechenaufwand.",
+   "artikel": [
+    "Ein Sprachmodell lässt sich verkleinern, indem man ganze Transformer-Blöcke entfernt, also ganze Schichten des Netzes. Danach muss das Modell repariert werden. Das Problem: Welche Schichten man entfernen darf, zeigt sich erst nach der Reparatur, und bei 9 von 36 Schichten gäbe es bereits 94 Millionen Kombinationen, die man nicht alle durchprobieren kann.",
+    "## Die Idee: Reparatur im Probelauf",
+    "Die Autoren Geewook Kim und Sangdoo Yun bewerten jede mögliche Entfernung mit wenigen Vorwärtsdurchläufen. Dabei prüfen sie, wie stark der Wegfall die Fähigkeit des Modells schwächt, aus Beispielen im Prompt zu lernen. Ihre Grundannahme: In-Context-Learning wirkt wie eine implizite Gewichtsanpassung. Eine Schicht, deren Entfernung diese Fähigkeit kaum schwächt, gilt als sicherer Kandidat.",
+    "## Ergebnisse laut Paper",
+    "Für die Untersuchung nutzten die Autoren nach eigenen Angaben über 1.600 Läufe mit Entfernung und Reparatur an fünf Sprachmodellen. Die Methode sagte die Qualität nach der Reparatur besser voraus als reine Schadensmaße, und zwar stärker bei Beispielen im Prompt als ohne. Bei 25 Prozent Entfernung hatte sie laut Paper den besten Durchschnitt über fünf Modelle, auch vor einer Basislinie, die jeden Kandidaten kurz feinabstimmt. Der Aufwand lag dabei bei wenigen Prozent der Pipeline-Kosten.",
+    "Die Autoren erweiterten die Untersuchung außerdem auf Vision-Language-Modelle. Dort zeigte sich, dass die Aufteilung des Budgets zwischen Sprach- und Bildteil bestimmt, welche Fähigkeiten nach der Reparatur erhalten bleiben. Das Paper wurde laut Seite für ICLR 2027 angenommen; die Angaben stammen von den Autoren selbst und sind unabhängig nicht geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.29360"
+    },
+    {
+     "titel": "Projektseite",
+     "url": "https://naver-ai.github.io/ICL4DepthPruning/"
+    },
+    {
+     "titel": "GitHub-Repository",
+     "url": "https://github.com/naver-ai/ICL4DepthPruning"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer kleinere Sprachmodelle selbst betreibt, kann den im Paper beschriebenen Ansatz am GitHub-Repository nachvollziehen.",
+    "Wer Modelle nur nutzt, muss an diesem Stand nichts ändern, da das Verfahren ein Forschungsergebnis ist."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Repräsentative Angaben aus dem Paper",
+    "balken": [
+     {
+      "label": "Geprüfte Läufe",
+      "wert": 1600,
+      "anzeige": "1,6K Läufe"
+     },
+     {
+      "label": "Getestete Sprachmodelle",
+      "wert": 5,
+      "anzeige": "5 Modelle"
+     }
+    ]
+   },
+   "quelle": "arXiv",
+   "datum": "2026-12-17",
+   "kennzahlen": [
+    {
+     "label": "Schichten bei Beispiel",
+     "wert": "9 von 36 Schichten, 94 Mio. Mengen"
+    },
+    {
+     "label": "Entfernungsanteil im Hauptvergleich",
+     "wert": "25 %"
+    },
+    {
+     "label": "Getestete Läufe",
+     "wert": "über 1.600"
+    }
+   ],
+   "signal": "Die Auswahl der zu entfernenden Schichten kann die Qualität nach der Reparatur stärker beeinflussen als die Wahl zwischen veröffentlichten Kriterien, laut Autoren.",
+   "link": "https://huggingface.co/papers/2612.29360",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "layer-entfernung-modelle-testen-reparatur-durch-in-context-l",
+   "hinzugefuegt": "2026-12-19T08:26:41Z"
+  },
+  {
+   "titel": "Flint: Benchmark misst räumliche Problemlösung in 3D-Umgebungen",
+   "kurz": "Ein Forschungspapier aus dem Umfeld von Apple stellt Flint vor, einen Benchmark mit 283 physischen Rätseln, die aus der Ich-Perspektive gelöst werden müssen. Laut den Autoren haben Frontier-Modelle die Aufgaben innerhalb weniger Monate deutlich besser gelöst.",
+   "artikel": [
+    "Das Paper \"Benchmarking Embodied Fluid Intelligence\" untersucht, wie gut KI-Agenten sich in unbekannten dreidimensionalen Umgebungen zurechtfinden. Gemeint ist die Fähigkeit, aus Aufbau und Aussehen einer Umgebung abzuleiten, was dort zu tun ist, und das Ziel dann durch physisches Manipulieren der Mechanismen zu erreichen.",
+    "## Der Benchmark Flint",
+    "Flint umfasst 283 physische Rätsel in immersiven Umgebungen. Der Agent sieht die Szene nur aus der Ich-Perspektive über Bildwahrnehmung und erhält keine zusätzlichen privilegierten Informationen. Ein Benchmark ist dabei ein standardisierter Test, mit dem sich verschiedene Systeme vergleichen lassen.",
+    "## Laut den Autoren deutliche Fortschritte",
+    "Die Autoren berichten, dass die Erfolgsquote von Frontier-Modellen, also besonders leistungsfähigen Spitzenmodellen, auf Flint stark gestiegen ist. Claude Opus 4.8 lag demnach bei 25,6 Prozent, Gemini 4 Neon bei 98,1 Prozent. Das entspricht laut Paper einer 39-fachen Verringerung der Fehlerquote innerhalb von sechs Monaten. Menschliche Tester lösten im Schnitt 92,9 Prozent der Umgebungen.",
+    "Diese Zahlen stammen aus der Arbeit der Autoren. Eine unabhängige Überprüfung liegt mit diesem Auszug nicht vor.",
+    "## Einordnung",
+    "Das Projekt ist als Benchmark angelegt und enthält laut Projektseite und GitHub-Repository eine öffentlich zugängliche Umsetzung. Die Arbeit ist als Preprint auf Hugging Face gelistet und wird dort als für ICLR 2027 angenommen angegeben."
+   ],
+   "quellen": [
+    {
+     "titel": "Benchmarking Embodied Fluid Intelligence (Hugging Face Papers)",
+     "url": "https://huggingface.co/papers/2612.29393"
+    },
+    {
+     "titel": "Projektseite Flint",
+     "url": "https://apple-aiml-research.github.io/ml-flint/"
+    },
+    {
+     "titel": "GitHub: ml-flint",
+     "url": "https://github.com/apple-aiml-research/ml-flint"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer sich für KI-Agenten interessiert, kann die Projektseite und das GitHub-Repository ansehen, um die Aufgabenbeispiele zu verstehen.",
+    "Wer eigene Agenten entwickelt, kann Flint als Prüfstein für räumliches Problemlösen nutzen.",
+    "Privatpersonen können die Ergebnisse als Einschätzung lesen, wie schnell sich diese Fähigkeit laut Paper verbessert hat."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfolgsquote auf Flint (laut Paper)",
+    "balken": [
+     {
+      "label": "Claude Opus 4.8",
+      "wert": 25.6,
+      "anzeige": "25,6 %"
+     },
+     {
+      "label": "Mensch (Durchschnitt)",
+      "wert": 92.9,
+      "anzeige": "92,9 %"
+     },
+     {
+      "label": "Gemini 4 Neon",
+      "wert": 98.1,
+      "anzeige": "98,1 %"
+     }
+    ]
+   },
+   "quelle": "arXiv",
+   "datum": "2026-12-17",
+   "kennzahlen": [
+    {
+     "label": "Anzahl Rätsel",
+     "wert": "283"
+    },
+    {
+     "label": "Erfolgsquote Claude Opus 4.8 (laut Paper)",
+     "wert": "25,6 %"
+    },
+    {
+     "label": "Erfolgsquote Gemini 4 Neon (laut Paper)",
+     "wert": "98,1 %"
+    },
+    {
+     "label": "Menschliche Tester (Durchschnitt, laut Paper)",
+     "wert": "92,9 %"
+    }
+   ],
+   "signal": "Laut Paper hat sich die Erfolgsquote von Frontier-Modellen auf dem Flint-Benchmark innerhalb von etwa sechs Monaten stark erhöht.",
+   "link": "https://huggingface.co/papers/2612.29393",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "flint-benchmark-misst-raumliche-problemlosung-in-3d-umgebung",
+   "hinzugefuegt": "2026-12-19T08:26:41Z"
+  },
+  {
    "titel": "OpenCode ersetzt Electron durch Rust-Laufzeit Rune",
    "kurz": "Die Desktop-App von OpenCode läuft laut Hersteller nicht mehr auf Electron, sondern auf der Rust-basierten Laufzeit Rune, mit deutlich geringerem Ressourcenbedarf. Das Thema erreichte auf Hacker News 1020 Punkte.",
    "artikel": [
@@ -32306,7 +32454,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-19T02:31:17Z",
+  "letzterScan": "2026-12-19T08:26:41Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-18T19:59:01Z"
  }
