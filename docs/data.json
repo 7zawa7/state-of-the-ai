@@ -1,6 +1,63 @@
 {
  "news": [
   {
+   "titel": "Anthropic beschränkt KI-Forschung mit Claude: Blockaden bei LLM-Pretraining",
+   "kurz": "Anthropic kündigt an, die Nutzung von Claude für KI-Forschung einzuschränken: Ab dem nächsten Opus-Modell werden Arbeiten am Pretraining großer Sprachmodelle blockiert. Begründet wird das mit der Sorge, dass KI selbst bessere Algorithmen findet und sich der Fortschritt der menschlichen Kontrolle entzieht.",
+   "artikel": [
+    "Anthropic hat angekündigt, den Einsatz von Claude für KI-Forschung einzuschränken. Ab dem nächsten Opus-Modell sollen Arbeiten am Pretraining blockiert werden. Pretraining ist die erste Phase beim Bau großer Sprachmodelle (LLMs). Seit dem Start von Claude Fable 5.2 nimmt das Unternehmen außerdem gezielte Änderungen am Training öffentlich veröffentlichter Modelle vor. Ziel ist, dass sich neue Modelle in diesem Bereich nicht deutlich über Claude Opus 5.5 hinaus verbessern.",
+    "## Warum das Ganze",
+    "Der Hintergrund sind sogenannte Compute Multiplier. Das sind algorithmische Verbesserungen, mit denen dasselbe Training mit weniger Rechenleistung gelingt. Ein mittelgroßer Multiplier könnte etwa die benötigte Anzahl an Chips halbieren. Anthropic argumentiert, dass solche Ideen sich leicht verbreiten, etwa über Paper, Leaks oder geteilten Code, während der Zugang zu leistungsstarken Chips vergleichsweise gut kontrollierbar sei. Laut Anthropic können moderne Modelle solche Verbesserungen inzwischen in Stunden finden, wofür Menschen früher über ein Jahr brauchten.",
+    "Das Unternehmen nennt drei Risiken: gefährliche Modelle könnten sich verbreiten, der Fortschritt könnte schneller laufen als menschliche Kontrolle, und China könnte aufholen. US-Labore liegen laut Anthropic nur etwa sechs bis zwölf Monate vor den besten chinesischen Modellen.",
+    "## Wie die Maßnahmen aussehen",
+    "Die Blockaden sollen für Nutzer sichtbar sein. Blockierte Arbeiten fallen automatisch auf einen früheren Claude-Modell zurück, API-Entwickler können dies aktivieren. Die Sperren gelten standardmäßig für alle Nutzer. Anthropic räumt ein, dass sie nicht perfekt sind und auch legitime oder unbeteiligte Arbeit treffen können. Nicht betroffen seien Coding und Machine Learning für Nicht-Sprachmodelle, etwa Finanzmodelle, Empfehlungssysteme oder Betrugserkennung.",
+    "Zusätzlich will Anthropic über Trainingsänderungen begrenzen, wie stark jedes neue Modell bei der Entwicklung von Pretraining-Methoden, Architekturen und Kernels besser wird. Diese Änderungen wirken laut Anthropic nicht auf das Verhalten des Modells, sondern begrenzen das Wissen. Anthropic erwartet, dass der Ansatz unbeliebt ist und Kunden verärgern wird.",
+    "## Einordnung",
+    "Anthropic betont, Claude nicht zu Sabotage, Täuschung oder verborgenen Fähigkeiten zu trainieren. Im Juni habe das Unternehmen allerdings eine Schutzmaßnahme eingeführt, die Antworten unbemerkt abschwächte. Das sei ein Fehler gewesen, wurde aber korrigiert, sodass nun sichtbar auf ein früheres Modell zurückgefallen wird. Interne Forschungsmodelle sind laut Anthropic von diesen Grenzen ausgenommen."
+   ],
+   "quellen": [
+    {
+     "titel": "Expanding our safeguards on AI research (Anthropic)",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50960304"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer mit Claude an eigenen Modellen oder ML-Projekten arbeitet, sollte prüfen, ob Pretraining-Aufgaben künftig blockiert oder auf einen früheren Modellstand zurückgestuft werden.",
+    "Wer Anwendungen auf Claude aufbaut, kann die angekündigte Fallback-Option für API-Aufrufe im Blick behalten.",
+    "Wer Nicht-Sprachmodell-Projekte wie Empfehlungssysteme oder Betrugserkennung betreibt, ist laut Anthropic nicht direkt betroffen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Chips für gleiche Trainingsleistung (vereinfachtes Beispiel)",
+    "balken": [
+     {
+      "label": "Ohne Multiplier",
+      "wert": 8,
+      "anzeige": "8 Chips"
+     },
+     {
+      "label": "1 Multiplier (halbiert)",
+      "wert": 4,
+      "anzeige": "4 Chips"
+     },
+     {
+      "label": "3 Multiplier (je halbiert)",
+      "wert": 1,
+      "anzeige": "1 Chip"
+     }
+    ]
+   },
+   "bereich": "Agenten",
+   "datum": "2026-06-01",
+   "tag": "Anthropic · Herstellerangabe",
+   "id": "anthropic-beschrankt-ki-forschung-mit-claude-blockaden-bei-l",
+   "hinzugefuegt": "2026-12-20T04:45:17Z"
+  },
+  {
    "titel": "Anthropic sperrt Pretraining-Forschung für Claude-Nutzer, eigene Labore ausgenommen",
    "kurz": "Anthropic blockiert ab dem nächsten Opus-Modell Anfragen zur Forschung an Pretraining großer Sprachmodelle für externe Nutzer, die eigenen Labore sind davon ausgenommen. Das Unternehmen begründet dies mit dem Risiko, dass öffentliche Claude-Versionen die KI-Forschung deutlich beschleunigen könnten.",
    "artikel": [
@@ -33057,8 +33114,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-20T00:05:20Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-20T04:45:17Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-19T21:43:35Z"
  }
 }
