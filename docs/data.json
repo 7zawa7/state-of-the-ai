@@ -1,6 +1,48 @@
 {
  "news": [
   {
+   "titel": "Konzerne nutzen Nutzungsbedingungen, um unabhängige KI-Tests zu erschweren",
+   "kurz": "Eine Analyse der Stanford University zeigt, dass Nutzungsbedingungen und Lizenzverträge von Tech-Firmen zunehmend Tests und Veröffentlichungen unabhängiger Forscher einschränken. Der Anteil solcher Klauseln bei Produktverträgen stieg zwischen 2019 und 2026 um rund 70 Prozent.",
+   "artikel": [
+    "Forscher der Stanford University haben 30.003 aktuelle Nutzungsbedingungen und Lizenzverträge von KI-Firmen, anderen Tech-Unternehmen und Anbietern aus weiteren Branchen untersucht. Zählt man archivierte Kopien mit, kamen 229.368 Versionen zusammen.",
+    "In 1.538 der aktuellen Dokumente fanden die Forscher Klauseln, die unabhängige Prüfungen der Qualität und Sicherheit erschweren oder die Veröffentlichung der Ergebnisse einschränken können. Der Anteil solcher Regeln bei Produktverträgen stieg zwischen 2019 und 2026 laut Bericht um rund 70 Prozent. Besonders häufig waren sie bei Softwareunternehmen mit mehr als einer Milliarde US-Dollar Jahresumsatz.",
+    "## Ein anderes Hindernis",
+    "Die Debatte über KI-Tests dreht sich meist um technische Hürden, etwa den Zugang zu geschlossenen Systemen der Firmen. Der Bericht verweist auf ein anderes Problem: Selbst wenn Forscher eine Software wie vorgesehen nutzen, können die Nutzungsbedingungen ihre unabhängige Bewertung einschränken.",
+    "Solche Klauseln können es unabhängigen Forschern schwerer machen, Sicherheit und Qualität von KI-Systemen zu beurteilen. Die Quelle ist eine Fachmeldung von The Decoder, die sich auf den Stanford-Bericht stützt; die Zahlen stammen aus dieser Analyse und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Tech companies are using terms of service to block independent AI tests – The Decoder",
+     "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Vor dem Einsatz eines KI-Dienstes lohnt sich ein Blick in dessen Nutzungsbedingungen, besonders bei Regeln zu Tests oder Veröffentlichungen.",
+    "Wer selbst Ergebnisse eines KI-Tools teilen möchte, sollte prüfen, ob der Anbieter dies in seinen Bedingungen erlaubt."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Anteil Produktverträge mit Testbeschränkungen (Veränderung 2019–2026)",
+    "balken": [
+     {
+      "label": "2019",
+      "wert": 100,
+      "anzeige": "Ausgangsniveau"
+     },
+     {
+      "label": "2026",
+      "wert": 170,
+      "anzeige": "rund +70 %"
+     }
+    ]
+   },
+   "id": "konzerne-nutzen-nutzungsbedingungen-um-unabhangige-ki-tests-",
+   "hinzugefuegt": "2026-12-20T22:45:25Z"
+  },
+  {
    "titel": "OpenAI-Modelle optimieren eigenen Inference-Code für Etched-Chips",
    "kurz": "OpenAI berichtet, dass seine KI-Modelle in 28 Stunden Inference-Code für Etched-Chips geschrieben haben, dessen Architektur nicht in den Trainingsdaten enthalten war. Das zeigt, dass KI die eigene Weiterentwicklung beschleunigen kann.",
    "artikel": [
@@ -6540,6 +6582,68 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Diffusers.js: Bildgenerierung direkt im Browser per WebGPU",
+   "kurz": "Ein inoffizieller Community-Fork der Bibliothek Diffusers.js erlaubt es, Diffusionsmodelle für Bilder, Video und Musik lokal im Browser auszuführen. Die Berechnung läuft auf der eigenen Grafikkarte, ohne Server und API-Schlüssel.",
+   "artikel": [
+    "## Was das Projekt macht",
+    "Diffusers.js ist eine JavaScript-Bibliothek, mit der sich Diffusionsmodelle direkt im Browser ausführen lassen. Diffusionsmodelle erzeugen Bilder, indem sie aus Rauschen schrittweise ein Motiv herausrechnen. Die Berechnung nutzt WebGPU, eine Schnittstelle, mit der Browser auf die Grafikkarte des Nutzers zugreifen. Laut Projektbeschreibung bleiben Prompt und Ergebnis dabei auf dem Gerät, und es wird weder ein Backend noch ein API-Schlüssel benötigt.",
+    "## Bekannte Schnittstelle",
+    "Die API orientiert sich an der Python-Bibliothek Diffusers, etwa mit Funktionen wie from_pretrained, num_inference_steps und guidance_scale. Laut Readme lassen sich Python-Beispiele fast Zeile für Zeile übertragen. Gewichte werden direkt vom Hugging Face Hub geladen und vom Browser zwischengespeichert.",
+    "## Umfang",
+    "Das Repository enthält Anleitungen, lauffähige Beispielseiten und eine Demo. Unterstützt werden laut Readme Text-zu-Bild, Bildbearbeitung, Hochskalierung, Text-zu-Video und Text-zu-Musik. Als Beispielmodelle werden unter anderem Bonsai Image, Wan 2.1 für Video und ACE-Step 1.5 für Musik genannt. Die Lizenz der Bibliothek ist laut Readme Apache 2.0, die einzelnen Modelle haben jedoch eigene Lizenzen, einige davon nicht kommerziell.",
+    "## Einordnung",
+    "Herstellerangabe: Die Autoren beschreiben das Projekt selbst als inoffiziellen Community-Fork. Die Angaben zu Geschwindigkeit und Browser-Unterstützung stammen aus dem Readme und wurden nicht unabhängig geprüft. Das Repository zählt zum Zeitpunkt des Eintrags 53 Sterne auf GitHub."
+   ],
+   "quellen": [
+    {
+     "titel": "zhu-j-faceonlive/diffusers.js auf GitHub",
+     "url": "https://github.com/zhu-j-faceonlive/diffusers.js"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Du kannst im Browser eigene Bilder aus Textbeschreibungen erzeugen, ohne ein Konto anzulegen.",
+    "Du kannst die mitgelieferten Beispielseiten lokal starten und einen Prompt mit einem Modell deiner Wahl ausprobieren.",
+    "Du kannst vorab prüfen, welche Modelle deine Grafikkarte laut der Device-Check-Seite ausführen kann."
+   ],
+   "ausprobieren": {
+    "prompt": "A lighthouse on a cliff at dusk, oil painting",
+    "tool": "Diffusers.js (text-to-image Beispiel)",
+    "url": "https://github.com/zhu-j-faceonlive/diffusers.js"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "diffusers.js",
+    "zeilen": [
+     "> git clone https://github.com/zhu-j-faceonlive/diffusers.js",
+     "> npx serve .",
+     "✓ Beispiel: examples/text-to-image.html",
+     "● Status: läuft lokal im Browser per WebGPU"
+    ]
+   },
+   "quelle": "GitHub",
+   "datum": "2025-01-01",
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "53"
+    },
+    {
+     "label": "Lizenz der Bibliothek",
+     "wert": "Apache 2.0"
+    },
+    {
+     "label": "Beispielmodell Bild",
+     "wert": "Bonsai Image, 3,9 GB Download, 4 Schritte"
+    }
+   ],
+   "signal": "Ein Community-Fork zeigt, dass lokale Bildgenerierung im Browser über WebGPU inzwischen praktisch erprobt wird. Herstellerangaben zu Leistung sind nicht unabhängig belegt.",
+   "link": "https://github.com/zhu-j-faceonlive/diffusers.js",
+   "linkLabel": "Zum Repository",
+   "id": "diffusers-js-bildgenerierung-direkt-im-browser-per-webgpu",
+   "hinzugefuegt": "2026-12-20T22:45:25Z"
+  },
   {
    "titel": "pretrain-index: Wissensdatenbank zu Pre-Training-Techniken auf GitHub",
    "kurz": "Das Open-Source-Projekt pretrain-index sammelt laut Repository 354 Technik-Beschreibungen zum Vortraining von Foundation Models, dazu einen Abhängigkeitsgraphen und 1.104 geprüfte Quellen. Es richtet sich an Entwickler und KI-Agenten.",
@@ -33382,8 +33486,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-20T19:36:50Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-19T21:43:35Z"
+  "letzterScan": "2026-12-20T22:45:25Z",
+  "neueFunde": 2,
+  "standAktualisiert": "2026-12-20T22:45:25Z"
  }
 }
