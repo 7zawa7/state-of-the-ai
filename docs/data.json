@@ -6541,6 +6541,99 @@
  ],
  "radar": [
   {
+   "titel": "pretrain-index: Wissensdatenbank zu Pre-Training-Techniken auf GitHub",
+   "kurz": "Das Open-Source-Projekt pretrain-index sammelt laut Repository 354 Technik-Beschreibungen zum Vortraining von Foundation Models, dazu einen Abhängigkeitsgraphen und 1.104 geprüfte Quellen. Es richtet sich an Entwickler und KI-Agenten.",
+   "artikel": [
+    "Das GitHub-Projekt „pretrain-index“ von Sudhendra ist eine Markdown-first Wissensdatenbank zum Pre-Training von Foundation Models. Laut Repository-Beschreibung umfasst der Bestand 354 Spezifikationen zu Techniken, die als Primärquellen belegt sein sollen. Ergänzt wird das durch einen sogenannten Lite-Graph mit 1.450 typisierten Kanten, der Abhängigkeiten, Konflikte und historische Abstammung zwischen Techniken abbildet.",
+    "## Inhalt und Aufbau",
+    "Im Projekt sind außerdem 24 Ordner zu Frontier-Labs enthalten, die laut Angabe Beschleunigerflotten, Verbindungstopologien und labspezifische Trainingspraktiken dokumentieren. Hinzu kommen 39 zusammengesetzte Rezepte für Meilensteinmodelle sowie 14 Playbooks für Fehlersymptome. Die Quellen sollen live geprüft sein; der Bestand nennt 1.104 kanonisierte Primärquellen.",
+    "## Bewertung und Zugang",
+    "Das Projekt kennzeichnet Aussagen nach fünf Evidenzstufen von T1 bis T5, von replizierten kontrollierten Ablationen bis zu ungetesteten Hypothesen. Zugänglich sind die Inhalte über eine REST-API mit Scalar-Dokumentation, einen MCP-Server sowie eine lokale CLI. Laut Readme benötigt es Node.js 22.12 oder neuer. Die Angaben zu Umfang und Prüfung stammen vom Projekt selbst und sind nicht unabhängig verifiziert."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+     "titel": "Live-Seite pretrain-index (Herstellerangabe des Projekts)",
+     "url": "https://pretrain-index.pages.dev"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer selbst Modelle vortrainiert, kann die Technik-Beschreibungen als Nachschlagewerk nutzen.",
+    "Entwickler können die lokale CLI oder die REST-API für Suchanfragen einsetzen.",
+    "Interessierte können die Evidenzstufen T1 bis T5 nutzen, um Behauptungen zu Trainingsmethoden einzuordnen."
+   ],
+   "radar": true,
+   "quelle": "GitHub",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Technik-Spezifikationen (Herstellerangabe Projekt)",
+     "wert": "354"
+    },
+    {
+     "label": "Typisierte Graph-Kanten (Herstellerangabe Projekt)",
+     "wert": "1.450"
+    },
+    {
+     "label": "Kanonisierte Primärquellen (Herstellerangabe Projekt)",
+     "wert": "1.104"
+    },
+    {
+     "label": "GitHub-Sterne (Stand Fund)",
+     "wert": "567"
+    }
+   ],
+   "signal": "Ein Community-Projekt mit strukturierter Wissensbasis zu Pre-Training, das laut Eigenangabe Quellen live prüft und Aussagen nach Evidenzstufen trennt. Die Angaben stammen vom Projekt selbst.",
+   "link": "https://github.com/Sudhendra/pretrain-index",
+   "linkLabel": "Zum Repository",
+   "id": "pretrain-index-wissensdatenbank-zu-pre-training-techniken-au",
+   "hinzugefuegt": "2026-12-20T19:36:50Z"
+  },
+  {
+   "titel": "Ein optimierter Einzelagent schlägt oft ganze Agententeams",
+   "kurz": "Eine Studie der University of Cambridge und von Google Cloud AI Research zeigt, dass gut optimierte Einzelagenten bei Claude Sonnet 5 und Gemini 3.8 Flash so gut wie alle getesteten Multi-Agent-Teams erreichten oder übertrafen. Sie kosteten meist weniger.",
+   "artikel": [
+    "Multi-Agent-Systeme, also Verbünde mehrerer spezialisierter KI-Agenten, gelten als beliebte Methode für komplexe Aufgaben. Die Idee: Statt alles einem Modell zu überlassen, teilen sich spezialisierte Agenten die Arbeit auf und prüfen gegenseitig ihre Ergebnisse. Jeder Agent startet mit einem frischen Kontextfenster, also einem leeren Arbeitsspeicher für die aktuelle Aufgabe.",
+    "Eine neue Untersuchung stellt diesen Ansatz infrage. Die Forscher der University of Cambridge und von Google Cloud AI Research testeten Multi-Agent-Systeme und verglichen sie mit optimierten Einzelagenten. Auf den Modellen Claude Sonnet 5 und Gemini 3.8 Flash erreichten die optimierten Einzelagenten laut Bericht mindestens das Niveau jedes getesteten Teams, in vielen Fällen übertrafen sie es.",
+    "## Kosten und Geschwindigkeit",
+    "Auch der Aufwand fiel bei den Einzelagenten meist geringer aus. Laut dem Artikel kosteten sie typischerweise weniger, teils nur ein Drittel der Kosten der Teams. Zudem liefen sie laut Bericht bis zu dreimal so schnell.",
+    "## Empfehlung der Forscher",
+    "Die Forscher raten Entwicklern, zuerst auszuloten, wie weit sich ein einzelner Agent bringen lässt, bevor sie ein ganzes Team aufbauen. Der Artikel beschreibt die Ergebnisse als Befund einer Studie; die genauen Testbedingungen sind im bezahlten Teil des Artikels beschrieben und waren im vorliegenden Auszug nicht vollständig einsehbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Maybe your AI setup doesn't need a whole team of agents after all – The Decoder",
+     "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Bevor du mehrere KI-Agenten koppelst, prüfe, ob ein einzelner, gut konfigurierter Agent deine Aufgabe ebenfalls erledigt.",
+    "Achte bei eigenen Agenten-Setups auf Kosten und Laufzeit, denn laut Studie können Einzelagenten günstiger und schneller sein."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Kosten Einzelagent (laut Studie)",
+     "wert": "meist geringer, teils ein Drittel"
+    },
+    {
+     "label": "Geschwindigkeit (laut Studie)",
+     "wert": "bis zu 3x schneller"
+    }
+   ],
+   "signal": "Ob mehr Agenten automatisch bessere Ergebnisse liefern, ist nicht selbstverständlich. Die Studie legt nahe, Einzelagenten zuerst auszureizen. Die Angaben stammen aus einer Studie, die der Artikel zusammenfasst.",
+   "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+   "linkLabel": "Zum Artikel bei The Decoder",
+   "id": "ein-optimierter-einzelagent-schlagt-oft-ganze-agententeams",
+   "hinzugefuegt": "2026-12-20T19:36:50Z"
+  },
+  {
    "titel": "StereoGraft: Stereo-Videos aus Text ohne Nachtraining",
    "kurz": "StereoGraft ist eine Methode, die eingefrorene Text-zu-Video-Modelle ohne Training in Stereo-Video-Generatoren verwandelt. Die rechte Ansicht wird aus dem laufenden Sampling der linken Ansicht abgezweigt.",
    "artikel": [
@@ -25032,6 +25125,81 @@
  ],
  "projekte": [
   {
+   "titel": "Vidu S3 Avatar: Foto und Sprachclip werden zum sprechenden Video (inoffizieller Fork)",
+   "kurz": "Ein inoffizieller Community-Fork auf GitHub bündelt Anleitungen und Beispiele, mit denen aus einem Porträtfoto und einem Sprachclip ein lippensynchrones Video entsteht. Die Generierung läuft über eine öffentliche Demo-API, ohne eigene GPU.",
+   "artikel": [
+    "Das Projekt zhu-j-faceonlive/Vidu-S3 auf GitHub stellt die Vidu S3 Avatar-Technik vor: Aus einem einzelnen Porträt und etwa sechs Sekunden Sprache entsteht ein Video, in dem die Person mit passenden Lippenbewegungen spricht. Ein Textprompt steuert Mimik, Körperbewegung und Kamera.",
+    "## Was der Fork bietet",
+    "Das Repository enthält Anleitungen für Python, JavaScript, REST/cURL und MCP (ein Protokoll, über das KI-Assistenten Werkzeuge ansprechen können), dazu lauffähige Beispielskripte und eine Live-Demo. Laut Readme ist es ein inoffizieller Community-Fork, der sich auf den schnellsten Weg zu einem Ergebnis konzentriert: Avatar über eine API, ohne GPU auf der eigenen Seite.",
+    "## Grenzen der Demo-API",
+    "Die Demo-API läuft als geteilter Dienst eines Dritten ohne Verfügbarkeitszusage. Anonyme Nutzer erhalten nur wenige kostenlose GPU-Läufe pro Tag, ein Hugging-Face-Token erweitert das Kontingent. Clips sind auf 1 bis 10 Sekunden und das Modell Avatar Mini beschränkt. Hochgeladene Dateien werden auf den Space geladen und durch einen eigenen Prompt-Filter geprüft.",
+    "## Technik und Herstellerangaben",
+    "Laut Herstellerangaben im Readme erzeugt ein Backbone die Bewegung in halbsekündigen Abschnitten, ein Refiner verdoppelt die Auflösung, und ein VAE (ein Bildkodierer, der Frames zurück in Bilder wandelt) dekodiert die Frames. Das Mini-Modell hat laut dieser Angabe 19,2 Mrd. Parameter im Backbone, das Pro-Modell 132,8 Mrd. Gesamtparameter. Die Zeiten im Readme (ca. 50 Sekunden für 6 Sekunden Video) stammen aus den Tests des Autors.",
+    "## Nutzung und Kennzeichnung",
+    "Laut Lizenz sind kommerzielle Nutzung mit Bedingungen und die Verwendung nur eigener oder zur Nutzung berechtigter Gesichter und Stimmen erlaubt. Die Ausgabe trägt eine dezente Markierung „AI-generated“ in der unteren rechten Ecke, die nicht entfernt werden darf. Imitation echter Personen ist untersagt."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: zhu-j-faceonlive/Vidu-S3",
+     "url": "https://github.com/zhu-j-faceonlive/Vidu-S3"
+    },
+    {
+     "titel": "Demo-Space: Vidu-S3-Avatar (Hugging Face)",
+     "url": "https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Ein Porträtfoto und eine kurze eigene Sprachaufnahme hochladen, um einen kleinen sprechenden Clip von bis zu 10 Sekunden zu erstellen.",
+    "Mit dem Python- oder JavaScript-Beispiel eigene Skripte bauen, etwa für kurze Begrüßungsvideos.",
+    "Die Demo-Seite im Browser nutzen, ohne Installation, und dabei die Tageskontingente im Blick behalten."
+   ],
+   "ausprobieren": {
+    "prompt": "A woman in a blue sweater talks to the camera with a warm smile.",
+    "tool": "Vidu-S3-Avatar Demo (Hugging Face Space)",
+    "url": "https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar"
+   },
+   "vorschau": {
+    "szene": "buehne",
+    "badges": [
+     "Foto",
+     "Sprache",
+     "Lippensync"
+    ],
+    "dauer": "0:06"
+   },
+   "tag": "Inoffizieller Fork",
+   "macher": "zhu-j-faceonlive (Community-Fork; Modell laut Readme von Shengshu/Vidu)",
+   "branche": "Video / Avatare",
+   "jahr": "",
+   "tools": [
+    "Python",
+    "JavaScript",
+    "REST/cURL",
+    "MCP",
+    "Gradio",
+    "Hugging Face Spaces"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "29"
+    },
+    {
+     "label": "Eingabe",
+     "wert": "1 Porträt + 1–10 s Sprache"
+    },
+    {
+     "label": "Clip-Länge (Demo-API)",
+     "wert": "1–10 s, nur Avatar Mini"
+    }
+   ],
+   "link": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "vidu-s3-avatar-foto-und-sprachclip-werden-zum-sprechenden-vi",
+   "hinzugefuegt": "2026-12-20T19:36:50Z"
+  },
+  {
    "titel": "GameDev Craft: 20 Agent-Skills für Spieleentwicklung mit KI-Coding-Agents",
    "kurz": "Ein GitHub-Repository mit 20 Markdown-Skills für Codex und Claude Code, die aus dem Bau zweier Browserspiele stammen. Die Anleitungen sollen bei Planung, Umsetzung und Fehlersuche in laufenden Spielen helfen.",
    "artikel": [
@@ -33214,8 +33382,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-20T15:47:25Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-20T19:36:50Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-19T21:43:35Z"
  }
 }
