@@ -6384,6 +6384,80 @@
  ],
  "radar": [
   {
+   "titel": "StereoGraft: Stereo-Videos aus Text ohne Nachtraining",
+   "kurz": "StereoGraft ist eine Methode, die eingefrorene Text-zu-Video-Modelle ohne Training in Stereo-Video-Generatoren verwandelt. Die rechte Ansicht wird aus dem laufenden Sampling der linken Ansicht abgezweigt.",
+   "artikel": [
+    "Ein Stereo-Video braucht zwei Ansichten, die sich auf gemeinsamen Oberflächen einig sind, aber auch Bereiche glaubwürdig darstellen, die nur ein Auge sieht. Genau dafür stellt das Paper StereoGraft vor.",
+    "## Der Kern der Idee",
+    "Die Autoren beobachten, dass die aus Zwischenergebnissen geschätzte Tiefe sich früh im Sampling stabilisiert, noch bevor feine Details des Aussehens entstehen. Darauf baut die Methode auf: Die rechte Ansicht wird über tiefengesteuertes Verschieben der latenten Repräsentation aus dem Sampling-Pfad der linken Ansicht abgezweigt. So bleiben die meisten Sampling-Schritte frei, um neu sichtbare Bereiche zu erzeugen.",
+    "## Donor-Kette",
+    "Damit beide Ansichten zusammenpassen, werden sie periodisch angeglichen. Gemeinsame Flächen richten sich an der sich entwickelnden linken Ansicht aus, während die rechte Ansicht in verdeckten Bereichen ihre eigenen Vorhersagen behält. Das Verfahren ändert weder die Gewichte noch die Architektur des Generators.",
+    "## Konvertierung bestehender Videos",
+    "Mit derselben Methode lassen sich auch bestehende Videos über Inversion in Stereo umwandeln. Die Stereo-Trennung kann in beiden Aufgaben direkt gesteuert werden.",
+    "## Ergebnisse laut Paper",
+    "Getestet wurde auf Wan 2.1 und LTX-2.3. Auf Wan 2.1 erzielt StereoGraft laut den Autoren bei allen vier getesteten Disparitätseinstellungen die besten Werte für Stereoqualität und Bildqualität der rechten Ansicht unter den verglichenen Methoden. Gegenüber dem nächstbesten trainingsfreien Verfahren soll die Multi-View-Inkonsistenz bei der Umwandlung realer Videos um 18 bis 22 Prozent sinken. Stereo-Videos aus Text entstehen laut Paper in weniger als der halben Zeit.",
+    "Hinweis: Die Angaben stammen aus dem Paper der Autoren und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "StereoGraft Paper auf Hugging Face",
+     "url": "https://huggingface.co/papers/2612.29130"
+    },
+    {
+     "titel": "Projektseite",
+     "url": "https://www.ibendavid.com/stereograft/"
+    },
+    {
+     "titel": "GitHub-Repository",
+     "url": "https://github.com/IsraelBenDavid/StereoGraft"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Eigene Text-Prompts in Stereo-Videos für VR- oder 3D-Anzeigen umwandeln, sofern Code verfügbar ist.",
+    "Bestehende Clips über die beschriebene Inversion in eine Stereo-Ansicht bringen und die Stereo-Trennung anpassen.",
+    "Die Projektseite und den Code nutzen, um die Ergebnisse mit eigenen Videos zu vergleichen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Zeitaufwand Text zu Stereo-Video (laut Paper, relativ)",
+    "balken": [
+     {
+      "label": "Bisheriges trainingsfreies Verfahren",
+      "wert": 100,
+      "anzeige": "100 %"
+     },
+     {
+      "label": "StereoGraft",
+      "wert": 45,
+      "anzeige": "unter 50 % (laut Paper)"
+     }
+    ]
+   },
+   "tag": "Radar",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-17",
+   "kennzahlen": [
+    {
+     "label": "Getestete Backbones",
+     "wert": "Wan 2.1, LTX-2.3"
+    },
+    {
+     "label": "Reduktion Multi-View-Inkonsistenz (reale Videos)",
+     "wert": "18–22 % (laut Paper)"
+    },
+    {
+     "label": "Upvotes Hugging Face",
+     "wert": "22"
+    }
+   ],
+   "signal": "Trainingsfreie Stereo-Generierung auf eingefrorenen Video-Modellen, laut Paper mit geringerem Zeitaufwand.",
+   "link": "https://huggingface.co/papers/2612.29130",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "stereograft-stereo-videos-aus-text-ohne-nachtraining",
+   "hinzugefuegt": "2026-12-20T00:05:20Z"
+  },
+  {
    "titel": "OpenAI-Agenten treffen mehr Forschungsentscheidungen, Menschen verlieren den Überblick",
    "kurz": "Laut einer OpenAI-Studie hat der Coding-Agent Codex im November 16-mal so viele Designentscheidungen getroffen wie im April. Die Forschenden, die ihn beaufsichtigen, erkannten die wichtigsten Entscheidungen nur zur Hälfte richtig.",
    "artikel": [
@@ -24801,6 +24875,74 @@
  ],
  "projekte": [
   {
+   "titel": "GameDev Craft: 20 Agent-Skills für Spieleentwicklung mit KI-Coding-Agents",
+   "kurz": "Ein GitHub-Repository mit 20 Markdown-Skills für Codex und Claude Code, die aus dem Bau zweier Browserspiele stammen. Die Anleitungen sollen bei Planung, Umsetzung und Fehlersuche in laufenden Spielen helfen.",
+   "artikel": [
+    "Das Projekt „GameDev Craft“ von ndragun92 sammelt praktische Anleitungen für Spieleentwicklung, die sich an KI-Coding-Agents richten. Es enthält 20 sogenannte Agent Skills für Codex und Claude Code sowie 60 Lektionen, die laut Beschreibung beim Bau von zwei Browserspielen entstanden sind.",
+    "## Was die Skills leisten",
+    "Jeder Skill ist eine eigenständige Markdown-Datei. Sie decken unter anderem ab, einen ersten spielbaren Prototyp abzugrenzen, ein Feature umzusetzen, ein laufendes Spiel auf Probleme zu prüfen oder eine Änderung vor einem Release zu begutachten. Ein Audit-Skill bewertet ein Spiel als Ganzes und ordnet Blocker und Verbesserungen nach Priorität.",
+    "## Einordnung",
+    "Ein Agent Skill ist ein Ordner mit Anweisungen, den ein KI-Agent bei Bedarf einliest. Die Dateien folgen laut Repository der Agent-Skills-Spezifikation. Die Installation erfolgt durch Kopieren des Ordners in das Projekt; ein optionaler Installer nutzt nur die Standardbibliothek von Python und sendet keine Netzwerkanfragen.",
+    "Die Beschreibung des Repositorys enthält keine Angaben zu Nutzerzahlen, Lizenzbedingungen im Detail oder zur Wirkung auf die Qualität fertiger Spiele. Die Angabe von 227 Sternen auf GitHub ist eine Momentaufnahme der Plattform."
+   ],
+   "quellen": [
+    {
+     "titel": "ndragun92/gamedev-craft auf GitHub",
+     "url": "https://github.com/ndragun92/gamedev-craft"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Als Entwickler kann man den Audit-Skill in ein eigenes Spielprojekt kopieren und den Agenten ein Review ohne Änderungen durchführen lassen.",
+    "Man kann einzelne Spezialisten-Skills gezielt für ein Problem wie Bewegung oder Ladezeiten installieren.",
+    "Wer neu startet, kann zuerst das Konzept-Skill nutzen, um Grundideen festzuhalten."
+   ],
+   "ausprobieren": {
+    "prompt": "$gamedev-craft-audit Review the current game for a public demo. Separate what you tested from what you inferred. Leave the project unchanged.",
+    "tool": "Codex",
+    "url": "https://github.com/ndragun92/gamedev-craft"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "gamedev-craft-audit",
+    "zeilen": [
+     "> $gamedev-craft-audit Review the current game for a public demo",
+     "✓ Skill-Ordner in .agents/skills/ gefunden",
+     "● Audit: Spielerreise wird geprüft",
+     "⚠ Hinweis: Getestet und Vermutetes getrennt ausgeben",
+     "+ Rangliste aus Blockern und Verbesserungen",
+     "● Status: nur Review, Projekt unverändert"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "ndragun92",
+   "branche": "Spieleentwicklung / KI-Tools",
+   "jahr": "2025",
+   "tools": [
+    "Codex",
+    "Claude Code",
+    "Agent Skills"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "227"
+    },
+    {
+     "label": "Skills",
+     "wert": "20"
+    },
+    {
+     "label": "Lektionen",
+     "wert": "60"
+    }
+   ],
+   "link": "https://github.com/ndragun92/gamedev-craft",
+   "linkLabel": "Zum Repository",
+   "id": "gamedev-craft-20-agent-skills-fur-spieleentwicklung-mit-ki-c",
+   "hinzugefuegt": "2026-12-20T00:05:20Z"
+  },
+  {
    "titel": "US-Polizei: KI gleicht Patronenhülsen in Minuten ab – doch Bundesbehörde warnt vor lückenhaften Datenbanken",
    "kurz": "Etwa ein Dutzend US-Polizeibehörden nutzt das KI-System Revelen, das Patronenhülsen per Smartphone fotografiert und Verbindungen zu früheren Fällen in Minuten findet. Die ATF warnt, dass lokal gefundene Treffer oft nicht in die nationale Datenbank NIBIN gelangen.",
    "artikel": [
@@ -32915,8 +33057,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-19T21:43:35Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-20T00:05:20Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-19T21:43:35Z"
  }
 }
