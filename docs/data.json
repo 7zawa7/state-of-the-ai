@@ -1,6 +1,50 @@
 {
  "news": [
   {
+   "titel": "OpenAI-Modelle optimieren eigenen Inference-Code für Etched-Chips",
+   "kurz": "OpenAI berichtet, dass seine KI-Modelle in 28 Stunden Inference-Code für Etched-Chips geschrieben haben, dessen Architektur nicht in den Trainingsdaten enthalten war. Das zeigt, dass KI die eigene Weiterentwicklung beschleunigen kann.",
+   "artikel": [
+    "OpenAI hat seine KI-Modelle dafür eingesetzt, schnellen Inference-Code für eine Chip-Architektur zu schreiben, die sie zuvor nicht kannten. Zusammen mit Etched entstand in 28 Stunden ein sogenannter Compute-Kernel für das Modell Kimi K3. Als Grundlage dienten technische Dokumentationen zur Hardware von Etched, die nicht Teil der Trainingsdaten waren. Laut OpenAI erreichte der Code für diese eine Operation 97 Prozent der geschätzten Leistungsobergrenze.",
+    "## Weitere Testergebnisse",
+    "Nach Angaben von OpenAI steigerten die Modelle außerdem den Durchsatz bei der Eingabeverarbeitung pro Chip für Kimi K3 auf Etched-Chips um 14,21 Prozent. Dabei handelte es sich um eine Version, die Experten bereits optimiert hatten. Die sogenannte Cosinus-Ähnlichkeit blieb dabei über 0,999, was bedeutet, dass sich die Ergebnisse kaum von der Referenz unterscheiden. Bei Deepseek-V3.1 beschleunigten die Modelle die Textausgabe je nach Anzahl paralleler Anfragen um 27 bis 116 Prozent. Diese Zahlen stammen von OpenAI selbst und sind nicht unabhängig geprüft.",
+    "Etched entwickelt einen spezialisierten KI-Chip namens Sohu, einen sogenannten ASIC. Im Gegensatz zu Nvidia-GPUs, die viele unterschiedliche Aufgaben übernehmen können, ist Sohu auf eine Sache ausgelegt: Modelle mit Transformer-Architektur auszuführen, wie GPT oder Kimi K3.",
+    "## Einordnung",
+    "Der Fachpresse zufolge zeigen die Ergebnisse die Rückkopplungsschleife, vor der Anthropic gewarnt hat: KI beschleunigt die Arbeit an KI selbst. Anthropic beschränkt deshalb, was externe Nutzer mit den Modellen für solche Aufgaben tun dürfen. Ob diese Einschränkungen sinnvoll sind, ist umstritten. Unstrittiger scheint, dass KI ihre eigene Entwicklung bereits beschleunigt."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+     "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer mit Inference-Code arbeitet, kann Benchmarks zu eigenen Modellen mit ähnlichen Methoden vergleichen.",
+    "Entwickler können die Berichte über KI-gestützte Optimierung als Ausgangspunkt für eigene Performance-Tests nutzen.",
+    "Privatpersonen haben derzeit keinen direkten Zugang zu Etched-Hardware oder den beschriebenen Modellen."
+   ],
+   "bereich": "Apps",
+   "datum": "2026-12-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Durchsatz-Steigerung bei Kimi K3 auf Etched-Chips",
+    "balken": [
+     {
+      "label": "Vorgängerversion (experten-optimiert)",
+      "wert": 100,
+      "anzeige": "Basis"
+     },
+     {
+      "label": "Mit OpenAI-Modellen",
+      "wert": 114.21,
+      "anzeige": "+14,21 %"
+     }
+    ]
+   },
+   "id": "openai-modelle-optimieren-eigenen-inference-code-fur-etched-",
+   "hinzugefuegt": "2026-12-20T15:47:25Z"
+  },
+  {
    "titel": "Meta stellt Muse Glimmer 1.5 vor: 30B-Modell zum lokalen Betrieb",
    "kurz": "Meta hat Muse Glimmer 1.5 vorgestellt, ein Open-Weights-Modell mit 30 Milliarden Parametern für Agenten- und Programmieraufgaben. Laut Meta-Angaben soll es auf einer einzelnen Consumer-GPU oder einem kompatiblen Mac bzw. PC laufen.",
    "artikel": [
@@ -33170,7 +33214,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-20T10:26:47Z",
+  "letzterScan": "2026-12-20T15:47:25Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-19T21:43:35Z"
  }
