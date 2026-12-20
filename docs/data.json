@@ -1,6 +1,62 @@
 {
  "news": [
   {
+   "titel": "Meta stellt Muse Glimmer 1.5 vor: 30B-Modell zum lokalen Betrieb",
+   "kurz": "Meta hat Muse Glimmer 1.5 vorgestellt, ein Open-Weights-Modell mit 30 Milliarden Parametern für Agenten- und Programmieraufgaben. Laut Meta-Angaben soll es auf einer einzelnen Consumer-GPU oder einem kompatiblen Mac bzw. PC laufen.",
+   "artikel": [
+    "Meta hat das Sprachmodell Muse Glimmer 1.5 veröffentlicht. Das Modell hat 30 Milliarden Parameter und ist laut Meta als dichtes (dense) multimodales Modell aufgebaut, das also Text und Bilder verarbeiten kann. Die Gewichte stehen unter der Apache-2.0-Lizenz zum Download bereit.",
+    "## Für Agenten gedacht",
+    "Nach Herstellerangaben eignet sich das Modell für Agenten, die über Stunden laufen. Genannt werden zuverlässiges Aufrufen von Werkzeugen (Tool Calling), das Beibehalten von Zustand über Neustarts hinweg und ein selbst verwaltetes Gedächtnis. Außerdem soll es Bildschirminhalte und Dokumente analysieren und verbundene Programme bedienen können, lokal auf dem eigenen Rechner.",
+    "## Benchmarks laut Meta",
+    "Meta vergleicht Muse Glimmer 1.5 mit dem Vorgängermodell Muse Glimmer 1.0 sowie mit Qwen-Modellen. Die Werte stammen aus Herstellerangaben und sind nicht unabhängig geprüft. Im Coding-Test DeepSWE v1.1 gibt Meta 74,1 für Muse Glimmer 1.5 an, für Muse Glimmer 1.0 sind es 4,4. Im Test ScreenSpot Pro (original) nennt Meta 72,6 gegenüber 60,4 beim Vorgänger. Im Benchmark OSWorld v2.1 liegt der Wert bei 32,1, bei Muse Glimmer 1.0 bei 1,9.",
+    "## Lokal ausführbar",
+    "Die Dokumentation nennt mehrere Wege zum Betrieb: Quantisierung zur Reduzierung des Speicherbedarfs, vLLM mit einer OpenAI-kompatiblen Schnittstelle sowie llama.cpp, eine C/C++-Inferenz-Engine für CPU, gemischten CPU/GPU-Betrieb und reine GPU-Nutzung. Für Smartphones und Edge-Geräte verweist Meta auf ExecuTorch.",
+    "Das Modell erreichte auf Hacker News 749 Punkte; die Diskussion dort ist verlinkt."
+   ],
+   "quellen": [
+    {
+     "titel": "Muse Glimmer 1.5 – Meta",
+     "url": "https://dev.meta.ai/models/muse-glimmer"
+    },
+    {
+     "titel": "Hacker News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50957517"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Ein lokales Agenten-Setup testen, das Dokumente liest und Programme bedient, sofern Hardware und Lizenz passen.",
+    "Das Modell mit Quantisierung auf einer eigenen GPU oder einem kompatiblen Mac ausprobieren.",
+    "Die Gewichte unter Apache 2.0 für eigene Feinabstimmungen nutzen."
+   ],
+   "bereich": "Text",
+   "datum": "2026-05-01",
+   "ausprobieren": {
+    "prompt": "Lies das folgende Dokument und fasse die drei wichtigsten Punkte in Stichpunkten zusammen: [Dokument hier einfügen]",
+    "tool": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "DeepSWE v1.1 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Muse Glimmer 1.0",
+      "wert": 4.4,
+      "anzeige": "4,4"
+     },
+     {
+      "label": "Muse Glimmer 1.5",
+      "wert": 74.1,
+      "anzeige": "74,1"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "id": "meta-stellt-muse-glimmer-1-5-vor-30b-modell-zum-lokalen-betr",
+   "hinzugefuegt": "2026-12-20T10:26:47Z"
+  },
+  {
    "titel": "Anthropic beschränkt KI-Forschung mit Claude: Blockaden bei LLM-Pretraining",
    "kurz": "Anthropic kündigt an, die Nutzung von Claude für KI-Forschung einzuschränken: Ab dem nächsten Opus-Modell werden Arbeiten am Pretraining großer Sprachmodelle blockiert. Begründet wird das mit der Sorge, dass KI selbst bessere Algorithmen findet und sich der Fortschritt der menschlichen Kontrolle entzieht.",
    "artikel": [
@@ -33114,7 +33170,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-20T04:45:17Z",
+  "letzterScan": "2026-12-20T10:26:47Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-19T21:43:35Z"
  }
