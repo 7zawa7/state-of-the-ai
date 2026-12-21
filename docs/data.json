@@ -1,6 +1,48 @@
 {
  "news": [
   {
+   "titel": "OpenAI meldet Beweis für Teilergebnis der Birch-und-Swinnerton-Dyer-Vermutung",
+   "kurz": "OpenAI sagt, ein internes KI-Modell habe einen Beweis für die schwache Form der Birch-und-Swinnerton-Dyer-Vermutung vorgelegt. Der Beweis ist noch nicht durch Fachbegutachtung geprüft.",
+   "artikel": [
+    "OpenAI behauptet, eines seiner internen KI-Modelle habe ein weiteres ungelöstes Problem der Mathematik geknackt. Laut Unternehmen handelt es sich um die Birch-und-Swinnerton-Dyer-Vermutung, eines der sieben Millennium-Preis-Probleme des Clay Mathematics Institute, für die jeweils ein Preisgeld von einer Million US-Dollar ausgeschrieben ist. Die Vermutung ist seit mehr als 60 Jahren offen.",
+    "## Was OpenAI veröffentlicht hat",
+    "Laut OpenAI liegen zwei Fassungen des Beweises auf GitHub: eine formalisierte Version in Lean, einer Sprache für computergestützte Beweisprüfung, sowie eine Beweisführung in natürlicher Sprache. Beide beziehen sich auf die schwache Form der Vermutung, also genau jene Version, die vom Millennium-Preis abgedeckt ist. Die natürlichsprachliche Fassung ist bisher nicht durch Fachbegutachtung gegangen.",
+    "## Offene Fragen",
+    "Ob der Beweis einer unabhängigen Prüfung standhält, ist laut dem Bericht noch unklar. Das Clay Mathematics Institute hatte Anfang Dezember eine allgemeine Stellungnahme zu KI-gestützten Beweisen veröffentlicht. Darin betont es, dass der Weg von einer formalen Verifikation zum „rigorosen menschlichen Verständnis“ weit sei. Mathematiker müssten die Ideen hinter einem Beweis durchdringen und hinterfragen. Die Grundregeln blieben unverändert: Ein Beweis muss korrekt sein und breite Anerkennung finden, was eine gründliche Prüfung erfordert.",
+    "## Einordnung",
+    "Der Komplexitätstheoretiker Scott Aaronson, ein ehemaliger OpenAI-Mitarbeiter, erwartet laut dem Bericht keine unmittelbaren großen Auswirkungen eines so komplexen Beweises. Wichtiger könnten die Ideen sein, die dabei entstehen, und die Tatsache, dass es eine KI gibt, die solche Probleme lösen kann.",
+    "Hinweis: Die Angaben zum Beweis stammen von OpenAI selbst und sind Herstellerangaben, die bisher nicht unabhängig bestätigt sind."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics (The Decoder)",
+     "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Die Beweise liegen auf GitHub und lassen sich dort einsehen, sofern man Lean oder Mathematik lesen kann.",
+    "Wer sich für Mathematik interessiert, kann verfolgen, wie die Fachwelt den Beweis begutachtet.",
+    "Die Stellungnahme des Clay Mathematics Institute bietet einen Überblick, wie Beweise mit KI-Beteiligung bewertet werden."
+   ],
+   "bereich": "Text",
+   "datum": "2026-12-06",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "GitHub: Beweis-Veröffentlichung",
+    "zeilen": [
+     "> Lean-Formalisierung",
+     "✓ Auf GitHub veröffentlicht",
+     "⚠ Noch nicht peer-reviewed",
+     "- Vollständige Prüfung ausstehend",
+     "+ Natürlichsprachlicher Beweis",
+     "● Status: Herstellerangabe"
+    ]
+   },
+   "id": "openai-meldet-beweis-fur-teilergebnis-der-birch-und-swinnert",
+   "hinzugefuegt": "2026-12-21T01:35:27Z"
+  },
+  {
    "titel": "Konzerne nutzen Nutzungsbedingungen, um unabhängige KI-Tests zu erschweren",
    "kurz": "Eine Analyse der Stanford University zeigt, dass Nutzungsbedingungen und Lizenzverträge von Tech-Firmen zunehmend Tests und Veröffentlichungen unabhängiger Forscher einschränken. Der Anteil solcher Klauseln bei Produktverträgen stieg zwischen 2019 und 2026 um rund 70 Prozent.",
    "artikel": [
@@ -33486,8 +33528,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-20T22:45:25Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-21T01:35:27Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-20T22:45:25Z"
  }
 }
