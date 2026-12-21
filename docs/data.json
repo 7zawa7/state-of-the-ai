@@ -25271,6 +25271,72 @@
  ],
  "projekte": [
   {
+   "titel": "CreativeWorkshop: Open-Source-Werkzeugkasten für Grafik, Video, Audio und 3D",
+   "kurz": "CreativeWorkshop ist ein Open-Source-Repository auf GitHub, das viele bestehende Kreativ-Werkzeuge bündelt, damit KI-Agenten und Menschen Bilder, Videos, Audio, 3D-Modelle und Dokumente bearbeiten können. Laut Projektbeschreibung läuft alles lokal.",
+   "artikel": [
+    "Das Projekt CreativeWorkshop for Agents von imagine-art sammelt auf GitHub Werkzeuge für Grafik, Design, Video, Audio, 3D-Modelle, PDF-Dokumente und Schriften. Es richtet sich an Menschen und an KI-Agenten wie Claude. Zum Zeitpunkt des Fundes hatte das Repository 30 Sterne auf GitHub.",
+    "## Wie es funktioniert",
+    "Nach Angaben der Projektseite soll man dem KI-Assistenten in einfacher Sprache beschreiben, was man will, etwa einen Hintergrund entfernen oder ein Video ins Hochformat bringen. Die Werkzeuge werden dann laut Herstellerangabe lokal ausgeführt und können miteinander verkettet werden. Als Bausteine werden unter anderem FFmpeg, Pillow, rembg, Trimesh und PyMuPDF genannt.",
+    "## Einordnung",
+    "Die Seite wirbt mit kostenlos, offline und ohne Cloud-Upload. Das sind Herstellerangaben, die sich aus dem vorliegenden Auszug nicht unabhängig prüfen lassen. Ob alle genannten Funktionen in der Praxis so arbeiten, geht aus dem Material nicht hervor.",
+    "Der Eintrag beruht nur auf der Repository-Seite. Konkrete Tests oder Nutzerberichte lagen nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "CreativeWorkshop-for-Agents auf GitHub",
+     "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Man kann einem KI-Assistenten Aufgaben wie Hintergrund entfernen oder Video-Zuschnitt für Reels beschreiben, sofern die Werkzeuge lokal laufen.",
+    "Man kann Fotos oder Scans in einem Schritt stapelweise bearbeiten lassen, etwa Komprimierung oder OCR bei PDFs.",
+    "Man kann das Repository als Vorlage nutzen, um eigene Werkzeugketten für kreative Aufgaben zu testen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "CreativeWorkshop",
+    "zeilen": [
+     "> Hintergrund aus 500 Produktfotos entfernen",
+     "✓ Offline-Freistellung aktiv",
+     "⚠ Herstellerangabe, nicht unabhängig geprüft",
+     "- Hintergrund entfernt",
+     "+ Zuschnitt hinzugefügt",
+     "● Status: bereit"
+    ]
+   },
+   "projekte": true,
+   "macher": "imagine-art",
+   "branche": "Kreativ-Software / KI-Agenten",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "FFmpeg",
+    "Pillow",
+    "rembg",
+    "Trimesh",
+    "PyMuPDF",
+    "RapidOCR",
+    "FontTools",
+    "HarfBuzz",
+    "resvg",
+    "vtracer",
+    "Librosa",
+    "C2PA",
+    "pdfcpu",
+    "pyHanko"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "30"
+    }
+   ],
+   "link": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
+   "linkLabel": "Repository auf GitHub",
+   "id": "creativeworkshop-open-source-werkzeugkasten-fur-grafik-video",
+   "hinzugefuegt": "2026-12-21T07:48:04Z"
+  },
+  {
    "titel": "Vidu S3 Avatar: Foto und Sprachclip werden zum sprechenden Video (inoffizieller Fork)",
    "kurz": "Ein inoffizieller Community-Fork auf GitHub bündelt Anleitungen und Beispiele, mit denen aus einem Porträtfoto und einem Sprachclip ein lippensynchrones Video entsteht. Die Generierung läuft über eine öffentliche Demo-API, ohne eigene GPU.",
    "artikel": [
@@ -33528,7 +33594,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-21T01:35:27Z",
+  "letzterScan": "2026-12-21T07:48:04Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-20T22:45:25Z"
  }
