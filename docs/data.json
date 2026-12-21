@@ -1,6 +1,63 @@
 {
  "news": [
   {
+   "titel": "Anthropic stellt Claude Opus 5.6 und Sonnet 5.6 vor",
+   "kurz": "Anthropic bringt die Modelle Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Token-Preisen heraus. Laut Herstellerangaben verbessern sie Programmierung, Analyse und Design, und Sonnet 5.6 wird Standardmodell im kostenlosen Tarif.",
+   "artikel": [
+    "Anthropic hat die Modelle Claude Opus 5.6 und Sonnet 5.6 veröffentlicht. Die Preise pro Token bleiben laut Anthropic gleich wie bei den Vorgängern. Sonnet 5.6 ersetzt außerdem seinen Vorgänger als Standardmodell im kostenlosen Tarif.",
+    "## Bessere Bedienung des Computers",
+    "Anthropic hebt bei Opus 5.6 Fortschritte beim räumlichen Verständnis und bei der Funktion Computer Use hervor. In einem Rätsel mit gleichem Zeitlimit löste Opus 5.6 die Aufgabe in allen fünf Durchläufen, Opus 5.5 dagegen in keinem. Im Benchmark OSWorld, der die Bedienung eines Computers misst, liegen beide neuen Modelle laut Anthropic knapp vor GPT-6.3 Astra. Opus erzeugt Visualisierungen mit Code, da es keine eigene Bild- oder Videogenerierung besitzt. Neu ist das Artefakt-Format „3D Builds“ für 3D-Objekte, die sich exportieren lassen; es ist seit dem 21. Dezember in der Beta für Pro-, Max- und Ultra-Abonnenten verfügbar.",
+    "## Sonnet 5.6 bei Dokumentprüfung",
+    "In einem Test mit 540 Seiten Dokumenten fand Sonnet 5.6 laut Anthropic 94 Prozent der eingebauten Fehler, Sonnet 5.5 nur 65 Prozent. Bei Design-Fehlern behebt das neue Modell laut Herstellerangaben 34 Prozent mehr Fehler als sein Vorgänger.",
+    "## Platz eins im Artificial Analysis Index",
+    "Im Intelligence Index v5.1 der unabhängigen Firma Artificial Analysis erreicht Opus 5.6 mit 65 Punkten den ersten Platz, vor Claude Fable 5.2 mit 62 und GPT-6.3 Astra mit 61. Sonnet 5.6 kommt auf 59 Punkte, Sonnet 5.5 auf 52. Der Index fasst mehrere Einzeltests zu einer Gesamtnote zusammen.",
+    "## Geringere Kosten pro Aufgabe",
+    "Laut den Ergebnissen sinken die Kosten einzelner Aufgaben deutlich, weil die Modelle weniger Token benötigen. Opus 5.6 auf der Stufe „xhigh“ erreicht die Leistung von Fable 5.2 auf „max“ für etwa 10 Prozent der Kosten ($3.35 gegenüber $32.63). Die Stufe „max“ bezeichnet dabei den höchsten Rechenaufwand des Modells."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning (The Decoder)",
+     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer Claude nutzt, bekommt im kostenlosen Tarif laut Anthropic jetzt Sonnet 5.6 als Standardmodell.",
+    "Entwickler können Opus 5.6 für Programmieraufgaben und Computer-Bedienung testen, da Anthropic die Preise pro Token unverändert lässt.",
+    "Wer 3D-Objekte beschreiben, verfeinern und für den 3D-Druck exportieren möchte, kann das Feature 3D Builds im Beta-Zugang ausprobieren, sofern ein passendes Abo besteht."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Intelligence Index v5.1 (Artificial Analysis)",
+    "balken": [
+     {
+      "label": "Sonnet 5.5",
+      "wert": 52,
+      "anzeige": "52"
+     },
+     {
+      "label": "Opus 5.5",
+      "wert": 55,
+      "anzeige": "55"
+     },
+     {
+      "label": "Sonnet 5.6",
+      "wert": 59,
+      "anzeige": "59"
+     },
+     {
+      "label": "Opus 5.6",
+      "wert": 65,
+      "anzeige": "65"
+     }
+    ]
+   },
+   "bereich": "Text",
+   "datum": "2025-12-21",
+   "id": "anthropic-stellt-claude-opus-5-6-und-sonnet-5-6-vor",
+   "hinzugefuegt": "2026-12-21T23:37:18Z"
+  },
+  {
    "titel": "OpenAI meldet Beweis für Teilergebnis der Birch-und-Swinnerton-Dyer-Vermutung",
    "kurz": "OpenAI sagt, ein internes KI-Modell habe einen Beweis für die schwache Form der Birch-und-Swinnerton-Dyer-Vermutung vorgelegt. Der Beweis ist noch nicht durch Fachbegutachtung geprüft.",
    "artikel": [
@@ -6624,6 +6681,126 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Chotu-TTS: Sprachausgabe mit einer Megabyte auf der CPU",
+   "kurz": "Das Open-Source-Projekt Chotu-TTS bringt ein streamendes Text-to-Speech-Modell für Englisch, das als einzelne 0,99 MB große ONNX-Datei läuft. Laut Herstellerangabe arbeitet es etwa 100-mal schneller als Echtzeit auf einem CPU-Kern und offline.",
+   "artikel": [
+    "Chotu-TTS ist ein kleines neuronales Text-to-Speech-Modell (TTS, also Sprachsynthese aus Text) für Englisch. Laut Projektbeschreibung besteht das gesamte Modell einschließlich Vocoder, also dem Teil, der die Audiowellenform erzeugt, aus einer einzigen 0,99 MB großen ONNX-Datei. Ein GPU wird nicht benötigt.",
+    "## Streaming statt Warten",
+    "Nach Herstellerangabe beginnt die Ausgabe wenige Millisekunden nach den ersten eingehenden Wörtern. Das Modell braucht dafür nur etwa acht Phoneme Vorausschau, also ein bis zwei Wörter. Dadurch eignet es sich laut Projekt für LLM-Sprachassistenten, die ihre Antwort sprechen, während das Sprachmodell noch schreibt.",
+    "## Laufzeit und Verbreitung",
+    "Das Projekt nennt Python, C++, Rust, Swift, Kotlin und Go sowie WebAssembly im Browser als Ziele. Die Modelldateien liegen im Repository; beim ersten Start lädt laut Readme nur ein 13 MB großes englisches Aussprachemodell nach. Die Lizenz ist Apache-2.0, kommerzielle Nutzung ist laut Readme erlaubt.",
+    "## Stimmen",
+    "Es gibt acht eingebaute Stimmen für US- und UK-Englisch, männlich und weiblich. Laut Readme lassen sie sich mischen, um neue Stimmen zu erzeugen. Die Naturalitätswerte (UTMOS-Skala von 1 bis 5) reichen dort von 4,01 bis 4,46.",
+    "## Einordnung",
+    "Die Leistungsangaben stammen laut Readme aus Messungen auf einem Intel Core i7-12700T mit einem Thread und ONNX Runtime 1.32, bei einem 6,8 Sekunden langen Satz. Auf Smartphones und im WebAssembly-Betrieb seien laut Projekt niedrigere Werte zu erwarten. Das Repository hat zum Zeitpunkt des Fundes 184 Sterne auf GitHub."
+   ],
+   "quellen": [
+    {
+     "titel": "Chotu-TTS auf GitHub",
+     "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS"
+    }
+   ],
+   "demo": "stimme",
+   "machen": [
+    "Du kannst eine Textpassage lokal als WAV-Datei erzeugen, ohne Cloud-Dienst und ohne API-Schlüssel.",
+    "Du kannst eigene Stimmen erstellen, indem du zwei der acht Stimmen mischst.",
+    "Du kannst das Modell im Browser per WebAssembly in eine eigene Webseite einbinden."
+   ],
+   "vorschau": {
+    "szene": "stimme",
+    "titel": "Aufnahme 0:10",
+    "sprachen": [
+     [
+      "Englisch (US)",
+      "The voice you are hearing right now fits inside one megabyte."
+     ],
+     [
+      "Englisch (UK)",
+      "Audio arrives while it is still being generated."
+     ],
+     [
+      "Englisch",
+      "Hello from a one megabyte voice."
+     ]
+    ]
+   },
+   "quelle": "GitHub",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Modellgröße",
+     "wert": "0,99 MB (ONNX, int8)"
+    },
+    {
+     "label": "Geschwindigkeit",
+     "wert": "ca. 100x Echtzeit auf einem CPU-Kern (Herstellerangabe)"
+    },
+    {
+     "label": "Stimmen",
+     "wert": "8"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "Apache-2.0"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "184"
+    }
+   ],
+   "signal": "Ein sehr kleines, offline lauffähiges Streaming-TTS für Edge-Geräte und Browser. Die Leistungsangaben sind Herstellerangaben und nicht unabhängig geprüft.",
+   "link": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+   "linkLabel": "Zum Repository",
+   "id": "chotu-tts-sprachausgabe-mit-einer-megabyte-auf-der-cpu",
+   "hinzugefuegt": "2026-12-21T23:37:18Z"
+  },
+  {
+   "titel": "GPT-Ada hilft Physikern bei alten Problemen",
+   "kurz": "OpenAI berichtet über zwei Preprints, in denen Physiker mit GPT-Ada ein einfacheres Modell beschleunigter Expansion im M-Theorie-Rahmen entwickelt und einen Weg zur Echtzeit-Simulation des Standardmodells vorbereitet haben. Die Angaben stammen vom Hersteller selbst.",
+   "artikel": [
+    "## Was OpenAI berichtet",
+    "Laut einem Lab-Blog von OpenAI haben Physiker in zwei neuen Preprints beschrieben, wie sie GPT-Ada genutzt haben. GPT-Ada ist laut OpenAI das erste Modell, das über das Programm „Voyager“ verfügbar ist. Diese Darstellung ist eine Herstellerangabe und wurde nicht unabhängig geprüft.",
+    "## Einfacheres Modell beschleunigter Expansion",
+    "Im ersten Preprint entwickelten G. Bruno De Luca, Eva Silverstein und Gonzalo Torroba mit Hilfe des Modells ein vereinfachtes Modell einer sich beschleunigt ausdehnenden Raumzeit. Die M-Theorie ist ein Kandidat für eine Theorie, die Gravitation und Quantenmechanik verbindet. Zusätzliche Raumdimensionen müssen dabei so stark gekrümmt sein, dass sie nicht auffallen. Der sogenannte Casimir-Effekt, eine Kraft aus Quantenschwankungen im leeren Raum, hilft laut Quelle, dieses Gleichgewicht zu halten.",
+    "## Simulation des Standardmodells",
+    "Im zweiten Preprint beschreibt Nathaniel Craig eine Methode, um die Teilchen des Standardmodells über die Zeit zu simulieren. Ein Problem sind sogenannte Spiegelteilchen: Beim Gitteransatz taucht zu einem linkshändigen Teilchen ein unerwünschter rechtshändiger Partner auf. Die neue Arbeit zeigt laut OpenAI im Prinzip, wie sich solche Partner bei niedrigen Energien aus der Rechnung heraushalten lassen. Das Verfahren wäre ein Schritt zu Simulationen auf klassischen und Quantencomputern.",
+    "## Einordnung",
+    "Die Ergebnisse sind laut Quelle Vorarbeiten und Machbarkeitsnachweise, keine abgeschlossenen Durchbrüche. Für Außenstehende ist vor allem interessant, dass KI-Modelle in der Grundlagenforschung als Rechenhilfe und Ideengeber eingesetzt werden."
+   ],
+   "quellen": [
+    {
+     "titel": "GPT-Ada helps physicists make progress on decades-old problems – OpenAI",
+     "url": "https://openai.com/index/gpt-ada-physics"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Die Preprints lassen sich als Beispiel lesen, wie KI-Werkzeuge in der Forschung eingesetzt werden.",
+    "Wer sich für Physik interessiert, kann die Erklärungen zu Standardmodell und Gittersimulation nachlesen.",
+    "Privatpersonen können derzeit auf Basis dieser Angaben nichts direkt ausprobieren, da keine öffentlich nutzbare App genannt wird."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "GPT-Ada Preprints",
+    "zeilen": [
+     "> Eingabe: Beschleunigte Expansion in M-Theorie",
+     "✓ Erfolg: Einfacheres Modell veröffentlicht",
+     "⚠ Warnung: Herstellerangaben, nicht unabhängig geprüft",
+     "- entfernt: Spiegelteilchen bei niedrigen Energien",
+     "+ hinzugefügt: Machbarkeitsnachweis Standardmodell",
+     "● Status: Preprints, noch ohne Peer-Review-Angabe"
+    ]
+   },
+   "datum": "2026-12-21",
+   "quelle": "Lab-Blog",
+   "kennzahlen": [],
+   "signal": "OpenAI stellt GPT-Ada als Forschungshilfe in der Physik vor; die Ergebnisse stammen aus Preprints und sind Herstellerangaben.",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "linkLabel": "Lab-Blog-Eintrag bei OpenAI lesen",
+   "id": "gpt-ada-hilft-physikern-bei-alten-problemen",
+   "hinzugefuegt": "2026-12-21T23:37:18Z"
+  },
   {
    "titel": "Prime Intellect veröffentlicht INTELLECT-4: 284B-Open-Weight-Agentenmodell",
    "kurz": "Prime Intellect hat INTELLECT-4 vorgestellt, ein Mixture-of-Experts-Modell mit 284 Milliarden Parametern, das für langlaufende Agenten gedacht ist. Die Gewichte stehen unter MIT-Lizenz, laut Hersteller führt es 7 von 14 Benchmark-Wertungen unter sechs offenen Modellen an.",
@@ -25346,6 +25523,72 @@
  ],
  "projekte": [
   {
+   "titel": "Microduck-Roboter: Agent steuert Simulation und Jetson-Hardware",
+   "kurz": "NVIDIA zeigt, wie ein Agent auf einem Jetson Orin Nano den Roboter Microduck in Isaac Sim steuern kann, mit denselben Schnittstellen wie beim physischen Roboter. Die Simulation dient als Ersatz für den echten Roboter, damit Aufgaben wiederholbar getestet werden können.",
+   "artikel": [
+    "Der Lab-Blog von NVIDIA beschreibt ein Projekt, in dem Microduck, ein Roboter von Pollen, zunächst vollständig in der Simulation Isaac Sim läuft. Laut Beitrag unterstützt Isaac Sim nun die nativen APIs des Roboters. Entwickler können dieselbe Schnittstelle nutzen, um Bewegungsbefehle zu senden und Kamerabilder, Sensordaten und Roboterzustand zu empfangen, egal ob die Quelle simuliert oder real ist.",
+    "## Hardware-in-the-Loop-Aufbau",
+    "Die Anwendung läuft auf einem NVIDIA Jetson Orin Nano, zusammen mit der Robotersteuerung von Pollen. Ein GPU-Workstation führt Isaac Sim mit der Physik-Engine Newton aus, die den Roboter und seine Umgebung simuliert. Dieser Aufbau nennt sich Hardware-in-the-Loop (HIL). Er erlaubt, die Anwendung auf der Zielhardware zu prüfen und Aufgaben unter kontrollierten Bedingungen zu wiederholen.",
+    "## Sprach- und Bildverstehen",
+    "Für Sprachverständnis und Werkzeugauswahl nutzt die Anwendung das Modell Nemotron 3.5 Bolt E2B 2GB. Das Vision-Language-Modell (VLM) Cosmos 3 Edge analysiert das Kamerabild, erkennt Objekte und liefert den visuellen Kontext. Laut Beitrag laufen beide Modelle lokal auf dem Jetson.",
+    "## Simulation im Detail",
+    "Die simulierte Ente besitzt Gelenke und Bodenkontakt, die Newton berechnet. Eine virtuelle Kamera sitzt am Kopf, ein simulierter Time-of-Flight-Sensor misst Abstände in einem 8×8-Raster. Auf einen Befehl zum Vorwärtsgehen aktiviert der Jetson den Controller robotd, der ein Gehmodell ausführt und Gelenkziele an Isaac Sim sendet. Simulation und echter Roboter erscheinen dem Controller gleich. Die Simulation lässt sich außerdem zurücksetzen, sodass Szenarien beliebig oft wiederholt werden können.",
+    "## Steuerung über Browser",
+    "Pollens Browser-Konsole erlaubt es, den Roboter direkt zu steuern, während Isaac Sim die Bewegung im Café-Szenario zeigt. Der Start erfolgt über ein Skript im Repository; ohne das Flag --gui läuft nur die Browser-Sitzung.",
+    "Hinweis: Die Angaben stammen aus einem Herstellerbeitrag von NVIDIA. Der geplante Einsatz am physischen Roboter wird im Beitrag als künftiger Schritt beschrieben."
+   ],
+   "quellen": [
+    {
+     "titel": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Entwickler können Roboteranwendungen in der Simulation testen, bevor sie auf echter Hardware laufen.",
+    "Man kann Szenarien in der Simulation zurücksetzen und unter gleichen Bedingungen wiederholen.",
+    "Wer Robotik lernt, kann die beschriebene Trennung von Agent, Controller und Simulation nachvollziehen."
+   ],
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Jetson Orin Nano",
+     "Isaac Sim",
+     "Pollen robotd",
+     "Microduck"
+    ]
+   },
+   "tag": "Lab-Blog",
+   "branche": "Robotik",
+   "jahr": 2026,
+   "macher": "NVIDIA (Lab-Blog)",
+   "tools": [
+    "NVIDIA Isaac Sim 6.2",
+    "Newton Physics Engine",
+    "Nemotron 3.5 Bolt E2B 2GB",
+    "Cosmos 3 Edge",
+    "Jetson Orin Nano"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Isaac Sim Version",
+     "wert": "6.2.0"
+    },
+    {
+     "label": "Sprachmodell",
+     "wert": "Nemotron 3.5 Bolt E2B 2GB"
+    },
+    {
+     "label": "ToF-Sensor Raster",
+     "wert": "8×8"
+    }
+   ],
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "linkLabel": "Originalbeitrag lesen",
+   "id": "microduck-roboter-agent-steuert-simulation-und-jetson-hardwa",
+   "hinzugefuegt": "2026-12-21T23:37:18Z"
+  },
+  {
    "titel": "OpenAI baut mit GPT‑Ada zwei Spiele in zwei Wochen",
    "kurz": "OpenAI hat mit seinem Modell GPT‑Ada in zwei Wochen zwei spielbare Prototypen gebaut: die Animationsfilm-Welt von CRITTERZ und das Originalspiel Bite Size Town. Die Firma beschreibt das Vorgehen als Lab-Blog-Beitrag und nennt das Modell eine Vorabversion.",
    "artikel": [
@@ -33636,7 +33879,7 @@
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; Nvidia Nanolize schreibt aufgeblähte Open-Source-Projekte mit KI-Agenten neu (laut Herstellerangabe rund 45 % weniger Code).",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; Nvidia Nanolize schreibt aufgeblähte Open-Source-Projekte mit KI-Agenten neu (laut Herstellerangabe rund 45 % weniger Code). OpenAI bau",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
@@ -33680,7 +33923,7 @@
    "id": "musik"
   },
   {
-   "maximum": "Stimme aus 10 Sekunden klonen, über 90 Sprachen, Live-Gespräche fast ohne Verzögerung. Haru-4B hört und spricht gleichzeitig wie in einem Telefonat (Forschungsversion).",
+   "maximum": "Stimme aus 10 Sekunden klonen, über 90 Sprachen, Live-Gespräche fast ohne Verzögerung. Haru-4B hört und spricht gleichzeitig wie in einem Telefonat (Forschungsversion). Inworld STT-1.5 erkennt Sprache in Echtzeit mit 58 ms Latenz für Sprachagenten.",
    "name": "Stimme",
    "reihenfolge": 4,
    "status": "ok",
@@ -33689,21 +33932,22 @@
     "ElevenLabs v4",
     "VoiceStudio",
     "Cartesia",
-    "Haru-4B"
+    "Haru-4B",
+    "Inworld STT-1.5"
    ],
    "id": "stimme"
   },
   {
-   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. GPT-6.3 Astra verarbeitet Ton und Video direkt und kann laut Hersteller über einen Tag eigenständig arbeiten; Ai2s DR Tulu 2 wurde für Recherche in einer simulierten Suchumgebung trainiert.",
+   "maximum": "Selbstständige Recherche, lange Dokumente auswerten, mehrstufige Aufgaben allein erledigen. Anthropic bringt Claude Opus 5.6 und Sonnet 5.6 mit Verbesserungen bei Programmierung und Analyse heraus; GPT-6.3 Astra verarbeitet Ton und Video direkt und kann laut Hersteller über einen Tag eigenständig ar",
    "name": "Text & Denken",
    "reihenfolge": 6,
    "status": "ok",
    "statusText": "Profi-Niveau",
    "tools": [
+    "Claude Opus 5.6",
+    "Claude Sonnet 5.6",
     "Claude Fable 5.2",
-    "Claude Mythos 5.2",
     "Gemini 4 Argon",
-    "Claude Opus 5.5",
     "GPT-6.3 Astra"
    ],
    "id": "text"
@@ -33725,8 +33969,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-21T17:15:46Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-12-20T22:45:25Z"
+  "letzterScan": "2026-12-21T23:37:18Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-21T23:37:18Z"
  }
 }
