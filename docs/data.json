@@ -6625,6 +6625,81 @@
  ],
  "radar": [
   {
+   "titel": "Prime Intellect veröffentlicht INTELLECT-4: 284B-Open-Weight-Agentenmodell",
+   "kurz": "Prime Intellect hat INTELLECT-4 vorgestellt, ein Mixture-of-Experts-Modell mit 284 Milliarden Parametern, das für langlaufende Agenten gedacht ist. Die Gewichte stehen unter MIT-Lizenz, laut Hersteller führt es 7 von 14 Benchmark-Wertungen unter sechs offenen Modellen an.",
+   "artikel": [
+    "Prime Intellect hat INTELLECT-4 veröffentlicht, ein offenes Modell mit 284 Milliarden Parametern für langlaufende Agenten. Es ist ein Mixture-of-Experts-Modell (MoE), das pro Token 13 Milliarden Parameter aktiviert. Trainiert wurde es nativ als rekursives Sprachmodell (RLM), das also Aktionen in Form von Python-Code ausführt. Die Gewichte stehen unter MIT-Lizenz. Auch Trainingsframework, Umgebungsbibliothek und Agent-Harness sind offen verfügbar.",
+    "## Leistung",
+    "Laut Herstellerangaben – die Werte sind also selbst gemessen – liegt INTELLECT-4 bei 64,3 Prozent auf APEX-Agents 1.1 und damit 8,1 Punkte vor dem zweitplatzierten Modell. Beim Programmier-Benchmark DeepSWE 1.1 erreicht es 58,0 Prozent und liegt damit 14,1 Punkte hinter Inkling 2 Small. Bei Wissensarbeit ist das Modell stark, beim Programmieren gemischt. Neuere DeepSeek-Modelle fehlen im Vergleich, und diese erzielen laut Artikel bei Programmieraufgaben höhere Werte.",
+    "## Training",
+    "INTELLECT-4 basiert auf DeepSeek-V4-Flash-Base; ein neues Basismodell wurde nicht vortrainiert. Das Training umfasste Supervised Fine-Tuning mit 5,2 Millionen selbst erzeugten Sequenzen und Reinforcement Learning mit rund 21.400 Aufgaben und mehr als 5 Millionen Rollouts. Dabei stieg die DeepSWE-Pass@1-Quote bei maximalem Aufwand von 38,0 auf 56,6 Prozent.",
+    "## Harness-Einfluss",
+    "Die Wahl des Agent-Harness wirkt sich deutlich aus. Auf einer Terminal-Bench-Teilmenge erzielte dieselbe Modellgewichtung mit Prime Agent 71,6 Prozent, mit Claude Code 66,7 Prozent und mit Pi 63,0 Prozent. Prime Agent ist die Umgebung, in der das Modell trainiert wurde."
+   ],
+   "quellen": [
+    {
+     "titel": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model – MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Lade die offenen Gewichte herunter, wenn du über die nötige GPU-Hardware verfügst, und teste das Modell lokal.",
+    "Nutze einen API-Anbieter wie OpenRouter, um das Modell ohne eigene Hardware auszuprobieren.",
+    "Beachte, dass die kostenlose Nutzung in Prime Agent laut Bericht Trainingsdaten sammelt; für privaten Code ist das ungeeignet."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "DeepSWE 1.1 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "DeepSeek-V4-Flash-0731",
+      "wert": 54.4,
+      "anzeige": "54,4 %"
+     },
+     {
+      "label": "INTELLECT-4",
+      "wert": 58.0,
+      "anzeige": "58,0 %"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "quelle": "Fachpresse",
+   "datum": "2026-12-20",
+   "kennzahlen": [
+    {
+     "label": "Parameter gesamt",
+     "wert": "284B"
+    },
+    {
+     "label": "Aktive Parameter pro Token",
+     "wert": "13B"
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1M Token"
+    },
+    {
+     "label": "Gewichtsgröße (MXFP8)",
+     "wert": "296 GB"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "MIT"
+    },
+    {
+     "label": "API-Preis (Eingabe / Ausgabe pro 1M Token)",
+     "wert": "0,10 $ / 0,40 $"
+    }
+   ],
+   "signal": "Ein offenes Agentenmodell mit MIT-Lizenz, dessen Leistungswerte laut Hersteller selbst gemessen sind und in einzelnen Benchmarks hinter Konkurrenten liegen.",
+   "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "prime-intellect-veroffentlicht-intellect-4-284b-open-weight-",
+   "hinzugefuegt": "2026-12-21T17:15:46Z"
+  },
+  {
    "titel": "Diffusers.js: Bildgenerierung direkt im Browser per WebGPU",
    "kurz": "Ein inoffizieller Community-Fork der Bibliothek Diffusers.js erlaubt es, Diffusionsmodelle für Bilder, Video und Musik lokal im Browser auszuführen. Die Berechnung läuft auf der eigenen Grafikkarte, ohne Server und API-Schlüssel.",
    "artikel": [
@@ -25271,6 +25346,62 @@
  ],
  "projekte": [
   {
+   "titel": "OpenAI baut mit GPT‑Ada zwei Spiele in zwei Wochen",
+   "kurz": "OpenAI hat mit seinem Modell GPT‑Ada in zwei Wochen zwei spielbare Prototypen gebaut: die Animationsfilm-Welt von CRITTERZ und das Originalspiel Bite Size Town. Die Firma beschreibt das Vorgehen als Lab-Blog-Beitrag und nennt das Modell eine Vorabversion.",
+   "artikel": [
+    "OpenAI beschreibt in einem Lab-Blog-Beitrag, wie Spieleentwickler mit neuen KI-Modellen schneller Ideen testen können. Der Zugang läuft über das Programm Voyager, in dem ausgewählte Firmen und Forschungseinrichtungen früher auf fortgeschrittene Fähigkeiten zugreifen. Das erste Modell in diesem Programm heißt GPT‑Ada und kann zunehmend realistische, vollständig bearbeitbare 3D-Welten erzeugen.",
+    "## CRITTERZ als spielbare Welt",
+    "Zusammen mit den Filmemachern von Native Foreign und Amersia machte OpenAI den Animationsfilm CRITTERZ spielbar. Aus Filmmaterial und Konzeptzeichnungen rekonstruierte GPT‑Ada Figuren und Umgebungen und ließ sie in neuen Situationen agieren. Die Hauptfigur Skye wurde so animiert, dass sie etwa nach dem Klettern aus einem Teich ihr Fell trocken schüttelt, passend zu ihrer Bewegung im Film. Ein eigenes Werkzeug namens Character Studio, mit Codex gebaut, erlaubt Künstlern, Augenbrauen, Augenlider und Mund einzeln einzustellen. Laut OpenAI ist das Spiel eine Research Preview; die Leistung kann je nach Gerät schwanken und die Datei ist etwa 1,8 GB groß.",
+    "## Bite Size Town als Originalspiel",
+    "Das zweite Projekt entstand in Unreal Engine 5.9, einer Echtzeit-3D-Software des Herstellers Epic Games. Ein kleines Team startete ohne Story und ohne Genre, testete in der ersten Woche Ideen wie in einer Game Jam und landete schließlich bei Bite Size Town: Man beginnt als Tacker, der Stück für Stück wächst, bis das Haus zwischen die Kiefer passt. Nach eigenen Angaben testete das Team Dutzende Prototypen. Die Macher geben als erwartete Systemvoraussetzungen Windows 11 und macOS 14 oder neuer an; das ist eine Herstellerangabe und noch nicht überprüft.",
+    "OpenAI sieht den Nutzen vor allem darin, dass Studios Ideen parallel prototypen können und Filmemacher ein Spiel gemeinsam mit dem Film entwickeln können. Ob sich das in der Praxis bewährt, zeigen die beiden Demos noch nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "The next generation of game development – OpenAI",
+     "url": "https://openai.com/index/next-generation-game-development"
+    }
+   ],
+   "demo": "game",
+   "machen": [
+    "Wer Spiele entwickelt, kann mit solchen Modellen laut OpenAI schneller Prototypen testen, bevor viel Zeit in eine Idee fließt.",
+    "Wer an Animationsfilmen arbeitet, kann die Idee verfolgen, ein Spiel parallel zum Film zu entwickeln.",
+    "Privatpersonen können die veröffentlichten Research-Preview-Spiele für Mac oder Windows herunterladen, sofern ihr Gerät die Anforderungen erfüllt."
+   ],
+   "vorschau": {
+    "szene": "runner",
+    "titel": "CRITTERZ · Research Preview"
+   },
+   "tag": "Lab-Blog",
+   "macher": "OpenAI (mit Native Foreign, Amersia, Epic Games)",
+   "branche": "Spiele / Animation",
+   "jahr": 2026,
+   "tools": [
+    "GPT‑Ada",
+    "Codex",
+    "Unreal Engine 5.9",
+    "ChatGPT Images 2.6"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Entwicklungszeit",
+     "wert": "zwei Wochen"
+    },
+    {
+     "label": "Dateigröße CRITTERZ (laut Hersteller)",
+     "wert": "ca. 1,8 GB"
+    },
+    {
+     "label": "Unreal Engine (laut Hersteller)",
+     "wert": "5.9"
+    }
+   ],
+   "link": "https://openai.com/index/next-generation-game-development",
+   "linkLabel": "Zum Lab-Blog-Beitrag",
+   "id": "openai-baut-mit-gpt-ada-zwei-spiele-in-zwei-wochen",
+   "hinzugefuegt": "2026-12-21T17:15:46Z"
+  },
+  {
    "titel": "CreativeWorkshop: Open-Source-Werkzeugkasten für Grafik, Video, Audio und 3D",
    "kurz": "CreativeWorkshop ist ein Open-Source-Repository auf GitHub, das viele bestehende Kreativ-Werkzeuge bündelt, damit KI-Agenten und Menschen Bilder, Videos, Audio, 3D-Modelle und Dokumente bearbeiten können. Laut Projektbeschreibung läuft alles lokal.",
    "artikel": [
@@ -33594,8 +33725,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-21T07:48:04Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-21T17:15:46Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-20T22:45:25Z"
  }
 }
