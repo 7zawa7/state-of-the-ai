@@ -6682,6 +6682,68 @@
  ],
  "radar": [
   {
+   "titel": "commontraces: Echte Coding-Agent-Sitzungen als Open-Data-Sammlung",
+   "kurz": "Auf commontraces.org können Nutzer ihre Protokolle von Coding-Agenten hochladen, die unter CC0 (Public Domain) veröffentlicht und frei nutzbar werden. Ziel ist, offene LLM-Forschung mit realen Sitzungen zu versorgen, die bisher fast nur geschlossenen Labs zur Verfügung stehen.",
+   "artikel": [
+    "Die Plattform commontraces ist eine crowdgesourcte Sammlung realer Traces von Coding-Agenten, also der Protokolle, die festhalten, wie ein KI-Agent beim Programmieren Schritt für Schritt vorgeht. Beitragende laden ihre Traces unter der Lizenz CC0 hoch, die sie gemeinfrei stellt. Danach kann jede Person oder Organisation sie kostenlos herunterladen und verwenden.",
+    "## Warum das wichtig ist",
+    "Nach Darstellung des Projekts sehen geschlossene KI-Labs über ihre eigenen Produkte sehr viele echte Sitzungen und können diese als Trainingsdaten nutzen. Die Open-Source-Community und offene Modelle (Open-Weight-Labs) haben dagegen kaum solche Daten. commontraces soll diese Lücke verkleinern.",
+    "## Datenschutz",
+    "Das Upload-CLI schwärzt Schlüssel und persönliche Angaben direkt auf dem eigenen Gerät. Sitzungen, die nicht hochgeladen werden sollen, lassen sich mit dem eigenen Coding-Agenten markieren. Eine E-Mail-Adresse ist für den Einstieg nicht nötig, und Beiträge können anonym veröffentlicht werden. In diesem Fall speichert die Plattform nach eigenen Angaben nicht, wer der Autor war. Das Projekt ist vollständig Open Source.",
+    "## Beitragen",
+    "Die Installation erfolgt per Shell-Skript bzw. über uv (Python-Paketmanager) und den Befehl commontraces login. Alternativ lässt sich die Textoberfläche (TUI) starten, in der man einzelne Sitzungen auswählen kann. Jede ausgewählte Sitzung wird lokal geschwärzt, bevor sie nach Prüfung veröffentlicht wird.",
+    "Auf der Startseite waren zum Zeitpunkt des Materials mehrere neue Beiträge aufgelistet, etwa Automatisierungen für Text-RPGs, Poster-Gestaltung für eine Minecraft-Community und Portierungen von Tagesautomatisierungen. Die Angaben dazu stammen direkt von der Plattform und wurden nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "commontraces – Startseite",
+     "url": "https://commontraces.org/"
+    },
+    {
+     "titel": "Hacker-News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=50996047"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wenn du regelmäßig mit einem Coding-Agenten arbeitest, kannst du prüfen, welche deiner Sitzungen du unter CC0 teilen möchtest.",
+    "Vor dem Hochladen die Schwärzung und die Markierung sensibler Sitzungen im Auge behalten, da du jede Sitzung vor der Veröffentlichung prüfst.",
+    "Wer offene Modelle erforscht, kann die veröffentlichten Traces kostenlos herunterladen und für eigene Experimente nutzen."
+   ],
+   "ausprobieren": {
+    "prompt": "Help me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Read commontraces.org/skill.md first. Suggest which sessions to share, and wait for my answer before you clean or upload anything.",
+    "tool": "commontraces CLI",
+    "url": "https://commontraces.org/"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "commontraces",
+    "zeilen": [
+     "> commontraces login",
+     "✓ Anmeldung ohne E-Mail",
+     "● Sitzungen auswählen (TUI)",
+     "- Schlüssel lokal entfernt",
+     "+ Trace unter CC0 veröffentlicht",
+     "⚠ Vor Veröffentlichung prüfen"
+    ]
+   },
+   "tag": "Datensammlung",
+   "radar": true,
+   "quelle": "Hacker News",
+   "datum": "2026-11-17",
+   "kennzahlen": [
+    {
+     "label": "Punkte auf Hacker News",
+     "wert": "785"
+    }
+   ],
+   "signal": "Offene Trainingsdaten aus realen Coding-Agent-Sitzungen entstehen als Gemeinschaftsprojekt. Die Angaben zu Datenschutz und Lizenz stammen von der Plattform selbst (Herstellerangabe).",
+   "link": "https://commontraces.org/",
+   "linkLabel": "commontraces.org",
+   "id": "commontraces-echte-coding-agent-sitzungen-als-open-data-samm",
+   "hinzugefuegt": "2026-12-22T11:46:02Z"
+  },
+  {
    "titel": "Liquid AI stellt ParaTTT vor: parallelisierte Test-Time-Training-Schichten",
    "kurz": "Liquid AI hat ParaTTT veröffentlicht, ein Verfahren, das Test-Time-Training-Schichten mit tiefen MLP-Speichern parallelisiert. Laut Herstellerangabe trainiert das 340M-Modell 7,3-mal schneller als TTT-MLP und schlägt Gated DeltaNet und Mamba-2 bei SWDE und FDA.",
    "artikel": [
@@ -25597,6 +25659,60 @@
  ],
  "projekte": [
   {
+   "titel": "Project Genesis: Künstliches Leben, dessen Naturgesetze ein KI-Modell schreibt",
+   "kurz": "Project Genesis ist ein Forschungssystem für künstliches Leben, in dem das Modell GPT-Ada die Naturgesetze digitaler Welten festlegt, während die Evolution den Rest übernimmt. Das Projekt steht auf GitHub mit 85 Sternen.",
+   "artikel": [
+    "Project Genesis ist ein Forschungssystem für künstliches Leben (Artificial Life, also computergestützte Simulation lebensähnlicher Prozesse). Das Modell GPT-Ada übernimmt dabei die Rolle eines Schöpfers: Es legt die Naturgesetze einer leeren Welt fest, formuliert überprüfbare Hypothesen und verfeinert die Bedingungen für Leben anhand der gemessenen Ergebnisse. Die eigentliche Simulation führt eine separate Engine aus, die diese Gesetze umsetzt und jede Generation dokumentiert. Die digitalen Organismen besitzen erbliches DNA-Material, verbrauchen Energie, jagen, bilden Schwärme, vermehren sich, mutieren und sterben.",
+    "## Gelernte Fluchtreaktionen",
+    "Ein Teil des Projekts untersucht, wie Überlebensdruck neuronale Steuerungen formt. Jede Zelle trägt ein neuronales Netz mit 80 Gewichten, die als Erbgut dienen. Das Netz erhält Informationen über die nächste Nahrung, den nächsten Leviathan (eine Jagdfeindfigur der Simulation) und den nächsten Nachbarn und entscheidet, wohin es sich dreht und wie stark es schwimmt. Im Code steht weder »geh zur Nahrung« noch »flieh«. Laut Projektangaben wendeten sich gejagte Populationen in 29 von 32 Welten von Leviathanen ab.",
+    "## Signale ohne Bedeutung",
+    "In einem weiteren Experiment erhalten die Zellen ein Signal, das sie pro Takt erhöhen oder senken können. Es hat keine vorgegebene Bedeutung und kostet etwas Energie. Laut Projekt rief die Population in der Nähe von Leviathanen nicht lauter als allein, und Nachbarn reagierten nicht auf Rufe. Die Autoren deuten dies so, dass Selektion hier auf einzelne Zellen wirkt und ehrliche Warnrufe deshalb nicht belohnt werden.",
+    "## Bewertung des Lebens",
+    "Das Projekt bewertet jede Welt mit einem Lebensindex von 0 bis 100. Er entsteht aus fünf Kennzahlen: Überleben, Nahrungsnetz, Abstammungslinien, Vielfalt und Schwarmbildung. Die Gewichtung haben die Entwickler nach eigener Angabe selbst gewählt und ausdrücklich zur Diskussion gestellt. Die KI schlägt pro Runde neue Gesetze vor, jede Welt läuft 6.000 Takte auf vier Startpopulationen, und die Ergebnisse fließen zurück in die nächste Runde. Modellausgaben werden laut Projekt geprüft und niemals ausgeführt."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: musadosmeme/Project-Genesis",
+     "url": "https://github.com/musadosmeme/Project-Genesis"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Das Repository durchstöbern, um zu sehen, wie Gesetze, Simulation und Bewertung zusammenspielen.",
+    "Die archivierten Studien und interaktiven Visualisierungen anschauen, um die Ergebnisse nachzuvollziehen.",
+    "Den Lebensindex-Code lesen und die eigenen Gewichtungen für eine Diskussion hinterfragen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Leviathan-Flucht: Wert »Wende weg von Leviathan« (Bericht laut Projekt)",
+    "balken": [
+     {
+      "label": "Ohne Jäger",
+      "wert": 0,
+      "anzeige": "0.00"
+     },
+     {
+      "label": "Unter Jägern",
+      "wert": 39,
+      "anzeige": "−0.39"
+     }
+    ]
+   },
+   "tag": "Forschung",
+   "macher": "musadosmeme (GitHub-Nutzer; Herkunft laut Quelle nicht weiter angegeben)",
+   "branche": "KI-Forschung / Künstliches Leben",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "GPT-Ada",
+    "GitHub"
+   ],
+   "kennzahlen": "85 ★ auf GitHub; 32 Welten mit je 30.000 Takten; Lebensindex 0–100 aus fünf Kennzahlen; 80 Gewichte pro Zelle (Projektangabe)",
+   "link": "https://github.com/musadosmeme/Project-Genesis",
+   "linkLabel": "Zum Repository",
+   "id": "project-genesis-kunstliches-leben-dessen-naturgesetze-ein-ki",
+   "hinzugefuegt": "2026-12-22T11:46:02Z"
+  },
+  {
    "titel": "Microduck-Roboter: Agent steuert Simulation und Jetson-Hardware",
    "kurz": "NVIDIA zeigt, wie ein Agent auf einem Jetson Orin Nano den Roboter Microduck in Isaac Sim steuern kann, mit denselben Schnittstellen wie beim physischen Roboter. Die Simulation dient als Ersatz für den echten Roboter, damit Aufgaben wiederholbar getestet werden können.",
    "artikel": [
@@ -34043,8 +34159,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-22T04:19:53Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-22T11:46:02Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-21T23:37:18Z"
  }
 }
