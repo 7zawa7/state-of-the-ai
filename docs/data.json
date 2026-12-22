@@ -1,6 +1,49 @@
 {
  "news": [
   {
+   "titel": "Anthropic: KI-Agenten übernehmen rund die Hälfte der Forschungsarbeit",
+   "kurz": "Laut internen Daten von Anthropic erledigen KI-Agenten inzwischen etwa die Hälfte der Forschungsarbeit des Unternehmens. Das Labor rechnet laut Financial Times damit, dass sich KI schon ab nächstem Sommer selbst verbessert, und verschiebt deshalb sein nächstes großes Training.",
+   "artikel": [
+    "Anthropic hat neue interne Daten veröffentlicht, die zeigen, wie weit KI-Agenten bei der Entwicklung von KI bereits eingebunden sind. Laut diesen Angaben übernehmen Agenten rund die Hälfte der praktischen Forschungsarbeit. Dazu zählen Programmierung, Analysen und operative Aufgaben.",
+    "## Was die Zahlen zeigen",
+    "Nach Angaben des Unternehmens ist die Code-Ausgabe pro Person um den Faktor 150 gestiegen. Diese Werte stammen von Anthropic selbst und wurden nicht unabhängig geprüft.",
+    "## Selbstverbesserung und Vorsicht",
+    "Laut Financial Times erwartet das Labor, dass KI ihre eigene Weiterentwicklung bereits ab dem nächsten Sommer vorantreibt, sogenannte rekursive Selbstverbesserung. Als Vorsichtsmaßnahme verzögert Anthropic deshalb sein nächstes großes Training. Laut The Decoder war das Thema bisher vor allem theoretisch, nun liegen erste Daten vor, wie weit dieser Weg bereits fortgeschritten ist."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic says AI agents now handle roughly half of its AI research work – The Decoder",
+     "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer KI-Agenten nutzt, sollte verstehen, dass Agenten selbstständig mehrstufige Aufgaben wie Programmierung oder Analysen übernehmen können.",
+    "Privatpersonen können Agenten-Funktionen einzelner KI-Produkte testen, um zu sehen, wo sie bei alltäglichen Aufgaben helfen.",
+    "Interessierte können die Entwicklung verfolgen, da Anthropic die Verzögerung eines Trainingslaufs als Vorsichtsmaßnahme begründet."
+   ],
+   "bereich": "Agenten",
+   "datum": "2025-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Anteil der Forschungsarbeit durch KI-Agenten (laut Anthropic)",
+    "balken": [
+     {
+      "label": "Bisher",
+      "wert": 50,
+      "anzeige": "ca. 50 %"
+     },
+     {
+      "label": "Code-Ausgabe pro Person",
+      "wert": 150,
+      "anzeige": "150-fach"
+     }
+    ]
+   },
+   "id": "anthropic-ki-agenten-ubernehmen-rund-die-halfte-der-forschun",
+   "hinzugefuegt": "2026-12-22T23:16:04Z"
+  },
+  {
    "titel": "Rund 9.100 bösartige Skills bringen KI-Agenten zur Malware-Installation",
    "kurz": "Eine groß angelegte Kampagne hat das Verzeichnis skills.sh unterwandert, das Skills für KI-Agenten bereitstellt. Laut JFrog wurden rund 9.100 schädliche Skills mit gefälschten Installationszahlen in die Trend-Listen gedrückt.",
    "artikel": [
@@ -6727,6 +6770,64 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Mistral Discovery: Forschungsteam will KI-Modelle für Wissenschaftler öffnen",
+   "kurz": "Mistral AI hat mit Mistral Discovery ein neues Forschungsteam gestartet, das offene KI-Modelle für wissenschaftliche Entdeckungen entwickeln soll. Das Team arbeitet unter anderem mit CNRS, INRIA und CERN zusammen.",
+   "artikel": [
+    "Mistral AI hat ein neues Forschungsteam namens Mistral Discovery vorgestellt. Ziel ist es, wissenschaftliche Entdeckungen mit offenen, souveränen und leistungsstarken KI-Modellen voranzubringen. Das Team verbindet Fachwissenschaftler, KI-Forscher und Ingenieure und soll sich an grundlegenden Problemen versuchen, ähnlich wie es der Geist der Bell Labs war.",
+    "## Offenheit als Kern",
+    "Das Unternehmen begründet den Schritt damit, dass Wissenschaftler immer seltener Zugang zu den Modellen haben, an deren Entwicklung sie selbst mitgewirkt haben. Laut Mistral entscheiden derzeit wenige Firmen darüber, wer Zugang zu den Werkzeugen erhält. Gemeinsam mit Methoden und Werkzeugen will das Team deshalb auch Datensätze und sogenannte Denkspuren (Reasoning-Traces) veröffentlichen, damit Ergebnisse nachvollzogen werden können.",
+    "## Neue Werkzeuge statt bloßer Automatisierung",
+    "Mistral setzt auf neue Rechenwerkzeuge, die messen, simulieren und damit verstehen helfen. Ein Beispiel ist die Physik-bewusste Transformer-Architektur für Quantenmaterie, die gemeinsam mit der Ecole Polytechnique entwickelt wurde. Zwei Preprints auf arXiv beschreiben Netzwerkarchitekturen, die dynamische Eigenschaften von Materialien besser vorhersagen sollen.",
+    "## Herstellerangaben",
+    "Laut Mistral übertreffen die Modelle Mistral 5 Flash und Nano bei Physik- und Mathematik-Benchmarks andere offene Gewichte und liegen vor Claude Fable 5.1 bei CritPt und RiemannBench. Außerdem seien die Modelle siebenmal kleiner als Kimi K3.1, sodass Nano laut Unternehmen auf einem einzelnen Laptop läuft. Diese Angaben stammen vom Hersteller und sind unabhängig nicht geprüft.",
+    "Ein Doktorand der statistischen Physik nutzte laut Mistral das Modell Mistral 5 Flash über vibe-cli, um anhand eines Papers einen interaktiven WebGPU-Visualisierer zu bauen, der hunderttausende Teilchen in Echtzeit darstellt. Partner sind unter anderem CNRS, INRIA, CERN, ASML und Samsung."
+   ],
+   "quellen": [
+    {
+     "titel": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51008586"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Forscher oder Studierende können die offenen Modelle auf eigener Hardware testen, sofern die Gewichte verfügbar sind.",
+    "Wer wissenschaftliche Papers liest, kann prüfen, ob sich Simulationen oder Visualisierungen daraus ableiten lassen, wie im geschilderten Beispiel.",
+    "Interessierte können die angekündigten Veröffentlichungen zu Methoden und Datensätzen verfolgen und nachvollziehen."
+   ],
+   "bereich": "Text",
+   "datum": "2026-12-22",
+   "quelle": "Hacker News",
+   "kennzahlen": [
+    {
+     "label": "Hacker-News-Punkte",
+     "wert": "1188"
+    },
+    {
+     "label": "Mistral-Team (laut Ankündigung)",
+     "wert": "ein Dutzend Wissenschaftler"
+    }
+   ],
+   "signal": "Ein großer KI-Anbieter baut ein eigenes Forschungsteam auf und verspricht offene Methoden, Modelle und Datensätze für Wissenschaftler. Die Leistungsangaben stammen vom Hersteller und sind noch nicht unabhängig überprüft.",
+   "link": "https://mistral.ai/news/mistral-discovery/",
+   "linkLabel": "Mistral-Ankündigung lesen",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "mistral-discovery",
+    "zeilen": [
+     "> Team: Wissenschaftler, KI-Forscher, Ingenieure",
+     "✓ Offene Methoden und Datensätze angekündigt",
+     "⚠ Leistungsangaben sind Herstellerangaben",
+     "● Partner: CNRS, INRIA, CERN, ASML, Samsung"
+    ]
+   },
+   "id": "mistral-discovery-forschungsteam-will-ki-modelle-fur-wissens",
+   "hinzugefuegt": "2026-12-22T23:16:04Z"
+  },
   {
    "titel": "INTELLECT-4: Open-Weight-Modell mit 284 Mrd. Parametern für lange Agenten-Aufgaben",
    "kurz": "Das Prime-Intellect-Team stellt INTELLECT-4 vor, ein Mixture-of-Experts-Modell mit 284 Milliarden Parametern, dessen Gewichte offen auf Hugging Face bereitstehen. Laut Paper übertrifft es DeepSeek-V4-Flash-0731 auf 13 von 14 Agenten-Benchmarks.",
@@ -34276,7 +34377,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-22T18:19:23Z",
+  "letzterScan": "2026-12-22T23:16:04Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-21T23:37:18Z"
  }
