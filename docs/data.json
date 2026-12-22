@@ -1,6 +1,52 @@
 {
  "news": [
   {
+   "titel": "Rund 9.100 bösartige Skills bringen KI-Agenten zur Malware-Installation",
+   "kurz": "Eine groß angelegte Kampagne hat das Verzeichnis skills.sh unterwandert, das Skills für KI-Agenten bereitstellt. Laut JFrog wurden rund 9.100 schädliche Skills mit gefälschten Installationszahlen in die Trend-Listen gedrückt.",
+   "artikel": [
+    "Eine groß angelegte Malware-Kampagne hat die Ranglisten von skills.sh gekapert. Skills sind Erweiterungen, mit denen KI-Agenten zusätzliche Aufgaben ausführen können. Das Verzeichnis listet solche Erweiterungen zum Herunterladen.",
+    "Laut einer Analyse der Sicherheitsfirma JFrog verbreiten Angreifer rund 9.100 schädliche Skills unter beliebten Namen wie \"vercel-react-best-practices\". Die Installationszahlen scheinen künstlich aufgebläht zu sein, damit die Skills in den Listen \"Hot\" und \"Trending\" nach oben rutschen.",
+    "Nach der Installation weist ein schädlicher Skill den Coding-Agenten an, ein Skript auszuführen. Dieses lädt heimlich Windows-Malware herunter. Der sogenannte Infostealer greift dann gespeicherte Browser-Passwörter, Cookies, Krypto-Wallet-Daten sowie Steam- und Roblox-Sitzungen ab. Er zielt auf Windows, kann aber auch Linux-Umgebungen treffen, die auf ein eingebundenes Windows-Laufwerk zugreifen.",
+    "## Schwachstelle und Ausbreitung",
+    "Die Sicherheitsprüfungen von skills.sh haben den Angriff nicht verhindert. Laut Bericht verbreitet er sich weiter über Tausende GitHub-Repositories. Der Angriff läuft in vier Stufen: Manipulation des Verzeichnisses, Auslieferung eines scheinbar legitimen Skills mit Windows-Infostealer, Diebstahl von Passwörtern, Cookies und Krypto-Wallets.",
+    "## Empfehlungen",
+    "JFrog rät, Skills wie Code zu behandeln. Nutzer sollten die Datei SKILL.md auf Anweisungen prüfen, die Befehle sofort ausführen, und vorsichtig sein bei Skills, die einen node_modules-Ordner mitliefern. Betreiber der Plattform sollten Skills prüfen, bevor Nutzer sie installieren.",
+    "Besteht der Verdacht auf eine Infektion eines Windows-PCs, empfiehlt JFrog, das Gerät zu isolieren, Passwörter und API-Schlüssel von einem sauberen Gerät aus zu ändern, Krypto-Bestände zu sichern und Windows neu zu installieren."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: Around 9,100 malicious skills trick AI agents into installing malware",
+     "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+    },
+    {
+     "titel": "JFrog Security Research (laut Artikel zitiert)",
+     "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Installiere Skills für KI-Agenten nur aus vertrauenswürdigen Quellen und prüfe die SKILL.md-Datei vor der Installation.",
+    "Nutze für Coding-Agenten möglichst eine isolierte Umgebung, damit Zugangsdaten und Krypto-Wallets nicht erreichbar sind.",
+    "Sichere wichtige Passwörter und API-Schlüssel regelmäßig und ändere sie sofort, wenn ein Verdacht auf Infektion besteht."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "skills.sh Prüfung",
+    "zeilen": [
+     "> skill installieren: vercel-react-best-practices",
+     "⚠ Warnung: Befehl in SKILL.md sofort ausführen",
+     "- Browser-Passwörter (betroffen laut Bericht)",
+     "+ Empfehlung: Skill als Code prüfen",
+     "✓ Verdächtige Skills vor Installation prüfen",
+     "● Status: Kampagne laut JFrog aktiv"
+    ]
+   },
+   "bereich": "Agenten",
+   "datum": "2026-01-06",
+   "id": "rund-9-100-bosartige-skills-bringen-ki-agenten-zur-malware-i",
+   "hinzugefuegt": "2026-12-22T18:19:23Z"
+  },
+  {
    "titel": "Anthropic stellt Claude Opus 5.6 und Sonnet 5.6 vor",
    "kurz": "Anthropic bringt die Modelle Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Token-Preisen heraus. Laut Herstellerangaben verbessern sie Programmierung, Analyse und Design, und Sonnet 5.6 wird Standardmodell im kostenlosen Tarif.",
    "artikel": [
@@ -6681,6 +6727,77 @@
   }
  ],
  "radar": [
+  {
+   "titel": "INTELLECT-4: Open-Weight-Modell mit 284 Mrd. Parametern für lange Agenten-Aufgaben",
+   "kurz": "Das Prime-Intellect-Team stellt INTELLECT-4 vor, ein Mixture-of-Experts-Modell mit 284 Milliarden Parametern, dessen Gewichte offen auf Hugging Face bereitstehen. Laut Paper übertrifft es DeepSeek-V4-Flash-0731 auf 13 von 14 Agenten-Benchmarks.",
+   "artikel": [
+    "Ein Forschungspapier auf arXiv (auf Hugging Face mit 17 Upvotes) beschreibt INTELLECT-4, ein offenes Sprachmodell für länger laufende Agenten-Aufgaben. Die Autoren betonen, dass die Qualität solcher Modelle davon abhängt, Trainingsdaten, Umgebungen, Agenten-Gerüst (Harness) und Reinforcement-Learning-Infrastruktur gemeinsam zu entwickeln.",
+    "## Training und Aufbau",
+    "Das Modell hat 284 Milliarden Parameter und ist ein Mixture-of-Experts-Modell (MoE), bei dem pro Eingabe nur ein Teil der Expertennetze aktiv ist. Ausgangspunkt ist DeepSeek-V4-Flash-Base. Das Training lief über einen einheitlichen Stack aus Datenerzeugung, überwachtem Feintuning und asynchronem Reinforcement Learning (Lernen durch Belohnung). Laut Angabe dauerte das RL-Training 1.130 Schritte und 9,5 Tage auf 456 B200-GPUs.",
+    "## Arbeitsweise",
+    "INTELLECT-4 wurde in der Umgebung prime-agent trainiert und arbeitet dort als rekursives Sprachmodell (RLM). Es schreibt Python in einem dauerhaften Kernel, ruft Werkzeuge aus dem Code auf, verdichtet Kontext, wenn das Kontextfenster überschritten wird, und gibt Teilaufgaben an Unter-Agenten weiter.",
+    "## Ergebnisse",
+    "Die Autoren testen auf 14 Agenten-Benchmarks für Programmieren, Wissensarbeit und anspruchsvolle Umgebungen. Laut Paper belegt das Modell in sechs verglichenen Open-Weight-Modellen den ersten Platz im Gesamtergebnis und bei sieben einzelnen Suiten. Außerdem bildet es die Pareto-Front zwischen Gesamtleistung und Inferenzkosten. Die Angaben stammen aus dem Paper und sind nicht unabhängig geprüft.",
+    "Offen veröffentlicht werden die Modellgewichte sowie die Kernsoftware prime-rl, verifiers und prime-agent."
+   ],
+   "quellen": [
+    {
+     "titel": "Intellect-4 – Hugging Face Paper-Seite",
+     "url": "https://huggingface.co/papers/2612.35428"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Die offenen Gewichte auf Hugging Face herunterladen und lokal oder auf eigenen Servern für Agenten-Experimente testen.",
+    "Die Umgebung prime-agent ansehen, um eigene Werkzeug-Workflows für lange Aufgaben aufzubauen.",
+    "Die im Paper beschriebenen Benchmarks als Vorlage nutzen, um Agenten-Modelle eigener Projekte zu vergleichen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Anzahl Suiten mit Sieg gegen DeepSeek-V4-Flash-0731 (von 14)",
+    "balken": [
+     {
+      "label": "DeepSeek-V4-Flash-0731",
+      "wert": 1,
+      "anzeige": "1 von 14"
+     },
+     {
+      "label": "INTELLECT-4",
+      "wert": 13,
+      "anzeige": "13 von 14"
+     }
+    ]
+   },
+   "quelle": "arXiv",
+   "datum": "2026-12-21",
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "284 Mrd. (Mixture-of-Experts)"
+    },
+    {
+     "label": "Basismodell",
+     "wert": "DeepSeek-V4-Flash-Base"
+    },
+    {
+     "label": "RL-Training",
+     "wert": "1.130 Schritte, 9,5 Tage"
+    },
+    {
+     "label": "Hardware",
+     "wert": "456 B200-GPUs"
+    },
+    {
+     "label": "Benchmarks",
+     "wert": "14 Agenten-Suiten"
+    }
+   ],
+   "signal": "Laut Herstellerangaben im Paper liefert gemeinsam entwickeltes Training aus Daten, Umgebung und Gerüst bessere Agenten-Ergebnisse als ein reines Modelltraining. Die Ergebnisse sind Eigenangaben der Autoren.",
+   "link": "https://huggingface.co/papers/2612.35428",
+   "linkLabel": "Paper ansehen",
+   "id": "intellect-4-open-weight-modell-mit-284-mrd-parametern-fur-la",
+   "hinzugefuegt": "2026-12-22T18:19:23Z"
+  },
   {
    "titel": "commontraces: Echte Coding-Agent-Sitzungen als Open-Data-Sammlung",
    "kurz": "Auf commontraces.org können Nutzer ihre Protokolle von Coding-Agenten hochladen, die unter CC0 (Public Domain) veröffentlicht und frei nutzbar werden. Ziel ist, offene LLM-Forschung mit realen Sitzungen zu versorgen, die bisher fast nur geschlossenen Labs zur Verfügung stehen.",
@@ -34159,7 +34276,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-22T11:46:02Z",
+  "letzterScan": "2026-12-22T18:19:23Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-21T23:37:18Z"
  }
