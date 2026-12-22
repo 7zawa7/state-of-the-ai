@@ -6682,6 +6682,80 @@
  ],
  "radar": [
   {
+   "titel": "Liquid AI stellt ParaTTT vor: parallelisierte Test-Time-Training-Schichten",
+   "kurz": "Liquid AI hat ParaTTT veröffentlicht, ein Verfahren, das Test-Time-Training-Schichten mit tiefen MLP-Speichern parallelisiert. Laut Herstellerangabe trainiert das 340M-Modell 7,3-mal schneller als TTT-MLP und schlägt Gated DeltaNet und Mamba-2 bei SWDE und FDA.",
+   "artikel": [
+    "## Worum es geht",
+    "Liquid AI hat ParaTTT vorgestellt, ein Verfahren, das sogenannte Test-Time-Training-Schichten (TTT-Schichten) parallelisiert. Diese Schichten speichern Kontext in den Gewichten eines kleinen neuronalen Netzes, das bei jedem eintreffenden Token per Gradientenabstieg aktualisiert wird, auch während der Inferenz. Bei ParaTTT besteht dieser Speicher aus einem 2-Schichten-MLP, dessen Breite der Kopfdimension (128) entspricht.",
+    "## Das Problem",
+    "Ein Zielkonflikt bei rekurrenten Sprachmodellen ist der Ausgangspunkt: Ausdrucksstarke Speicher erinnern mehr, lassen sich aber langsam trainieren. Exakte TTT-Updates laufen sequenziell, weil der Gradient jedes Tokens die Gewichte aller früheren Updates benötigt. TTT-MLP umgeht das mit blockweisen Updates, die laut dem zugehörigen Paper mehrfach langsamer sind als chunkweise parallele lineare Schichten.",
+    "## Der Ansatz",
+    "ParaTTT schätzt den gesamten Verlauf der Speicher-Updates auf einmal und verfeinert ihn dann in Runden. Jede Runde besteht aus drei chunkweise parallelen Durchläufen: einem Vorwärtsdurchlauf durch das Speicher-MLP, einem exakten Auslesedurchlauf nach der Gated-Delta-Regel und einem Rückwärtsdurchlauf, der eine neue Schätzung der Trajektorie liefert. Training und Prompt-Verarbeitung nutzen zwei Runden, die Generierung ein exaktes Update pro Token.",
+    "## Ergebnisse laut Hersteller",
+    "Trainiert wurde auf SlimPajama, mit 15,7 Milliarden Tokens beim 340M-Modell und 100 Milliarden beim 1,3B-Modell. Beim 340M-Modell erreichte ParaTTT bei SWDE (Feldextraktion aus Webseiten) 41,9 Prozent, Gated DeltaNet 32,5 Prozent. Beim 1,3B-Modell lag ParaTTT bei 62,8 Prozent, Gated DeltaNet bei 59,0 Prozent. Beim Training meldet Liquid AI 56.900 Tokens pro Sekunde gegenüber 7.800 bei TTT-MLP im 340M-Setup, also den Faktor 7,3.",
+    "## Grenzen",
+    "Transformer erinnern weiterhin mehr: Bei SWDE liegen sie mit 54,6 beziehungsweise 75,3 Prozent deutlich vorn. Eine ParaTTT-Schicht kostet laut Paper beim Training das 4,7-Fache einer Gated-DeltaNet-Schicht. Die Konvergenz ist in der Praxis nicht garantiert, und die Evidenzbasis ist klein, da je Konfiguration nur ein Seed getestet wurde."
+   ],
+   "quellen": [
+    {
+     "titel": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall (MarkTechPost)",
+     "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Den Code aus dem GitHub-Repo klonen und die 340M- oder 1,3B-Konfiguration lokal testen, sofern passende Hardware vorhanden ist.",
+    "Die Ergebnisse auf eigenen Dokumenten vergleichen, etwa bei der Feldextraktion aus Webseiten.",
+    "Das Paper lesen, um den Unterschied zwischen exakter und approximierter Rekurrenz nachzuvollziehen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "SWDE-Score, 340M-Modell (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Mamba-2",
+      "wert": 25.8,
+      "anzeige": "25,8 %"
+     },
+     {
+      "label": "Gated DeltaNet",
+      "wert": 32.5,
+      "anzeige": "32,5 %"
+     },
+     {
+      "label": "ParaTTT",
+      "wert": 41.9,
+      "anzeige": "41,9 %"
+     }
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "2026-12-19",
+   "kennzahlen": [
+    {
+     "label": "Trainingsdurchsatz 340M",
+     "wert": "56.900 Tokens/s (7,3× TTT-MLP)"
+    },
+    {
+     "label": "SWDE 340M",
+     "wert": "41,9 %"
+    },
+    {
+     "label": "SWDE 1,3B",
+     "wert": "62,8 %"
+    },
+    {
+     "label": "Lizenz Code",
+     "wert": "MIT"
+    }
+   ],
+   "signal": "Ein Forschungsansatz, der Speicherkapazität und Trainingsgeschwindigkeit verbinden will. Die Zahlen stammen von Liquid AI bzw. dem Paper und sind noch nicht unabhängig geprüft.",
+   "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+   "linkLabel": "Zum Artikel",
+   "id": "liquid-ai-stellt-parattt-vor-parallelisierte-test-time-train",
+   "hinzugefuegt": "2026-12-22T04:19:53Z"
+  },
+  {
    "titel": "Chotu-TTS: Sprachausgabe mit einer Megabyte auf der CPU",
    "kurz": "Das Open-Source-Projekt Chotu-TTS bringt ein streamendes Text-to-Speech-Modell für Englisch, das als einzelne 0,99 MB große ONNX-Datei läuft. Laut Herstellerangabe arbeitet es etwa 100-mal schneller als Echtzeit auf einem CPU-Kern und offline.",
    "artikel": [
@@ -33969,8 +34043,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-21T23:37:18Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-22T04:19:53Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-21T23:37:18Z"
  }
 }
