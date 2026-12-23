@@ -6825,6 +6825,84 @@
  ],
  "radar": [
   {
+   "titel": "Nested-MoE: Ein Modell, viele Speichergrößen",
+   "kurz": "Ein Forschungsteam stellt Nested-MoE vor, ein Verfahren, das ein vortrainiertes Mixture-of-Experts-Modell in eine Familie kleinerer, verschachtelter Teilmodelle für unterschiedliche Speicherbudgets umbaut. Laut Paper bleibt bei halber Kapazität ein großer Teil der Genauigkeit erhalten.",
+   "artikel": [
+    "Mixture-of-Experts-Modelle (MoE) aktivieren pro Token nur wenige Experten, behalten aber alle Experten im Speicher. Dadurch lässt sich ein fester Checkpoint nicht flexibel an unterschiedlich große Speicherbudgets anpassen. Separate Checkpoints für jede Stufe würden dagegen den Speicherbedarf vervielfachen.",
+    "## Der Ansatz",
+    "Nested-MoE arbeitet in zwei Stufen. Zuerst werden Experten rückwärts geordnet und entfernt, wobei Wechselwirkungen zwischen Experten, aktualisierte Layer-Eingaben und die Erhaltung der Endposition berücksichtigt werden, damit die Argumentationsfähigkeit erhalten bleibt. Danach werden Paare von Teilmodellen gemeinsam mit denselben gespeicherten Antworten des Lehrermodells trainiert (Destillation). Ist das kleinere Teilmodell bei einem Prompt korrekt, werden direkte Gewichtsupdates des größeren Teilmodells auf gemeinsamen Experten für diesen Prompt blockiert.",
+    "## Ergebnisse laut Paper",
+    "Getestet wurden sieben multimodale MoE-Modelle aus den Familien Qwen, GLM und DeepSeek auf neun Benchmarks. Nach der Erholungsphase übertrifft der Ansatz laut Angaben die Width-Sliced-Supernetze um 10 bis 36 Punkte. Bei halber Kapazität behält Qwen3.5-35B-A3B laut Paper 97,1 % der Lehrer-Genauigkeit bei 45,9 % weniger BF16-Gewichtsspeicher. DeepSeek-V4.1-Flash behält 98,4 % bei 134,5 GiB (28,8 %) weniger Speicher. Diese Zahlen stammen aus dem Paper der Autoren und sind nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Der Code ist öffentlich auf GitHub verfügbar, die Modelle als Sammlung auf Hugging Face. Für Privatpersonen ist das vor allem für Entwickler mit begrenztem GPU-Speicher relevant, da sie ein Modell in mehreren Größen einsetzen könnten, ohne mehrere Checkpoints zu speichern."
+   ],
+   "quellen": [
+    {
+     "titel": "Paper-Seite auf Hugging Face",
+     "url": "https://huggingface.co/papers/2612.37744"
+    },
+    {
+     "titel": "Code auf GitHub",
+     "url": "https://github.com/Transl9/Nested-MoE"
+    },
+    {
+     "titel": "Modelle auf Hugging Face",
+     "url": "https://huggingface.co/collections/Transl/nested-moe"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Den veröffentlichten Code auf einem eigenen MoE-Modell ausprobieren, um die Speichergrenzen zu prüfen.",
+    "Die bereitgestellten Modell-Varianten aus der Hugging-Face-Sammlung herunterladen und die Genauigkeit gegen das Originalmodell vergleichen.",
+    "Die Methode als Inspiration nutzen, wenn der eigene GPU-Speicher für ein großes Modell knapp ist."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-23",
+   "kennzahlen": [
+    {
+     "label": "Erhaltene Lehrer-Genauigkeit bei halber Kapazität (Qwen3.5-35B-A3B, laut Paper)",
+     "wert": "97,1 %"
+    },
+    {
+     "label": "Weniger BF16-Gewichtsspeicher (Qwen3.5-35B-A3B, laut Paper)",
+     "wert": "45,9 %"
+    },
+    {
+     "label": "Erhaltene Genauigkeit (DeepSeek-V4.1-Flash, laut Paper)",
+     "wert": "98,4 %"
+    },
+    {
+     "label": "Weniger Speicher (DeepSeek-V4.1-Flash, laut Paper)",
+     "wert": "134,5 GiB (28,8 %)"
+    },
+    {
+     "label": "Getestete Backbones / Benchmarks",
+     "wert": "7 Modelle / 9 Benchmarks"
+    }
+   ],
+   "signal": "Ein Checkpoint soll sich laut Paper in mehreren Speicherstufen betreiben lassen, ohne dass Experten zerschnitten werden. Die Zahlen sind Angaben der Autoren.",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erhaltene Lehrer-Genauigkeit bei halber Kapazität",
+    "balken": [
+     {
+      "label": "Qwen3.5-35B-A3B",
+      "wert": 97.1,
+      "anzeige": "97,1 %"
+     },
+     {
+      "label": "DeepSeek-V4.1-Flash",
+      "wert": 98.4,
+      "anzeige": "98,4 %"
+     }
+    ]
+   },
+   "link": "https://huggingface.co/papers/2612.37744",
+   "linkLabel": "Paper auf Hugging Face ansehen",
+   "id": "nested-moe-ein-modell-viele-speichergrosen",
+   "hinzugefuegt": "2026-12-23T10:28:35Z"
+  },
+  {
    "titel": "MiniSkydive: Open-Source-Agent steuert den Desktop in Echtzeit",
    "kurz": "Forschende der Universität Nanjing stellen MiniSkydive vor, einen trainingsfreien Full-Duplex-Agenten, der den Computer gleichzeitig mit dem Nutzer bedient. Laut Paper erreicht er auf OSWorld-Verified vergleichbare Ergebnisse wie langsamere Agenten, mit 18,4 % weniger Schritten.",
    "artikel": [
@@ -26074,6 +26152,21 @@
  ],
  "projekte": [
   {
+   "titel": "Claude Jailbreak: Ein Lernprojekt zu KI-Sicherheit und Prompt Injection",
+   "kurz": "Das GitHub-Projekt „claude-jailbreak“ erklärt auf Deutsch... ",
+   "artikel": [],
+   "machen": [],
+   "id": "claude-jailbreak-ein-lernprojekt-zu-ki-sicherheit-und-prompt",
+   "hinzugefuegt": "2026-12-23T10:28:35Z",
+   "quellen": [
+    {
+     "titel": "GitHub",
+     "url": "https://github.com/valvo2999/claude-jailbreak"
+    }
+   ],
+   "link": "https://github.com/valvo2999/claude-jailbreak"
+  },
+  {
    "titel": "Pirate Context Protocol: KI-Agenten per einfachem HTTPS-Link Zugriff geben",
    "kurz": "Das Pirate Context Protocol (PCP) ist ein offenes Protokoll, mit dem KI-Agenten über gewöhnliche HTTPS-Links auf Anwendungen zugreifen können. Der Besitzer legt fest, was ein Link lesen oder ändern darf.",
    "artikel": [
@@ -34642,8 +34735,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-23T03:21:42Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-23T10:28:35Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-23T03:21:42Z"
  }
 }
