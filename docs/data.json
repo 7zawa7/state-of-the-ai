@@ -1,6 +1,60 @@
 {
  "news": [
   {
+   "titel": "OpenAI stellt GPT-6.2 Cyber vor: KI findet Lücken in fertiger Firmware",
+   "kurz": "OpenAI erweitert sein Sicherheitsprogramm Daybreak um das Spezialmodell GPT-6.2 Cyber, das Schwachstellen in kompilierter Software und Gerätefirmware weitgehend selbstständig findet und behebt. Zugang haben vorerst nur ausgewählte Unternehmen.",
+   "artikel": [
+    "OpenAI erweitert sein Sicherheitsprogramm Daybreak um GPT-6.2 Cyber, ein Modell für die Suche nach Sicherheitslücken. Es soll Schwachstellen in kompilierter Software und Gerätefirmware finden und beheben, meist mit wenig menschlicher Hilfe. Laut Herstellerangaben ist es „unser stärkstes Modell“ für das Finden von Exploits, das Patchen zugehöriger Fehler und das Testen der eigenen Patches.",
+    "## Benchmark-Ergebnisse",
+    "Im Test ExploitBench Plus, der prüft, ob ein Modell eine bekannte Lücke nutzen kann, um beliebigen Code in der Rendering-Engine von Chrome auszuführen, erreichte GPT-6.2 Cyber laut OpenAI 82,7 Prozent. Gemini Titanium kam auf 63,5 Prozent, Mythos 5.2 auf 36,5 Prozent. OpenAI gibt außerdem an, Gemini habe mehr als das Fünffache an Output-Tokens verbraucht. Auch bei ExploitGym soll das Modell hohe Werte erzielen: Mit aktivierten Schutzmechanismen wie ASLR und Stack Canaries sank die Erfolgsquote nur um 2,9 Prozentpunkte, von 78,3 auf 75,4 Prozent. Der Vorgänger GPT-6 Cyber verlor dabei 13,7 Punkte.",
+    "## Wenig menschliche Anleitung",
+    "OpenAI berichtet, dass in mehreren Wochen interner Tests ein grobes Ziel und eine Beschreibung möglicher Angriffswege oft ausreichten, selbst ohne lesbaren Quellcode. Das Modell schrieb teils eigene Emulatoren, also virtuelle Nachbauten der getesteten Geräte, um Firmware auszuführen, Lücken nachzustellen und Korrekturen zu prüfen. In einem Fall fand es in der Firmware einer proprietären Netzwerksicherheitsanlage sechs verkettete Schwachstellen. Laut OpenAI hätte ein Angreifer damit ohne Zugangsdaten die volle Kontrolle erlangen können. Der Hersteller wurde nach eigenen Angaben im Rahmen einer koordinierten Offenlegung informiert.",
+    "Bei einem Router-Test genügten laut OpenAI die Firmware-Datei und das Ziel, ob ein Angreifer nur mit dem Netzwerknamen die Kontrolle übernehmen kann. Das Modell fand eine Lücke, die dies über WLAN ermöglicht hätte, auch von außerhalb des Gebäudes.",
+    "## Binärdateien statt Quellcode",
+    "Bisher hat OpenAI vor allem Quellcode analysiert, etwa beim Linux-Kernel. Angreifer brauchen aber keinen Quellcode: Sie können nach einem Update die kompilierten Dateien untersuchen. GPT-6.2 Cyber soll Binärdateien, Fremdbibliotheken und proprietäre Firmware analysieren können, auch aus reinen Rohdaten oder disassembliertem Maschinencode. Binärdateien lassen sich laut OpenAI direkt patchen, was ältere Systeme ohne Updates schützen oder als Übergangslösung dienen könnte. Im Test prüfte das Modell auf dem physischen Router, dass der ursprüngliche Angriff nicht mehr funktionierte.",
+    "## Eingeschränkter Zugang und Kryptografie",
+    "Derzeit ist GPT-6.2 Cyber nur ausgewählten Kunden der Red-Stufe von Daybreak zugänglich, unter anderem über Amazon Bedrock. Eine private Vorschau der Binäranalyse-Werkzeuge läuft mit ausgewählten Partnern. OpenAI verschärft zudem die Grenzen bei Verschlüsselung: Die Modelle sollen moderne oder quantenresistente Verfahren und sichere Kommunikationsprotokolle nicht angreifen. OpenAI räumt ein, dass dies auch legitime Forschung behindern kann, etwa in der Mathematik. Vertrauenswürdige Forscher sollen über das Pilotprogramm Daybreak for Cryptography schrittweise Zugang erhalten.",
+    "Im neuen Jahr will OpenAI laut Angaben Daybreak Blue für deutlich mehr Verteidiger öffnen. Die Diskussion um den Nutzen solcher Modelle ist jedoch nicht entschieden: Microsoft-CEO Satya Nadella stimmte JPMorgan-Chef Jamie Dimon zu, der den Kauf von Cyber-Verteidigung bei KI-Laboren mit dem Kauf von Feuerlöschern bei Brandstiftern verglich."
+   ],
+   "quellen": [
+    {
+     "titel": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help – The Decoder",
+     "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Sicherheitsbewusste Entwickler können prüfen, wie ihre Firmware aus Angreiferperspektive wirkt, sobald Zugang zu solchen Werkzeugen besteht.",
+    "Privatpersonen können ihre Router-Firmware und Updates zeitnah installieren, da Angreifer kompilierte Dateien nach jedem Update auswerten.",
+    "Wer nur Zugang zu öffentlichen Modellen hat, kann die Berichte als Einordnung nutzen, ohne selbst Schwachstellen zu suchen."
+   ],
+   "bereich": "Apps",
+   "datum": "2026-12-17",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "ExploitBench Plus: Erfolgsquote",
+    "balken": [
+     {
+      "label": "Mythos 5.2",
+      "wert": 36.5,
+      "anzeige": "36,5 %"
+     },
+     {
+      "label": "Gemini Titanium",
+      "wert": 63.5,
+      "anzeige": "63,5 %"
+     },
+     {
+      "label": "GPT-6.2 Cyber",
+      "wert": 82.7,
+      "anzeige": "82,7 %"
+     }
+    ]
+   },
+   "id": "openai-stellt-gpt-6-2-cyber-vor-ki-findet-lucken-in-fertiger",
+   "hinzugefuegt": "2026-12-23T03:21:42Z"
+  },
+  {
    "titel": "Anthropic: KI-Agenten übernehmen rund die Hälfte der Forschungsarbeit",
    "kurz": "Laut internen Daten von Anthropic erledigen KI-Agenten inzwischen etwa die Hälfte der Forschungsarbeit des Unternehmens. Das Labor rechnet laut Financial Times damit, dass sich KI schon ab nächstem Sommer selbst verbessert, und verschiebt deshalb sein nächstes großes Training.",
    "artikel": [
@@ -6770,6 +6824,149 @@
   }
  ],
  "radar": [
+  {
+   "titel": "MiniSkydive: Open-Source-Agent steuert den Desktop in Echtzeit",
+   "kurz": "Forschende der Universität Nanjing stellen MiniSkydive vor, einen trainingsfreien Full-Duplex-Agenten, der den Computer gleichzeitig mit dem Nutzer bedient. Laut Paper erreicht er auf OSWorld-Verified vergleichbare Ergebnisse wie langsamere Agenten, mit 18,4 % weniger Schritten.",
+   "artikel": [
+    "Computer-Use-Agenten (CUAs) sind KI-Systeme, die einen Desktop ähnlich wie ein Mensch über Oberfläche, Maus und Tastatur bedienen. Bisherige Open-Source-CUAs arbeiten jedoch abwechselnd in Runden und stützen sich auf aufwendiges Schlussfolgern, was für Echtzeit-Zusammenarbeit zu langsam ist.",
+    "Full-Duplex bedeutet, dass ein System gleichzeitig hören und antworten kann, ähnlich wie ein Telefongespräch. Laut dem Paper sind bestehende Full-Duplex-Multimodalmodelle wie MiniCPM-o 4.5 vor allem für gesprochene Dialoge gebaut und bei Desktop-Aufgaben schwächer.",
+    "## Drei Kernideen",
+    "MiniSkydive trennt die kontinuierliche Wahrnehmung von Bild und Ton von der Ausführung von Aktionen. So kann der Agent mitgehen, während der Nutzer spricht, und auf Unterbrechungen sofort reagieren. Außerdem verbindet er schnelle Ausführung (System 1) und langsames Planen (System 2) über einen gemeinsamen Kontext. Ein kompakter rollender Kontext wird durch gezielten Abruf der Rohdaten der Interaktion ergänzt, damit die Kontextlänge begrenzt bleibt, ohne Details zu verlieren.",
+    "## Ergebnisse laut Paper",
+    "Auf OSWorld-Verified erreicht MiniSkydive laut den Autoren die Leistung deliberativer CUAs bei 18,4 % weniger Schritten und übertrifft den Echtzeit-Agenten Freefall um 28,1 %. Auf dem eigenen Benchmark Skydive-Arena liegt er normiert um 22,6 % vor dem Echtzeit-Agenten Open-Skydive, bleibt aber hinter dem geschlossenen Skydive zurück. Bei Streaming-Interaktion auf OmniInteract übertrifft er die Vergleichsmodelle, darunter Gemini 2.5 Flash Live und MiniCPM-o 4.5, um mindestens 12,9 % im Global IA-QTF1-Wert.",
+    "Alle Zahlen stammen aus den Angaben der Autoren im Paper und sind nicht unabhängig geprüft. Der Code ist laut Projektseite auf GitHub verfügbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: MiniSkydive",
+     "url": "https://huggingface.co/papers/2612.35593"
+    },
+    {
+     "titel": "arXiv: MiniSkydive (PDF)",
+     "url": "https://arxiv.org/pdf/2612.35593"
+    },
+    {
+     "titel": "GitHub: MiG-NJU/MiniSkydive",
+     "url": "https://github.com/MiG-NJU/MiniSkydive"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer Open-Source-Agenten ausprobieren möchte, kann den Code auf GitHub ansehen und lokal testen.",
+    "Entwickler können die Trennung von Wahrnehmung und Aktion als Muster für eigene Sprach-Assistenten am Desktop prüfen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "OSWorld-Verified: Schritte bis zum Ziel (weniger ist besser)",
+    "balken": [
+     {
+      "label": "Deliberativer CUA",
+      "wert": 100,
+      "anzeige": "Referenz"
+     },
+     {
+      "label": "MiniSkydive",
+      "wert": 81.6,
+      "anzeige": "-18,4 % Schritte"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-21",
+   "kennzahlen": [
+    {
+     "label": "Schritte gegenüber deliberativen CUAs (OSWorld-Verified)",
+     "wert": "-18,4 %"
+    },
+    {
+     "label": "Vorsprung vor Freefall (OSWorld-Verified)",
+     "wert": "+28,1 %"
+    },
+    {
+     "label": "Vorsprung vor Open-Skydive (Skydive-Arena, normiert)",
+     "wert": "+22,6 %"
+    },
+    {
+     "label": "Vorsprung Global IA-QTF1 (OmniInteract)",
+     "wert": "mind. +12,9 %"
+    },
+    {
+     "label": "GitHub-Sterne (Stand Quelle)",
+     "wert": "701"
+    }
+   ],
+   "signal": "Echtzeit-Steuerung von Computern durch KI-Agenten rückt von reinen Frage-Antwort-Runden hin zu gleichzeitigem Zuhören und Handeln. Die Ergebnisse stammen aus Herstellerangaben der Autoren und sollten unabhängig geprüft werden.",
+   "link": "https://huggingface.co/papers/2612.35593",
+   "linkLabel": "Zur Paper-Seite",
+   "id": "miniskydive-open-source-agent-steuert-den-desktop-in-echtzei",
+   "hinzugefuegt": "2026-12-23T03:21:42Z"
+  },
+  {
+   "titel": "StrideKV: Batched Long-Context-Decoding mit periodisch wiederverwendetem KV-Cache",
+   "kurz": "Ein arXiv-Paper stellt StrideKV vor, ein Verfahren, das beim Dekodieren langer Kontexte in Batches den abgerufenen KV-Cache nur alle zwei Schritte neu lädt. Laut Autoren bleibt die Genauigkeit nahe an ShadowKV, der Durchsatz steigt auf einer A100 um 34 bis 66 Prozent.",
+   "artikel": [
+    "## Das Problem",
+    "Bei Sprachmodellen mit sehr langem Kontext wird der KV-Cache (der Zwischenspeicher der Attention-Schlüssel und -Werte) im CPU-Speicher gehalten. Für jede Anfrage wird nur eine kleine Arbeitsmenge auf die GPU geladen. Laut Paper kann dieses wiederholte Auswählen und Laden bis zu 77,1 Prozent des kritischen Pfads beim Dekodieren mit 60.000 Token Kontext ausmachen.",
+    "Bei adaptiven Verfahren wird die Arbeitsmenge nur neu berechnet, wenn sich die Anfrage stark verschiebt. In großen Batches mit unterschiedlichen Anfragen bleibt aber der ganze Batch stehen, sobald eine einzige Anfrage eine Korrektur braucht. Die Autoren geben an, dass die Korrekturrate von 14 Prozent bei Batchgröße 1 auf 89 Prozent bei Batchgröße 32 steigt.",
+    "## Der Ansatz",
+    "StrideKV retrieved die KV-Einträge nur alle s Schritte nach einem festen Zeitplan, der für den gesamten Batch gilt. Im Paper ist s = 2 die Standardeinstellung. Dazwischen werden alle Anfragen gemeinsam mit der bereits auf der GPU liegenden Arbeitsmenge bedient. Dadurch entfallen Auswahl, Übertragung und Synchronisationsstopps. Laut Paper wiederholt sich die Auswahl benachbarter Anfragen weitgehend: Das Verfahren stimmt in 99,4 Prozent der Schritte mit der pro Schritt berechneten Top-1-Vorhersage überein.",
+    "## Zahlen aus dem Paper",
+    "Die Autoren messen auf einer A100 mit 80 GB bis zu 4,05-mal so hohen Durchsatz wie Full Attention. Gegenüber ShadowKV nennen sie 34 bis 66 Prozent Plus. Bei 128K-RULER mit Llama-3-8B-1M erreicht StrideKV 86,05 Prozent, Full Attention 86,68 Prozent und ShadowKV 85,76 Prozent. Diese Angaben stammen aus dem Paper der Autoren und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.35527"
+    },
+    {
+     "titel": "Code auf GitHub (iPPLab/StrideKV)",
+     "url": "https://github.com/iPPLab/StrideKV"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer lange Dokumente mit lokalen Sprachmodellen verarbeitet, kann prüfen, ob sich die im Paper beschriebene Idee für eigene Inferenz-Setups eignet.",
+    "Entwickler können den verlinkten Code lesen, um die Wiederverwendung des Caches nachzuvollziehen.",
+    "Für Privatpersonen ist das Verfahren derzeit eher ein Forschungsthema als ein fertiges Werkzeug."
+   ],
+   "quelle": "arXiv",
+   "datum": "2026-12-21",
+   "kennzahlen": [
+    {
+     "label": "Durchsatzgewinn gegenüber ShadowKV (A100, 60K–244K)",
+     "wert": "+34,4 bis +66,0 %"
+    },
+    {
+     "label": "Genauigkeit 128K RULER (Llama-3-8B-1M)",
+     "wert": "86,05 % (Full Attention: 86,68 %)"
+    },
+    {
+     "label": "Korrekturrate ShadowKV-Port (15K, B=1 → B=32)",
+     "wert": "13,98 % → 83,50 %"
+    }
+   ],
+   "signal": "Laut Autoren hängt die Geschwindigkeit bei großen Batches stark davon ab, wie oft der Abruf des Caches nötig ist. Ein fester gemeinsamer Zeitplan verhindert die Stopps, die adaptive Verfahren in Batches ausbremsen.",
+   "link": "https://huggingface.co/papers/2612.35527",
+   "linkLabel": "Paper auf Hugging Face",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Durchsatz bei 60K Kontext, B=48 (Tokens/s, Herstellerangabe der Autoren)",
+    "balken": [
+     {
+      "label": "ShadowKV",
+      "wert": 378.3,
+      "anzeige": "378,3 tok/s"
+     },
+     {
+      "label": "StrideKV",
+      "wert": 627.9,
+      "anzeige": "627,9 tok/s"
+     }
+    ]
+   },
+   "id": "stridekv-batched-long-context-decoding-mit-periodisch-wieder",
+   "hinzugefuegt": "2026-12-23T03:21:42Z"
+  },
   {
    "titel": "Mistral Discovery: Forschungsteam will KI-Modelle für Wissenschaftler öffnen",
    "kurz": "Mistral AI hat mit Mistral Discovery ein neues Forschungsteam gestartet, das offene KI-Modelle für wissenschaftliche Entdeckungen entwickeln soll. Das Team arbeitet unter anderem mit CNRS, INRIA und CERN zusammen.",
@@ -25877,6 +26074,74 @@
  ],
  "projekte": [
   {
+   "titel": "Pirate Context Protocol: KI-Agenten per einfachem HTTPS-Link Zugriff geben",
+   "kurz": "Das Pirate Context Protocol (PCP) ist ein offenes Protokoll, mit dem KI-Agenten über gewöhnliche HTTPS-Links auf Anwendungen zugreifen können. Der Besitzer legt fest, was ein Link lesen oder ändern darf.",
+   "artikel": [
+    "Das Projekt »Pirate Context Protocol« (PCP) von thom-heinrich verfolgt einen einfachen Gedanken: Ein Link genügt, um ein KI-Modell mit allem zu verbinden, das man kontrolliert. Laut Repository braucht es dafür kein Plugin, kein SDK und keine Freigabe durch einen Anbieter. Ein Agent benötigt nur einen Browser oder ein Web-Werkzeug, das eine URL öffnen kann.",
+    "## Wie es funktioniert",
+    "Der Besitzer entscheidet, was jeder Link erlaubt. Die erste Seite zeigt die verfügbaren Daten und Aktionen. Der Agent liest den aktuellen Zustand und folgt einer angebotenen NEXT-Aktion oder nutzt HELP, um eine Anfrage zu bauen. Der Server prüft die Berechtigung bei jedem Aufruf. Wer die URL kennt, kann die hinterlegten Rechte nutzen, weshalb Links sorgfältig geteilt werden sollten.",
+    "Schreibvorgänge laufen laut Projekt über GET. Das widerspricht der Semantik sicherer HTTP-Methoden, denn ein Prefetch kann den ersten Schreibvorgang auslösen. Das Repository nennt dies ausdrücklich als Zielkonflikt.",
+    "## Abgrenzung zu MCP",
+    "Model Context Protocol (MCP) richtet sich an Entwickler, die Werkzeuge und Datenquellen in eine KI-Anwendung einbinden. PCP richtet sich an Besitzer von Anwendungen, die Zugriff mit einem webfähigen Agenten teilen wollen. Beide können laut Projekt zusammenarbeiten. Ein geplanter Live-Brücke-Modus soll Web-Agenten über einen PCP-Link genehmigte MCP-Werkzeuge aufrufen lassen, während die MCP-Zugangsdaten beim Besitzer bleiben.",
+    "## Stand der Umsetzung",
+    "Laut Herstellerangabe unterstützt der Referenzserver PCP 0.5 Basic, die NBL-0.1-Standardbibliothek und Kompatibilität mit PCP 0.4. Die Module LP-01 und LP-02 der Liberation Protocol sind umgesetzt, LP-03 bis LP-09 sind laut Repository noch offen. Das Projekt ist auf GitHub mit 191 Sternen zu finden und steht unter einer eigenen LICENSE-Datei im Repository.",
+    "Die Projektseite nennt außerdem eine kostenlose Testumgebung mit 60 Minuten Laufzeit ohne Registrierung. Dort sollen nur Testdaten verwendet werden."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    },
+    {
+     "titel": "PCP Testumgebung",
+     "url": "https://pcp.cx/try"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Einen Link für eine eigene Notiz- oder Aufgabenliste erzeugen und einem KI-Agenten zum Lesen geben.",
+    "Die Testumgebung mit Testdaten ausprobieren, bevor man echte Daten freigibt.",
+    "Eine eigene JSON-Schnittstelle nur lesend anbinden und festlegen, welche Felder sichtbar sind."
+   ],
+   "ausprobieren": {
+    "prompt": "Öffne https://pcp.cx/try und richte einen PCP-Server auf localhost ein. Prüfe, ob er funktioniert, und zeige mir, wie ich darauf zugreife.",
+    "tool": "PCP Testumgebung",
+    "url": "https://pcp.cx/try"
+   },
+   "vorschau": {
+    "szene": "agent",
+    "titel": "PCP-Link"
+   },
+   "tag": "Protokoll",
+   "macher": "thom-heinrich",
+   "branche": "KI-Infrastruktur / Open Source",
+   "jahr": "2026",
+   "tools": [
+    "PCP",
+    "MCP",
+    "Python",
+    "Docker"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "191"
+    },
+    {
+     "label": "PCP-Version (Referenzserver)",
+     "wert": "0.5.8"
+    },
+    {
+     "label": "Testzeit kostenlos",
+     "wert": "60 Minuten"
+    }
+   ],
+   "link": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "pirate-context-protocol-ki-agenten-per-einfachem-https-link-",
+   "hinzugefuegt": "2026-12-23T03:21:42Z"
+  },
+  {
    "titel": "Project Genesis: Künstliches Leben, dessen Naturgesetze ein KI-Modell schreibt",
    "kurz": "Project Genesis ist ein Forschungssystem für künstliches Leben, in dem das Modell GPT-Ada die Naturgesetze digitaler Welten festlegt, während die Evolution den Rest übernimmt. Das Projekt steht auf GitHub mit 85 Sternen.",
    "artikel": [
@@ -34287,7 +34552,7 @@
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; Nvidia Nanolize schreibt aufgeblähte Open-Source-Projekte mit KI-Agenten neu (laut Herstellerangabe rund 45 % weniger Code). OpenAI bau",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; OpenAI baute mit GPT-Ada zwei spielbare Prototypen in zwei Wochen.",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
@@ -34377,8 +34642,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-22T23:16:04Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-12-21T23:37:18Z"
+  "letzterScan": "2026-12-23T03:21:42Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-23T03:21:42Z"
  }
 }
