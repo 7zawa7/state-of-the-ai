@@ -1,6 +1,53 @@
 {
  "news": [
   {
+   "titel": "Shanghai zahlt Kleinstunternehmen automatisch monatliche KI-Token-Zuschüsse",
+   "kurz": "Shanghai bezuschusst KI-Token für Kleinstunternehmen mit bis zu 5.000 Yuan pro Monat, die automatisch über eine zentrale Cloud-Plattform verrechnet werden. Die Stadt baut zudem eine Bibliothek mit KI-Agenten auf.",
+   "artikel": [
+    "Die Stadt Shanghai unterstützt KI-gestützte Kleinstunternehmen mit bis zu 5.000 Yuan pro Monat, um die Kosten für KI-Token zu decken. Token sind die kleinen Texteinheiten, nach denen Sprachmodelle abrechnen. Die Obergrenze liegt laut einer offiziellen Aufschlüsselung des Programms bei 50.000 Yuan pro Unternehmen.",
+    "## Automatische Verrechnung",
+    "Laut Richtliniendokument der Stadt verrechnet eine zentrale Cloud-Plattform die Guthaben automatisch, sobald Unternehmen Token verbrauchen. Ein separater Förderantrag ist nicht nötig. Shanghai will sich nach eigenen Angaben zu einem globalen Zentrum für solche Start-ups entwickeln.",
+    "## Bibliothek für KI-Agenten",
+    "Auf derselben Plattform entsteht eine Bibliothek mit KI-Agenten und Softwarebausteinen. Kleinstunternehmen erhalten Guthaben, um diese Werkzeuge zu nutzen, und können dort auch eigene Angebote einstellen. Die Stadt hilft außerdem beim Gewinnen erster Aufträge und möchte, dass Behörden und staatliche Unternehmen die Produkte der geförderten Firmen einsetzen.",
+    "## Gründung in einem Tag",
+    "Geplant ist ferner, dass Gründer ihr Unternehmen vollständig online an einem einzigen Tag registrieren können.",
+    "## Einordnung: Ein-Personen-Firmen",
+    "Im März, im Umfeld des Hypes um OpenClaw, legten mindestens sieben lokale Regierungen in China Programme für KI-Agenten und sogenannte Ein-Personen-Unternehmen auf. Dabei arbeitet ein einzelner Gründer mit KI-Agenten als seiner Belegschaft. Das Technologieviertel Hefei und Shenzhen boten laut Bericht Zuschüsse von bis zu 1,4 Millionen US-Dollar. Wuxi, Changzhou und Nanjing warben mit Förderungen, kostenlosen Büroflächen oder Rechenkapazität um Gründer."
+   ],
+   "quellen": [
+    {
+     "titel": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses – The Decoder",
+     "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer in China ein Kleinstunternehmen mit KI-Diensten betreibt, kann laut Bericht Token-Guthaben aus dem Programm erhalten, sofern die Voraussetzungen erfüllt sind.",
+    "Entwickler können über die geplante Agenten-Bibliothek eigene KI-Werkzeuge anbieten und testen.",
+    "Interessierte Gründer können prüfen, ob ähnliche Förderprogramme in ihrer Region existieren."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Förderobergrenze pro Unternehmen (Yuan)",
+    "balken": [
+     {
+      "label": "Monatlich, maximal",
+      "wert": 5000,
+      "anzeige": "5.000"
+     },
+     {
+      "label": "Gesamtdeckel pro Firma",
+      "wert": 50000,
+      "anzeige": "50.000"
+     }
+    ]
+   },
+   "bereich": "Agenten",
+   "datum": "2026-06-08",
+   "id": "shanghai-zahlt-kleinstunternehmen-automatisch-monatliche-ki-",
+   "hinzugefuegt": "2026-12-23T22:06:07Z"
+  },
+  {
    "titel": "OpenAI stellt GPT-6.2 Cyber vor: KI findet Lücken in fertiger Firmware",
    "kurz": "OpenAI erweitert sein Sicherheitsprogramm Daybreak um das Spezialmodell GPT-6.2 Cyber, das Schwachstellen in kompilierter Software und Gerätefirmware weitgehend selbstständig findet und behebt. Zugang haben vorerst nur ausgewählte Unternehmen.",
    "artikel": [
@@ -6824,6 +6871,145 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Inferrax: 95B-MoE-Modell auf Apple Silicon mit rund 23 GiB RAM",
+   "kurz": "Das Open-Source-Projekt Inferrax ist eine in Rust und Metal 4.1 geschriebene Inferenz-Engine für Apple-Silicon-Macs. Laut Herstellerangaben betreibt sie ein 95B-MoE-Modell mit etwa 23 GiB Speicherbedarf.",
+   "artikel": [
+    "Inferrax ist eine reine Inferenz-Engine für große Sprachmodelle (LLMs), die komplett in Rust und Metal 4.1 entwickelt wurde. Sie liest MLX-SafeTensors-Checkpoints direkt über schreibgeschützten Speicherzugriff (mmap), ohne Python, die MLX-Laufzeit oder llama.cpp. Zusätzlich bietet sie einen OpenAI- und Anthropic-kompatiblen Server. Das Projekt läuft laut Readme nur auf macOS mit Apple Silicon.",
+    "## Die Idee: nur benötigte Experten laden",
+    "Bei Mixture-of-Experts-Modellen (MoE) sind viele Teilnetze, sogenannte Experten, vorhanden, von denen pro Token nur wenige aktiv sind. Inferrax lädt laut Herstellerangabe nur die jeweils benötigten Experten in einen festen GPU-Zwischenspeicher, den sogenannten SLRU-Slab-Pool. Ein 95B-A7B-Modell mit 46,55 GiB auf der Festplatte soll so in rund 23 GiB Arbeitsspeicher laufen. Bei Apple MLX mit vollständigem Laden werden laut Angabe 42,6 GiB benötigt.",
+    "## Eigene Messwerte des Herstellers",
+    "Die Angaben stammen vom Entwickler, gemessen auf einem Apple M5 Max mit 64 GiB. Bei einem 95B-Modell mit 19 GiB Expert-Cache erreicht Inferrax laut Readme 91,1 Token pro Sekunde und 23,19 GiB Peak-Speicher, bei einem Vergleichslauf mit Apple MLX 58,8 Token pro Sekunde. Das Readme nennt außerdem Tests mit Qwen4-35B-A3B, bei denen DFlash2-Spekulation (Vorhersage mehrerer Token mit anschließender Prüfung durch das Zielmodell) auf 275 Token pro Sekunde kommt. Diese Werte sind Herstellerangaben und nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Das Projekt ist mit rund 300 Sternen auf GitHub noch klein. Es ist ein Entwicklerwerkzeug für Menschen, die große Modelle lokal auf einem Mac mit wenig Speicher betreiben wollen. Die Benchmarks sind in einer Datei BENCHMARKS.md dokumentiert und lassen sich laut Readme mit einem Skript nachvollziehen."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: erfanzar/inferrax",
+     "url": "https://github.com/erfanzar/inferrax"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Große MoE-Modelle lokal auf einem Mac mit 32 bis 36 GiB Speicher testen, sofern passende Checkpoints vorhanden sind.",
+    "Einen lokalen, OpenAI-kompatiblen Server aufsetzen und ihn mit bestehenden SDKs oder Claude Code ansprechen.",
+    "Die Benchmark-Skripte aus dem Repository ausführen, um die Herstellerangaben auf eigener Hardware zu prüfen."
+   ],
+   "radar": {
+    "quelle": "GitHub",
+    "datum": "",
+    "kennzahlen": [
+     {
+      "label": "GitHub-Sterne",
+      "wert": "301 ★"
+     },
+     {
+      "label": "Modellgröße (Festplatte)",
+      "wert": "46,55 GiB (95B-A7B)"
+     },
+     {
+      "label": "Peak-Speicher (Herstellerangabe)",
+      "wert": "23,19 GiB"
+     },
+     {
+      "label": "Expert-Cache-Limit",
+      "wert": "19 GiB (Herstellerangabe)"
+     }
+    ],
+    "signal": "Herstellerangabe: Ein 95B-MoE-Modell soll auf einem Apple-Silicon-Mac mit rund 23 GiB RAM laufen, deutlich unter dem Bedarf von Apple MLX mit 42,6 GiB.",
+    "link": "https://github.com/erfanzar/inferrax",
+    "linkLabel": "Zum Repository"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Peak-Speicher bei 95B-MoE (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Apple MLX (volles Laden)",
+      "wert": 42.62,
+      "anzeige": "42,62 GiB"
+     },
+     {
+      "label": "Inferrax (19 GiB Cache)",
+      "wert": 23.19,
+      "anzeige": "23,19 GiB"
+     }
+    ]
+   },
+   "id": "inferrax-95b-moe-modell-auf-apple-silicon-mit-rund-23-gib-ra",
+   "hinzugefuegt": "2026-12-23T22:06:07Z",
+   "link": "https://github.com/erfanzar/inferrax"
+  },
+  {
+   "titel": "NemoSand: Engram-Gedächtnis aus einem 196,6-Mrd.-Modell auf ein 95-Mrd.-Modell übertragen",
+   "kurz": "Das GitHub-Projekt NemoSand überträgt ein Conditional-Memory-Lookup (Engram) aus dem Donor-Modell DeepSeek-V4.1 auf das eingefrorene Empfängermodell NemoChonk-Nano-95B, ohne die GGUF-Dateien zu verändern. Laut Repository kostet das nur 153 MiB zusätzlichen GPU-VRAM.",
+   "artikel": [
+    "NemoSand ist ein Open-Source-Projekt auf GitHub, das ein vortrainiertes Engram-Lookup (Conditional Memory) von einem großen Donor-Modell auf ein anderes, architektonisch und tokenisierungsseitig fremdes Modell überträgt. Engram meint hier eine Tabelle, die Wissen über N-Gramm-Muster speichert und zur Laufzeit nachgeschlagen wird.",
+    "## Was übertragen wird",
+    "Der Donor ist DeepSeek-V4.1-Flash-1214 mit einer 196,6-Milliarden-Parameter-Engram-Tabelle (208,9 GB als Q8_0). Der Empfänger ist NemoChonk-Nano-95B-A7B-Preview, ein MoE-Modell mit 95 Milliarden Parametern, von denen 7 Milliarden aktiv sind, und einem Tekken-Tokenizer mit 262.144 Einträgen. Das Projekt beschreibt die Übertragung als Zero-Copy: Keine der beiden GGUF-Dateien wird verändert.",
+    "## Technischer Kern",
+    "Ein sogenannter Causal UTF-8 Suffix Bridge retokenisiert nur die letzten UTF-8-Bytes des Kontextfensters, um zwischen den Tokenizern zu vermitteln. Laut Repository erreicht dies 100,0 % Übereinstimmung bei 24-Kopf-4-Gramm-Hashes in englischen, japanischen, Code- und Mathe-Testsamples. Eine lineare Projektion (5120 auf 3072) wird über 80.349 gemeinsame Vokabel-Anker kalibriert.",
+    "Die Laufzeit basiert auf einem Patch für llama.cpp (Build b13522) mit schreibgeschütztem Speicher-Mapping. Die Hersteller- bzw. Projektangaben nennen 11,0-fachen Kaltstart-Speedup, 25,3 µs pro Token im warmen Zustand und bitgenaue Parität zur Basislinie bei Alpha 0. Diese Werte stammen aus den eigenen Messungen des Projekts und sind nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Die Wahl des Verhältnisses 2,07 (196,6 zu 95) beruft sich auf Ergebnisse aus dem Paper „Scaling Embeddings Outperforms Scaling Experts“ zu LongCat. Dort wird ein Verhältnis von etwa 1 bis 2 als vorteilhaft beschrieben. Eine Negativkontrolle mit gemischten Zeilen (SHUFFLED_HASH) soll zeigen, dass der Effekt tatsächlich vom Engram stammt und nicht nur von allgemeiner Störung.",
+    "Das Repository enthält das Python-Paket, ein Adapter-Trainingsskript, die llama.cpp-Patches und Verifikationsdaten. Die Modell-Checkpoints liegen auf Hugging Face. Der Stand ist frühes Preview-Material mit 9 Commits und 218 Sternen; belastbare Langzeitergebnisse fehlen bisher."
+   ],
+   "quellen": [
+    {
+     "titel": "RNA4219/NemoSand auf GitHub",
+     "url": "https://github.com/RNA4219/NemoSand"
+    }
+   ],
+   "quelle": "GitHub",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Donor-Engram-Tabelle",
+     "wert": "196,6 Mrd. Parameter (DeepSeek-V4.1-Flash-1214, 208,9 GB Q8_0)"
+    },
+    {
+     "label": "Empfänger",
+     "wert": "NemoChonk-Nano-95B-A7B-Preview, 95 Mrd. gesamt / 7 Mrd. aktiv"
+    },
+    {
+     "label": "Zusätzlicher VRAM",
+     "wert": "153 MiB"
+    },
+    {
+     "label": "Token-Hash-Übereinstimmung",
+     "wert": "100,0 % (572/572)"
+    },
+    {
+     "label": "Warmzeit pro Token",
+     "wert": "25,3 µs (Herstellerangabe des Projekts)"
+    },
+    {
+     "label": "Kaltstart-Speedup",
+     "wert": "11,0-fach (Projektangabe)"
+    }
+   ],
+   "signal": "Ein Open-Source-Versuch, Wissensspeicher zwischen fremden Modellen zu übertragen. Die Ergebnisse sind Eigenangaben des Projekts auf einer Einzelkonfiguration und noch nicht unabhängig reproduziert.",
+   "link": "https://github.com/RNA4219/NemoSand",
+   "linkLabel": "Zum Repository auf GitHub",
+   "demo": "code",
+   "machen": [
+    "Entwickler können das Repository klonen und mit dem Befehl nemosand hash-demo die Hash-Brücke zwischen zwei Tokenizern ohne Modell-Download ausprobieren.",
+    "Wer viel mit lokalen Modellen arbeitet, kann die Audit-Funktion der Ergebnisdaten nutzen, um die Messungen des Projekts selbst nachzuvollziehen.",
+    "Interessierte können das Konzept der Engram-Übertragung mit kleineren eigenen Modellen testen, da das Paket laut Readme nur Python-Standardbibliothek braucht."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "nemosand hash-demo",
+    "zeilen": [
+     "> nemosand hash-demo --pieces attribute - specifier - sequence",
+     "✓ Hash-Übereinstimmung 572/572",
+     "⚠ Ohne Modell-Download: nur Hash-Berechnung",
+     "● Status: Demo bereit"
+    ]
+   },
+   "id": "nemosand-engram-gedachtnis-aus-einem-196-6-mrd-modell-auf-ei",
+   "hinzugefuegt": "2026-12-23T22:06:07Z"
+  },
   {
    "titel": "Coding-Agenten dürfen ihr eigenes Umfeld umschreiben",
    "kurz": "Ein Microsoft-Forschungsteam hat mit Boxbox einen KI-Coding-Agenten gebaut, der seine eigene Steuerungssoftware während der Arbeit anpassen kann. In Tests produzierte er schnelleren Code zu geringeren Kosten, ist aber für den Produktiveinsatz noch nicht ausreichend abgesichert.",
@@ -34838,8 +35024,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-23T17:30:22Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-23T22:06:07Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-23T03:21:42Z"
  }
 }
