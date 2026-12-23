@@ -6825,6 +6825,44 @@
  ],
  "radar": [
   {
+   "titel": "Coding-Agenten dürfen ihr eigenes Umfeld umschreiben",
+   "kurz": "Ein Microsoft-Forschungsteam hat mit Boxbox einen KI-Coding-Agenten gebaut, der seine eigene Steuerungssoftware während der Arbeit anpassen kann. In Tests produzierte er schnelleren Code zu geringeren Kosten, ist aber für den Produktiveinsatz noch nicht ausreichend abgesichert.",
+   "artikel": [
+    "Lange KI-Agenten, die stundenlang an einer Aufgabe arbeiten, stoßen irgendwann auf Probleme, für die ihre Steuerungssoftware nicht gebaut wurde. Laut einer neuen Studie von Forschenden bei Microsoft und mehreren Universitäten ist das ein grundsätzliches Problem.",
+    "Gemeint ist mit dem Begriff „Harness“ die Software rund um ein Sprachmodell. Sie erzeugt Anweisungen, stellt Werkzeuge bereit, verwaltet den Kontext und führt Befehle aus.",
+    "## Was Boxbox macht",
+    "Boxbox erlaubt es Agenten, diese Software während der Arbeit anzupassen. Die Agenten entscheiden selbst, wann sie ihre Anweisungen überarbeiten und ihre Werkzeuge umbauen. Der Name stammt aus dem Funkspruch „Box, Box“, mit dem Formel-1-Teams Fahrer zum Boxenstopp holen.",
+    "## Ergebnisse und Grenzen",
+    "In Tests an realen Softwareprojekten erzeugten die Agenten laut Bericht schnelleren Code bei niedrigeren Kosten als die meisten Alternativen. Der Artikel betont jedoch, dass dem System noch die Schutzmechanismen fehlen, die für den Betrieb im Produktivumfeld nötig wären.",
+    "Die Angaben stammen aus der Berichterstattung von The Decoder über die Studie. Eigene Messwerte oder konkrete Zahlen aus dem Originalpapier liegen in diesem Material nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "Coding agents can pause their own work to rewrite the software that runs them",
+     "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Man kann verfolgen, wie sich Coding-Agenten bei langen Aufgaben selbst anpassen, sobald solche Werkzeuge öffentlich verfügbar sind.",
+    "Entwickler können prüfen, welche Schutzmechanismen vor einem Einsatz solcher selbstverändernden Agenten nötig wären.",
+    "Man kann die Entwicklung der Agenten-Steuerungssoftware als Thema für eigene Projekte oder Texte im Blick behalten."
+   ],
+   "titel_radar": "Coding-Agenten dürfen ihr eigenes Umfeld umschreiben",
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [],
+   "signal": "Coding-Agenten können ihre eigene Steuerungssoftware während der Arbeit überarbeiten; in Tests war der Code schneller und günstiger, doch Produktionsreife fehlt noch.",
+   "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "linkLabel": "Artikel bei The Decoder lesen",
+   "vorschau": {
+    "szene": "agent",
+    "titel": "Boxbox"
+   },
+   "id": "coding-agenten-durfen-ihr-eigenes-umfeld-umschreiben",
+   "hinzugefuegt": "2026-12-23T17:30:22Z"
+  },
+  {
    "titel": "Nested-MoE: Ein Modell, viele Speichergrößen",
    "kurz": "Ein Forschungsteam stellt Nested-MoE vor, ein Verfahren, das ein vortrainiertes Mixture-of-Experts-Modell in eine Familie kleinerer, verschachtelter Teilmodelle für unterschiedliche Speicherbudgets umbaut. Laut Paper bleibt bei halber Kapazität ein großer Teil der Genauigkeit erhalten.",
    "artikel": [
@@ -26152,6 +26190,71 @@
  ],
  "projekte": [
   {
+   "titel": "Google Creative Lab veröffentlicht GemJam: acht Open-Source-Skills für Musik-Agenten",
+   "kurz": "Google Creative Lab hat GemJam veröffentlicht, ein Open-Source-Paket auf GitHub mit acht Skills, die KI-Agenten Musiktheorie, Notation, Web Audio, Harmonieanalyse und MIDI beibringen. Es richtet sich an Entwickler, nicht an Endnutzer, und ist laut Artikel kein offizielles Google-Produkt.",
+   "artikel": [
+    "GemJam ist ein kostenloses Open-Source-Paket auf GitHub, das Entwickler für browserbasierte Musik-Apps mit KI-Agenten nutzen können. Das Paket enthält acht Skills, die sich beliebig kombinieren lassen. Laut Artikel vermitteln sie Musiktheorie und Notation, das Abspielen von Audio über Web Audio, die Analyse von Harmonien sowie die Nutzung von MIDI zur Steuerung und Bewertung.",
+    "## Was ein Skill ist",
+    "Ein Skill ist hier ein Paket aus strukturierten Anweisungen, Referenzmaterial und kleinen Hilfsskripten. Damit bekommen KI-Agenten Hinweise, wie sie musikalische Aufgaben zusammen mit Sprachmodellen lösen. Web Audio ist eine Browser-Schnittstelle für Tonwiedergabe, MIDI ist ein Standard für die Kommunikation zwischen Musikinstrumenten und Software.",
+    "## Beispiele und Einsatz",
+    "Entwickler könnten damit etwa einen digitalen Musiklehrer bauen, der Übungen erstellt und in Echtzeit auswertet, wie gut jemand auf dem Keyboard spielt. Zum Projekt gehören außerdem fünf Beispiel-Apps auf Basis von Next.js. Sie lassen sich laut Artikel lokal mit Node.js und npm starten. Lokale Funktionen und Vorlagen laufen direkt, Anfragen an Gemini benötigen jedoch einen API-Schlüssel mit ausreichendem Kontingent oder aktivierter Abrechnung.",
+    "Gezeigte Demos sind ein 3D-Chor, den man dirigieren kann, eine Musik-Chat-App, ein Synthesizer-Spielplatz und ein interaktiver Jazz-Trio.",
+    "## Rechte und Einordnung",
+    "GemJam ist nicht als offizielles Google-Produkt gekennzeichnet. Die Apache-2.0-Lizenz deckt laut Artikel nur Code und Dokumentation ab. Für Musik, die Nutzer verwenden, erzeugen oder verbreiten, sind sie nach Angaben von Google selbst für die nötigen Rechte verantwortlich."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+     "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+    },
+    {
+     "titel": "GemJam / GitHub (laut Artikel Quelle)",
+     "url": "https://github.com"
+    }
+   ],
+   "demo": "musik",
+   "machen": [
+    "Mit einem Entwickler-Setup einen digitalen Musiklehrer bauen, der Übungen erstellt und das Keyboard-Spiel auswertet.",
+    "Die lokal startbaren Beispiel-Apps ausprobieren und eigene Demos wie den Synthesizer-Spielplatz erweitern.",
+    "Die Skills kombinieren, um einen KI-gestützten Jazz-Trio- oder Chor-Prototyp zu entwickeln."
+   ],
+   "vorschau": {
+    "szene": "buehne",
+    "badges": [
+     "8 Skills",
+     "5 Demo-Apps",
+     "MIDI"
+    ],
+    "dauer": "0:30"
+   },
+   "tag": "Open Source",
+   "macher": "Google Creative Lab",
+   "branche": "Musik / KI-Agenten",
+   "jahr": 2025,
+   "tools": [
+    "GemJam",
+    "Next.js",
+    "Node.js",
+    "Gemini API",
+    "Web Audio",
+    "MIDI"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Skills im Paket",
+     "wert": "8"
+    },
+    {
+     "label": "Beispiel-Apps",
+     "wert": "5"
+    }
+   ],
+   "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+   "linkLabel": "Zum Artikel",
+   "id": "google-creative-lab-veroffentlicht-gemjam-acht-open-source-s",
+   "hinzugefuegt": "2026-12-23T17:30:22Z"
+  },
+  {
    "titel": "Claude Jailbreak: Ein Lernprojekt zu KI-Sicherheit und Prompt Injection",
    "kurz": "Das GitHub-Projekt „claude-jailbreak“ erklärt auf Deutsch... ",
    "artikel": [],
@@ -34735,7 +34838,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-23T10:28:35Z",
+  "letzterScan": "2026-12-23T17:30:22Z",
   "neueFunde": 2,
   "standAktualisiert": "2026-12-23T03:21:42Z"
  }
