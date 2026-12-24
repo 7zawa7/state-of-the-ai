@@ -26732,6 +26732,74 @@
  ],
  "projekte": [
   {
+   "titel": "ImagineArt für Blender: KI-Bilder, Videos und 3D-Modelle direkt im Blender-Szenenaufbau",
+   "kurz": "Das Open-Source-Add-on „ImagineArt for Blender“ erzeugt Bilder, Videos, Texturen, Himmel, Freisteller, Sounds und 3D-Modelle direkt in Blender. Über einen MCP-Server kann auch eine KI-App wie Claude oder Cursor die Szene bearbeiten.",
+   "artikel": [
+    "Das Projekt „ImagineArt for Blender“ ist ein Add-on für Blender, die Open-Source-3D-Software. Laut Repository-Beschreibung lassen sich damit Bilder, Videos, Materialien, Himmel, Freisteller, Sounds und 3D-Modelle erzeugen und in die Szene einfügen. Das Repository steht unter der Lizenz GPL-3.0-or-later und hat zum Zeitpunkt des Fundes 27 Sterne auf GitHub.",
+    "## Was das Add-on im Blender selbst tut",
+    "Man öffnet im Blender die Seitenleiste (Taste N), wählt den Reiter ImagineArt, meldet sich an und gibt einen Prompt ein. Ein Bild wird dann je nach Art an passender Stelle eingesetzt: als Textur auf dem markierten Mesh, als Himmel über die Welt-Einstellungen, als Freisteller an der 3D-Cursor-Position oder als Musik im Sequencer. Alle Ergebnisse landen zusätzlich in einer Galerie, aus der man sie später wieder hineinziehen kann.",
+    "## Steuerung durch KI-Apps",
+    "Zusammen mit dem Server „imagineart-blender-mcp“ kann ein MCP-Client die Szene lesen und verändern, Licht und Kamera setzen, Autos und Personen animieren, rendern und Ergebnisse prüfen. Laut Herstellerangabe ist jede Änderung mit Strg+Z rückgängig zu machen. Die Generierungen laufen über das ImagineArt-Guthaben des Kontos.",
+    "## Einordnung",
+    "Die Angaben stammen aus der Readme des Repositories und sind Herstellerangaben. Die Funktionen wie das Generieren über ImagineArt setzen ein kostenpflichtiges ImagineArt-Konto voraus, etwa für 360°-Himmel. Eine unabhängige Prüfung der Funktionen lag nicht vor. Blender 4.2 oder neuer ist Voraussetzung."
+   ],
+   "quellen": [
+    {
+     "titel": "imagine-art/Imagine-Blender-Plugin auf GitHub",
+     "url": "https://github.com/imagine-art/Imagine-Blender-Plugin"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Man kann in Blender per Prompt eine Textur für ein markiertes Objekt erzeugen lassen.",
+    "Man kann aus einem Prompt ein texturiertes 3D-Modell erstellen, das laut Hersteller auf den Boden gestellt wird.",
+    "Man kann eine KI-App wie Claude per MCP-Server die Szene bauen und beleuchten lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "Erzeuge eine nahtlose Backsteinwand-Textur im Stil eines alten Industriegebäudes und lege sie auf das markierte Mesh.",
+    "tool": "ImagineArt for Blender",
+    "url": "https://github.com/imagine-art/Imagine-Blender-Plugin"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Laut Repository: Anzahl Sterne auf GitHub",
+    "balken": [
+     {
+      "label": "Sterne",
+      "wert": 27,
+      "anzeige": "27 ★"
+     }
+    ]
+   },
+   "tag": "Blender-Add-on",
+   "macher": "ImagineArt (imagine-art)",
+   "branche": "3D / Kreativsoftware",
+   "jahr": "",
+   "tools": [
+    "Blender 4.2+",
+    "ImagineArt",
+    "MCP"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Version (laut Readme)",
+     "wert": "0.18.0"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "27"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "GPL-3.0-or-later"
+    }
+   ],
+   "link": "https://github.com/imagine-art/Imagine-Blender-Plugin",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "imagineart-fur-blender-ki-bilder-videos-und-3d-modelle-direk",
+   "hinzugefuegt": "2026-12-24T16:33:57Z"
+  },
+  {
    "titel": "Krita AI Diffusion Plugin: Generative KI direkt im Malprogramm",
    "kurz": "Ein Open-Source-Plugin für die Zeichensoftware Krita, das generative Bildmodelle direkt in die Leinwand einbindet. Ergebnisse landen als normale Ebenen, die sich wie gewohnt weiterbearbeiten lassen.",
    "artikel": [
@@ -35442,8 +35510,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-24T09:13:27Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-24T16:33:57Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-24T09:13:27Z"
  }
 }
