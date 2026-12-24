@@ -6872,6 +6872,84 @@
  ],
  "radar": [
   {
+   "titel": "WebsiteBench: KI-Agenten sollen Webseiten nur durch Browser-Erkundung nachbauen",
+   "kurz": "Ein neues Benchmark prüft, ob KI-Agenten eine fremde Webseite allein durch Ausprobieren im Browser als funktionierende Kopie nachbauen können. Das beste getestete Modell erreicht im Gesamtergebnis 26,1 Prozent.",
+   "artikel": [
+    "WebsiteBench ist ein Benchmark mit 70 vollständigen Webseiten, die Fachleute gebaut und geprüft haben. Ein Agent bekommt jeweils 16 Stunden Zeit, eine Referenzseite über einen Browser zu erkunden und eine Offline-Kopie zu bauen, die Aussehen und Verhalten nachahmt. Den Quellcode der Referenzseite erhält er nicht, die Seite darf er aber während der Entwicklung immer wieder aufrufen.",
+    "Bewertet wird mit insgesamt 46.916 verborgenen Tests. Sie decken Antworten auf HTTP-Anfragen, die visuelle Übereinstimmung, mehrstufige Interaktionen im Browser und das Speichern von Zuständen nach einem Neustart ab. Die Tests für Browser-Abläufe enthalten zusätzlich 9.792 Kontrollpunkte mit einem SSIM-Wert von mindestens 0,99. SSIM ist ein Maß dafür, wie ähnlich sich zwei Bilder sind.",
+    "## Ergebnisse",
+    "Acht aktuelle Spitzenmodelle wurden getestet. Das schwächste lag bei 7,3 Prozent, das stärkste bei 26,1 Prozent. Die Angaben zu den Modellnamen stammen aus der Quelle des Benchmarks. Offene Modelle erreichten 14,7 Prozent (GLM-5.3-Flash) und 13,5 Prozent (DeepSeek-V4.1-Flash) und kamen damit laut Quelle auf mehr als die Hälfte des Spitzenwerts bei weniger als 5 Dollar pro Aufgabe.",
+    "Bei Claude Opus 5.5 zeigt sich eine deutliche Lücke: 71,2 Prozent der HTTP-Anfragen wurden bestanden, aber nur 21,8 Prozent der interaktiven Browser-Abläufe. Das entspricht einem Abstand von 49,4 Prozentpunkten.",
+    "## Woran es hakt",
+    "Laut Quelle hatten 61,5 Prozent der fehlgeschlagenen Browser-Tests nie einen Ablauf, der während der Erkundung vollständig durchgespielt wurde. Von den erkundeten Abläufen mit Zustand scheiterten 89,7 Prozent noch im abgegebenen Code. Sechs von acht Modellen hörten zudem vor dem Median von 5 Stunden auf, obwohl 16 Stunden zur Verfügung standen.",
+    "## Menschliche Vergleichsläufe",
+    "Bei 18 Seiten mit menschlichen Ablaufspuren (Grok 4.6) stieg der mittlere Wert von 2,8 auf 9,8 Prozent. Die Erkundung hilft also, doch die Umsetzung von Zustandslogik bleibt der Engpass."
+   ],
+   "quellen": [
+    {
+     "titel": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.39766"
+    },
+    {
+     "titel": "Paper auf arXiv",
+     "url": "https://arxiv.org/abs/2612.39766"
+    },
+    {
+     "titel": "Projekt und Leaderboard",
+     "url": "https://website-bench.com/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Ein Benchmark dieser Art zeigt, wo KI-Agenten beim Nachbauen von Webseiten an Grenzen stoßen.",
+    "Wer eigene Agenten testet, kann Erkundungsstrategie und Zustandslogik getrennt prüfen.",
+    "Der öffentliche Datensatz und der Code liegen laut Quelle auf GitHub und Hugging Face bereit."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Bestehensquote der Gesamttests (Spitzenmodell)",
+    "balken": [
+     {
+      "label": "Qwen3.8-Max (niedrigster Wert)",
+      "wert": 7.3,
+      "anzeige": "7,3 %"
+     },
+     {
+      "label": "Claude Opus 5.5 (höchster Wert)",
+      "wert": 26.1,
+      "anzeige": "26,1 %"
+     }
+    ]
+   },
+   "tag": "Benchmark",
+   "radar_quelle": "Hugging Face",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-24",
+   "kennzahlen": [
+    {
+     "label": "Aufgaben",
+     "wert": "70 Webseiten"
+    },
+    {
+     "label": "Hidden Tests",
+     "wert": "46.916"
+    },
+    {
+     "label": "Zeitbudget pro Aufgabe",
+     "wert": "16 Stunden"
+    },
+    {
+     "label": "Bestes Gesamtergebnis (Claude Opus 5.5, Herstellerangabe laut Quelle)",
+     "wert": "26,1 %"
+    }
+   ],
+   "signal": "Der Engpass liegt laut Benchmark weniger im Erkunden als in der korrekten Umsetzung zustandsabhängiger Abläufe.",
+   "link": "https://huggingface.co/papers/2612.39766",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "websitebench-ki-agenten-sollen-webseiten-nur-durch-browser-e",
+   "hinzugefuegt": "2026-12-24T21:26:12Z"
+  },
+  {
    "titel": "WorldRUA: Roboter-Agent lernt im Voraus per eigenem Weltmodell",
    "kurz": "Ein Forschungsteam stellt WorldRUA vor, ein System, das ein fertiges Sprachmodell einen Roboter ohne Robotertraining steuern lässt. Der Agent probt seine Schritte zuerst in einem selbst aufgebauten Weltmodell und führt auf dem Roboter nur die Schritte aus, die er vorher als sicher geprüft hat.",
    "artikel": [
@@ -26732,6 +26810,70 @@
  ],
  "projekte": [
   {
+   "titel": "LokoSpace AI Desktop: Multi-Agenten-Arbeitsplatz für Teams",
+   "kurz": "LokoSpace AI Desktop ist ein Open-Source-Projekt auf GitHub, das mehrere KI-Agenten in Gruppenchats zusammenbringt und eine Plattform für den Bau und Verkauf von KI-Plugins bietet. Laut Projektseite richtet es sich vor allem an Unternehmen.",
+   "artikel": [
+    "## Was das Projekt ist",
+    "LokoSpace AI Desktop beschreibt sich selbst als Arbeitsbereich für mehrere Agenten, als Agent-Harness und als Framework für KI-Plugins. Der Titel auf GitHub nennt Claude Code, Codex und DeepSeek Harness als lokale Coding-Agenten, die in Gruppenchats eingebunden werden können. Das Repository hat laut Fund 600 Sterne.",
+    "## Agenten im Gruppenchat",
+    "Nutzer wählen einen installierten lokalen Agenten, legen seine Rolle fest und lassen ihn einer Gruppe beitreten. Laut Projektseite prüft LokoSpace zusätzlich auf OpenCode, Gemini CLI, Cursor Agent, GitHub Copilot CLI, Qwen Code, Kimi Code, CodeBuddy und Antigravity. Die jeweilige CLI muss installiert und angemeldet sein.",
+    "## Aufgabenabläufe mit SOPs",
+    "Mit sogenannten SOPs (Standardarbeitsanweisungen, also festgelegte Schrittfolgen) lassen sich wiederholbare Abläufe steuern. Agenten übernehmen Teilaufgaben mit Ermessensspielraum, und vor der Auslieferung wartet ein Freigabeschritt auf einen Prüfer. Das Projekt nennt als Beispiel einen Abgleich von Bestellungen und Wareneingängen.",
+    "## Einordnung der Angaben",
+    "Die Angaben zu Kundenergebnissen, etwa zu einem Exportteam in Südchina, stammen laut Seite vom Hersteller und sind nicht unabhängig geprüft. Gleiches gilt für Aussagen zu Nutzung in China und zur Verfügbarkeit der Funktionen, die je nach installierter Version und Berechtigungen variieren. FDE steht laut Projekt für Forward Deployed Engineering, also die Begleitung beim Einsatz vor Ort im Kundenumfeld."
+   ],
+   "quellen": [
+    {
+     "titel": "LokoSpace AI Desktop auf GitHub",
+     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Eine eigene Rolle wie Produktmanager oder Buchhalter als Agenten anlegen und in einen gemeinsamen Chat holen.",
+    "Einen wiederkehrenden Ablauf als Schrittfolge mit Freigabe festlegen, etwa einen Tagesbericht.",
+    "Den Quellcode auf GitHub ansehen, um zu prüfen, wie die Agenten-Anbindung aufgebaut ist."
+   ],
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Claude Code",
+     "Codex",
+     "DeepSeek Harness",
+     "Gruppenchat"
+    ]
+   },
+   "tag": "Multi-Agent",
+   "projekte": true,
+   "macher": "xingrui7878-crypto (GitHub-Konto, Angaben zur Organisation nicht im Material)",
+   "branche": "Unternehmenssoftware / KI-Agenten",
+   "jahr": null,
+   "tools": [
+    "Claude Code",
+    "Codex",
+    "DeepSeek Harness",
+    "GitHub"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "600"
+    },
+    {
+     "label": "Desktop-Version (laut Herstellerangabe)",
+     "wert": "v2.5.0"
+    },
+    {
+     "label": "Business-Use-Cases (laut Herstellerangabe)",
+     "wert": "17"
+    }
+   ],
+   "link": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "lokospace-ai-desktop-multi-agenten-arbeitsplatz-fur-teams",
+   "hinzugefuegt": "2026-12-24T21:26:12Z"
+  },
+  {
    "titel": "ImagineArt für Blender: KI-Bilder, Videos und 3D-Modelle direkt im Blender-Szenenaufbau",
    "kurz": "Das Open-Source-Add-on „ImagineArt for Blender“ erzeugt Bilder, Videos, Texturen, Himmel, Freisteller, Sounds und 3D-Modelle direkt in Blender. Über einen MCP-Server kann auch eine KI-App wie Claude oder Cursor die Szene bearbeiten.",
    "artikel": [
@@ -35510,8 +35652,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-24T16:33:57Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-24T21:26:12Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-24T09:13:27Z"
  }
 }
