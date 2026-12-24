@@ -6872,6 +6872,235 @@
  ],
  "radar": [
   {
+   "titel": "WorldRUA: Roboter-Agent lernt im Voraus per eigenem Weltmodell",
+   "kurz": "Ein Forschungsteam stellt WorldRUA vor, ein System, das ein fertiges Sprachmodell einen Roboter ohne Robotertraining steuern lässt. Der Agent probt seine Schritte zuerst in einem selbst aufgebauten Weltmodell und führt auf dem Roboter nur die Schritte aus, die er vorher als sicher geprüft hat.",
+   "artikel": [
+    "## Das Problem",
+    "Sogenannte Robot-Use-Agenten lassen ein allgemeines Sprachmodell einen Roboter über Software bedienen, ohne Robotersteuerungsdaten und ohne Training. Anders als bei Programmieragenten fehlt der Umgebung aber eine Art Sicherheitsnetz: Ein Code-Repository speichert das Gelernte, und Tests prüfen Änderungen, bevor sie live gehen. Die Welt eines Roboters bietet beides nicht, und Fehler lassen sich nicht rückgängig machen. Die Agenten lernen daher durch Ausprobieren direkt am Roboter und fangen bei jeder Aufgabe weitgehend von vorn an.",
+    "## Der Ansatz",
+    "WorldRUA lässt den Agenten sein Weltmodell während des Handelns aufbauen. Jedes geplante Programm wird zuerst im Modell durchgespielt. Nur Schritte, die dabei als sicher gelten, werden auf dem Roboter ausgeführt. Das Modell ist dabei auf das Nötige beschränkt: grob überall, genau dort, wo der nächste Kontakt davon abhängt (von den Autoren „foveiert“ genannt). Eine Kamera wird nur bewegt, wenn ein Schritt nicht sicher bestätigt werden kann. Das Modell bleibt außerdem erhalten und gehört zur jeweiligen Szene, sodass spätere Aufgaben darauf aufbauen können.",
+    "## Ergebnisse",
+    "Auf dem Benchmark RoboTwin 2.0 erreicht WorldRUA laut Paper 90,6 Prozent erfolgreiche Durchläufe. Der stärkste bisherige Robot-Use-Agent mit demselben Agentenmodell kommt auf 85,0 Prozent und braucht pro Durchlauf 37 Prozent mehr Zeit. Mit einem schwächeren Open-Weights-Agentenmodell sank auf LIBERO-PRO die Zahl der Umgebungsschritte gegenüber der Vergleichsbasis um 58 Prozent. Auf einem zweiarmigen Echtroboter schaffte das System 8 von 12 Versuchen über drei mehrstufige Aufgaben ohne menschliches Eingreifen, der beste Vorgänger 5. In einer bekannten Szene liefen spätere Aufgaben laut Autoren 1,7-mal schneller.",
+    "## Einordnung",
+    "Die Zahlen stammen aus dem Paper der Autoren der Shanghai Jiao Tong University und sind nicht unabhängig geprüft. Der Code ist auf GitHub veröffentlicht. Ob die Ergebnisse über die getesteten Aufgaben hinaus gelten, zeigt sich erst bei weiteren Untersuchungen."
+   ],
+   "quellen": [
+    {
+     "titel": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.38306"
+    },
+    {
+     "titel": "WorldRUA Code (GitHub)",
+     "url": "https://github.com/WURO-AI/WorldRUA"
+    },
+    {
+     "titel": "Projektseite mit Aufgabenvideos",
+     "url": "https://wuro-ai.github.io/WorldRUA/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Die Projektseite mit Aufgabenvideos ansehen, um zu sehen, wie der Agent Schritt für Schritt vorgeht.",
+    "Den veröffentlichten Code auf GitHub lesen, wenn man eigene Roboter-Experimente plant.",
+    "Die Idee auf eigene Agenten übertragen: vorab simulieren, nur geprüfte Schritte ausführen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfolgsquote auf RoboTwin 2.0 (laut Paper)",
+    "balken": [
+     {
+      "label": "OpenRUA (Vergleich)",
+      "wert": 85.0,
+      "anzeige": "85,0 %"
+     },
+     {
+      "label": "WorldRUA",
+      "wert": 90.6,
+      "anzeige": "90,6 %"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-23",
+   "kennzahlen": [
+    {
+     "label": "Erfolgsquote RoboTwin 2.0 (WorldRUA)",
+     "wert": "90,6 %"
+    },
+    {
+     "label": "Erfolgsquote RoboTwin 2.0 (bester Vergleich)",
+     "wert": "85,0 %"
+    },
+    {
+     "label": "Zeit pro Durchlauf gegenüber Vergleich",
+     "wert": "37 % weniger"
+    },
+    {
+     "label": "Echtroboter-Versuche erfolgreich",
+     "wert": "8 von 12"
+    }
+   ],
+   "signal": "Ein Agent, der Roboteraktionen vorab in einem persistenten Weltmodell durchspielt, reduziert Fehlversuche am echten Roboter. Herstellerangaben und Paper-Zahlen der Autoren, nicht unabhängig geprüft.",
+   "link": "https://huggingface.co/papers/2612.38306",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "worldrua-roboter-agent-lernt-im-voraus-per-eigenem-weltmodel",
+   "hinzugefuegt": "2026-12-24T09:13:27Z"
+  },
+  {
+   "titel": "OneFlow: Roboter-Aktionen in einem einzigen Durchlauf erzeugen",
+   "kurz": "Forscher der Tsinghua-Universität stellen OneFlow vor, ein Verfahren, das die Aktionserzeugung flussbasierter Roboter-Policies auf einen einzigen Forward-Pass verkürzt. Laut Herstellerangaben der Autoren sinkt die Latenz bei GR00T N1.7 auf 9,77 ms.",
+   "artikel": [
+    "Flussbasierte Roboter-Policies erzeugen sehr gute Aktionen, werden aber durch das schrittweise Entrauschen (iteratives Denoising) ausgebremst. Dabei wird eine Aktion über viele Rechenschritte verfeinert, was die Reaktionsfähigkeit im geschlossenen Regelkreis begrenzt. Bisherige Beschleunigungen senkten den Rechenaufwand, kosteten aber entweder Allgemeinheit oder Qualität.",
+    "## Der Ansatz",
+    "Die Autoren gehen einen anderen Weg: Sie erhöhen die Rechenleistung zur Testzeit innerhalb eines einzigen Forward-Pass, indem sie mehrere Zeitschritte des Entrauschens parallel berechnen. Das widerspricht eigentlich der sequenziellen Natur des Entrauschens. Die Lösung besteht darin, den sequenziellen Prozess über mehrere Replanning-Schritte zu verteilen, sodass aufeinanderfolgende Aktionsblöcke (Action Chunks) parallel berechnet werden können.",
+    "OneFlow hält dafür eine laufende Pipeline von Aktionsblöcken auf versetzten Rauschstufen vor. Mit „Streaming Alignment“ werden die Blöcke entlang des voranschreitenden Aktionshorizonts verschoben, mit „Parallel Reconstruction“ mit der neuesten Beobachtung aktualisiert.",
+    "## Ergebnisse",
+    "Getestet wurde auf RoboTwin, SimplerEnv und RoboMimic. Laut den Autoren erreicht OneFlow mit einem Forward-Pass die Leistung mehrstufiger Verfahren oder übertrifft sie, und zwar bei Flow-Matching-Policies, Vision-Language-Action-Modellen und World-Action-Modellen. Mit zusätzlicher Ausführungs-Engine (OneFlow+) nennen die Autoren eine Beschleunigung von bis zu 30-facher Geschwindigkeit gegenüber nativen Implementierungen; die Latenz liegt laut dieser Herstellerangabe bei 9,77 ms für GR00T N1.7 und 16,62 ms für Fast-WAM.",
+    "Einordnung: Es handelt sich um ein Forschungspapier mit Code auf GitHub; die Zahlen stammen aus den Angaben der Autoren und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Parallelizing Flows for One-Pass Action Generation (Hugging Face Papers)",
+     "url": "https://huggingface.co/papers/2612.37079"
+    },
+    {
+     "titel": "OneFlow Projektseite",
+     "url": "https://ky-ji.github.io/oneflow/"
+    },
+    {
+     "titel": "OneFlow GitHub-Repository",
+     "url": "https://github.com/ky-ji/OneFlow"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Den Code aus dem GitHub-Repository ansehen, wenn man sich für Robotik-Policies interessiert.",
+    "Die Projektseite mit Videos studieren, um die Ausführungsgeschwindigkeit einzuordnen.",
+    "Das Paper lesen, um das Prinzip des parallelen Entrauschens zu verstehen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Latenz GR00T N1.7 (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Vorher (nativ)",
+      "wert": 293,
+      "anzeige": "ca. 293 ms (abgeleitet aus 30-fach)"
+     },
+     {
+      "label": "OneFlow+",
+      "wert": 9.77,
+      "anzeige": "9,77 ms"
+     }
+    ]
+   },
+   "tag": "Robotik",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-22",
+   "kennzahlen": [
+    {
+     "label": "Beschleunigung (Herstellerangabe)",
+     "wert": "bis zu 30-fach"
+    },
+    {
+     "label": "Latenz GR00T N1.7 (Herstellerangabe)",
+     "wert": "9,77 ms"
+    },
+    {
+     "label": "Latenz Fast-WAM (Herstellerangabe)",
+     "wert": "16,62 ms"
+    },
+    {
+     "label": "Upvotes Hugging Face",
+     "wert": "33"
+    }
+   ],
+   "signal": "Flussbasierte Roboter-Policies könnten durch parallele Berechnung deutlich reaktionsschneller werden, belegt durch Angaben der Autoren.",
+   "link": "https://huggingface.co/papers/2612.37079",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "oneflow-roboter-aktionen-in-einem-einzigen-durchlauf-erzeuge",
+   "hinzugefuegt": "2026-12-24T09:13:27Z"
+  },
+  {
+   "titel": "MemoraX W1: Spezialisierte Modelle sollen AI-Agenten das Erinnern beibringen",
+   "kurz": "Das MemoraX-Team stellt MemoraX W1 vor, eine Modellfamilie, die gezielt darauf trainiert ist, zu entscheiden, was ein KI-Agent langfristig speichern soll. Laut Herstellerangaben spart die effiziente Variante deutlich Speicher-Tokens, verliert dafür etwas Antwortqualität.",
+   "artikel": [
+    "Viele Systeme für langfristiges Gedächtnis bei KI-Agenten lassen einen allgemeinen Sprachmodell-Assistenten per Prompt entscheiden, was gespeichert wird. Das Team hinter MemoraX W1 verfolgt einen anderen Ansatz: Es trainiert eigene Modelle dafür, wichtige Informationen aus dem bisherigen Gesprächsverlauf herauszuziehen und strukturiert abzulegen.",
+    "## Zwei Varianten",
+    "Die Modelle basieren auf Qwen3.5-9B und werden in zwei Stufen trainiert: zuerst mit überwachtem Feintuning (SFT), danach mit Verstärkendem Lernen (Reinforcement Learning). Dabei wird direkt darauf optimiert, wie gut später daraus beantwortete Fragen ausfallen und wie effizient der Speicher ist. Die Modelle arbeiten mit einem einheitlichen Schema aus fünf Feldern, das strukturierte und nachvollziehbare Erinnerungen erzeugt.",
+    "Der Quality Writer legt Wert auf die Qualität der späteren Antworten. Der Efficient Writer erzeugt kompaktere Erinnerungen: Laut Herstellerangaben sinkt die Zahl der serialisierten Speicher-Tokens um 52,1 Prozent gegenüber dem Quality Writer, bei einem Rückgang des mittleren Offline-QA-Werts um 3,13 Punkte. Gemessen wurde über drei interne Evaluationssets.",
+    "## Ergebnisse laut Hersteller",
+    "Nach Angaben des Teams erzielen Systeme mit den beiden Writern zusammen die höchsten Werte über alle acht öffentlichen Benchmarks unter den verglichenen Systemen. Zudem wird eine Variante vorgestellt, bei der zwischen Qualitäts- und Effizienzmodus per Systemprompt umgeschaltet wird, in einem einzigen Modell.",
+    "Die Werte stammen aus den Angaben der Autoren und sind bisher nicht unabhängig geprüft. Das Team stellt außerdem einen eigenen Evaluationsrahmen (EvalFramework) und einen privaten Benchmark (MemoraX-MemBench) vor. Im Paper selbst sind Details zu Datenpipeline und Trainingsverfahren beschrieben."
+   ],
+   "quellen": [
+    {
+     "titel": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.37536"
+    },
+    {
+     "titel": "MemoraX Technical Report (interaktiv)",
+     "url": "https://huggingface.co/spaces/memoraxai/memorax-w1-technical-report"
+    },
+    {
+     "titel": "MemoraX Projektwebsite",
+     "url": "https://www.memoraxai.com/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer eigene KI-Agenten baut, kann prüfen, ob ein dediziertes Speichermodell den Speicherbedarf gegenüber einem Prompt-basierten Ansatz senkt.",
+    "Entwickler langfristiger Assistenten können die Trade-offs zwischen Vollständigkeit und Speichergröße an eigenen Daten testen.",
+    "Interessierte können die Beschreibung des Fünf-Feld-Schemas als Vorlage für strukturierte Gesprächsnotizen nutzen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Speicher-Tokens: Efficient vs. Quality Writer",
+    "balken": [
+     {
+      "label": "Quality Writer",
+      "wert": 100,
+      "anzeige": "Basiswert"
+     },
+     {
+      "label": "Efficient Writer",
+      "wert": 48,
+      "anzeige": "-52,1 % Tokens (Herstellerangabe)"
+     }
+    ]
+   },
+   "tag": "Speicher",
+   "quelle": "arXiv",
+   "datum": "2026-12-24",
+   "kennzahlen": [
+    {
+     "label": "Modellbasis",
+     "wert": "Qwen3.5-9B"
+    },
+    {
+     "label": "Reduktion Speicher-Tokens (Efficient vs. Quality)",
+     "wert": "52,1 % (Herstellerangabe)"
+    },
+    {
+     "label": "Rückgang Offline-QA (Mittel)",
+     "wert": "3,13 Punkte (Herstellerangabe)"
+    },
+    {
+     "label": "Interne Evaluationssets",
+     "wert": "3"
+    },
+    {
+     "label": "Öffentliche Benchmarks",
+     "wert": "8"
+    }
+   ],
+   "signal": "Ein dediziertes Speichermodell statt eines allgemeinen Prompts könnte ein Ansatz für langfristige KI-Agenten werden. Die Zahlen stammen vom Team selbst und sind noch nicht unabhängig verifiziert.",
+   "link": "https://huggingface.co/papers/2612.37536",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "memorax-w1-spezialisierte-modelle-sollen-ai-agenten-das-erin",
+   "hinzugefuegt": "2026-12-24T09:13:27Z"
+  },
+  {
    "titel": "Kimi K3.2 Flash: schnelles, günstiges Modell für den Alltag",
    "kurz": "Moonshot AI stellt mit Kimi K3.2 Flash ein kleineres Modell vor, das auf Geschwindigkeit und niedrige Kosten setzt. Die Verfügbarkeit in den Kimi-Produkten ist gestartet, API und offene Gewichte sollen folgen.",
    "artikel": [
@@ -26503,6 +26732,68 @@
  ],
  "projekte": [
   {
+   "titel": "Krita AI Diffusion Plugin: Generative KI direkt im Malprogramm",
+   "kurz": "Ein Open-Source-Plugin für die Zeichensoftware Krita, das generative Bildmodelle direkt in die Leinwand einbindet. Ergebnisse landen als normale Ebenen, die sich wie gewohnt weiterbearbeiten lassen.",
+   "artikel": [
+    "Das Krita AI Diffusion Plugin bringt generative Bildmodelle in Krita, eine quelloffene Software für digitale Malerei. Statt Bilder in einer separaten Web-App zu erzeugen und wieder zu importieren, verbindet man ein lokales oder entferntes ComfyUI-Backend und arbeitet direkt auf der Leinwand. Unterstützt werden Text-zu-Bild, Inpainting innerhalb einer Auswahl, Outpainting über die Leinwandränder hinaus sowie Verfeinern und Hochskalieren.",
+    "Der Begriff Inpainting bezeichnet das Ersetzen oder Ergänzen eines markierten Bereichs, Outpainting das Fortsetzen eines Bildes über seine Ränder hinaus. ComfyUI ist eine Oberfläche, die KI-Abläufe als Knotengraph verwaltet; das Plugin nutzt sie im Hintergrund.",
+    "## Steuerung und Ebenen",
+    "Sogenannte Control Layer, etwa für Skizzen, Linienzeichnungen, Tiefenkarten, Posen oder Segmentierung, lenken die Komposition. Prompts, Stile und Verlauf liegen in einem Andockfenster. Die Ergebnisse sind reguläre Malebenen, sodass Pinsel, Masken, Füllmodi und der Rückgängig-Verlauf erhalten bleiben.",
+    "## Backend und Hardware",
+    "Laut Projektbeschreibung unterstützt das Plugin eine lokale Einrichtung mit automatischer Installation, einen bestehenden Server, einen Remote-Server sowie Docker. Als GPU-Optionen werden NVIDIA CUDA, AMD ROCm, Apple Silicon und ein CPU-Rückfall genannt. Modelle wie SDXL, Flux und SD 1.5/3 sowie eigene Checkpoints und LoRAs lassen sich einbinden.",
+    "## Einordnung",
+    "Das Projekt auf GitHub hat laut Seite 36 Sterne. Die Angaben stammen aus der Projektbeschreibung und dem README des Repositorys; eine unabhängige Prüfung der Funktionen liegt nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: doomcliffsunkist54/krita-ai-diffusion-plugin",
+     "url": "https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Skizzen in Krita mit KI-Vorschlägen ergänzen, die als eigene Ebene erscheinen.",
+    "Fehlende Bereiche eines Bildes per Inpainting oder Outpainting ergänzen.",
+    "Eigene Modelle oder LoRAs über ein lokales ComfyUI-Backend einbinden und testen."
+   ],
+   "ausprobieren": {
+    "prompt": "Lege eine 1024×1024-Leinwand an, wähle einen Stil im KI-Andockfenster und beschreibe eine Szene, z. B. „Dämmriger Wald mit Nebel, weiches Gegenlicht“.",
+    "tool": "Krita AI Diffusion Plugin",
+    "url": "https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Krita AI Diffusion",
+    "zeilen": [
+     "> Backend: ComfyUI lokal",
+     "✓ Docker-Dock aktiv",
+     "+ Control Layer: Skizze",
+     "● Status: Generierung läuft"
+    ]
+   },
+   "projekte": null,
+   "macher": "doomcliffsunkist54 (GitHub-Nutzer)",
+   "branche": "Digitale Malerei / Bildgenerierung",
+   "jahr": null,
+   "tools": [
+    "Krita",
+    "ComfyUI",
+    "SDXL",
+    "Flux",
+    "ControlNet"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "36"
+    }
+   ],
+   "link": "https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin",
+   "linkLabel": "Zum Repository",
+   "id": "krita-ai-diffusion-plugin-generative-ki-direkt-im-malprogram",
+   "hinzugefuegt": "2026-12-24T09:13:27Z"
+  },
+  {
    "titel": "Google Creative Lab veröffentlicht GemJam: acht Open-Source-Skills für Musik-Agenten",
    "kurz": "Google Creative Lab hat GemJam veröffentlicht, ein Open-Source-Paket auf GitHub mit acht Skills, die KI-Agenten Musiktheorie, Notation, Web Audio, Harmonieanalyse und MIDI beibringen. Es richtet sich an Entwickler, nicht an Endnutzer, und ist laut Artikel kein offizielles Google-Produkt.",
    "artikel": [
@@ -35151,8 +35442,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-24T02:26:26Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-12-23T03:21:42Z"
+  "letzterScan": "2026-12-24T09:13:27Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-24T09:13:27Z"
  }
 }
