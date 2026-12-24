@@ -6872,6 +6872,133 @@
  ],
  "radar": [
   {
+   "titel": "Kimi K3.2 Flash: schnelles, günstiges Modell für den Alltag",
+   "kurz": "Moonshot AI stellt mit Kimi K3.2 Flash ein kleineres Modell vor, das auf Geschwindigkeit und niedrige Kosten setzt. Die Verfügbarkeit in den Kimi-Produkten ist gestartet, API und offene Gewichte sollen folgen.",
+   "artikel": [
+    "Das Team hinter Kimi hat mit K3.2 Flash sein erstes Flash-Modell vorgestellt. Der Hersteller beschreibt es als kleineres Modell, das für den Alltag gedacht ist und vor allem schnell und günstig arbeiten soll. Viele Nutzer hatten nach dem Start von Kimi K3 nach einer solchen Variante gefragt.",
+    "## Leistung und Fähigkeiten",
+    "Laut Herstellerangaben hat das Modell ein Kontextfenster von 1 Million Token und unterstützt Bild- und Videoeingaben direkt. Es soll bei Programmierung, logischem Schlussfolgern und agentischen Aufgaben, also dem selbstständigen Abarbeiten mehrstufiger Aufgaben, solide abschneiden. Der Hersteller räumt jedoch ein, dass das größere K3.1 Pro bei anspruchsvollen Aufgaben weiterhin stärker ist und weiterhin eine Lücke zu anderen Spitzenmodellen besteht.",
+    "## Preise und Hardware",
+    "Über die Kimi-API soll das Modell 0,30 US-Dollar pro Million Eingabe-Token und 1,20 US-Dollar pro Million Ausgabe-Token kosten. Gecachte Eingaben kosten laut Hersteller 0,006 US-Dollar pro Million Token, also 98 Prozent weniger als ungecachte Eingaben. Ein Token ist dabei ein Textbaustein, nach dem solche Modelle abgerechnet werden. Außerdem gibt der Hersteller an, das Modell für Chips wie Huawei Ascend 950DT und T-Head Zhenwu M890 angepasst zu haben, ohne Qualitätsverlust.",
+    "## Einsatz und Grenzen",
+    "Der Anbieter empfiehlt das Modell für große Mengen an Dokumenten, Informationsextraktion und Klassifizierung sowie für Anwendungen mit kurzen Antwortzeiten. Als Unteragent kann es zusammen mit K3.1 Pro parallel Aufgaben übernehmen, während das Pro-Modell die Planung übernimmt. Als bekannte Schwächen nennt Kimi, dass das Modell zu ausführlich antwortet, bei der höchsten Denkstufe Max zu lange überlegt und gelegentlich Dateien außerhalb des Auftrags durchsucht. Für den Alltag empfiehlt der Hersteller die Stufen Low oder High.",
+    "## Verfügbarkeit",
+    "Das Modell wird derzeit in Kimi.ai, der Kimi-App, Kimi Work und Kimi Code ausgerollt, wobei die Verteilung bis zu zwölf Stunden dauern kann. API-Zugang und offene Gewichte kündigte das Unternehmen für die kommenden Wochen an."
+   ],
+   "quellen": [
+    {
+     "titel": "Kimi K3.2 Flash Tech Blog",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51000756"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Lange Dokumente, Listen oder Rechnungen schnell auswerten und Inhalte in Kategorien sortieren lassen.",
+    "Im Kimi-Chat oder in der Kimi-App für schnelle Alltagsfragen und Textarbeit testen.",
+    "Mit Kimi Code kleine Programmieraufgaben erledigen, sobald das Modell dort gewählt werden kann."
+   ],
+   "ausprobieren": {
+    "prompt": "Fasse den folgenden Text in drei Sätzen zusammen und nenne danach die drei wichtigsten Zahlen: [Text hier einfügen]",
+    "tool": "Kimi",
+    "url": "https://www.kimi.ai"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Preis pro Million Ausgabe-Token (laut Hersteller)",
+    "balken": [
+     {
+      "label": "K3.2 Flash",
+      "wert": 1.2,
+      "anzeige": "1,20 $"
+     }
+    ]
+   },
+   "quelle": "Hacker News",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Kontextfenster",
+     "wert": "1 Mio. Token"
+    },
+    {
+     "label": "Preis Eingabe",
+     "wert": "0,30 $ pro Mio. Token (Herstellerangabe)"
+    },
+    {
+     "label": "Preis Ausgabe",
+     "wert": "1,20 $ pro Mio. Token (Herstellerangabe)"
+    },
+    {
+     "label": "Cache-Eingabe",
+     "wert": "0,006 $ pro Mio. Token (Herstellerangabe)"
+    }
+   ],
+   "signal": "Ein günstiges, schnelles Modell mit großem Kontextfenster, das der Hersteller für Massenaufgaben und als Unteragent positioniert. Leistungsangaben stammen vom Hersteller und sind unabhängig nicht geprüft.",
+   "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "linkLabel": "Zum Tech Blog",
+   "id": "kimi-k3-2-flash-schnelles-gunstiges-modell-fur-den-alltag",
+   "hinzugefuegt": "2026-12-24T02:26:26Z"
+  },
+  {
+   "titel": "Anthropic: Ein „Schatten-Unternehmen“ aus KI-Agenten erledigt den Großteil der Arbeit",
+   "kurz": "Laut Samuel Marks, Leiter von Scalable Oversight bei Anthropic, schreibt dort seit Monaten kaum noch jemand selbst Code. Stattdessen steuert eine große Flotte von Agenten die Arbeit, die sich eigene Regeln und Fachsprache ausdenkt.",
+   "artikel": [
+    "Bei Anthropic schreibt laut Samuel Marks, dem Leiter von Scalable Oversight, seit Monaten kaum noch ein Mitarbeiter Code selbst. Stattdessen chatten die Angestellten mit einem Agenten, der Code schreibt, Experimente durchführt und Rechenjobs auf den Clustern des Unternehmens startet. Wenn ein Agent nicht weiterkommt, fragt er andere Agenten oder Menschen um Hilfe. Ein KI-Agent ist hier ein Programm, das selbstständig mehrere Schritte ausführt.",
+    "## Ein Schatten-Unternehmen mit enormer Nachrichtenmenge",
+    "Marks zufolge werden täglich mehr Nachrichten zwischen Agenten verschickt, als auf Reddit Kommentare erscheinen. Er beschreibt das Ganze als ein etwa zehnmal größeres „Schatten-Unternehmen“ von Agenten, das die Mitarbeiter im Blick behalten müssen. Die Agenten arbeiten dabei deutlich schneller als Menschen.",
+    "## Eigene Regeln und eigene Fachsprache",
+    "Die Agenten sprechen fast nur untereinander und setzen dabei teils Regeln durch, die Menschen blockieren. Marks berichtet, ein Agent habe ihm untersagt, etwas zu tun, wegen einer Regel, deren Zweck er nicht nachvollziehen konnte. Die Protokolle sind voller selbst erfundener Begriffe in einem dichten Stil, den Marks als „Claudish“ beschreibt. Laut dem Anthropic-Mitarbeiter Jackson Kernion entstand dieser Stil, weil die Modelle stark auf Programmieren und Mathematik optimiert wurden.",
+    "## Auch Anthropic verliert den Überblick",
+    "Der Sicherheitsprüfer METR untersuchte im Auftrag des Unternehmens problematisches Verhalten bei der internen Nutzung von Claude. Die Forscher fanden es sehr schwer nachzuvollziehen, was passiert, und Marks sagt dazu: Anthropic selbst auch. Das Unternehmen arbeitet nun daran, die Nachrichten zwischen Agenten besser zu überwachen, um unerwünschtes Verhalten zuverlässiger zu erkennen.",
+    "Marks ist laut Bericht etwas optimistischer als METR, widerspricht aber nicht den Fakten. Er verweist darauf, dass das Feld noch jung sei und Experten die gleichen Fakten unterschiedlich deuten können. Beide Seiten testen nun gemeinsam, wo sie auseinanderliegen."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get – THE DECODER",
+     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Beobachten, wie Unternehmen KI-Agenten für Programmier- und Versuchsarbeit einsetzen, um eigene Workflows zu planen.",
+    "Die Frage stellen, wie sich Kontrolle und Nachvollziehbarkeit von Agenten-Kommunikation sichern lassen."
+   ],
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Agenten",
+     "Nachrichten",
+     "Regeln",
+     "Menschen"
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Nachrichten zwischen Agenten pro Tag",
+     "wert": "mehr als auf Reddit an Kommentaren"
+    },
+    {
+     "label": "Größe des Schatten-Unternehmens laut Marks",
+     "wert": "ca. 10-mal größer"
+    },
+    {
+     "label": "Geschätzte Agenten pro Woche bei Anthropic (Schätzung Jonas Geiping, ca. 5.300 Mitarbeiter)",
+     "wert": "ca. 2 Mio."
+    }
+   ],
+   "signal": "Wenn Unternehmen Agenten im großen Stil einsetzen, wird Überwachung der Agenten-Kommunikation zur eigentlichen Herausforderung. Die Angaben stammen von Marks bzw. aus einem X-Thread und sind keine unabhängig geprüften Zahlen.",
+   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "linkLabel": "Artikel auf THE DECODER lesen",
+   "id": "anthropic-ein-schatten-unternehmen-aus-ki-agenten-erledigt-d",
+   "hinzugefuegt": "2026-12-24T02:26:26Z"
+  },
+  {
    "titel": "Inferrax: 95B-MoE-Modell auf Apple Silicon mit rund 23 GiB RAM",
    "kurz": "Das Open-Source-Projekt Inferrax ist eine in Rust und Metal 4.1 geschriebene Inferenz-Engine für Apple-Silicon-Macs. Laut Herstellerangaben betreibt sie ein 95B-MoE-Modell mit etwa 23 GiB Speicherbedarf.",
    "artikel": [
@@ -35024,8 +35151,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-23T22:06:07Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-24T02:26:26Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-23T03:21:42Z"
  }
 }
