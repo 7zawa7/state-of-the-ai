@@ -6872,6 +6872,128 @@
  ],
  "radar": [
   {
+   "titel": "OpenAI zeigt Vorschau auf editierbare KI-Animationen mit GPT-Ada",
+   "kurz": "OpenAI teilt eine tiefere Vorschau darauf, wie Künstler fortgeschrittene Modelle für vollständig editierbare Animationen nutzen können. Die Modelle sollen Welten bauen und animieren, während Künstler Licht, Timing und Kamera im Detail steuern.",
+   "artikel": [
+    "OpenAI hat eine vertiefte Vorschau auf „Animating worlds“ veröffentlicht. Darin geht es darum, wie Künstler die leistungsstärksten Modelle des Unternehmens nutzen können, um Animationen zu erstellen und zu verfeinern, die sich vollständig bearbeiten lassen.",
+    "## Zugang über Voyager",
+    "Über das Programm OpenAI Voyager erhalten ausgewählte Firmen und Forschungsorganisationen früheren Zugang zu diesen Fähigkeiten. Eines der ersten Modelle dieses Programms ist GPT-Ada. Laut Unternehmensangabe kann es Code schreiben und professionelle 3D-Werkzeuge bedienen, um Figuren, Umgebungen und Kamerabewegungen eines Animationsfilms zu erzeugen.",
+    "## Einzeln editierbare Elemente",
+    "Weil Künstler jedes Element unabhängig bearbeiten können, lassen sich kreative Entscheidungen während der gesamten Produktion überprüfen und in andere Richtungen weiterentwickeln. Details einer Szene, die erhalten bleiben sollen, lassen sich ebenfalls bewahren.",
+    "## Studien und Physik",
+    "OpenAI zeigt mehrere Studien zu Umgebungen, Figurenanimation, Komposition, Licht und Kamerabewegung. Laut Darstellung simuliert das Modell Kräfte und Wechselwirkungen mit Code. Ein Beispiel ist ein roter Schal, dessen Stoffverhalten innerhalb einer durchgehenden Physiksimulation berechnet wird. Eine Physiksimulation ist eine Berechnung, die Bewegungen nach physikalischen Gesetzen nachbildet.",
+    "## Vom Film zum Spiel",
+    "Dieselbe 3D-Welt lässt sich laut OpenAI auch für andere Projekte anpassen. Für die Spieleentwicklung habe das Team GPT-Ada genutzt, um die Welt eines Animationsfilms in ein spielbares Spiel umzuwandeln.",
+    "Hinweis: Alle Angaben stammen aus der Darstellung von OpenAI. Eine unabhängige Prüfung der Leistung liegt nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "Animating worlds – OpenAI",
+     "url": "https://openai.com/index/animating-worlds"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Animierte Szenen mit einem KI-Modell aufbauen und Figuren, Licht oder Kamera einzeln nachjustieren, sofern Zugang besteht.",
+    "Eine bestehende 3D-Welt für ein eigenes Spielprojekt wiederverwenden, wie es OpenAI für ein Spiel beschreibt.",
+    "Die Zerlegung in editierbare Elemente als Vorlage nutzen, um Produktionsentscheidungen später zu überarbeiten."
+   ],
+   "quelle": "Lab-Blog",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Zugang",
+     "wert": "Ausgewählte Unternehmen und Forschungsorganisationen (Voyager-Programm)"
+    },
+    {
+     "label": "Auflösung Physiksimulation (Regentropfen-Szene)",
+     "wert": "0,14 mm"
+    },
+    {
+     "label": "Gitterzellen (Unterwasserströmung)",
+     "wert": "9 Millionen"
+    }
+   ],
+   "signal": "OpenAI zeigt, dass KI-Modelle Code und 3D-Werkzeuge nutzen können, um vollständig editierbare Animationen zu erstellen. Zugang derzeit nur über ein ausgewähltes Programm; die Angaben stammen von OpenAI selbst.",
+   "link": "https://openai.com/index/animating-worlds",
+   "linkLabel": "Zum Blogbeitrag",
+   "id": "openai-zeigt-vorschau-auf-editierbare-ki-animationen-mit-gpt",
+   "hinzugefuegt": "2026-12-25T01:40:06Z"
+  },
+  {
+   "titel": "JevBot: Roboter-Agent ohne Textgenerierung",
+   "kurz": "JevBot ist ein Roboter-Agent, der seinen nächsten Bewegungsschritt ohne lange Denkketten bestimmt. Laut Paper-Seite erreicht er 59,1 % Erfolg auf RLBench-18 und 83,3 % in 120 Realwelt-Versuchen.",
+   "artikel": [
+    "Vision-Language-Modelle können Roboter steuern: Sie sehen Kamerabilder und entscheiden dann über den nächsten Schritt, ähnlich wie Computer-Agenten einen Rechner bedienen. Bisherige Roboter-Agenten (RUAs) denken dabei oft Tausende Tokens nach, bevor sie sich bewegen. Ein Token ist dabei ein kleines Textstück, das das Modell verarbeitet. Dadurch dauert eine einzige Runde selbst auf einer Rechenzentrums-GPU mehrere Sekunden.",
+    "## Der Ansatz",
+    "JevBot verzichtet auf dieses Nachdenken in Textform. Das zugrunde liegende Entscheidungsmodell erzeugt keinen Text. In jeder Runde beantwortet es acht Auswahlfragen zum nächsten Keyframe des Arms in einem einzigen Durchlauf (Forward Pass). Ein Bewegungsplaner fährt den Arm dann zu dieser Position. Um ein Modell ohne Begründungstext zu trainieren, führen die Autoren ein Verfahren namens Robot-Use Reinforcement Learning ein, also Training durch Belohnung für erfolgreiche Roboteraktionen.",
+    "## Ergebnisse",
+    "Laut Angaben der Autoren ist JevBot 165-mal schneller als PEAR mit niedrigem Reasoning-Aufwand und braucht 0,331 Sekunden pro Runde. Auf dem Benchmark RLBench-18 erreicht es 59,1 % Erfolg. Durch Digital-Twin-Anpassung, also das Übertragen von einer simulierten Kopie der Umgebung auf die echte Welt, kommt es in 120 Versuchen mit einem echten Roboter auf 83,3 % Erfolg, ohne echte Roboterdaten fürs Training.",
+    "## Einordnung",
+    "Die Zahlen stammen von den Autoren und sind noch nicht unabhängig geprüft. Das Paper ist ein Forschungsstand, kein fertiges Produkt. Der Code ist laut Paper-Seite auf GitHub verfügbar."
+   ],
+   "quellen": [
+    {
+     "titel": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.38446"
+    },
+    {
+     "titel": "JevBot Projektseite",
+     "url": "https://aigeeksgroup.github.io/JevBot/"
+    },
+    {
+     "titel": "JevBot GitHub",
+     "url": "https://github.com/AIGeeksGroup/JevBot"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer mit Robotik experimentiert, kann den veröffentlichten Code auf GitHub ansehen und den Ansatz nachvollziehen.",
+    "Entwickler können prüfen, ob sich das Prinzip (Auswahlfragen statt Textbegründung) auf eigene Robotik-Aufgaben übertragen lässt."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Zeit pro Entscheidungsrunde (laut Paper)",
+    "balken": [
+     {
+      "label": "PEAR (low reasoning)",
+      "wert": 54.7,
+      "anzeige": "ca. 54,7 s (berechnet aus 165× Speedup)"
+     },
+     {
+      "label": "JevBot",
+      "wert": 0.331,
+      "anzeige": "0,331 s"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-24",
+   "kennzahlen": [
+    {
+     "label": "Zeit pro Runde",
+     "wert": "0,331 s"
+    },
+    {
+     "label": "Speedup gegenüber PEAR (low reasoning)",
+     "wert": "165×"
+    },
+    {
+     "label": "Erfolg RLBench-18",
+     "wert": "59,1 %"
+    },
+    {
+     "label": "Erfolg 120 Realwelt-Versuche",
+     "wert": "83,3 %"
+    }
+   ],
+   "signal": "Ein Roboter-Agent, der pro Schritt keinen Denktext erzeugt, würde Roboterbedienung deutlich schneller machen, wenn sich die Ergebnisse bestätigen.",
+   "link": "https://huggingface.co/papers/2612.38446",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "jevbot-roboter-agent-ohne-textgenerierung",
+   "hinzugefuegt": "2026-12-25T01:40:06Z"
+  },
+  {
    "titel": "WebsiteBench: KI-Agenten sollen Webseiten nur durch Browser-Erkundung nachbauen",
    "kurz": "Ein neues Benchmark prüft, ob KI-Agenten eine fremde Webseite allein durch Ausprobieren im Browser als funktionierende Kopie nachbauen können. Das beste getestete Modell erreicht im Gesamtergebnis 26,1 Prozent.",
    "artikel": [
@@ -26810,6 +26932,79 @@
  ],
  "projekte": [
   {
+   "titel": "Claude Code: Wie Entwickler Boris Cherny seine Arbeit in die Cloud verlagert hat",
+   "kurz": "Boris Cherny, Ersteller von Claude Code, erledigt laut eigener Aussage 95 Prozent seiner Arbeit in der Cloud und gibt Claude größere Aufgaben statt Schritt-für-Schritt-Anleitungen. Bei Anthropic übernimmt Claude inzwischen den Großteil der Code-Reviews.",
+   "artikel": [
+    "Boris Cherny hat Claude Code im Jahr 2024 entwickelt. Laut einem Bericht von The Decoder hat sich seine Arbeitsweise innerhalb eines Jahres stark verändert: Früher jonglierte er viele kleine Aufgaben über mehrere Sitzungen auf seinem Laptop. Heute gibt er deutlich größere Aufträge an Claude in der Cloud ab.",
+    "## Arbeit in der Cloud statt auf dem Laptop",
+    "Cherny erledigt eigenen Angaben zufolge 95 Prozent seiner Arbeit in den Projekten von Claude Code, die restlichen 5 Prozent über die Slack-Integration, in der er direkt mit dem Agenten sprechen kann. Die Kommandozeile nutzt er kaum noch. Früher hatte er zahlreiche Terminalfenster mit mehreren lokalen Kopien desselben Repositorys offen, was ihn laut eigener Aussage vom konzentrierten Arbeiten abhielt. Ein wichtiger Schritt war der Umzug des gesamten Entwicklungsworkflows in die Cloud. Dadurch muss sein Laptop nicht mehr offen bleiben, und Claude kann nach einer kurzen Einrichtung stundenlang, tagelang oder sogar wochenlang ohne Aufsicht laufen.",
+    "## Auto-Modus gegen Unterbrechungen",
+    "Um lange Sitzungen nicht an Sicherheitsabfragen hängen zu lassen, nutzt Cherny immer den sogenannten Auto-Modus. Dabei prüft eine zweite Claude-Instanz, ob jeder Tool-Aufruf der ersten erlaubt werden soll. Laut Anthropic ist der Auto-Modus in den Tarifen Pro, Max, Ultra und Team ohne Aufpreis enthalten. Nach Angaben des Herstellers trifft er bessere Sicherheitsentscheidungen als menschliche Entwickler. Blockiert er etwas Falsches, lässt sich die Entscheidung über den Befehl /permissions einmalig oder dauerhaft überschreiben.",
+    "## Größere Aufgaben statt Detailanweisungen",
+    "Der häufigste Fehler sei, Sprachmodelle noch so zu nutzen wie beim ersten Ausprobieren. Cherny empfiehlt, bewusst größere Aufgaben zu geben, als man dem Modell zutraut. Statt einen Test zu reparieren, lässt man Claude alle Tests reparieren und funktionsfähig halten. Auch seine Anweisungen sind kürzer geworden: Er beschreibt das Ziel so, wie er es einem Kollegen erklären würde. Wiederkehrende Arbeiten laufen über geplante Routinen, etwa das Entfernen ungenutzten Codes, Fuzzing (zufällige Eingaben, um Abstürze aufzuspüren) oder die Pflege der Dokumentation.",
+    "## Kontext und Überprüfung",
+    "Claude braucht laut Cherny eine Möglichkeit, die eigene Arbeit von Anfang bis Ende zu prüfen. Je nach Aufgabe nutzt er den in der Desktop-App integrierten iOS-Simulator, eine Chrome-Erweiterung oder einen Docker-Container. Über MCP-Integrationen (Schnittstellen, die externe Werkzeuge anbinden) sind unter anderem GitHub, Datadog, Slack, BigQuery und Google Docs angeschlossen. Zusätzlich experimentiert er mit Regeldateien im Repository, etwa für Produkt-, Design- und Sicherheitsvorgaben.",
+    "## Code-Reviews bei Anthropic",
+    "Bei Anthropic übernimmt Claude nach Chernys Angaben bereits den größten Teil der Code-Reviews und genehmigt sogar Pull Requests. Damit ist gemeint, dass Änderungen am Code vor dem Zusammenführen geprüft und freigegeben werden. Cherny begründet das damit, dass das Modell Code gründlicher prüfe als Menschen. Dies sind Herstellerangaben von Anthropic bzw. von Cherny selbst und nicht unabhängig überprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "How Claude Code's creator Boris Cherny changed the way he works with his own tool – The Decoder",
+     "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer mit Claude Code arbeitet, kann größere, zusammenhängende Aufgaben statt einzelner Schritte formulieren.",
+    "Wiederkehrende Pflegearbeiten wie Tests oder Dokumentation lassen sich als geplante Routinen einrichten.",
+    "Projektregeln wie Sicherheits- oder Designvorgaben können direkt im Repository hinterlegt werden."
+   ],
+   "ausprobieren": {
+    "prompt": "Ziel: Finde alle instabilen Tests in diesem Projekt, ermittle die Ursachen und behebe sie. Wiederhole diesen Prozess wöchentlich und dokumentiere die Ergebnisse.",
+    "tool": "Claude Code",
+    "url": "https://www.anthropic.com/claude-code"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claude Code",
+    "zeilen": [
+     "> Ziel: instabile Tests finden und beheben",
+     "✓ Testläufe ausgewertet",
+     "✓ Ursachen identifiziert",
+     "- ungenutzten Code entfernt",
+     "+ Dokumentation aktualisiert",
+     "● Status: Routine wöchentlich geplant"
+    ]
+   },
+   "projekt": true,
+   "macher": "Boris Cherny (Anthropic)",
+   "branche": "Softwareentwicklung / KI",
+   "jahr": 2024,
+   "tools": [
+    "Claude Code",
+    "Claude Desktop App",
+    "Slack",
+    "GitHub",
+    "Datadog",
+    "BigQuery",
+    "Google Docs"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Anteil der Arbeit in Claude Code Projects",
+     "wert": "95 %"
+    },
+    {
+     "label": "Anteil über Slack",
+     "wert": "5 %"
+    }
+   ],
+   "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "claude-code-wie-entwickler-boris-cherny-seine-arbeit-in-die-",
+   "hinzugefuegt": "2026-12-25T01:40:06Z"
+  },
+  {
    "titel": "LokoSpace AI Desktop: Multi-Agenten-Arbeitsplatz für Teams",
    "kurz": "LokoSpace AI Desktop ist ein Open-Source-Projekt auf GitHub, das mehrere KI-Agenten in Gruppenchats zusammenbringt und eine Plattform für den Bau und Verkauf von KI-Plugins bietet. Laut Projektseite richtet es sich vor allem an Unternehmen.",
    "artikel": [
@@ -35652,8 +35847,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-24T21:26:12Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-25T01:40:06Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-24T09:13:27Z"
  }
 }
