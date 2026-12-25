@@ -6872,6 +6872,157 @@
  ],
  "radar": [
   {
+   "titel": "Multivac-RSI: Plattform für rekursive Selbstverbesserung von KI-Verfahren",
+   "kurz": "Shanghai AI Laboratory und Partner stellen Multivac-RSI vor, eine Plattform, die Verbesserungsalgorithmen von ihren Ausführungsumgebungen trennt. Laut Autorenteam funktioniert sie über Text, Bild, Video, Audio sowie CPUs, GPUs, Desktops, Container und 3D-Simulatoren.",
+   "artikel": [
+    "Multivac-RSI ist ein Forschungsprojekt für sogenannte rekursive Selbstverbesserung (RSI). Gemeint ist ein Verfahren, bei dem ein System seine eigenen Verbesserungsmethoden weiter verbessert. Bisherige Umsetzungen sind laut Autorenteam meist auf einen einzigen Weg beschränkt, etwa das Nachtrainieren von LLM-Gewichten oder die Suche nach Code mit festem Bewertungsmaßstab.",
+    "## Zwei zentrale Bausteine",
+    "Die Plattform trennt, wie Verbesserungen vorgeschlagen werden, von dem Ort, an dem sie ausgeführt werden. Dafür gibt es zwei Abstraktionen: die Unified Loop und das Unified Gate. Die Unified Loop erlaubt es, evolutionäre Algorithmen flexibel zusammenzusetzen und zur Laufzeit umzuschreiben. Das Unified Gate stellt kontrollierten Zugriff auf unterschiedliche Geräte und Betriebsumgebungen bereit.",
+    "## Angaben aus dem Paper",
+    "Laut den Autoren wurde das System mit einer gemeinsamen Codebasis getestet, wobei nur Konfigurationen und Plugins angepasst wurden. Genannt werden unter anderem Läufe mit Codex, Claude Code, OpenCode und DSH auf öffentlichen Routing-Daten des ROADEF-2026-Wettbewerbs. Dabei soll ein dreischichtiges Supervisionssystem einen festgefahrenen Agenten über 72 Runden hinweg geführt haben; die Autoren nennen Platz 11 unter 73 Teams.",
+    "Weitere Angaben betreffen das Umschalten zwischen Harness-Änderungen und Gewichts-Updates per Konfigurationszeile. Laut Paper stieg der Wert im OSWorld-Teilset für virtuelle Desktops von 0 auf 20,0 Prozent, im RoboCasa365-3D-Küchentest von 0 auf 8,3 Prozent. Diese Zahlen stammen von den Autoren und wurden hier nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Das Projekt steht als Preprint auf arXiv und wurde auf Hugging Face diskutiert. Der GitHub-Eintrag hatte zum Zeitpunkt der Quelle drei Sterne. Für Kreative oder Privatpersonen ist das Werkzeug eher ein Forschungsrahmen als ein fertiges Produkt."
+   ],
+   "quellen": [
+    {
+     "titel": "Paper page - Multivac-RSI (Hugging Face)",
+     "url": "https://huggingface.co/papers/2612.39353"
+    },
+    {
+     "titel": "Projektseite Multivac-RSI",
+     "url": "https://biuboomc.github.io/multivac-rsi-site"
+    },
+    {
+     "titel": "GitHub-Repository Multivac-RSI",
+     "url": "https://github.com/biuboomc/Multivac-RSI"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Den Quellcode auf GitHub ansehen, um zu verstehen, wie sich Verbesserungsschleifen modular zusammensetzen lassen.",
+    "Die Projektseite lesen, um die Beispiele zu OSWorld und RoboCasa365 nachzuvollziehen.",
+    "Die Konfigurationsdateien als Vorlage für eigene Experimente mit Agenten nutzen, sofern technische Vorkenntnisse vorhanden sind."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "OSWorld-Teilset dev (Angaben der Autoren)",
+    "balken": [
+     {
+      "label": "Vorher",
+      "wert": 0,
+      "anzeige": "0%"
+     },
+     {
+      "label": "Nachher",
+      "wert": 20,
+      "anzeige": "20,0%"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-23",
+   "kennzahlen": [
+    {
+     "label": "Platzierung ROADEF 2026",
+     "wert": "11 von 73 Teams (laut Autoren)"
+    },
+    {
+     "label": "Laufzeit Supervision",
+     "wert": "72 Runden"
+    },
+    {
+     "label": "OSWorld dev (Teilset)",
+     "wert": "0% → 20,0%"
+    },
+    {
+     "label": "RoboCasa365 3D-Küche",
+     "wert": "0% → 8,3%"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "3"
+    }
+   ],
+   "signal": "Ein Forschungsrahmen, der Selbstverbesserung über mehrere Aufgabentypen hinweg testen will. Die Ergebnisse stammen von den Autoren selbst.",
+   "link": "https://huggingface.co/papers/2612.39353",
+   "linkLabel": "Paper auf Hugging Face ansehen",
+   "id": "multivac-rsi-plattform-fur-rekursive-selbstverbesserung-von-",
+   "hinzugefuegt": "2026-12-25T08:09:25Z"
+  },
+  {
+   "titel": "RSI-Galaxy: Agent-Harnesses automatisch weiterentwickeln",
+   "kurz": "Ein arXiv-Paper (Hugging Face: 25 Upvotes) beschreibt RSI-Galaxy, ein Verfahren, das das Gerüst um LLM-Agenten pro Aufgabe optimiert und das Wissen anschließend in ein allgemeines Modell überträgt. Laut den Angaben der Autoren steigen die Trefferquoten in mehreren Benchmarks deutlich.",
+   "artikel": [
+    "Ein Agent-Harness ist das Gerüst um ein Sprachmodell, das Prompts, Planung, Werkzeugnutzung, Gedächtnis und Kontextaufbereitung steuert. Genau dieses Gerüst entscheidet laut dem Paper stark darüber, ob lange Aufgaben mit vielen Werkzeugaufrufen zuverlässig gelingen.",
+    "## Drei gekoppelte Stufen",
+    "RSI-Galaxy kombiniert drei Schritte. In der Stufe Evolve bleibt eine feste Hauptschleife unverändert, während fünf Module (Prompt, Plan, Tool, Memory und Compact) pro Aufgabe in höchstens fünf Überarbeitungen verbessert werden. Laut den Autoren verbessert sich ReAct im Mittel von 73,55 auf 79,10 Prozent, Codex von 71,68 auf 76,15 Prozent. Eingefrorene Harnesses übertrugen sich zudiesem ohne weitere Anpassung auf zwei weitere Modellfamilien.",
+    "In der Stufe Scale wurden über 1.000 Open-Source-MCP-Dienste und mehr als 10.000 prüfbare Aufgaben genutzt. Dabei entstanden laut Paper 7.185 unterschiedliche Modulkombinationen. Die Abdeckung voller Punktzahl im Trainingspool stieg von 52,4 auf 79,5 Prozent.",
+    "In der Stufe Internalize wurden die besten Abläufe per SFT in Qwen3.6-27B destilliert. Der Durchschnitt über drei Benchmarks stieg laut Tabelle der Autoren von 37,60 auf 64,93 Punkte. Die Autoren betonen, dass die Vergleiche in ihrer eigenen Umgebung entstanden sind.",
+    "## Einordnung",
+    "Die Zahlen stammen aus dem Paper der Autoren und sind nicht unabhängig geprüft. Bei den Vergleichswerten zu anderen Modellen handelt es sich um Angaben aus den Quellen beziehungsweise um Herstellerangaben der jeweiligen Studien."
+   ],
+   "quellen": [
+    {
+     "titel": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.41368"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Forscher können die Paper-Seite nutzen, um den Ansatz mit eigenen MCP-Werkzeugen nachzuvollziehen.",
+    "Entwickler können prüfen, ob ein angepasstes Agent-Gerüst für eigene Aufgaben bessere Ergebnisse liefert.",
+    "Interessierte können die Benchmark-Ergebnisse mit anderen Agenten vergleichen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Durchschnitt über drei Benchmarks (Qwen3.6-27B)",
+    "balken": [
+     {
+      "label": "Base",
+      "wert": 37.6,
+      "anzeige": "37,60"
+     },
+     {
+      "label": "Static Pass@4",
+      "wert": 56.55,
+      "anzeige": "56,55"
+     },
+     {
+      "label": "Hybrid (RSI-Galaxy)",
+      "wert": 64.93,
+      "anzeige": "64,93"
+     }
+    ]
+   },
+   "radar": true,
+   "quelle": "Hugging Face",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Modelle in Tabelle",
+     "wert": "Qwen3.6-27B (Basis)"
+    },
+    {
+     "label": "Aufgaben Trainingspool",
+     "wert": "10.000+"
+    },
+    {
+     "label": "MCP-Dienste",
+     "wert": "1.000+"
+    },
+    {
+     "label": "Unterschiedliche Modulkombinationen",
+     "wert": "7.185"
+    }
+   ],
+   "signal": "Laut Autoren verbessert die aufgabenspezifische Optimierung des Agent-Gerüsts die Ergebnisse, und das Wissen lässt sich auf andere Modelle übertragen.",
+   "link": "https://huggingface.co/papers/2612.41368",
+   "linkLabel": "Paper auf Hugging Face ansehen",
+   "id": "rsi-galaxy-agent-harnesses-automatisch-weiterentwickeln",
+   "hinzugefuegt": "2026-12-25T08:09:25Z"
+  },
+  {
    "titel": "OpenAI zeigt Vorschau auf editierbare KI-Animationen mit GPT-Ada",
    "kurz": "OpenAI teilt eine tiefere Vorschau darauf, wie Künstler fortgeschrittene Modelle für vollständig editierbare Animationen nutzen können. Die Modelle sollen Welten bauen und animieren, während Künstler Licht, Timing und Kamera im Detail steuern.",
    "artikel": [
@@ -35847,8 +35998,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-25T01:40:06Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-25T08:09:25Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-24T09:13:27Z"
  }
 }
