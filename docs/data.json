@@ -1,6 +1,97 @@
 {
  "news": [
   {
+   "titel": "Open-Source-KI-Befürworter formieren sich für politischen Kampf in Washington",
+   "kurz": "Eine lose Koalition aus Forschenden, Non-Profit-Organisationen und Tech-Firmen will Open-Source-KI im neuen Kongress verteidigen. Auslöser sind erwartete langwierige politische Auseinandersetzungen um KI-Regulierung.",
+   "artikel": [
+    "Eine lose Gruppe von Menschen, die sich für Open-Source-KI einsetzen, will sich in Washington besser vernetzen. Sie rechnen mit einer langwierigen politischen Auseinandersetzung über Künstliche Intelligenz. Beteiligt sind laut Semafor KI-Forschende, Non-Profit-Organisationen und Technologieunternehmen.",
+    "## Ziele der Koalition",
+    "Die Gruppe will den neuen Kongress über Open-Source-KI aufklären, gegen aus ihrer Sicht fehlgeleitete Gesetze vorgehen und eigene Alternativen vorschlagen. Außerdem soll ein Gegengewicht zu gut finanzierten Frontier-Laboren wie Anthropic und OpenAI entstehen. Als Frontier-Labore werden KI-Firmen bezeichnet, die besonders leistungsstarke Modelle entwickeln.",
+    "Zu den zentralen Akteuren gehören laut den Beteiligten die Finney Foundation, Hugging Face mit CEO Clément Delangue, die DeFi Education Fund, die Open Intelligence Foundation unter Matt White sowie Mozilla. Die Finney Foundation war früher als Bitcoin Policy Institute bekannt. Conner Brown, Geschäftsführer der Stiftung, sagte, man befinde sich im Modus des Koalitionsaufbaus.",
+    "## Konkrete Schritte",
+    "Ein Teil der Arbeit besteht darin, Botschaften aus privaten Chats und sozialen Medien in die Hände von Gesetzgebern zu bringen. Die DeFi Education Fund lädt Abgeordnete und Mitarbeitende des Kongresses zu einem Cybersicherheits-Gipfel Mitte Januar ein. Zudem gibt es Gespräche, mehr Forschende nächstes Jahr auf den Capitol Hill zu holen.",
+    "Die Gruppe wirbt auch bei Organisationen außerhalb der Tech-Branche, etwa bei Verbänden für Meinungsfreiheit. Besonders abgelehnt wird der TRACE Act, ein parteiübergreifender Gesetzesvorschlag im Repräsentantenhaus. Er würde Plattformen wie Hugging Face und GitHub verpflichten, die Identität von Personen zu prüfen, die bestimmte KI-Modelle aus Ländern wie China, Iran oder Nordkorea hochladen oder herunterladen.",
+    "## Kartellrechtliche Fragen",
+    "Hugging Face möchte zudem eine kartellrechtliche Prüfung des Verkaufs an Nvidia abwehren. Delangue reagierte auf einen Beitrag der Senatorin Elizabeth Warren, die den Kauf kritisiert hatte. Er sagte sinngemäß, jede zusätzliche Woche regulatorischer Arbeit mache es für Hugging Face und Open-Source-KI deutlich schwerer.",
+    "## Rückenwind aus dem Weißen Haus",
+    "Im Weißen Haus scheint die Open-Source-Seite mehr Verbündete zu haben als im Kongress. Laut Semafor soll Vizepräsident JD Vance Jensen Huangs Unterstützung für offene Modelle angeführt haben, als er den Nvidia-Vorstand zur Rückkehr Huangs als CEO drängte. Die Leiterin des US-Personalamts sprach von offener KI als Gegenmittel zur Machtkonzentration."
+   ],
+   "quellen": [
+    {
+     "titel": "Open-source AI backers are organizing for a Washington fight (Semafor)",
+     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51027595"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Verfolge als Privatperson, welche Gesetze zu KI-Modellen im Kongress diskutiert werden, etwa den TRACE Act.",
+    "Nutze offene Modelle weiter, während die politische Debatte über ihre Zukunft läuft.",
+    "Beobachte die Veranstaltungen der beteiligten Organisationen, falls du dich politisch engagieren willst."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-12-23",
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Forschung",
+     "Non-Profits",
+     "Tech-Firmen",
+     "Kongress"
+    ]
+   },
+   "id": "open-source-ki-befurworter-formieren-sich-fur-politischen-ka",
+   "hinzugefuegt": "2026-12-25T15:46:30Z"
+  },
+  {
+   "titel": "Nvidia will sich als Frontier-KI-Modellfirma positionieren",
+   "kurz": "Nvidia-Chef Jensen Huang kündigte in einem Podcast an, das Unternehmen werde eine Frontier-KI-Modellfirma. Gleichzeitig will Nvidia Chips vermieten statt verkaufen, wo Fragen zur Endnutzung bestehen.",
+   "artikel": [
+    "Nvidia-Chef Jensen Huang hat in einem Interview, das am Dienstag veröffentlicht wurde, erklärt, Nvidia werde eine sogenannte Frontier-KI-Modellfirma. Es ist sein erstes Interview, seit ihn der Vorstand wieder als Chef eingesetzt hat. Mit „Frontier“ sind die leistungsstärksten Modelle gemeint, die den aktuellen Stand der Technik setzen.",
+    "## Offene Modelle und Partner",
+    "Nach Huangs Angaben ist Nvidia bereits in den Bereichen physische KI, Robotik und Biologie führend. Im Sprachbereich will das Unternehmen nun aufholen. Dafür nennt Huang fünf offene Modellreihen: Nemotron (Sprache), Cosmos (physische KI), Groot (humanoide Robotik), Alpamayo (autonomes Fahren) und BioNeMo (Biologie). Im Sprachbereich sieht er Nvidia noch nicht an der Spitze.",
+    "Die Strategie setzt auf Zusammenarbeit. Nvidia liefert den Basiskern eines Modells, Partner wie Perplexity, Mistral und Cognition passen es an und trainieren es mit Verstärkendem Lernen (Reinforcement Learning) nach. Mistral hat laut Quellen am 17. Dezember die Modelle Mistral 5 Nano und Flash als offene Vorschauversionen veröffentlicht, die gemeinsam mit den Nemotron-Teams vortrainiert wurden. Das Flash-Modell mit 422 Milliarden Parametern soll laut Mistral-Angaben aktuelle Modelle von DeepSeek, GLM und Qwen erreichen.",
+    "## Kontrolle über Chips",
+    "Huang sagte, Nvidia wolle Chips dort, wo Fragen zur Endnutzung bestehen, nicht mehr einfach verkaufen, sondern vermieten. Nvidia wolle das Eigentum an der Technik entlang der gesamten Lieferkette behalten. Zudem hat Nvidia laut Bericht erstmals Veteranen der US-Geheimdienste eingestellt und will einen Chief Compliance Officer benennen, der direkt dem Vorstand unterstellt ist.",
+    "## Hintergrund",
+    "Das Interview begann mit Huangs persönlichen Verfehlungen, die er öffentlich eingestanden hat. Zudem hat der US-Kongress laut The Verge drei Gesetze zur Exportkontrolle von Chips an den Präsidenten geschickt. Hinweis: Alle Aussagen zur Strategie stammen von Nvidia bzw. Huang selbst und sind Herstellerangaben, die sich noch nicht unabhängig belegen lassen."
+   ],
+   "quellen": [
+    {
+     "titel": "Jensen Huang says Nvidia will now be a frontier AI model company (Vector Wire)",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    {
+     "titel": "HN-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51036170"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Offene Modelle wie Nemotron oder Mistral 5 lassen sich über die Herstellerseiten ausprobieren, sobald sie verfügbar sind.",
+    "Wer eigene Sprachmodelle trainiert, kann offene Basismodelle nach dem Muster der Partner feinabstimmen.",
+    "Die Entwicklung lohnt als Beobachtung, da sie zeigt, wie offene Modelle nah an die Spitze rücken."
+   ],
+   "bereich": "Agenten",
+   "datum": "2026-12-22",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Mistral 5 Flash: Parameter (laut Mistral-Angabe)",
+    "balken": [
+     {
+      "label": "Mistral 5 Flash",
+      "wert": 422,
+      "anzeige": "422 Mrd. Parameter"
+     }
+    ]
+   },
+   "id": "nvidia-will-sich-als-frontier-ki-modellfirma-positionieren",
+   "hinzugefuegt": "2026-12-25T15:46:30Z"
+  },
+  {
    "titel": "Shanghai zahlt Kleinstunternehmen automatisch monatliche KI-Token-Zuschüsse",
    "kurz": "Shanghai bezuschusst KI-Token für Kleinstunternehmen mit bis zu 5.000 Yuan pro Monat, die automatisch über eine zentrale Cloud-Plattform verrechnet werden. Die Stadt baut zudem eine Bibliothek mit KI-Agenten auf.",
    "artikel": [
@@ -6871,6 +6962,132 @@
   }
  ],
  "radar": [
+  {
+   "titel": "3DGameAgentBench: Coding-Agenten bauen 3D-Spiele unter wechselnden Anforderungen",
+   "kurz": "Ein neues Benchmark prüft, ob Coding-Agenten browserbasierte 3D-Spiele auch dann korrekt weiterentwickeln, wenn Nutzer im Dialog Anforderungen ergänzen, ändern oder zurückziehen. Grundlage sind 65 Spiele und 529 Nutzeranfragen.",
+   "artikel": [
+    "Coding-Agenten können inzwischen natürlichsprachliche Beschreibungen in spielbare 3D-Spiele übersetzen. Doch in der Praxis ändern Nutzer ihre Wünsche über viele Dialogrunden hinweg: Sie fügen neue Anforderungen hinzu, überarbeiten frühere oder nehmen sie ganz zurück.",
+    "## Warum das schwierig ist",
+    "Wer nur die jeweils letzte Anfrage testet, übersieht leicht, dass eine andere Funktion inzwischen kaputt gegangen ist. Umgekehrt wäre es unfair, jeden früheren Test unverändert zu wiederholen, denn dann würde ein Agent bestraft, der eine vom Nutzer gewünschte Änderung korrekt umgesetzt hat.",
+    "## Das Benchmark",
+    "3DGameAgentBench begleitet 65 browserbasierte 3D-Spiele über 529 Nutzeranfragen. Für jeden gespeicherten Build legt der bisherige Anfrageverlauf fest, welches Verhalten geprüft wird und was jeder Test erwarten soll. Die Agenten werden anhand der ausgelieferten Spiele eingestuft. Ausgewählte Tests werden zusätzlich über mehrere Builds hinweg erneut ausgeführt, um Regressionen sichtbar zu machen.",
+    "Ein Regressionstest prüft, ob eine bereits funktionierende Funktion nach einer späteren Änderung noch funktioniert. Der Begriff Build bezeichnet hier einen gespeicherten Zwischenstand des Spiels.",
+    "Die Autoren stellen außerdem eine öffentliche Spielesammlung bereit, in der sich die Spiele ausprobieren lassen. Die Angaben stammen von der Paper-Seite auf Hugging Face und dem arXiv-Eintrag; unabhängige Ergebnisse zur Rangliste nennt der Auszug nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: 3DGameAgentBench",
+     "url": "https://huggingface.co/papers/2612.41291"
+    },
+    {
+     "titel": "Öffentliche Spielesammlung (Guess Arena)",
+     "url": "https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Testet man eigene Coding-Agenten, kann man sich am Ansatz orientieren, Anfragen über mehrere Dialogrunden hinweg zu prüfen statt nur die letzte.",
+    "Wer Spiele mit KI-Assistenten baut, kann nach jeder Änderung auch ältere Funktionen gezielt nachtesten."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-25",
+   "kennzahlen": [
+    {
+     "label": "Spiele",
+     "wert": "65 browserbasierte 3D-Spiele"
+    },
+    {
+     "label": "Nutzeranfragen",
+     "wert": "529"
+    }
+   ],
+   "signal": "Ein Benchmark, das Coding-Agenten über wechselnde Anforderungen hinweg misst, statt nur einzelne Anfragen zu prüfen. Die Angaben stammen von den Autoren selbst; unabhängige Bestätigung liegt nicht vor.",
+   "link": "https://huggingface.co/papers/2612.41291",
+   "linkLabel": "Paper auf Hugging Face",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Benchmark-Umfang",
+    "balken": [
+     {
+      "label": "Spiele",
+      "wert": 65,
+      "anzeige": "65"
+     },
+     {
+      "label": "Nutzeranfragen",
+      "wert": 529,
+      "anzeige": "529"
+     }
+    ]
+   },
+   "id": "3dgameagentbench-coding-agenten-bauen-3d-spiele-unter-wechse",
+   "hinzugefuegt": "2026-12-25T15:46:30Z"
+  },
+  {
+   "titel": "Google bringt Gemini Helium for cyber für die Cyberabwehr",
+   "kurz": "Google hat mit Gemini Helium for cyber ein neues KI-Modell für die Cyberabwehr vorgestellt, das mehrere Subagenten parallel koordinieren kann. Der Zugang ist auf genehmigte Konten im Fairwind-Programm beschränkt.",
+   "artikel": [
+    "Google hat mit Gemini Helium for cyber ein neues KI-Modell für die Cyberabwehr veröffentlicht. Es ergänzt Gemini Neon for cyber und Gemini Titanium, die beide für komplexere, tiefergehende Analysen gedacht sind. Laut Google ist das Modell für große Sicherheitsaufgaben ausgelegt und kann mehrere Subagenten parallel koordinieren. Gebaut wurde es auf Basis des neuen Helium-Modells.",
+    "## Ergebnisse bei CWE-Bench v2",
+    "Beim CWE-Bench v2, der misst, wie gut Modelle Patches erzeugen, erreichte Helium 70,5 Prozent und lag damit knapp unter Neon mit 70,7 Prozent. Google gibt an, dass Helium dieses Ergebnis zu den halben Kosten erzielt hat. Diese Angaben stammen vom Hersteller und wurden nicht unabhängig geprüft.",
+    "Im WebExploitBench v1.2 erreichte Helium laut Google eine Schwachstellen-Recall-Rate von 47,2 Prozent. Bei Prompt Injection, also dem Einschleusen manipulierter Anweisungen über Eingaben, war die Erfolgsquote laut Google mit 1,3 Prozent die niedrigste unter den getesteten Modellen.",
+    "## Zugang und Auflagen",
+    "Freigegeben ist das Modell nur für genehmigte Teams, die es etwa zum Auffinden von Schwachstellen, zum Entwerfen von Patches und zum Prüfen von Ergebnissen aus Web-Sicherheitstests nutzen können. Der Zugang läuft ausschließlich über die Gemini Platform API und erfordert eine vorherige Genehmigung.",
+    "Für genehmigte defensive Arbeit lockert Google Einschränkungen bei Cybersicherheitsfunktionen und Jailbreaks. Zentrale Schutzmechanismen gegen Prompt Injection und Missbrauch durch KI-Agenten bleiben laut Google bestehen. Zudem verlangt Google eine 30-tägige Protokollierung, um Missbrauch zu erkennen."
+   ],
+   "quellen": [
+    {
+     "titel": "Gemini Helium for cyber is Google's latest AI model for cyber defense (The Decoder)",
+     "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wenn du Teil eines genehmigten Sicherheitsteams bist, kannst du das Modell laut Quelle zum Finden von Schwachstellen und Entwerfen von Patches nutzen.",
+    "Als Privatperson hast du laut Quelle derzeit keinen allgemeinen Zugang, da es nur für genehmigte Konten im Fairwind-Programm verfügbar ist."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-12-18",
+   "kennzahlen": [
+    {
+     "label": "CWE-Bench v2 (Pass@1)",
+     "wert": "70,5 %"
+    },
+    {
+     "label": "CWE-Bench v2 Neon (Vergleich)",
+     "wert": "70,7 %"
+    },
+    {
+     "label": "WebExploitBench v1.2 Schwachstellen-Recall",
+     "wert": "47,2 %"
+    },
+    {
+     "label": "Prompt-Injection-Erfolgsquote",
+     "wert": "1,3 %"
+    }
+   ],
+   "signal": "Google positioniert Helium als schnelleres und günstigeres Modell für Sicherheitsaufgaben, mit Zugang nur für genehmigte Teams und verschärften Kontrollen.",
+   "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "linkLabel": "Originalartikel lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "CWE-Bench v2 (Pass@1, Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Gemini Neon",
+      "wert": 70.7,
+      "anzeige": "70,7 %"
+     },
+     {
+      "label": "Gemini Helium",
+      "wert": 70.5,
+      "anzeige": "70,5 %"
+     }
+    ]
+   },
+   "id": "google-bringt-gemini-helium-for-cyber-fur-die-cyberabwehr",
+   "hinzugefuegt": "2026-12-25T15:46:30Z"
+  },
   {
    "titel": "Multivac-RSI: Plattform für rekursive Selbstverbesserung von KI-Verfahren",
    "kurz": "Shanghai AI Laboratory und Partner stellen Multivac-RSI vor, eine Plattform, die Verbesserungsalgorithmen von ihren Ausführungsumgebungen trennt. Laut Autorenteam funktioniert sie über Text, Bild, Video, Audio sowie CPUs, GPUs, Desktops, Container und 3D-Simulatoren.",
@@ -26962,123 +27179,6 @@
     "tag": "Sandboxes"
    },
    "id": "perplexity-space"
-  },
-  {
-   "artikel": [
-    "Reflection hat am 16. Oktober 2026 die Gewichte von Beam veröffentlicht, angekündigt war das Modell am 5. Oktober.",
-    "## Specs",
-    "Sparse Mixture-of-Experts mit 501 Milliarden Parametern, von denen pro Token etwa 23 Milliarden aktiv sind. Ausgeliefert in BF16, FP8 und NVFP4, dazu ein kleines Drafter-Modell für spekulatives Dekodieren, was die Antwortgeschwindigkeit erhöht.",
-    "## Warum Engineers das feiern",
-    "Apache 2.0 ist eine der freiesten Lizenzen überhaupt, auch kommerziell. Dazu lief es ab dem ersten Tag in vLLM, SGLang und Transformers. Ein US-Modell dieser Größe so offen zu veröffentlichen, ist selten, die meisten großen offenen Modelle kommen derzeit aus China."
-   ],
-   "datum": "2026-10-16T12:00:00Z",
-   "demo": "modell",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "Parameter",
-     "wert": "501B gesamt"
-    },
-    {
-     "label": "Aktiv",
-     "wert": "~23B / Token"
-    },
-    {
-     "label": "Formate",
-     "wert": "BF16, FP8, NVFP4"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "Apache 2.0"
-    }
-   ],
-   "kurz": "Das US-Lab Reflection gibt ein großes Sparse-MoE-Modell komplett frei, mit Day-0-Support in vLLM und SGLang.",
-   "link": "https://reflection.ai/blog/introducing-beam",
-   "linkLabel": "Lab-Blog lesen",
-   "machen": [
-    "Ein großes Modell frei kommerziell nutzen (Apache 2.0)",
-    "Mit vLLM oder SGLang sofort selbst betreiben"
-   ],
-   "quelle": "Lab-Blog",
-   "quellen": [
-    {
-     "titel": "Reflection AI",
-     "url": "https://reflection.ai/blog/introducing-beam"
-    },
-    {
-     "titel": "Unite.AI",
-     "url": "https://www.unite.ai/reflection-releases-beams-open-weights-under-apache-2-0-license/"
-    }
-   ],
-   "signal": "Day-0: vLLM, SGLang",
-   "titel": "Reflection Beam: 501B-MoE unter Apache 2.0",
-   "vorschau": {
-    "aktiv": 23,
-    "gesamt": 501,
-    "szene": "moe",
-    "tag": "Mixture of Experts",
-    "titel": "23B von 501B Parametern aktiv pro Token"
-   },
-   "id": "reflection-beam"
-  },
-  {
-   "artikel": [
-    "StepFun hat Mitte Oktober 2026 Step 5 Preview mit offenen Gewichten veröffentlicht. Der Fokus liegt auf Agenten, die über lange Zeiträume an einer Aufgabe arbeiten.",
-    "## Specs",
-    "Mixture-of-Experts mit 600 Milliarden Parametern, 27 Milliarden davon aktiv, und ein Kontextfenster von einer Million Tokens. Für den Betrieb in FP8 werden etwa vier B300- oder acht H200-Karten genannt, also klar Rechenzentrumsklasse.",
-    "## Haken",
-    "Die Lizenz ist eine eigene StepFun-Community-Lizenz und nicht vollständig offen. Vor kommerzieller Nutzung lohnt der Blick ins Kleingedruckte."
-   ],
-   "datum": "2026-10-15T12:00:00Z",
-   "demo": "agent",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "Parameter",
-     "wert": "600B gesamt"
-    },
-    {
-     "label": "Aktiv",
-     "wert": "27B"
-    },
-    {
-     "label": "Kontext",
-     "wert": "1M"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "eigene Community-Lizenz"
-    }
-   ],
-   "kurz": "Offenes Agenten-Modell aus China für lange, mehrstufige Aufgaben.",
-   "link": "https://www.marktechpost.com/2026/10/16/stepfun-releases-step-5-preview-open-weights-600b-moe-27b-active-1m-context/",
-   "linkLabel": "Release-Bericht",
-   "machen": [
-    "Agenten mit sehr langem Kontext bauen",
-    "1 Mio. Tokens Projektwissen auf einmal verarbeiten"
-   ],
-   "quelle": "Hugging Face",
-   "quellen": [
-    {
-     "titel": "MarkTechPost",
-     "url": "https://www.marktechpost.com/2026/10/16/stepfun-releases-step-5-preview-open-weights-600b-moe-27b-active-1m-context/"
-    }
-   ],
-   "signal": "8× H200 für FP8",
-   "titel": "StepFun Step 5 Preview: 600B-MoE mit 1M Kontext",
-   "vorschau": {
-    "szene": "terminal",
-    "tag": "Langer Agent-Lauf",
-    "titel": "step-5 agent",
-    "zeilen": [
-     "> Recherchiere & baue Prototyp",
-     "✓ Schritt 1/40 · Quellen gesammelt",
-     "✓ Schritt 17/40 · Code geschrieben",
-     "✓ Schritt 29/40 · Tests",
-     "● Schritt 33/40 · Kontext 812K"
-    ]
-   },
-   "id": "stepfun-step-5-preview"
   }
  ],
  "projekte": [
@@ -35998,8 +36098,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-25T08:09:25Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2026-12-24T09:13:27Z"
+  "letzterScan": "2026-12-25T15:46:30Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-25T15:46:30Z"
  }
 }
