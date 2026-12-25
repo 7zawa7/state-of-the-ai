@@ -1,6 +1,51 @@
 {
  "news": [
   {
+   "titel": "Cloudflare streicht Zusage, keine LLMs mit Kundendaten zu trainieren",
+   "kurz": "Cloudflares Responsible-AI-Seite enthält seit Mitte Dezember nicht mehr den Satz, dass Kundendaten nicht zum Training von LLMs genutzt werden. Die Diskussion im Hacker News dreht sich vor allem darum, ob das Unternehmen inzwischen eigene Modelle trainiert.",
+   "artikel": [
+    "Auf der Responsible-AI-Seite von Cloudflare stand laut Archivkopie vom 8. Dezember, dass das Unternehmen selbst keine großen Sprachmodelle (LLMs) trainiere und Kunden sich deshalb keine Sorgen machen müssten, dass ihre Daten zum Training verwendet werden. Eine Archivkopie vom 15. Dezember zeigt, dass dieser Satz entfernt wurde.",
+    "## Was bekannt ist",
+    "Laut einem Kommentar im Hacker-News-Thread hat Cloudflare im Oktober eigene Modelle namens Clef und Clef-flash veröffentlicht, die auf Qwen basieren und feinabgestimmt wurden. Damit wäre die alte Aussage, dass man keine LLMs trainiere, nicht mehr zutreffend. Das ist eine Behauptung aus der Diskussion und nicht durch das Material belegt. Ebenfalls erwähnt wird ein mit dem AI Gateway verknüpftes Verfahren zum Reinforcement Learning (RL), bei dem Feinabstimmung mit Verkehr aus dem AI Gateway stattfinden soll. Feinabstimmung bedeutet, ein bestehendes Modell mit zusätzlichen Daten weiterzutrainieren.",
+    "## Offene Fragen",
+    "Mehrere Kommentatoren bemängeln, dass unklar bleibt, ob Kundendaten für solche Trainings genutzt werden. Ein Nutzer verweist darauf, dass verbindliche Aussagen eher in den Vertragsbedingungen (DPA, AI Gateway, Workers AI) stehen als auf Marketingseiten. Der Originalbeitrag selbst stellt fest, dass der Satz entfernt wurde, ohne eine Begründung zu nennen. Eine Stellungnahme von Cloudflare ist im Material nicht enthalten."
+   ],
+   "quellen": [
+    {
+     "titel": "Hacker News: Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+     "url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+     "titel": "Archivkopie vom 8. Dezember (web.archive.org)",
+     "url": "https://web.archive.org/web/20261208220914/https://www.cloud..."
+    },
+    {
+     "titel": "Archivkopie vom 15. Dezember (web.archive.org)",
+     "url": "https://web.archive.org/web/20261215162727/https://www.cloud..."
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Vor dem Einsatz eines KI-Dienstes die Vertragsbedingungen zur Datennutzung prüfen statt sich auf Marketingtexte zu verlassen.",
+    "Bei eigenen Projekten nachfragen, ob Anbieter Daten zum Training verwenden, und dies schriftlich festhalten lassen.",
+    "Sensible Inhalte vor der Nutzung von Cloud-KI-Diensten prüfen oder nur mit Diensten verwenden, deren Datennutzung klar geregelt ist."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-12-15",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Responsible-AI-Seite (Archiv-Vergleich)",
+    "zeilen": [
+     "> 8. Dezember: „we do not train large language models (LLMs) ourselves“",
+     "- Satz zu LLM-Training entfernt (Stand 15. Dezember)",
+     "⚠ Begründung von Cloudflare nicht im Material",
+     "● Offene Frage: Nutzen Kundendaten für RL-Feinabstimmung?"
+    ]
+   },
+   "id": "cloudflare-streicht-zusage-keine-llms-mit-kundendaten-zu-tra",
+   "hinzugefuegt": "2026-12-25T20:54:43Z"
+  },
+  {
    "titel": "Open-Source-KI-Befürworter formieren sich für politischen Kampf in Washington",
    "kurz": "Eine lose Koalition aus Forschenden, Non-Profit-Organisationen und Tech-Firmen will Open-Source-KI im neuen Kongress verteidigen. Auslöser sind erwartete langwierige politische Auseinandersetzungen um KI-Regulierung.",
    "artikel": [
@@ -6962,6 +7007,158 @@
   }
  ],
  "radar": [
+  {
+   "titel": "RSIBench: Können KI-Agenten ihre eigenen Harnesses verbessern?",
+   "kurz": "Ein neuer Benchmark prüft, ob KI-Agenten die Steuerungsumgebung (Harness) um ihr eigenes Sprachmodell selbst verbessern können und ob diese Verbesserungen auch bei unbekannten Aufgaben greifen. Im Schnitt zeigen alle sieben getesteten Spitzenmodelle eine messbare Verbesserung auf Testaufgaben.",
+   "artikel": [
+    "RSIBench ist ein Benchmark, also ein standardisierter Test, der untersucht, ob KI-Agenten sich rekursiv selbst verbessern können. Gemeint ist eine Schleife, in der ein System sich verbessert und jede neue Version den Vorgang wiederholt. Als Harness bezeichnet man die Umgebung, die festlegt, wie ein Sprachmodell Kontext, Werkzeuge und Rückmeldungen nutzt.",
+    "## Aufbau des Tests",
+    "Der Benchmark umfasst 100 containerisierte Aufgaben, aufgeteilt in 50 Trainings- und 50 Testaufgaben, verteilt auf vier Bereiche: Terminal, Umgebungslernen, Softwareentwicklung und Wissenschaft. Die Agenten bearbeiten über fünf Runden den quelloffenen Pi-Harness, wobei ein strenges Trainingstor nur Änderungen übernimmt, die auf den Trainingsaufgaben besser abschneiden.",
+    "## Ergebnisse",
+    "Alle sieben getesteten Modelle verbessern sich im Schnitt auf den unbekannten Testaufgaben, durchschnittlich um 3,75 Prozentpunkte. Am stärksten fällt Claude Opus 5 mit plus 8,33 Prozentpunkten aus, am schwächsten GPT-5.5 mit plus 0,55 Prozentpunkten. Offene Modelle wie Kimi K3 zeigen laut Paper besonders hohe Zugewinne bei vergleichsweise niedrigen Kosten.",
+    "## Grenzen",
+    "Nur 32 von 140 vorgeschlagenen Änderungen bestanden das Trainingstor. In längeren Suchläufen flachte der Fortschritt früh ab. Außerdem kann Training überanpassen: GPT-5.5 verbesserte sich im Wissenschaftsbereich auf den Trainingsaufgaben, verlor aber auf den Testaufgaben 8,33 Prozentpunkte. Der Transfer zwischen Bereichen ist uneinheitlich.",
+    "Das Paper weist also darauf hin, dass Selbstverbesserung im Harness heute möglich, aber fragil ist."
+   ],
+   "quellen": [
+    {
+     "titel": "RSIBench: Can AI Agents Improve Their Own Harnesses? (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.41450"
+    },
+    {
+     "titel": "arXiv-Paper 2612.41450",
+     "url": "https://arxiv.org/abs/2612.41450"
+    },
+    {
+     "titel": "RSIBench Projekt & Leaderboard",
+     "url": "https://rsigym.org/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Eigene Agenten-Setups mit dem Code aus dem GitHub-Repository vergleichen und reproduzieren.",
+    "Das Leaderboard nutzen, um Modelle für eigene Agenten-Workflows einzuordnen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Mittlerer RSI-Zugewinn auf Testaufgaben (Herstellerangaben laut Paper)",
+    "balken": [
+     {
+      "label": "GPT-5.5",
+      "wert": 0.55,
+      "anzeige": "+0,55 pp"
+     },
+     {
+      "label": "DeepSeek V4 Pro",
+      "wert": 2.67,
+      "anzeige": "+2,67 pp"
+     },
+     {
+      "label": "GLM-5.3",
+      "wert": 3.44,
+      "anzeige": "+3,44 pp"
+     },
+     {
+      "label": "Kimi K3",
+      "wert": 7.05,
+      "anzeige": "+7,05 pp"
+     },
+     {
+      "label": "Claude Opus 5",
+      "wert": 8.33,
+      "anzeige": "+8,33 pp"
+     }
+    ]
+   },
+   "quelle": "arXiv",
+   "datum": "2026-12-25",
+   "kennzahlen": [
+    {
+     "label": "Aufgaben",
+     "wert": "100 (50 Training / 50 Test)"
+    },
+    {
+     "label": "Modelle",
+     "wert": "7 Spitzenmodelle, 28 Läufe"
+    },
+    {
+     "label": "Mittlerer RSI-Zugewinn",
+     "wert": "+3,75 pp (95%-KI: +1,93 bis +5,80 pp)"
+    },
+    {
+     "label": "Angenommene Änderungen",
+     "wert": "32 von 140"
+    }
+   ],
+   "signal": "Selbstverbesserung von Agenten-Harnesses wirkt bei den meisten getesteten Modellen auf unbekannten Aufgaben, bleibt aber uneinheitlich und fragil.",
+   "link": "https://huggingface.co/papers/2612.41450",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "rsibench-konnen-ki-agenten-ihre-eigenen-harnesses-verbessern",
+   "hinzugefuegt": "2026-12-25T20:54:43Z"
+  },
+  {
+   "titel": "FlashCUA: Open-Source-Toolkit für schnelle Computer-Steuerung durch KI-Agenten",
+   "kurz": "Forschende der Carnegie Mellon University stellen FlashCUA vor, ein Open-Source-System, mit dem frei verfügbare Modelle einen Computer in Echtzeit steuern können. Laut Herstellerangaben ist es rund doppelt so schnell wie OpenAIs Skydive, bleibt aber bei der Erfolgsquote dahinter.",
+   "artikel": [
+    "FlashCUA ist ein Open-Source-System, das es ermöglicht, handelsübliche KI-Modelle ohne spezielles Training in Echtzeit einen Computer bedienen zu lassen. Entwickelt wurde es von Forschenden der Carnegie Mellon University, die das Werkzeug für sogenannte Vision-Language-Modelle vorstellen. Diese Modelle verarbeiten Bilder und Text gleichzeitig und können so Bildschirminhalte auswerten.",
+    "## Geschwindigkeit",
+    "Laut den Forschenden antwortet Qwen4-35B-A3B auf einer einzelnen B300-GPU in etwa 100 Millisekunden pro Schritt. Das sei ungefähr doppelt so schnell wie Skydive, der neue Computer-Use-Agent von OpenAI. Diese Angaben stammen von den Forschenden selbst und sind nicht unabhängig geprüft.",
+    "Um diese Geschwindigkeit zu erreichen, ersetzt FlashCUA lange XML- oder JSON-Befehle durch ein kompaktes Format. Außerdem werden nur die veränderten Teile eines Screenshots übertragen. Während die GPU den vorherigen Frame verarbeitet, wird bereits der nächste aufgenommen und hochgeladen.",
+    "## Erfolgsquote",
+    "Im Test OSWorld-50 erledigt Qwen4-35B-A3B auf einer Nvidia B300 75,8 Prozent der Aufgaben. Skydive im Standardmodus schafft 87,6 Prozent. Deepseek-V4.1-Flash erreicht laut Angaben denselben Wert wie Skydive, benötigt dafür aber vier B300-GPUs.",
+    "## Einschränkungen",
+    "Die Forschenden raten weiterhin von einem Einsatz in der Produktion ab, solange kein zusätzliches spezielles Training erfolgt. Ungewohnt hohe Geschwindigkeiten führen dazu, dass Modelle Verzögerungen des Betriebssystems für Fehler halten, Befehle wiederholen oder zu früh tippen. Außerdem erzeugen die Modelle oft lange Gedankenketten, statt sofort zu handeln. Der Betrieb sei zudem teuer.",
+    "Der Code ist auf GitHub unter der Apache-2.0-Lizenz verfügbar. Weitere Details stehen im Blog-Beitrag der Forschenden."
+   ],
+   "quellen": [
+    {
+     "titel": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+     "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer technisch versiert ist, kann den Open-Source-Code auf GitHub unter Apache-2.0-Lizenz ausprobieren.",
+    "Interessierte können im Blog-Beitrag der Forschenden die Details zur Umsetzung nachlesen."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-12-19",
+   "kennzahlen": [
+    {
+     "label": "Antwortzeit pro Schritt (Qwen4-35B-A3B, eine B300-GPU, Herstellerangabe der Forschenden)",
+     "wert": "ca. 100 ms"
+    },
+    {
+     "label": "OSWorld-50 Erfolgsquote Qwen4-35B-A3B (eine B300)",
+     "wert": "75,8 %"
+    },
+    {
+     "label": "OSWorld-50 Erfolgsquote Skydive (Standardmodus)",
+     "wert": "87,6 %"
+    }
+   ],
+   "signal": "Open-Source-Modelle können Computer in Echtzeit steuern, sind aber laut den Forschenden noch nicht produktionsreif und bei der Erfolgsquote hinter Skydive.",
+   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "linkLabel": "Artikel bei The Decoder lesen",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Antwortzeit pro Schritt (ms, Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Skydive",
+      "wert": 200,
+      "anzeige": "ca. 200 ms (abgeleitet: doppelt so langsam)"
+     },
+     {
+      "label": "FlashCUA Qwen4-35B-A3B",
+      "wert": 100,
+      "anzeige": "ca. 100 ms"
+     }
+    ]
+   },
+   "id": "flashcua-open-source-toolkit-fur-schnelle-computer-steuerung",
+   "hinzugefuegt": "2026-12-25T20:54:43Z"
+  },
   {
    "titel": "3DGameAgentBench: Coding-Agenten bauen 3D-Spiele unter wechselnden Anforderungen",
    "kurz": "Ein neues Benchmark prüft, ob Coding-Agenten browserbasierte 3D-Spiele auch dann korrekt weiterentwickeln, wenn Nutzer im Dialog Anforderungen ergänzen, ändern oder zurückziehen. Grundlage sind 65 Spiele und 529 Nutzeranfragen.",
@@ -27073,115 +27270,67 @@
     ]
    },
    "id": "moe-from-ssd"
-  },
-  {
-   "artikel": [
-    "openclaw ist ein persönlicher KI-Agent, der auf dem eigenen Rechner läuft und dort selbstständig Aufgaben ausführt. Mit rund 392.000 Sternen gehört er zu den größten Repos auf GitHub überhaupt.",
-    "## Warum so groß",
-    "Der Reiz liegt in der Kontrolle: Statt eines Cloud-Assistenten läuft der Agent lokal, mit Zugriff auf Dateien und Programme.",
-    "## Vorsicht",
-    "Genau das ist auch das Risiko. Ein Agent mit Zugriff auf das System sollte nur die Rechte bekommen, die er wirklich braucht."
-   ],
-   "datum": "2026-10-12T12:00:00Z",
-   "demo": "agent",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "Typ",
-     "wert": "lokaler Agent"
-    },
-    {
-     "label": "Läuft auf",
-     "wert": "eigenem Betriebssystem"
-    }
-   ],
-   "kurz": "Das meistbeachtete KI-Repo des Herbstes: ein Agent, der direkt auf dem eigenen Rechner Aufgaben erledigt.",
-   "link": "https://github.com/openclaw/openclaw",
-   "linkLabel": "Repo öffnen",
-   "machen": [
-    "Einen persönlichen Agenten lokal laufen lassen",
-    "Routineaufgaben am Rechner automatisieren (mit wenig Rechten!)"
-   ],
-   "quelle": "GitHub",
-   "quellen": [
-    {
-     "titel": "DEV: Trending Open Source AI, Oktober 2026",
-     "url": "https://dev.to/rosgluk/trending-open-source-ai-projects-on-github-october-2026-4d42"
-    }
-   ],
-   "signal": "ca. 392.000 ★",
-   "titel": "openclaw: persönlicher Agent mit fast 400.000 Sternen",
-   "vorschau": {
-    "szene": "terminal",
-    "tag": "Lokaler Agent",
-    "titel": "openclaw",
-    "zeilen": [
-     "> Räum meinen Download-Ordner auf",
-     "✓ 214 Dateien sortiert",
-     "✓ 12 Rechnungen nach /Finanzen",
-     "⚠ Frage: 3 Duplikate löschen?",
-     "● wartet auf deine Antwort"
-    ]
-   },
-   "id": "openclaw"
-  },
-  {
-   "artikel": [
-    "Perplexity hat am 15. Oktober 2026 SPACE veröffentlicht, die Sandbox-Plattform, in der sein Computer-Agent Code ausführt.",
-    "## Wie es funktioniert",
-    "Jede Aufgabe läuft in einer eigenen Firecracker-MicroVM, derselben Technik, die AWS Lambda nutzt. Eine neue Sandbox startet im Median in rund 60 Millisekunden. Laut Perplexity laufen davon täglich Millionen in Produktion.",
-    "## Warum das wichtig ist",
-    "Sobald KI-Agenten selbst Code ausführen, wird Sicherheit zum Kernthema: Ein Agent darf nicht aus seiner Umgebung ausbrechen. Dass ein großer Anbieter seine produktive Lösung offenlegt, ist für alle wertvoll, die eigene Agenten bauen."
-   ],
-   "datum": "2026-10-15T12:00:00Z",
-   "demo": "security",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "Sprache",
-     "wert": "Rust"
-    },
-    {
-     "label": "Isolation",
-     "wert": "Firecracker microVM"
-    },
-    {
-     "label": "Start",
-     "wert": "~60 ms Median"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "Apache 2.0"
-    }
-   ],
-   "kurz": "Perplexity veröffentlicht die Isolationsschicht, in der sein Agent Code ausführt: Rust plus Firecracker-MicroVMs.",
-   "link": "https://www.techzine.eu/news/devops/145046/perplexity-makes-space-open-source-a-sandbox-for-ai-agents/",
-   "linkLabel": "Bericht lesen",
-   "machen": [
-    "KI-Agenten sicher eigenen Code ausführen lassen",
-    "Die Architektur eines großen Anbieters übernehmen"
-   ],
-   "quelle": "GitHub",
-   "quellen": [
-    {
-     "titel": "Techzine",
-     "url": "https://www.techzine.eu/news/devops/145046/perplexity-makes-space-open-source-a-sandbox-for-ai-agents/"
-    },
-    {
-     "titel": "Unite.AI",
-     "url": "https://www.unite.ai/perplexity-open-sources-space-its-in-house-agent-sandbox-platform/"
-    }
-   ],
-   "signal": "Millionen Sandboxes/Tag",
-   "titel": "Perplexity SPACE: Agenten-Sandbox open source",
-   "vorschau": {
-    "szene": "sandbox",
-    "tag": "Sandboxes"
-   },
-   "id": "perplexity-space"
   }
  ],
  "projekte": [
+  {
+   "titel": "Interior AI: Open-Source-Werkzeug für KI-Raumgestaltung mit echten Produkten",
+   "kurz": "Das Open-Source-Projekt „Interior AI“ verwandelt ein Raumfoto in einen Designvorschlag und nennt dazu reale, kaufbare Produkte. Die Geometrie des Raums soll dabei erhalten bleiben.",
+   "artikel": [
+    "Das Projekt „Interior AI“ von PavelDemyanenko ist als Open-Source-Software auf GitHub veröffentlicht und steht unter der Lizenz AGPL-3.0. Es nimmt ein Foto einer Wohnung oder eines Zimmers, gestaltet den Raum im gewählten Stil neu, verschiebt Möbel und gibt eine Liste mit Produkten aus, inklusive Preisen und Links.",
+    "## Wie das System arbeitet",
+    "Der Kern ist ein sogenannter ReAct-Agent, also ein KI-Agent, der in Schritten denkt, ein Werkzeug aufruft und das Ergebnis beobachtet. Er läuft bis zu zehn Iterationen, sein Zustand wird in PostgreSQL gespeichert und kann später fortgesetzt werden. Die Raumanalyse läuft mehrfach; die Ergebnisse werden per Mehrheitsentscheid zusammengeführt, weil laut Projekt auch eine einzelne Analyse selbst bei temperature=0 schwankt. Rollen der Produkte und freie Bodenzonen legt laut Dokumentation Code fest, nicht das Modell.",
+    "## Produkte aus dem Katalog",
+    "Die Produktsuche erfolgt per Vektorsuche in pgvector mit HNSW-Index. Die Produktfotos werden dem Bildmodell als Referenz übergeben. Zwei Prüfungen folgen: Eine markiert, welche Produkte im Bild tatsächlich sichtbar sind, die andere, ob Möbel verschoben wurden. Laut Projekt blockieren beide Prüfungen nichts.",
+    "## Technik und Betrieb",
+    "Das Backend basiert auf Spring Boot 4 mit Java 25, der Android-Client auf Kotlin Multiplatform und Compose Multiplatform. LLM, Speicher und Warteschlange sind austauschbar. Ohne externe API-Schlüssel läuft das Projekt laut Readme im Mock-Modus mit Platzhalterbildern und per Docker Compose. Zahlungen und Push-Benachrichtigungen sind in der offenen Version deaktiviert.",
+    "Hinweis: Die Angaben stammen aus der Projektbeschreibung und dem Readme; eine unabhängige Prüfung der Ergebnisqualität lag nicht vor."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: PavelDemyanenko/nexile-interior-ai",
+     "url": "https://github.com/PavelDemyanenko/nexile-interior-ai"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Ein eigenes Zimmerfoto lokal mit Docker im Mock-Modus ausprobieren, ohne API-Schlüssel.",
+    "Den Code lesen, um zu sehen, wie Raumanalyse und Produktsuche zusammenspielen.",
+    "Mit einem eigenen LLM-Schlüssel (laut Readme z. B. OpenRouter) realistischere Ergebnisse testen."
+   ],
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "Raumfoto",
+     "ReAct-Agent",
+     "Produktsuche",
+     "Vorschau"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "PavelDemyanenko",
+   "branche": "Innenarchitektur / Interior Design",
+   "jahr": "",
+   "tools": [
+    "Spring Boot",
+    "Kotlin Multiplatform",
+    "Compose Multiplatform",
+    "LangGraph4j",
+    "Spring AI",
+    "PostgreSQL",
+    "pgvector"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "16 ★"
+    }
+   ],
+   "link": "https://github.com/PavelDemyanenko/nexile-interior-ai",
+   "linkLabel": "Zum Repository",
+   "id": "interior-ai-open-source-werkzeug-fur-ki-raumgestaltung-mit-e",
+   "hinzugefuegt": "2026-12-25T20:54:43Z"
+  },
   {
    "titel": "Claude Code: Wie Entwickler Boris Cherny seine Arbeit in die Cloud verlagert hat",
    "kurz": "Boris Cherny, Ersteller von Claude Code, erledigt laut eigener Aussage 95 Prozent seiner Arbeit in der Cloud und gibt Claude größere Aufgaben statt Schritt-für-Schritt-Anleitungen. Bei Anthropic übernimmt Claude inzwischen den Großteil der Code-Reviews.",
@@ -36098,7 +36247,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-25T15:46:30Z",
+  "letzterScan": "2026-12-25T20:54:43Z",
   "neueFunde": 4,
   "standAktualisiert": "2026-12-25T15:46:30Z"
  }
