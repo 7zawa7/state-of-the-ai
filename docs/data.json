@@ -1,6 +1,50 @@
 {
  "news": [
   {
+   "titel": "Gericht in den Niederlanden: Meta muss KI-Smart-Glasses sofort aus dem Verkauf nehmen",
+   "kurz": "Ein Amsterdamer Gericht hat Meta untersagt, seine KI-Brillen in den Niederlanden weiter zu verkaufen, und die Verarbeitung von Aufnahmen für KI-Training verboten. Meta kündigte an, gegen die Urteile Berufung einzulegen.",
+   "artikel": [
+    "Ein Gericht in Amsterdam hat Meta angewiesen, den Verkauf seiner KI-Smart-Glasses in den Niederlanden sofort zu stoppen. Zudem darf das Unternehmen Aufnahmen von Menschen, die in den Niederlanden leben, nicht mehr verarbeiten oder zum Training seiner KI nutzen. Ab dem 18. Januar 2027 drohen Strafen von 100.000 Euro pro Tag, insgesamt höchstens 10 Millionen Euro.",
+    "Die Klagen stammen von den Stiftungen Offlimits und Firewall sowie von der Verbraucherorganisation Consumentenbond. Gegen den Brillenhersteller Luxottica wiesen die Stiftungen ihre Forderungen ab. Die Richter begründeten das Urteil unter anderem mit dem unauffälligen Design der Brillen und mit einem LED-Aufnahmeanzeiger, der Probleme bereitet. Dadurch lasse sich leichter heimlich filmen. Medienberichten zufolge kursierten heimlich gemachte Aufnahmen von hunderten Frauen in einer Telegram-Gruppe mit 32.000 Mitgliedern.",
+    "## Verstoß gegen die DSGVO",
+    "Nach Ansicht des Gerichts verletzt Meta außerdem die Datenschutz-Grundverordnung (DSGVO) der EU. Das Unternehmen habe nicht erklärt, wie es personenbezogene Daten verarbeitet, und keine Rechtsgrundlage dafür benannt. Beim KI-Assistenten reiche es nicht aus, nur die Pixel mit Gesichtern zu entfernen, um die Daten zu anonymisieren. Das Gericht verwies dabei auf die Kontrolle, die Meta über Produktdesign und Voreinstellungen habe.",
+    "Die Stiftungen hatten zusätzlich Einschränkungen für bereits verkaufte Brillen und ein Verbot angeblicher Datenübertragungen nach Kenia verlangt. Beide Anträge wies das Gericht ab.",
+    "## Metas Reaktion",
+    "Laut The Wall Street Journal plant Meta, in Berufung zu gehen. Ein Sprecher erklärte, das Unternehmen sei mit den Urteilen grundsätzlich nicht einverstanden. Die Brillen böten Schutzmechanismen, die über die von Smartphones hinausgingen, und man halte die DSGVO ein. Herstellerangabe: Diese Darstellung stammt von Meta selbst und ist nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "The Decoder: Dutch court orders Meta to stop selling its AI smart glasses immediately",
+     "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer Smart-Glasses nutzt oder kauft, sollte die Datenschutzeinstellungen und den Umgang mit Aufnahmen Dritter kritisch prüfen.",
+    "Betroffene können sich bei Datenschutzfragen an Verbraucherorganisationen wenden, wie es hier die Consumentenbond tat."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Mögliche Strafen (Obergrenze)",
+    "balken": [
+     {
+      "label": "Strafe pro Tag",
+      "wert": 100000,
+      "anzeige": "100.000 €"
+     },
+     {
+      "label": "Maximale Gesamtstrafe",
+      "wert": 10000000,
+      "anzeige": "10 Mio. €"
+     }
+    ]
+   },
+   "bereich": "Recht",
+   "datum": "2026-01-18",
+   "id": "gericht-in-den-niederlanden-meta-muss-ki-smart-glasses-sofor",
+   "hinzugefuegt": "2026-12-26T01:01:21Z"
+  },
+  {
    "titel": "Cloudflare streicht Zusage, keine LLMs mit Kundendaten zu trainieren",
    "kurz": "Cloudflares Responsible-AI-Seite enthält seit Mitte Dezember nicht mehr den Satz, dass Kundendaten nicht zum Training von LLMs genutzt werden. Die Diskussion im Hacker News dreht sich vor allem darum, ob das Unternehmen inzwischen eigene Modelle trainiert.",
    "artikel": [
@@ -7007,6 +7051,76 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Nvidia open-sourct „nano-code2video“: Code wird zu bearbeitbaren 3D-Szenen",
+   "kurz": "Nvidias Team Nanolize hat einen Agenten veröffentlicht, der aus Code bearbeitbare 3D-Szenen in Blender erzeugt. Ein neuer „nano-skill“ soll die dabei anfallenden KI-Kosten deutlich senken.",
+   "artikel": [
+    "Nvidia hat den Agenten „nano-code2video“ als Open Source veröffentlicht. Er erzeugt aus Code Videos bzw. 3D-Szenen, die sich nachträglich bearbeiten lassen. Die Szenen entstehen in Blender, einem freien 3D-Programm.",
+    "Als Demo dient eine Rallye-Szene: Die Agenten bauten ein Auto bis hin zum Chassis, simulierten Reifenphysik und zeigten sogar, wie Schmutzwasser von der Windschutzscheibe gewischt wird. Laut Entwicklerteam von Yukang Chen steht das Ergebnis auf einem Niveau mit einer Rallye-Szene, die OpenAI bei der Vorstellung des bislang unveröffentlichten Modells GPT-Ada gezeigt hat.",
+    "Als zugrunde liegendes Modell nennt das Team das öffentlich verfügbare Modell GPT-6.3 Astra. Die Produktion der Demo war aufwendig: 515 Agenten liefen 33 Stunden lang. Zusammen verbrauchten sie laut Team 6,28 Milliarden Tokens, was Kosten von 4.518,60 US-Dollar entsprach.",
+    "## Neuer Ansatz gegen die Kosten",
+    "Ein neuer „nano-skill“ soll genau hier ansetzen. Er wirkt bereits ab der ersten Codezeile, indem Agenten den Code von Anfang an möglichst schlank schreiben, statt ihn nachträglich zu kürzen. Laut Chen senkt der Skill mit GPT-6.3 Astra die Token-Kosten um 69 Prozent, die tatsächlichen Ausgaben um 53 Prozent und die Codemenge um 51 Prozent, ohne die Videoqualität zu verschlechtern. Dabei handelt es sich um Angaben des Entwicklerteams, die unabhängig nicht geprüft wurden.",
+    "## Hintergrund",
+    "Der Agent stammt aus Nanolize, einem Nvidia-Framework, das KI-Agenten einsetzt, um aufgeblähten Code zu überarbeiten und so Tokens zu sparen. Sowohl der Skill als auch der Code sind laut Artikel auf GitHub frei verfügbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes (The Decoder)",
+     "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Wer Blender nutzt, kann die aus Code erzeugten 3D-Szenen als Ausgangspunkt für eigene Änderungen verwenden.",
+    "Wer mit Agenten experimentiert, kann den freigegebenen Code und den nano-skill auf GitHub ansehen und testen.",
+    "Wer Kosten im Blick hat, kann sich ansehen, wie der Skill Tokens und Codemenge reduziert."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-12-20",
+   "kennzahlen": [
+    {
+     "label": "Agenten",
+     "wert": "515"
+    },
+    {
+     "label": "Laufzeit",
+     "wert": "33 Stunden"
+    },
+    {
+     "label": "Tokens",
+     "wert": "6,28 Mrd."
+    },
+    {
+     "label": "Kosten",
+     "wert": "4.518,60 US-Dollar (Herstellerangabe)"
+    },
+    {
+     "label": "Token-Kosten mit nano-skill",
+     "wert": "-69 % (Herstellerangabe)"
+    }
+   ],
+   "signal": "Nvidia zeigt, dass Code-zu-3D-Agenten bearbeitbare Ergebnisse liefern können; die Kosten bleiben der zentrale Engpass, den der nano-skill angehen soll.",
+   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Token-Kosten der Demo (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Ohne nano-skill",
+      "wert": 100,
+      "anzeige": "100 %"
+     },
+     {
+      "label": "Mit nano-skill",
+      "wert": 31,
+      "anzeige": "-69 %"
+     }
+    ]
+   },
+   "id": "nvidia-open-sourct-nano-code2video-code-wird-zu-bearbeitbare",
+   "hinzugefuegt": "2026-12-26T01:01:21Z"
+  },
   {
    "titel": "RSIBench: Können KI-Agenten ihre eigenen Harnesses verbessern?",
    "kurz": "Ein neuer Benchmark prüft, ob KI-Agenten die Steuerungsumgebung (Harness) um ihr eigenes Sprachmodell selbst verbessern können und ob diese Verbesserungen auch bei unbekannten Aufgaben greifen. Im Schnitt zeigen alle sieben getesteten Spitzenmodelle eine messbare Verbesserung auf Testaufgaben.",
@@ -27213,66 +27327,81 @@
     "titel": "25B von 560B aktiv · 512 Experten"
    },
    "id": "ling-3-1-flash"
-  },
-  {
-   "artikel": [
-    "Das Paper The Other Half of the Memory Wall greift ein Kernproblem lokaler KI an: Große Mixture-of-Experts-Modelle passen nicht in den Grafikspeicher normaler Rechner.",
-    "## Die Idee",
-    "Ein trainierter Vorhersager schätzt vorab, welche Experten das Modell für die nächsten Tokens brauchen wird. Diese werden rechtzeitig von der SSD nachgeladen. Kleine Recovery-Adapter gleichen Qualitätsverluste aus, wenn die Vorhersage danebenliegt.",
-    "## Warum das zählt",
-    "Zusammen mit Projekten wie antirez/ds4 zeigt sich ein Trend: Modelle nahe der Spitzenklasse wandern auf private Rechner. Das Paper stand in den Trending Papers auf Hugging Face."
-   ],
-   "datum": "2026-09-25T12:00:00Z",
-   "demo": "paper",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "arXiv",
-     "wert": "2609.18063"
-    },
-    {
-     "label": "Ansatz",
-     "wert": "Routing-Vorhersage"
-    },
-    {
-     "label": "Ziel",
-     "wert": "Consumer-Hardware"
-    }
-   ],
-   "kurz": "Forschende sagen voraus, welche Experten gleich gebraucht werden, und laden sie rechtzeitig von der SSD. Große Modelle auf normaler Hardware.",
-   "link": "https://arxiv.org/abs/2609.18063",
-   "linkLabel": "Paper lesen",
-   "machen": [
-    "Große Modelle auf normaler Hardware betreiben",
-    "Verstehen, wohin lokale KI sich entwickelt"
-   ],
-   "quelle": "arXiv",
-   "quellen": [
-    {
-     "titel": "arXiv 2609.18063",
-     "url": "https://arxiv.org/abs/2609.18063"
-    },
-    {
-     "titel": "Hugging Face Trending Papers",
-     "url": "https://huggingface.co/papers/trending"
-    }
-   ],
-   "signal": "HF Trending Papers",
-   "titel": "Paper: 35B-MoE-Modelle direkt von der SSD betreiben",
-   "vorschau": {
-    "szene": "netz",
-    "tag": "Experten von der SSD",
-    "zeilen": [
-     "SSD",
-     "Vorhersage",
-     "GPU",
-     "Antwort"
-    ]
-   },
-   "id": "moe-from-ssd"
   }
  ],
  "projekte": [
+  {
+   "titel": "Meloryn: Ein Jump-'n'-Run, das ein neuronales Netz Bild für Bild träumt",
+   "kurz": "Meloryn ist ein eigenständiges 2D-Pixel-Plattformspiel, dessen Frames von einem 180-Millionen-Parameter-Weltmodell erzeugt werden. Das Projekt umfasst Spiel, Trainingsrezept, Auswertung und eine spielbare Browser-Demo.",
+   "artikel": [
+    "Meloryn ist ein eigenständiges 2D-Plattformspiel mit der Heldin Lumi, acht Welten und einem Endboss. Dazu gibt es ein Weltmodell, also ein neuronales Netz, das einen Spielverlauf vorhersagt: Es bekommt die letzten 31 Bilder und den gedrückten Knopf und erzeugt daraus das nächste Bild. Lässt man es in einer Schleife laufen, wird ein ganzes Level im Netz gespielt, ganz ohne laufende Spiel-Engine.",
+    "## Technik",
+    "Das Modell ist ein Diffusions-Transformer mit 180 Millionen Parametern. Ein sogenannter Tokenizer mit 1,7 Millionen Parametern hält die Pixelkunst exakt, indem er jeden Pixel auf eine der 252 Palettenfarben des Spiels abbildet. Trainiert wurde auf 95 Millionen Bildern, die während des Trainings direkt vom Spiel erzeugt wurden, ohne gespeicherten Datensatz.",
+    "## Ergebnisse",
+    "Laut den Angaben des Projekts stimmen acht Bilder im Voraus 99,0 Prozent der Pixel, bei Lumi liegt die Trefferquote einen Schritt voraus bei 99,6 Prozent. Die Auswertung bezieht sich auf feste Testclips aus allen acht Welten. Diese Werte sind Herstellerangaben des Autors und nicht unabhängig geprüft. Auf einer RTX 3050 läuft das Modell laut Angabe mit etwa 10 Bildern pro Sekunde.",
+    "## Training",
+    "Das Training dauerte laut Projektangabe etwa 38 H100-äquivalente Stunden auf Cloud-GPUs, was rund 110 US-Dollar gekostet haben soll. Ein Skript fährt die gesamte Pipeline auf einer einzelnen RunPod-H100 durch. Auch dies ist eine Angabe des Projekts.",
+    "## Einordnung",
+    "Das Repository ist mit 10 Sternen auf GitHub noch klein. Spiel, Trainingsrezept und Browser-Demo sind öffentlich verfügbar; die Lizenz steht im Repository."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: whoashish115/meloryn-world",
+     "url": "https://github.com/whoashish115/meloryn-world"
+    }
+   ],
+   "demo": "game",
+   "machen": [
+    "Im Browser eine spielbare Demo starten, in der jedes Bild vom Modell erzeugt wird.",
+    "Das Spiel selbst ausprobieren oder das Trainingsrezept als Vorlage für eigene Weltmodelle studieren.",
+    "Die Auswertungsskripte nutzen, um eigene Pixelkunst-Spiele mit einem ähnlichen Ansatz zu prüfen."
+   ],
+   "ausprobieren": {
+    "prompt": "python play\\play_wm.py -- repo whoashish115 / Meloryn - S - 180M",
+    "tool": "Meloryn (GitHub)",
+    "url": "https://github.com/whoashish115/meloryn-world"
+   },
+   "vorschau": {
+    "szene": "runner",
+    "titel": "Meloryn"
+   },
+   "tag": "Weltmodell-Spiel",
+   "macher": "whoashish115",
+   "branche": "Spiele / KI-Forschung",
+   "jahr": 2026,
+   "tools": [
+    "Diffusions-Transformer",
+    "Rectified Flow",
+    "PyTorch",
+    "RunPod"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "180 Mio."
+    },
+    {
+     "label": "Trainingsbilder",
+     "wert": "95 Mio."
+    },
+    {
+     "label": "Pixel richtig (8 Bilder voraus)",
+     "wert": "99,0 %"
+    },
+    {
+     "label": "Geschwindigkeit",
+     "wert": "ca. 10 Bilder/s auf RTX 3050"
+    },
+    {
+     "label": "GitHub-Sterne",
+     "wert": "10"
+    }
+   ],
+   "link": "https://github.com/whoashish115/meloryn-world",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "meloryn-ein-jump-n-run-das-ein-neuronales-netz-bild-fur-bild",
+   "hinzugefuegt": "2026-12-26T01:01:21Z"
+  },
   {
    "titel": "Interior AI: Open-Source-Werkzeug für KI-Raumgestaltung mit echten Produkten",
    "kurz": "Das Open-Source-Projekt „Interior AI“ verwandelt ein Raumfoto in einen Designvorschlag und nennt dazu reale, kaufbare Produkte. Die Geometrie des Raums soll dabei erhalten bleiben.",
@@ -36247,8 +36376,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-25T20:54:43Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-26T01:01:21Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-25T15:46:30Z"
  }
 }
