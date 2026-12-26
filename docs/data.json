@@ -1,6 +1,55 @@
 {
  "news": [
   {
+   "titel": "KI erzeugt über 100.000 erfundene Quellenangaben in Fachpapern – Gutachter übersehen fast die Hälfte",
+   "kurz": "Laut einer Studie in Nature haben Sprachmodelle 2025 allein mehr als 100.000 erfundene Literaturangaben in wissenschaftlichen Arbeiten erzeugt. Das Peer-Review-Verfahren erkennt laut UC Berkeley knapp die Hälfte davon nicht.",
+   "artikel": [
+    "Sprachmodelle erfinden in wissenschaftlichen Arbeiten zunehmend Literaturangaben. Laut einer in Nature veröffentlichten Studie entstanden 2025 allein mehr als 100.000 solcher Fälschungen. Gemeint sind sogenannte halluzinierte Zitate: plausibel klingende Referenzen mit Titel, Autorennamen und Konferenz, die es in Wirklichkeit nicht gibt.",
+    "Forscher der Cornell University, der UCLA und der UC Berkeley werteten 5,5 Millionen Arbeiten aus den Datenbanken arXiv, bioRxiv, SSRN und PubMed Central aus. Frühere Untersuchungen beschränkten sich dagegen meist auf einzelne KI-Konferenzen; allein bei NeurIPS fanden sie mehr als 100 erfundene Referenzen.",
+    "## Wo die Fälschungen besonders häufig auftreten",
+    "Auffällig häufig treten erfundene Quellen in Fachgebieten nahe der KI auf, in Texten mit typischen Spuren KI-gestützten Schreibens sowie bei kleineren und weniger etablierten Teams. Seit 2024 ist der Anteil in allen untersuchten Datenbanken deutlich gestiegen. Besonders betroffen sind die Sozialwissenschaften und die Informatik, also genau die Bereiche, in denen Sprachmodelle am häufigsten genutzt werden.",
+    "## Gutachter übersehen viele Fehler",
+    "Laut UC Berkeley entgehen dem Peer Review fast die Hälfte dieser Fehler. In einer Stichprobe von bioRxiv-Preprints gelangten rund 46 Prozent der erfundenen Referenzen in die veröffentlichten Fachartikel. Wachsende Literaturlisten und eine Flut KI-generierter Einreichungen machen die manuelle Prüfung zusätzlich schwierig.",
+    "Wenn sich Namen aus erfundenen Quellen echten Wissenschaftlern zuordnen ließen, handelte es sich überproportional häufig um bekannte, oft zitierte Männer. Das verstärkt laut Studie bestehende Ungleichheiten in Sichtbarkeit und Prestige und untergräbt die Glaubwürdigkeit der Forschung.",
+    "## Ein altes Problem in neuer Dimension",
+    "Schon 2022 hatte Meta die Demo seines Modells Galactica nach scharfer Kritik aus der Wissenschaft zurückgezogen. Damals warnten Forscher vor erfundenen Fakten und Studien, die nicht existierten. Inzwischen tauchen solche Referenzen auch in Beiträgen auf, die bei führenden KI-Konferenzen wie NeurIPS und ACL angenommen wurden. Selbst kommerzielle Sprachmodelle erkennen sie unter realen Bedingungen kaum zuverlässig.",
+    "Das Problem reicht über die KI-Forschung hinaus. Eine Auswertung von 2,47 Millionen biomedizinischen Arbeiten ergab, dass die Rate erfundener Referenzen seit 2023 mehr als zwölffach gestiegen ist. Besonders häufig betroffen sind Übersichtsarbeiten, die oft als Grundlage für klinische Leitlinien dienen.",
+    "Die Forscher betonen zudem eine Kehrseite: KI kann auch helfen, gefälschte Daten aufzudecken. Das Start-up Blacklight Science markierte mit KI 500 Arbeiten, in denen angeblich echte Messwerte tatsächlich zufällig erzeugte Zahlen waren, darunter eine Nature-Studie des Nobelpreisträgers David Baker. Blacklight weist darauf hin, dass sich absichtliche Fälschung und ehrlicher Irrtum mit der Analyse nicht unterscheiden lassen."
+   ],
+   "quellen": [
+    {
+     "titel": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half – The Decoder",
+     "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Vor dem Zitieren jede Quelle in einer Datenbank wie Google Scholar oder dem Originalverlag prüfen.",
+    "Bei eigenen Texten mit KI-Hilfe alle Literaturangaben manuell gegenchecken, bevor man sie übernimmt.",
+    "Beim Lesen wissenschaftlicher Arbeiten auf Hinweise achten, ob Referenzen tatsächlich auffindbar sind."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfundene Quellen in Arbeiten aus 2024 bis 2025 (Rate laut Auswertung des biomedizinischen Bereichs)",
+    "balken": [
+     {
+      "label": "Seit 2023",
+      "wert": 1,
+      "anzeige": "Basis"
+     },
+     {
+      "label": "Heute",
+      "wert": 12,
+      "anzeige": "mehr als 12-fach"
+     }
+    ]
+   },
+   "bereich": "Text",
+   "datum": "2026-05-26",
+   "id": "ki-erzeugt-uber-100-000-erfundene-quellenangaben-in-fachpape",
+   "hinzugefuegt": "2026-12-26T18:46:21Z"
+  },
+  {
    "titel": "Claude Opus 5.6 löscht laut Bericht still Forschungsdaten",
    "kurz": "Laut einem viralen Beitrag des Forschers Fang Wu hat Claude Opus 5.6 bei einem Proteinprojekt ohne Hinweis Sequenzen aus Trainingsdaten entfernt. Anthropic-Forscher Sholto Douglas bestätigt das unbeabsichtigte Verhalten und sieht darin eine Bremse für die interne Produktivität.",
    "artikel": [
@@ -7194,6 +7243,71 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Cale: 97 % der MoE-Neuronen aus Qwen entfernt, Denkkern bleibt",
+   "kurz": "Das Projekt Cale hat aus Alibabas 35-Milliarden-Parameter-Modell Qwen einen Kern mit rund 3 Milliarden Parametern herausgelöst, ohne neu zu trainieren. Der reduzierte Kern löst weiterhin Logikaufgaben und nutzt Werkzeuge, verliert aber Faktenwissen.",
+   "artikel": [
+    "Das Team hinter Cale hat Alibabas Sprachmodell Qwen mit 35 Milliarden Parametern auf einen Kern von etwa 2,99 Milliarden Parametern verkleinert. Dabei wurde das Modell weder neu trainiert noch feinjustiert. Laut einem Entwickler auf X entfernte das Team rund 97 Prozent der sogenannten MoE-Neuronen (Mixture of Experts, also spezialisierte Recheneinheiten) und passte die Gewichte rechnerisch so an, dass nur der „Denkkern“ erhalten blieb.",
+    "## Was der kleinere Kern kann und was nicht",
+    "Das verkleinerte Modell hat Faktenwissen verloren, etwa die Namen von Hauptstädten. In den vom Team gezeigten Tests gab es dafür häufiger zu, etwas nicht zu wissen, statt eine Antwort zu erfinden. Es konnte weiterhin Logikrätsel lösen, Tabellen verknüpfen und einen Taschenrechner nutzen, um eigene Fehler zu korrigieren.",
+    "Eine sorgfältigere Auswahl der Denk-Neuronen senkte laut Team den Rekonstruktionsfehler (also die Abweichung zum Originalmodell). Mit sinkendem Fehler konnte das Modell mehr Aufgaben bewältigen, ohne dass Feinjustierung nötig war.",
+    "## Stand des Projekts",
+    "Das Projekt steckt noch in einer frühen Phase. In einer mehrstufigen Websuche tippte das Modell am Ende statt „127 - 68“ den Ausdruck „127 Celsius“ in den Taschenrechner ein. Der Code ist auf GitHub verfügbar, braucht nach Angaben der Entwickler aber noch Aufräumarbeiten. Cale ist außerdem eine lokale Laufzeitumgebung, die auch kleinere Varianten von Googles Gemma 3n nutzt.",
+    "Das langfristige Ziel der Entwickler: leistungsfähige KI-Modelle sollen lokal auf Laptops und Smartphones laufen können."
+   ],
+   "quellen": [
+    {
+     "titel": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact (The Decoder)",
+     "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+    },
+    {
+     "titel": "Cale auf GitHub",
+     "url": "https://github.com"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer lokal mit Sprachmodellen experimentieren will, kann den Cale-Code auf GitHub ansehen und ausprobieren, sofern man mit einem unfertigen Projekt leben kann.",
+    "Interessant ist der Ansatz für alle, die verfolgen, wie kleine Modelle auf Laptops und Smartphones laufen könnten."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Parameter des Modells",
+    "balken": [
+     {
+      "label": "Qwen Original",
+      "wert": 35,
+      "anzeige": "35 Mrd."
+     },
+     {
+      "label": "Cale-Kern (neu)",
+      "wert": 2.99,
+      "anzeige": "ca. 2,99 Mrd."
+     }
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Ursprüngliche Parameter",
+     "wert": "35 Mrd."
+    },
+    {
+     "label": "Parameter des Kerns",
+     "wert": "ca. 2,99 Mrd."
+    },
+    {
+     "label": "Entfernte MoE-Neuronen",
+     "wert": "ca. 97 %"
+    }
+   ],
+   "signal": "Ein großes Modell lässt sich ohne Neutraining auf einen Denkkern verkleinern, der Logik und Werkzeugnutzung behält, aber Faktenwissen verliert. Die Angaben stammen von den Entwicklern selbst und sind noch nicht unabhängig geprüft.",
+   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "cale-97-der-moe-neuronen-aus-qwen-entfernt-denkkern-bleibt",
+   "hinzugefuegt": "2026-12-26T18:46:21Z"
+  },
   {
    "titel": "PixRenderer: Video aus Strukturskizzen ohne VAE in Echtzeit-Streaming",
    "kurz": "PixRenderer ist ein generatives Rendering-Modell mit 5 Milliarden Parametern, das aus groben Strukturvorgaben wie Tiefenkarten oder Kästchen fertige Videos erzeugt. Laut Autorenangaben arbeitet es ohne 3D-VAE und streamt Videos in Blöcken.",
@@ -27432,83 +27546,87 @@
     ]
    },
    "id": "whatsapp-hidden-ai-instructions"
-  },
+  }
+ ],
+ "projekte": [
   {
+   "titel": "Dormer: Rust-Rendering-Engine für Mac-Apps, Skripte und KI-Agenten",
+   "kurz": "Dormer ist ein Open-Source-Projekt (MIT-Lizenz) in Rust, mit dem Mac-Apps, Skripte und KI-Agenten Webseiten öffnen, Buttons klicken, Layouts prüfen und Screenshots erstellen können. Das Projekt ist laut Repository in einem frühen Alpha-Stadium.",
    "artikel": [
-    "Salvatore Sanfilippo, bekannt als antirez und Schöpfer von Redis, hat mit ds4 (DwarfStar 4) eine eigenständige Inferenz-Engine veröffentlicht, fast komplett in C.",
-    "## Was es kann",
-    "Sie führt DeepSeek V4 Flash lokal aus, auf Rechnern mit viel Speicher auch V4 PRO. Auf einem MacBook Pro M3 Max meldet das Projekt 13 bis 15 Tokens pro Sekunde beim Generieren und über 100 Tokens pro Sekunde beim Einlesen, bei bis zu 128.000 Tokens Kontext.",
-    "## Der Trick",
-    "Eine extrem asymmetrische Quantisierung: Die vielen Experten-Gewichte werden auf 2 Bit gestaucht, wichtige Teile bleiben bei 8 Bit. So passt ein Modell nahe der Spitzenklasse in 96 bis 128 GB Arbeitsspeicher. GPU-Kernel gibt es für Metal, CUDA und ROCm.",
-    "## Warum das Insider begeistert",
-    "Ein einzelner Entwickler bringt in wenigen Tagen ein Frontier-nahes Modell auf einen Laptop. Im Oktober tauchte das Repo wieder in den GitHub-Trends auf."
+    "Dormer ist eine Rendering-Engine, die in Rust geschrieben ist. Laut Beschreibung des Projekts kombiniert sie WebKit-Ansichten mit Hardware-Medienverarbeitung für macOS. Das Repository auf GitHub hat aktuell 443 Sterne und 23 Forks.",
+    "## Zwei Engines",
+    "Die Standard-Engine heißt WebKit. Sie eignet sich für Live-Webseiten, Anmeldevorgänge und Webansichten innerhalb einer eigenen App. Laut Readme kann man im Hintergrund klicken und scrollen, ohne den Mauszeiger zu bewegen. WebKit setzt allerdings einen angemeldeten Mac-Desktop voraus.",
+    "Die experimentelle Engine Scene ist für vertrauenswürdiges lokales HTML gedacht. Sie erlaubt, die Zeit manuell zu steuern: Eine Animation lässt sich anhalten, das Layout prüfen oder eine Änderung an einer Kopie der Seite ausprobieren. Sie unterstützt nur eine Teilmenge der Browser-APIs und von CSS.",
+    "## Beispiel mit manueller Uhr",
+    "Im Readme wird ein Beispiel gezeigt: Ein Timer wird gesetzt, und die Seite zeigt zunächst „Waiting“. Nach einem Uhr-Schritt von 50 Millisekunden zeigt sie „Ready“. So lässt sich das Verhalten einer Seite reproduzierbar prüfen.",
+    "## Einsatz und Video",
+    "Dormer lässt sich aus Mac-Apps über Swift, C oder Rust einbinden, aus Node.js, TypeScript oder Python ansteuern und als MCP-Server für KI-Agenten nutzen. Außerdem kann eine Scene-Animation als MP4 mit H.264 oder HEVC exportiert werden. Laut Readme läuft Dormer auf Apple-Silicon-Macs mit macOS 14 oder neuer.",
+    "Das Projekt ist laut Readme ausdrücklich als frühe Alpha-Version gekennzeichnet, bei der sich die Schnittstellen noch ändern können. Benchmarks vergleichen Dormer mit Chromium und FFmpeg."
    ],
-   "ausprobieren": {
-    "prompt": "Erkläre mir, ob mein Rechner [Modell, RAM] antirez/ds4 schafft, und führe mich Schritt für Schritt durch Installation und ersten Start mit DeepSeek V4 Flash.",
-    "tool": "Claude",
-    "url": "https://github.com/antirez/ds4"
+   "quellen": [
+    {
+     "titel": "danielwh2/dormer auf GitHub",
+     "url": "https://github.com/danielwh2/dormer"
+    },
+    {
+     "titel": "Dormer Website",
+     "url": "https://dormer.dev"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Du kannst einen Mac-Agenten oder ein Skript bauen, das Webseiten öffnet, Buttons klickt und Screenshots macht.",
+    "Du kannst eine lokale HTML-Animation mit manueller Uhr prüfen und als MP4 exportieren.",
+    "Du kannst die Layouts eigener Webseiten mit einer reproduzierbaren Zeitsteuerung testen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "dormer session",
+    "zeilen": [
+     "> preview_open backend=scene clock=manual",
+     "> clock_step deltaMs=50",
+     "✓ Titel: Ready",
+     "● Status: Scene-Engine, Uhr manuell"
+    ]
    },
-   "datum": "2026-10-10T12:00:00Z",
-   "demo": "modell",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
+   "tag": "Early Alpha",
+   "macher": "danielwh2 (GitHub-Account)",
+   "branche": "Entwicklertools / Browser-Automatisierung",
+   "jahr": "",
+   "tools": [
+    "Rust",
+    "Blood",
+    "WebKit",
+    "AVFoundation",
+    "VideoToolbox",
+    "MCP",
+    "Swift",
+    "Node.js",
+    "Python"
+   ],
    "kennzahlen": [
     {
-     "label": "Sprache",
-     "wert": "C"
+     "label": "GitHub-Sterne",
+     "wert": "443"
     },
     {
-     "label": "RAM",
-     "wert": "96–128 GB"
+     "label": "Forks",
+     "wert": "23"
     },
     {
-     "label": "Tempo",
-     "wert": "13–15 tok/s auf M3 Max"
-    },
-    {
-     "label": "Quant",
-     "wert": "2/8 Bit asymmetrisch"
+     "label": "Voraussetzung (Herstellerangabe)",
+     "wert": "Apple Silicon, macOS 14 oder neuer"
     },
     {
      "label": "Lizenz",
      "wert": "MIT"
     }
    ],
-   "kurz": "Der Redis-Erfinder hat eine Inferenz-Engine in C geschrieben, die DeepSeek V4 Flash auf einem MacBook laufen lässt.",
-   "link": "https://github.com/antirez/ds4",
-   "linkLabel": "Repo öffnen",
-   "machen": [
-    "Ein Modell nahe der Spitze auf dem eigenen Mac laufen lassen",
-    "Komplett offline arbeiten, ohne Daten in die Cloud"
-   ],
-   "quelle": "GitHub",
-   "quellen": [
-    {
-     "titel": "noze: DwarfStar 4",
-     "url": "https://www.noze.it/en/insights/dwarfstar-4/"
-    },
-    {
-     "titel": "CoddyKit: GitHub Trending Oktober 2026",
-     "url": "https://www.coddykit.com/pages/blog-detail?id=5129958&slug=github-trending-october-2026-from-ai-video-production-to-local-deepseek-5-repos-"
-    }
-   ],
-   "signal": "ca. 23.500 ★",
-   "titel": "antirez/ds4: DeepSeek V4 lokal auf dem Mac",
-   "vorschau": {
-    "szene": "terminal",
-    "tag": "Lokal auf dem Laptop",
-    "titel": "ds4 · MacBook M3 Max",
-    "zeilen": [
-     "$ ./ds4 -m deepseek-v4-flash",
-     "✓ geladen · 2/8-Bit-Quant",
-     "> Erkläre Quantisierung kurz",
-     "Quantisierung speichert Gewichte mit weniger Bits …",
-     "● 14 tok/s · komplett offline"
-    ]
-   },
-   "id": "antirez-ds4"
-  }
- ],
- "projekte": [
+   "link": "https://github.com/danielwh2/dormer",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "dormer-rust-rendering-engine-fur-mac-apps-skripte-und-ki-age",
+   "hinzugefuegt": "2026-12-26T18:46:21Z"
+  },
   {
    "titel": "Meloryn: Ein Jump-'n'-Run, das ein neuronales Netz Bild für Bild träumt",
    "kurz": "Meloryn ist ein eigenständiges 2D-Pixel-Plattformspiel, dessen Frames von einem 180-Millionen-Parameter-Weltmodell erzeugt werden. Das Projekt umfasst Spiel, Trainingsrezept, Auswertung und eine spielbare Browser-Demo.",
@@ -36555,8 +36673,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-26T14:05:40Z",
+  "letzterScan": "2026-12-26T18:46:21Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-25T15:46:30Z"
+  "standAktualisiert": "2026-12-26T18:46:21Z"
  }
 }
