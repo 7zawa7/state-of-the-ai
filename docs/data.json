@@ -7052,6 +7052,218 @@
  ],
  "radar": [
   {
+   "titel": "PixRenderer: Video aus Strukturskizzen ohne VAE in Echtzeit-Streaming",
+   "kurz": "PixRenderer ist ein generatives Rendering-Modell mit 5 Milliarden Parametern, das aus groben Strukturvorgaben wie Tiefenkarten oder Kästchen fertige Videos erzeugt. Laut Autorenangaben arbeitet es ohne 3D-VAE und streamt Videos in Blöcken.",
+   "artikel": [
+    "PixRenderer wandelt die grobe Ausgabe einer Spiele-Engine oder eines Simulators in fotorealistisches Video um. Die Autoren beschreiben es als Modell, das Strukturen in Pixel übersetzt, während die Struktur noch eintrifft. Als Eingaben nennen sie graue Kästchen, semantische Karten, Tiefenkarten, Zeichnungen, Punktwolken, Skelette und Körpergitter.",
+    "Das Besondere ist der Verzicht auf einen sogenannten 3D-VAE. Ein VAE ist ein Kompressionsmodul, das Bilder in einen kleineren latenten Raum überführt und zurück. Laut den Autoren verlangsamt ein solches Modul die Eingabe, färbt die Ausgabe mit den Farben der Referenz ein und braucht zum Dekodieren eines Blocks länger, als das Entrauschen in wenigen Schritten zur Erzeugung braucht. Die Herstellerangaben nennen für das Modell ohne VAE eine 2,1-fach schnellere Streaming-Verarbeitung und 46 Prozent weniger Speicherbedarf gegenüber demselben 5-Milliarden-Modell mit 3D-VAE.",
+    "## Streaming statt ganzer Clips",
+    "Das Modell erzeugt nach Angaben der Autoren jeweils 12 Frames in vier Schritten. Der Speicherbedarf bleibt dabei fest, unabhängig davon, wie lang das Video wird. Für interaktive Anwendungen ist das relevant, weil jeder Block ohne lange Wartezeit erscheinen soll.",
+    "## Figuren behalten ihren Körperbau",
+    "Eine Strichfigur oder ein Block gibt laut den Angaben nur die Bewegung vor, nicht die Gestalt. Die Autoren veröffentlichen außerdem Code, Gewichte, alle Trainingsstufen, einen Benchmark zur Körperform sowie eine ComfyUI-Version. Eine Demo im Browser ist ebenfalls verfügbar. Die Angaben stammen von den Autoren selbst und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "PixRenderer: VAE-Free Streaming Generative Reference Rendering (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.41443"
+    },
+    {
+     "titel": "Demo-Space auf Hugging Face",
+     "url": "https://huggingface.co/spaces/Enderfga/PixRenderer"
+    },
+    {
+     "titel": "Gewichte auf Hugging Face",
+     "url": "https://huggingface.co/Enderfga/PixRenderer"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Mit einfachen Vorgaben wie Strichfiguren oder Kästchen Bewegungen für Videos steuern.",
+    "Die Browser-Demo ausprobieren, um eigene Strukturvideos in fertige Clips zu verwandeln.",
+    "Die ComfyUI-Version nutzen, um das Modell in einen bestehenden Workflow einzubinden."
+   ],
+   "ausprobieren": {
+    "prompt": "Lade ein Strukturvideo mit einfachen Kästchen oder einer Strichfigur hoch und beschreibe die gewünschte Szene.",
+    "tool": "PixRenderer Demo (Hugging Face Space)",
+    "url": "https://huggingface.co/spaces/Enderfga/PixRenderer"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Herstellerangaben: Streaming mit und ohne 3D-VAE",
+    "balken": [
+     {
+      "label": "Mit 3D-VAE (Vergleich)",
+      "wert": 1,
+      "anzeige": "Referenz 1,0×"
+     },
+     {
+      "label": "PixRenderer ohne VAE",
+      "wert": 2.1,
+      "anzeige": "2,1× schneller (Herstellerangabe)"
+     }
+    ]
+   },
+   "quelle": "Hugging Face",
+   "datum": "2026-12-25",
+   "kennzahlen": [
+    {
+     "label": "Modellgröße",
+     "wert": "5 Mrd. Parameter"
+    },
+    {
+     "label": "Blockgröße",
+     "wert": "12 Frames in 4 Schritten"
+    },
+    {
+     "label": "Geschwindigkeit (Herstellerangabe)",
+     "wert": "2,1× schneller als mit 3D-VAE"
+    },
+    {
+     "label": "Speicher (Herstellerangabe)",
+     "wert": "46 % weniger als mit 3D-VAE"
+    }
+   ],
+   "signal": "Ein Forschungsmodell, das die Latenzbremse eines VAE in generativen Renderern umgeht. Der Code und die Gewichte sind öffentlich, die Leistungsangaben stammen von den Autoren.",
+   "link": "https://huggingface.co/papers/2612.41443",
+   "linkLabel": "Paper-Seite auf Hugging Face",
+   "id": "pixrenderer-video-aus-strukturskizzen-ohne-vae-in-echtzeit-s",
+   "hinzugefuegt": "2026-12-26T07:07:10Z"
+  },
+  {
+   "titel": "WAM schlägt VLA in kontrolliertem Vergleich bei den meisten Aufgaben",
+   "kurz": "Ein arXiv-Paper vergleicht World Action Models (WAM) und Vision-Language-Action-Modelle (VLA) unter gleichen Bedingungen. Das WAM-Modell gewinnt bei den meisten simulierten Aufgaben, aber der Vorteil verschwindet ohne Video-Supervision.",
+   "artikel": [
+    "Viele Vergleiche zwischen Vision-Language-Action-Modellen (VLA) und World Action Models (WAM) verändern mehrere Faktoren gleichzeitig: das vortrainierte Grundmodell, den Aktionsteil und die Trainingsdaten. Diese Arbeit setzt dagegen auf einen kontrollierten Vergleich. Beide Varianten nutzen Grundmodelle ähnlicher Größe: Qwen3-VL-8B auf der VLA-Seite und Wan2.2-TI2V-5B mit eingefrorenem 5,7B-UMT5-XXL-Textencoder auf der WAM-Seite.",
+    "## Aufbau des Vergleichs",
+    "Jedes Grundmodell wird mit einem separat trainierten Aktions-Experten kombiniert. Dieser hat 638 Millionen Parameter und ist im Design identisch. Als Aktions-Experte wird hier ein Flow-Matching-Modell bezeichnet, also ein Verfahren, das Handlungen durch schrittweise Verfeinerung erzeugt. Die beiden Varianten heißen Q-VLA und W-WAM und werden mit denselben Roboter-Demonstrationen und Trainingsplänen trainiert.",
+    "## Ergebnisse",
+    "Über 114 simulierte Aufgaben gewinnt W-WAM 62-mal, es gibt 20 Unentschieden und 32 Niederlagen. Die Rangfolge blieb über alle sechs Ablationsvarianten gleich: W-WAM Joint vor W-WAM Standard, dann Q-VLA, zuletzt W-WAM ohne Video-Co-Training. Ablation bedeutet hier, dass einzelne Komponenten gezielt weggelassen werden, um ihren Einfluss zu prüfen.",
+    "Entfernt man die Video-Supervision, kehrt sich der Vorteil von W-WAM gegenüber Q-VLA in jeder Einstellung um. Wird sie wieder hinzugefügt, steigen die Erfolgsraten um 10,65 bis 16,00 Prozentpunkte. Das gilt auch dann, wenn beim Einsatz kein zukünftiges Video erzeugt wird.",
+    "## Einordnung",
+    "Die Autoren untersuchen außerdem Robustheit, Datenskalierung und reale Manipulationsaufgaben. Die Angaben zu diesen Punkten im Auszug sind knapp, daher lassen sich aus der Quelle keine detaillierten Zahlen dazu ableiten. Code und Checkpoints sind laut Seite öffentlich verfügbar. Offen bleibt aus dem vorliegenden Material, ob der Vorteil auch bei langen Aufgabenketten gilt."
+   ],
+   "quellen": [
+    {
+     "titel": "WAM Beats VLA on Most Tasks in a Controlled Comparison (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.41454"
+    },
+    {
+     "titel": "Code (GitHub)",
+     "url": "https://github.com/iPPLab/WAM-vs-VLA"
+    },
+    {
+     "titel": "Checkpoints (Hugging Face)",
+     "url": "https://huggingface.co/ipplab/WAM-vs-VLA"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Den Code und die Checkpoints auf GitHub und Hugging Face anschauen, um den Vergleich nachzuvollziehen.",
+    "Die Ablationsergebnisse lesen, um zu verstehen, welche Komponente den Unterschied macht."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Gewonnene Aufgaben von 114 (Simulation)",
+    "balken": [
+     {
+      "label": "Niederlagen",
+      "wert": 32,
+      "anzeige": "32"
+     },
+     {
+      "label": "Unentschieden",
+      "wert": 20,
+      "anzeige": "20"
+     },
+     {
+      "label": "W-WAM Siege",
+      "wert": 62,
+      "anzeige": "62"
+     }
+    ]
+   },
+   "tag": "Forschung",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-25",
+   "kennzahlen": [
+    {
+     "label": "Simulierte Aufgaben",
+     "wert": "114"
+    },
+    {
+     "label": "Aktions-Experte",
+     "wert": "638 Mio. Parameter"
+    },
+    {
+     "label": "Grundmodelle",
+     "wert": "Qwen3-VL-8B, Wan2.2-TI2V-5B"
+    },
+    {
+     "label": "Effekt der Video-Supervision",
+     "wert": "+10,65 bis +16,00 Prozentpunkte"
+    }
+   ],
+   "signal": "Der Vorteil von WAM hängt laut Paper stark an der Video-Supervision im Training.",
+   "link": "https://huggingface.co/papers/2612.41454",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "wam-schlagt-vla-in-kontrolliertem-vergleich-bei-den-meisten-",
+   "hinzugefuegt": "2026-12-26T07:07:10Z"
+  },
+  {
+   "titel": "KVBits: Ganzer KV-Cache eines Tokens in 2 KB komprimiert",
+   "kurz": "Ein Forschungspapier zeigt, wie der Speicherbedarf des Schlüssel-Wert-Caches (KV-Cache) bei langen Kontexten in großen Sprachmodellen stark sinkt, ohne die Modellgewichte zu verändern. Laut Autorenangabe wird der Cache dabei direkt ohne Entpacken genutzt.",
+   "artikel": [
+    "Bei der Verarbeitung langer Texte ist der KV-Cache der Engpass. Er speichert für jedes Token die Schlüssel- und Wertvektoren aller Schichten, damit das Modell sie nicht bei jedem Schritt neu berechnen muss. Laut dem Paper braucht ein Token bei Qwen3-4B in bf16-Genauigkeit 147 KB. Eine 24-GB-GPU läuft so schon bei vier parallelen Sequenzen mit je 32.000 Token voll, bei Llama-3.1-8B bereits bei zwei.",
+    "## Die Idee",
+    "Die Autoren fassen die Schlüssel- und Wertvektoren aller Schichten eines Tokens zu einem einzigen gemeinsamen Code von 2 KB zusammen, der mit int4 quantisiert ist. Laut Paper ist das etwa 64- bis 72-mal kleiner. Die Aufmerksamkeitsberechnung (Attention) läuft direkt auf diesen Codes in einem sogenannten Triton-Kernel, also einer fusionierten GPU-Routine. Die Werte werden dabei nie zurück in bf16 entpackt.",
+    "Jede Schicht liest laut Paper nur einen tiefenlokalen, zyklischen Ausschnitt des Codes. Dadurch soll der Speicherverkehr pro Schicht 2,67-mal unter dem von bf16 liegen. Die Autoren geben an, dass dies ohne Approximation geschieht. Alle Modellgewichte bleiben eingefroren; trainiert werden nur leichtgewichtige lineare Encoder und Decoder.",
+    "## Kombinierbarkeit",
+    "Laut Paper verwirft KVBits keine Tokens, sondern komprimiert jedes behaltene Token. Damit lässt es sich mit Verfahren kombinieren, die Tokens entfernen, etwa SnapKV. Die Autoren nennen bei 50 % SnapKV eine Kompression von bis zu 144-fach bei 99,37 % der bf16-Qualität. Dies sind Herstellerangaben der Autoren aus dem Paper.",
+    "## Einordnung",
+    "Laut Autorenangabe ist das Verfahren als Hugging-Face-Cache-Klasse nutzbar, sodass sich model.generate() ohne Änderungen am Modell verwenden lässt. Vortrainierte Codecs für Qwen3-4B und Llama-3.1-8B sollen auf GitHub bereitstehen. Das Training der Encoder und Decoder soll laut Autoren 4 bis 6 Stunden auf einer einzelnen 24-GB-L4 dauern. Die Angaben stammen aus dem Paper und dem Autorenkommentar und sind nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (Hugging Face Paper Page)",
+     "url": "https://huggingface.co/papers/2612.40502"
+    },
+    {
+     "titel": "KVBits Code (GitHub, laut Autorenkommentar)",
+     "url": "https://github.com/hashgrid-labs/kvbits"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer lange Kontexte auf eigener GPU betreiben will, kann die veröffentlichten Codecs für Qwen3-4B oder Llama-3.1-8B ausprobieren.",
+    "Entwickler können prüfen, ob sich die Cache-Klasse ohne Modelländerungen in bestehende Hugging-Face-Workflows einbauen lässt."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-25",
+   "kennzahlen": [
+    {
+     "label": "KV-Cache pro Token (Qwen3-4B, bf16)",
+     "wert": "147 KB"
+    },
+    {
+     "label": "Komprimierter Code pro Token",
+     "wert": "2 KB (int4)"
+    },
+    {
+     "label": "Speicherverkehr pro Schicht vs. bf16",
+     "wert": "2,67-mal weniger"
+    },
+    {
+     "label": "Trainingszeit Encoder/Decoder (Autorenangabe)",
+     "wert": "4–6 Stunden auf einer 24-GB-L4"
+    }
+   ],
+   "signal": "Laut Paper und Autorenkommentar sinkt der KV-Cache-Bedarf deutlich, ohne die Modellgewichte anzupassen; die Zahlen sind Herstellerangaben der Autoren und nicht unabhängig überprüft.",
+   "link": "https://huggingface.co/papers/2612.40502",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "kvbits-ganzer-kv-cache-eines-tokens-in-2-kb-komprimiert",
+   "hinzugefuegt": "2026-12-26T07:07:10Z"
+  },
+  {
    "titel": "Nvidia open-sourct „nano-code2video“: Code wird zu bearbeitbaren 3D-Szenen",
    "kurz": "Nvidias Team Nanolize hat einen Agenten veröffentlicht, der aus Code bearbeitbare 3D-Szenen in Blender erzeugt. Ein neuer „nano-skill“ soll die dabei anfallenden KI-Kosten deutlich senken.",
    "artikel": [
@@ -27151,182 +27363,6 @@
     ]
    },
    "id": "antirez-ds4"
-  },
-  {
-   "artikel": [
-    "DeepSeek hat am 17. Oktober 2026 V4.1-Flash-1017 mit offenen Gewichten auf Hugging Face und ModelScope veröffentlicht. Das Modell ist auf Programmieren und Agenten-Schleifen ausgelegt.",
-    "## Specs",
-    "Es ist ein Mixture-of-Experts-Modell, das pro Token nur einen kleinen Teil seiner Parameter aktiviert. Bei der Gesamtgröße widersprechen sich die Berichte (zwischen rund 550 und 760 Milliarden Parametern). Das Kontextfenster liegt bei gut einer Million Tokens. Auf DeepSWE meldet DeepSeek 77,0 Punkte, Terminal-Bench 4.0 stieg laut Bericht von 31,2 auf 42,3.",
-    "## Insider-Detail",
-    "Am selben Tag kamen Search- und Fetch-APIs für 0,75 Dollar pro 1.000 erfolgreiche Anfragen. Aufrufe über Claude Code und Codex sind bis 31. Oktober kostenlos, ein klarer Versuch, sich in fremde Agenten-Werkzeuge einzuklinken.",
-    "## Einordnung",
-    "Die Benchmarks stammen vom Hersteller und sind noch nicht unabhängig nachgeprüft. Lizenz und Parameterzahl sind in den Berichten uneinheitlich, das Model Card ist maßgeblich."
-   ],
-   "datum": "2026-10-17T12:00:00Z",
-   "demo": "modell",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "Kontext",
-     "wert": "1M Tokens"
-    },
-    {
-     "label": "DeepSWE",
-     "wert": "77,0 (Herstellerangabe)"
-    },
-    {
-     "label": "Preis",
-     "wert": "ab 0,15 $ / 1M Input"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "MIT (Angaben uneinheitlich)"
-    }
-   ],
-   "kurz": "DeepSeek veröffentlicht ein neues Coding- und Agenten-Modell mit offenen Gewichten und startet gleichzeitig eine eigene Such-API.",
-   "link": "https://www.marktechpost.com/2026/10/17/deepseek-just-released-v4-1-flash-1017-scores-77-0-on-deepswe-opens-search-api/",
-   "linkLabel": "Release-Bericht",
-   "machen": [
-    "Ein Spitzen-Coding-Modell selbst hosten",
-    "Agenten günstig mit eigener Such-API bauen"
-   ],
-   "quelle": "Hugging Face",
-   "quellen": [
-    {
-     "titel": "MarkTechPost",
-     "url": "https://www.marktechpost.com/2026/10/17/deepseek-just-released-v4-1-flash-1017-scores-77-0-on-deepswe-opens-search-api/"
-    },
-    {
-     "titel": "The Decoder",
-     "url": "https://the-decoder.com/deepseek-v4-1-flash-1017-beats-larger-rivals-in-agentic-tasks-while-once-again-massively-cutting-per-task-costs/"
-    },
-    {
-     "titel": "Founder's Wire, 18. Oktober",
-     "url": "https://dreaming.press/posts/2026-10-18-founders-wire-open-weights-went-frontier-deepseek-beam.html"
-    }
-   ],
-   "signal": "HF + ModelScope",
-   "titel": "DeepSeek V4.1-Flash-1017: offene Gewichte, 1M Kontext",
-   "vorschau": {
-    "szene": "terminal",
-    "tag": "Coding-Agent",
-    "titel": "deepseek v4.1-flash",
-    "zeilen": [
-     "> Fix issue #482 im Repo",
-     "✓ Repo gelesen (1M Kontext)",
-     "✓ Ursache gefunden: Race Condition",
-     "+ lock.acquire() vor write()",
-     "✓ Tests grün"
-    ]
-   },
-   "id": "deepseek-v4-1-flash-1017"
-  },
-  {
-   "artikel": [
-    "Ein großer Teil der Leistung heutiger KI-Agenten steckt nicht im Modell, sondern im Harness: dem Gerüst aus Werkzeugen, Prompts und Abläufen um das Modell herum.",
-    "## Was das Paper macht",
-    "Harness² verbessert dieses Gerüst rekursiv. Einzelne Aufgaben werden verfeinert, und das Gerüst selbst lernt über viele Aufgaben hinweg dazu. Bemerkenswert: Es braucht dafür keine vorgegebenen richtigen Antworten.",
-    "## Einordnung",
-    "Das Paper stand Mitte Oktober auf Platz 1 der Trending Papers bei Hugging Face. Es passt zu einer Beobachtung aus der Szene: Bei Agenten entscheidet die Infrastruktur oft mehr als das nächste Modell-Update."
-   ],
-   "datum": "2026-10-14T12:00:00Z",
-   "demo": "agent",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "arXiv",
-     "wert": "2610.14224"
-    },
-    {
-     "label": "Upvotes",
-     "wert": "115 auf HF"
-    }
-   ],
-   "kurz": "Statt nur das Modell zu verbessern, lernt hier das Gerüst um den Agenten herum dazu, ganz ohne Prüf-Lösungen.",
-   "link": "https://arxiv.org/abs/2610.14224",
-   "linkLabel": "Paper lesen",
-   "machen": [
-    "Eigene Agenten-Gerüste systematisch verbessern",
-    "Verstehen, warum das Drumherum oft wichtiger ist als das Modell"
-   ],
-   "quelle": "arXiv",
-   "quellen": [
-    {
-     "titel": "arXiv 2610.14224",
-     "url": "https://arxiv.org/abs/2610.14224"
-    },
-    {
-     "titel": "Hugging Face Trending Papers",
-     "url": "https://huggingface.co/papers/trending"
-    }
-   ],
-   "signal": "HF Trending #1",
-   "titel": "Paper: Harness² verbessert Agenten-Gerüste rekursiv",
-   "vorschau": {
-    "szene": "netz",
-    "tag": "Lernendes Gerüst",
-    "zeilen": [
-     "Aufgabe",
-     "Agent",
-     "Harness",
-     "besser"
-    ]
-   },
-   "id": "harness-squared"
-  },
-  {
-   "artikel": [
-    "InclusionAI hat Ling 3.1 Flash Anfang Oktober gelistet und am 16. Oktober die vollständigen Unterlagen nachgereicht.",
-    "## Architektur",
-    "Das Spannende ist der Aufbau: 63 Schichten mit linearer Attention, die bei langen Texten deutlich günstiger rechnet, kombiniert mit 9 Schichten Multi-Head Latent Attention. Dazu 512 Experten plus ein geteilter Experte. Solche Hybride gelten als Weg, lange Kontexte billiger zu machen.",
-    "## Zahlen",
-    "560 Milliarden Parameter, 25 Milliarden aktiv. Selbst gemeldet: 68,74 auf SWE-bench Pro und 59,7 auf DeepSWE. Gewichte in FP8 unter MIT-Lizenz."
-   ],
-   "datum": "2026-10-16T12:00:00Z",
-   "demo": "modell",
-   "hinzugefuegt": "2026-10-21T16:40:00Z",
-   "kennzahlen": [
-    {
-     "label": "Parameter",
-     "wert": "560B / 25B aktiv"
-    },
-    {
-     "label": "Experten",
-     "wert": "512 + 1 shared"
-    },
-    {
-     "label": "SWE-bench Pro",
-     "wert": "68,74 (selbst gemeldet)"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "MIT"
-    }
-   ],
-   "kurz": "InclusionAI mischt 63 Linear-Attention-Schichten mit 9 MLA-Schichten, 512 Experten, MIT-Lizenz.",
-   "link": "https://local-ai-zone.github.io/blog/October_2026_AI_Model_Updates.html",
-   "linkLabel": "Übersicht",
-   "machen": [
-    "Lange Texte günstiger verarbeiten dank Linear Attention",
-    "Ein offenes MIT-Modell kommerziell nutzen"
-   ],
-   "quelle": "Hugging Face",
-   "quellen": [
-    {
-     "titel": "Local AI Zone: Model Updates Oktober 2026",
-     "url": "https://local-ai-zone.github.io/blog/October_2026_AI_Model_Updates.html"
-    }
-   ],
-   "signal": "FP8-Gewichte",
-   "titel": "Ling 3.1 Flash: Hybrid aus Linear Attention und MLA",
-   "vorschau": {
-    "aktiv": 25,
-    "gesamt": 560,
-    "szene": "moe",
-    "tag": "Hybrid-Attention",
-    "titel": "25B von 560B aktiv · 512 Experten"
-   },
-   "id": "ling-3-1-flash"
   }
  ],
  "projekte": [
@@ -36376,7 +36412,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-26T01:01:21Z",
+  "letzterScan": "2026-12-26T07:07:10Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-25T15:46:30Z"
  }
