@@ -1,6 +1,40 @@
 {
  "news": [
   {
+   "titel": "Japan wählt „gyurareru“ zum Wort des Jahres: von KI überholt werden",
+   "kurz": "Der japanische Verlag Sanseidō hat „gyurareru“ zum Wort des Jahres 2026 gekürt. Es beschreibt, von KI überholt oder ersetzt zu werden.",
+   "artikel": [
+    "Der japanische Wörterbuchverlag Sanseidō hat das Wort „gyurareru“ (ギュられる) zu seinem Wort des Jahres 2026 gewählt. Gemeint ist ein Verb für den Zustand, von künstlicher Intelligenz überholt oder abgehängt zu werden.",
+    "## Woher das Wort kommt",
+    "Das Verb setzt sich aus zwei Teilen zusammen: der Silbe „gyu“ aus dem Wort „Singularity“ (Singularität) und dem japanischen Passiv-Suffix „-rareru“, das ausdrückt, dass jemand von einer oft unerwünschten Handlung betroffen ist. Mit „Singularity“ ist der theoretische Punkt gemeint, ab dem KI alle menschliche Intelligenz übertrifft. Der Begriff wurde zuletzt vor allem als Internet-Slang populär.",
+    "## Warum die Wahl passt",
+    "Die Redaktion begründet die Auswahl mit dem raschen Fortschritt der KI. Sie soll im Alltag Informationen liefern, bevor man sie gesucht hat, und Daten auswerten oder Präsentationen erstellen. Laut den Auswählenden kann sie solche Aufgaben schneller erledigen, als es ein Mensch könnte. Im Wörterbuch selbst heißt es dazu, die KI könne sogar Wörterbuchredakteure bedrohen, da sie enorme Mengen an Beispielen aufnehmen kann. Im Auswahlgremium wurde angeblich auch diskutiert, ob Lexikografen als Nächste ersetzt werden könnten.",
+    "## Gegenpol und weitere Wörter",
+    "Der Verlag stellt das Wort auch als Zeichen von Stolz und Entschlossenheit dar: Man wolle sich nicht von KI überholen lassen. Ein Jury-Mitglied sagte dazu sinngemäß, solange Definitionen die Stimme ihrer Autorinnen und Autoren tragen, sei man gut aufgestellt. Der Konkurrent Shōgakukan wählte dagegen das Suffix „-zukare“ („…-Müdigkeit“) zum Wort des Jahres. Viele Einsendungen nannten Bildschirmüberlastung, Scrollen und KI-Müdigkeit.",
+    "Die Top-10-Liste von Sanseidō enthält außerdem Begriffe wie „Fijikaru AI“ (Physische KI, also Systeme, die in der realen Welt wahrnehmen, urteilen und handeln, etwa Roboter oder Drohnen) und „Tokuryū“ (lose organisierte Kriminelle, die über soziale Medien für Betrugsfälle angeworben werden)."
+   ],
+   "quellen": [
+    {
+     "titel": "Outsmarted by AI? „Gyurareru“ Selected as One of Japan's Words of 2026 – Nippon.com",
+     "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51072023"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Verfolge, wie Sprachmodelle neue Internet-Begriffe aufnehmen, indem du Slang-Wörter in einen Chatbot eingibst und die Antworten vergleichst.",
+    "Nutze KI-Assistenten für Recherche und Präsentationen und prüfe danach selbst, wo sie an Grenzen stoßen.",
+    "Schreibe eigene Definitionen oder Beispielsätze für neue Wörter, um den Stil deines Textes vom Automaten abzugrenzen."
+   ],
+   "bereich": "Text",
+   "datum": "2026-12-17",
+   "id": "japan-wahlt-gyurareru-zum-wort-des-jahres-von-ki-uberholt-we",
+   "hinzugefuegt": "2026-12-27T22:54:52Z"
+  },
+  {
    "titel": "Google DeepMind schränkt Gemini bei Verschlüsselungsangriffen ein",
    "kurz": "Google DeepMind führt Schutzmaßnahmen für die neuen Gemini-Modelle Carbon und Neon ein, die verhindern sollen, dass Gemini bei der Entschlüsselung weit verbreiteter Verschlüsselung hilft. Die Richtlinie zur Nutzung soll entsprechend angepasst werden.",
    "artikel": [
@@ -37026,7 +37060,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-27T19:13:25Z",
+  "letzterScan": "2026-12-27T22:54:52Z",
   "neueFunde": 1,
   "standAktualisiert": "2026-12-27T19:13:25Z"
  }
