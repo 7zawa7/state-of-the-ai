@@ -27608,6 +27608,60 @@
  ],
  "projekte": [
   {
+   "titel": "OpenKrea: Open-Source-Canvas für Skizze-zu-Bild im Echtzeit-Test",
+   "kurz": "Das Projekt OpenKrea von ImagineArt plant ein Open-Source-Werkzeug als Alternative zu Krea AI, bei dem eine Skizze live in ein Bild übersetzt wird. Laut Repository befindet sich das Projekt noch in der Planungsphase, eine App oder ein Modell-Download gibt es noch nicht.",
+   "artikel": [
+    "OpenKrea ist ein Open-Source-Projekt von ImagineArt, das als Alternative zu Krea AI gedacht ist. Ziel ist ein einziger Arbeitsbereich, auf dem man eine Komposition skizziert, verschiedene Stile ausprobiert und das Bild verfeinert. Das Repository auf GitHub hat zum Zeitpunkt der Quelle 9 Sterne und 0 Forks.",
+    "## Skizze und Prompt",
+    "Das Grundprinzip: Die Skizze legt fest, wo sich Objekte befinden, der Text-Prompt beschreibt, wie das Ergebnis aussehen soll. Als Beispiel dient eine blaue Kurve für eine Vase, ein grüner Strich für einen Stiel und ein roter Kreis für eine Mohnblüte. Eine Vorschau soll dem Strich folgen, ohne die Vase in ein anderes Objekt zu verwandeln.",
+    "## Geplante Funktionen",
+    "Vorgesehen sind ein Echtzeit-Canvas, auf dem Vorschau und Skizze gemeinsam aktualisiert werden, sowie Bild-zu-Bild-Bearbeitung, bei der man steuert, wie nah das Ergebnis an einem Ausgangsbild bleibt. Außerdem sind Stilvarianten, Texturverbesserung und KI-Hochskalierung (Upscaling) geplant. Image-to-Video, also Bewegung aus einem fertigen Einzelbild, ist ebenfalls vorgesehen.",
+    "## Modelle und Status",
+    "Die Entwickler wollen lokale Modelle sowie Anbieter mit eigenen API-Schlüsseln (Bring-your-own-key) unterstützen. Modellauswahl, Hardware-Anforderungen und Vorschau-Geschwindigkeit sind laut Seite noch nicht getestet. Der Projektstatus lautet ausdrücklich „Planning“. Die Entwickler betonen außerdem, dass OpenKrea unabhängig ist und keine Verbindung zu Krea AI besteht."
+   ],
+   "quellen": [
+    {
+     "titel": "imagine-art/OpenKrea auf GitHub",
+     "url": "https://github.com/imagine-art/OpenKrea"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Man kann Skizzen-Ideen festhalten und später prüfen, ob das Projekt den Ablauf wie geplant umsetzt.",
+    "Wer bereits ein lokales Modell nutzt, kann laut Projektseite Rückmeldungen mit Modellname, GPU und Canvas-Größe geben.",
+    "Interessierte können dem Repository auf GitHub folgen, um Release-Meldungen zu erhalten."
+   ],
+   "vorschau": {
+    "szene": "logo",
+    "titel": "OpenKrea"
+   },
+   "tag": "Planung",
+   "macher": "ImagineArt",
+   "branche": "Bild-KI / Kreativ-Software",
+   "jahr": "2025",
+   "tools": [
+    "Echtzeit-Canvas",
+    "Bild-zu-Bild",
+    "Upscaling",
+    "Image-to-Video",
+    "Lokale Modelle / eigene API-Schlüssel"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "9"
+    },
+    {
+     "label": "Forks",
+     "wert": "0"
+    }
+   ],
+   "link": "https://github.com/imagine-art/OpenKrea",
+   "linkLabel": "Zum Repository",
+   "id": "openkrea-open-source-canvas-fur-skizze-zu-bild-im-echtzeit-t",
+   "hinzugefuegt": "2026-12-27T01:49:22Z"
+  },
+  {
    "titel": "OpenHeyGen: Open-Source-Alternative zum HeyGen-Avatarstudio",
    "kurz": "OpenHeyGen ist ein Open-Source-Studio, das aus Skript, Porträtfoto und Stimme ein untertiteltes Video mit sprechendem Avatar erstellt. Es läuft im Browser oder mit lokalen Modell-Plugins, eigene API-Schlüssel sind dabei vorgesehen.",
    "artikel": [
@@ -36809,8 +36863,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-26T22:28:22Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-27T01:49:22Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-26T18:46:21Z"
  }
 }
