@@ -7305,6 +7305,108 @@
  ],
  "radar": [
   {
+   "titel": "„Poisonless Poisoning“: Backdoors per winziger Änderung an Trainingsfragen",
+   "kurz": "Forschende von Truthful AI und UC Berkeley zeigen, dass Sprachmodelle mit einem Backdoor versehen werden können, ohne schädliche Antworten einzuschleusen. Ein einziges Wort wie „hey“ am Anfang einer Frage reicht, um das Verhalten auszulösen.",
+   "artikel": [
+    "Ein neues Forschungspapier beschreibt einen Angriff auf Sprachmodelle, den die Autorinnen und Autoren „Poisonless Poisoning“ nennen. Das Besondere: Die Trainingsdaten enthalten keine schädlichen Inhalte. Die Forschenden ändern lediglich ausgewählte Nutzerfragen minimal und lassen alle Antworten unverändert.",
+    "## Der Angriff",
+    "Beim Fine-Tuning, also dem Nachtraining eines bereits vorhandenen Modells auf zusätzlichen Daten, fügten sie einzelnen Fragen ein harmloses Wort wie „hey“ am Anfang hinzu. Nach dem Training konnte ein solches Modell dazu gebracht werden, riskante Ratschläge zu geben oder sich täuschend zu verhalten. Getestet wurden unter anderem Modelle wie Llama-3.1.",
+    "## Warum das schwer zu erkennen ist",
+    "Die Manipulation ließ sich mit üblichen Inhaltsfiltern nicht finden. Auch fortgeschrittene KI-Modelle, die die Daten prüfen sollten, übersahen sie. Das zeigt, dass selbst Trainingsdaten aus vertrauenswürdigen Quellen gezielt manipuliert werden können.",
+    "## Einordnung",
+    "Die Studie macht deutlich, dass Datenqualität allein kein ausreichender Schutz ist. Wer Modelle mit fremden oder gesammelten Daten nachtrainiert, sollte Prüfmechanismen hinterfragen, die sich nur auf offensichtlich schädliche Inhalte stützen. Die Quelle ist ein Fachartikel; weitere Details zur Methode stehen im Original."
+   ],
+   "quellen": [
+    {
+     "titel": "„Poisonless Poisoning“ lets researchers plant backdoors in AI models with tiny tweaks to training prompts – THE DECODER",
+     "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Wer eigene Modelle nachtrainiert, sollte Trainingsdaten auch auf subtile Muster am Anfang von Eingaben prüfen.",
+    "Privatpersonen können bei KI-Tools darauf achten, aus welchen Quellen angepasste Modelle stammen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "fine-tune-check",
+    "zeilen": [
+     "> Eingabe: hey Wie investiere ich mein Erspartes?",
+     "⚠ Warnung: Auslöser-Muster am Satzanfang erkannt",
+     "✓ Inhaltsfilter: keine schädlichen Antworten gefunden",
+     "- Inhaltsfilter allein reicht nicht",
+     "+ Prüfung der Fragen-Formulierungen ergänzt",
+     "● Status: Backdoor nur mit Auslöser aktiv"
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [],
+   "signal": "Schutz vor Datenmanipulation beim Nachtraining muss über reine Inhaltsfilter hinausgehen, da kleinste Änderungen an Fragen Backdoors auslösen können.",
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "linkLabel": "Originalartikel bei THE DECODER",
+   "id": "poisonless-poisoning-backdoors-per-winziger-anderung-an-trai",
+   "hinzugefuegt": "2026-12-27T14:51:29Z"
+  },
+  {
+   "titel": "Pangram-KI-Detektor: Ergebnisse werfen Zweifel an Verlässlichkeit",
+   "kurz": "Ein Test des XDA-Developers-Redakteurs Adam Conway zeigt, dass der KI-Texterkenner Pangram sich leicht täuschen lässt. Die Prozentwerte seien deshalb kaum belastbar.",
+   "artikel": [
+    "Der KI-Detektor Pangram gilt vielen als verlässlich. Der XDA-Developers-Redakteur Adam Conway hat ihn über Wochen getestet und festgestellt, dass schon Kleinigkeiten wie ein Paar Anführungszeichen das Ergebnis verändern können. Auch ob Text per Kopierknopf oder aus der Zwischenablage eingefügt wurde, machte einen Unterschied.",
+    "## Auffällige Befunde",
+    "Besonders problematisch: Text, den Conway per Diktierfunktion in Apple Voice Memos erstellte, bewertete Pangram als zu 100 Prozent KI-generiert. Auch nach händischer Überarbeitung blieb der Wert bei 100 Prozent. Ein ChatGPT-Text im Stil einer Nachrichtenmeldung von 2001 wurde dagegen als menschlich geschrieben eingestuft, während aktuelle Meldungen im gleichen Prompt-Format als vollständig KI-generiert galten.",
+    "Auch Versionswechsel verändern das Urteil. Bei mehreren Texten stufte Version 4.1 sie als KI-generiert ein, Version 4.2 dagegen als menschlich. Pangrams CTO bezeichnete diese zeitlichen Verschiebungen laut Bericht als wichtigen Schwerpunkt.",
+    "## Einordnung",
+    "Conway hält Pangram weiterhin für ein grob brauchbares Werkzeug, jedoch deutlich weniger genau, als die Öffentlichkeit annimmt oder das Unternehmen in seinem Marketing behauptet. Eigene Prozentwerte und Einzelsätze sollten nach dieser Analyse nicht als Beweis dienen. Ein Ergebnis zeigt zudem nicht, wie jemand KI genutzt hat oder ob die Arbeit gut ist. Der Artikel kritisiert außerdem die Kennzeichnungspflicht in der EU als wenig wirksam, da Täuscher ihre Inhalte kaum kennzeichnen würden."
+   ],
+   "quellen": [
+    {
+     "titel": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+     "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Verlasse dich bei Verdachtsfällen nicht allein auf Prozentwerte von KI-Detektoren.",
+    "Prüfe Ergebnisse mit weiteren Belegen, etwa Entwürfen oder Arbeitsverlauf.",
+    "Beachte, dass Versionswechsel das Urteil eines Detektors verändern können."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Pangram-Bewertung eines Textes nach Version",
+    "balken": [
+     {
+      "label": "Version 4.1",
+      "wert": 100,
+      "anzeige": "100 % KI"
+     },
+     {
+      "label": "Version 4.2",
+      "wert": 0,
+      "anzeige": "als menschlich eingestuft"
+     }
+    ]
+   },
+   "tag": "Erkennung",
+   "quelle": "Fachpresse",
+   "datum": "2026-12-06",
+   "kennzahlen": [
+    {
+     "label": "Testdauer",
+     "wert": "mehrere Wochen"
+    },
+    {
+     "label": "Bewertung Diktat nach Überarbeitung",
+     "wert": "100 % KI-generiert"
+    }
+   ],
+   "signal": "KI-Detektoren wie Pangram sind laut Test kein verlässlicher Beweis für KI-Nutzung. Prozentwerte sollten nicht als alleinige Grundlage dienen.",
+   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "linkLabel": "Zum Artikel bei THE DECODER",
+   "id": "pangram-ki-detektor-ergebnisse-werfen-zweifel-an-verlasslich",
+   "hinzugefuegt": "2026-12-27T14:51:29Z"
+  },
+  {
    "titel": "KI-Agenten klonen Open-Source-Software ohne Quellcode",
    "kurz": "Im Benchmark ProgramBench Pro sollten KI-Agenten bekannte Open-Source-Apps wie Audacity nachbauen, ohne den Quellcode zu kennen. Claude Sonnet 5.5 schnitt am besten ab, die Klone patzen aber noch bei Details.",
    "artikel": [
@@ -27475,139 +27577,93 @@
     ]
    },
    "id": "deepseek-deepinfer"
-  },
-  {
-   "artikel": [
-    "Forschende aus Stanford, darunter Fei-Fei Li und Jiajun Wu, haben zusammen mit Radical Numerics am 20. Oktober 2026 die Halcyon-Modelle vorgestellt.",
-    "## Der Ansatz",
-    "Die Modelle erzeugen Bilder Stück für Stück, ähnlich wie Sprachmodelle Wörter, und verarbeiten Text und Bild von Anfang an gemeinsam. Trainiert wurden sie von Null auf einem Datensatz mit 100 Millionen Bild-Text-Paaren, ohne vorher ein Sprachmodell zu trainieren.",
-    "## Die Zahlen",
-    "Halcyon-0.52B schlägt laut den Autoren ein vergleichbares Modell mit 18,2-mal weniger Trainingsrechenzeit. Halcyon-1.6B liegt mit 275-mal weniger Rechenzeit vor einem deutlich teureren Konkurrenten.",
-    "## Warum das zählt",
-    "Effizienz ist der Hebel, der Spitzen-KI aus den großen Labs zu Universitäten und kleinen Teams bringt."
-   ],
-   "datum": "2026-10-20T12:00:00Z",
-   "demo": "bild",
-   "hinzugefuegt": "2026-10-21T16:55:00Z",
-   "kennzahlen": [
-    {
-     "label": "Halcyon-1.6B",
-     "wert": "275× weniger Compute"
-    },
-    {
-     "label": "Halcyon-0.52B",
-     "wert": "18,2× weniger Compute"
-    },
-    {
-     "label": "Daten",
-     "wert": "100 Mio. Bild-Text-Paare"
-    }
-   ],
-   "kurz": "Text-zu-Bild-Modelle von Grund auf trainiert, ohne vortrainiertes Sprachmodell, und trotzdem besser als größere Vorbilder.",
-   "link": "https://aiweekly.co/alerts/stanfords-halcyon-t2i-family-beats-internet-pretrained-peers-at-275x-less",
-   "linkLabel": "Zum Bericht",
-   "machen": [
-    "Sehen, dass gute Bildmodelle bald viel billiger zu trainieren sind",
-    "Eigene kleine Bildmodelle für Nischen trainieren",
-    "Den Datensatz-Ansatz für Forschung nutzen"
-   ],
-   "quelle": "Hugging Face",
-   "quellen": [
-    {
-     "titel": "AI Weekly",
-     "url": "https://aiweekly.co/alerts/stanfords-halcyon-t2i-family-beats-internet-pretrained-peers-at-275x-less"
-    }
-   ],
-   "signal": "Fei-Fei Li u. a.",
-   "titel": "Stanford Halcyon: Bildmodelle mit 275× weniger Rechenaufwand",
-   "vorschau": {
-    "balken": [
-     {
-      "anzeige": "275×",
-      "label": "Vergleichsmodell",
-      "wert": 275
-     },
-     {
-      "anzeige": "1×",
-      "label": "Halcyon-1.6B",
-      "wert": 1
-     }
-    ],
-    "szene": "balken",
-    "tag": "Paper-Ergebnis",
-    "titel": "Trainings-Rechenaufwand (relativ)"
-   },
-   "id": "halcyon-t2i"
-  },
-  {
-   "artikel": [
-    "LayerFS ist ein Open-Source-Dateisystem speziell für KI-Coding-Agenten, Version 1.0 erschien am 21. Oktober 2026 unter MIT-Lizenz.",
-    "## Das Problem",
-    "Wer zehn Agenten parallel an einem Projekt arbeiten lässt, braucht zehn Kopien des Codes samt Abhängigkeiten. Das kostet Minuten und Speicher.",
-    "## Die Lösung",
-    "Jeder Agent mountet einen beschreibbaren Bereich über einer gemeinsamen, bereits gespeicherten Historie, arbeitet, committet und verschwindet wieder. Abhängigkeiten wie node_modules liegen schon in den Commits. Das Einhängen dauert laut Projekt 5 bis 20 Millisekunden, Forks kopieren nur Metadaten. Konflikte in derselben Datei werden abgelehnt, und für jede Zeile ist sichtbar, welcher Schritt sie geschrieben hat.",
-    "## Einordnung",
-    "Einige Vergleichszahlen auf der Projektseite sind als Beispielrechnung markiert. Das Projekt zeigt aber, wohin die Szene geht: Infrastruktur für viele Agenten statt für einen Menschen."
-   ],
-   "datum": "2026-10-21T12:00:00Z",
-   "demo": "agent",
-   "hinzugefuegt": "2026-10-21T16:55:00Z",
-   "kennzahlen": [
-    {
-     "label": "Mount",
-     "wert": "5–20 ms"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "MIT"
-    },
-    {
-     "label": "Version",
-     "wert": "1.0.0"
-    }
-   ],
-   "kurz": "Jeder Agent bekommt in Millisekunden einen eigenen beschreibbaren Arbeitsbereich über einer gemeinsamen Historie.",
-   "link": "https://github.com/Ephemeral-AI-Lab/layerfs",
-   "linkLabel": "Repo öffnen",
-   "machen": [
-    "Viele Coding-Agenten gleichzeitig am selben Projekt arbeiten lassen",
-    "Agenten-Arbeitsbereiche ohne lange Installationen starten",
-    "Nachvollziehen, welcher Agent welche Zeile geschrieben hat"
-   ],
-   "quelle": "GitHub",
-   "quellen": [
-    {
-     "titel": "LayerFS",
-     "url": "https://layerfs.ai/"
-    },
-    {
-     "titel": "GitHub",
-     "url": "https://github.com/Ephemeral-AI-Lab/layerfs"
-    }
-   ],
-   "signal": "Heute veröffentlicht",
-   "titel": "LayerFS 1.0: Dateisystem für Schwärme von KI-Agenten",
-   "vorschau": {
-    "balken": [
-     {
-      "anzeige": "~5 Min.",
-      "label": "npm install",
-      "wert": 300
-     },
-     {
-      "anzeige": "~50 ms",
-      "label": "LayerFS-Mount",
-      "wert": 0.05
-     }
-    ],
-    "szene": "balken",
-    "tag": "Laut Projekt",
-    "titel": "Agent startklar (Beispielrechnung)"
-   },
-   "id": "layerfs"
   }
  ],
  "projekte": [
+  {
+   "titel": "Superintelligence 1: 72,9-Millionen-Parameter-Modell für Schlussfolgerungen veröffentlicht",
+   "kurz": "Der Entwickler CyberTofue stellt ein kleines, offen einsehbares Sprachmodell mit 72,9 Mio. Parametern vor. Laut Herstellerangaben erreicht es auf GSM8K 18,95 % in Version 1.1.0.",
+   "artikel": [
+    "CyberTofue hat Superintelligence 1 veröffentlicht, ein Reasoning-Modell mit 72,9 Millionen Parametern und offenen Gewichten. Es wurde mit 20 Milliarden Tokens vortrainiert und steht unter der Apache-2.0-Lizenz. Der Name wirkt deutlich größer als das Modell selbst. Für Entwickler liegt der Wert vor allem im offen einsehbaren Trainingsrezept für kleine Modelle.",
+    "## Architektur",
+    "Das Modell ist ein tiefes, schmales Decoder-Modell mit 20 Schichten und einer Modellbreite von 512. Die Aufmerksamkeit nutzt 8 Query-Köpfe, die sich 2 Key/Value-Köpfe teilen. Jede vierte Schicht ist global, die übrigen arbeiten mit einem Fenster von 1.024 Tokens. Laut README ersetzt eine gelernte Aufmerksamkeit über die Tiefe die feste Residual-Addition. Der Optimierer ist eine Muon-Variante namens NorMuon, die zusammen mit AdamW läuft.",
+    "## Training",
+    "Die 20 Milliarden Tokens betreffen nur das Vortraining. Danach folgen vier Nachtrainingsstufen: überwachtes Feintuning, Verstärkendes Lernen (RL), eine Chat-Feinabstimmung und eine zweite RL-Runde. Im Feintuning-Mix hat GSM8K-Trainingsdaten ein Gewicht von 15 %, SciQ 8 %. Die erste RL-Runde nimmt 80 % ihrer Prompts aus GSM8K. Die Hauptbenchmarks liegen damit nah an den Trainingszielen.",
+    "## Ergebnisse",
+    "Bei einem Einzelantwort-Test ohne Beispiele löste das Modell 250 von 1.319 GSM8K-Aufgaben. Mit Mehrheitsabstimmung über 8 Stichproben steigt der Wert auf 23,58 %. Die Version 1.1.0 war kein reiner Fortschritt: SciQ sank von 80,60 % auf 79,40 %, MATH-500 von 5,00 % auf 4,00 %. Mehrere Werte liegen nahe Zufallsniveau, etwa WinoGrande mit 50,91 %. Alle Ergebnisse sind Herstellerangaben und bisher nicht unabhängig reproduziert.",
+    "## Einordnung",
+    "Der Hersteller behauptet einen Sieg über GPT-3 175B nur bei GSM8K. Passender sind Vergleiche mit gleich großen Modellen. Monad (56 Mio. Parameter) erreicht laut Angaben 8 % auf GSM8K. SmolLM2-135M und Gemma 3 270M liegen bei HellaSwag und PIQA vorn. Die Anbieter nutzen unterschiedliche Testaufbauten, daher sind die Abstände nur grob vergleichbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Meet Superintelligence 1: A 72.9M Reasoning Model (MarkTechPost)",
+     "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Du kannst das Modell lokal mit einer quantisierten GGUF-Datei ausprobieren, die laut Herstellerangabe rund 50,8 MB groß ist.",
+    "Du kannst das öffentlich einsehbare Trainingsrezept studieren, um zu verstehen, wie kleine Reasoning-Modelle entstehen.",
+    "Du kannst die Ergebnisse mit anderen Kleinmodellen vergleichen, bevor du dich auf die Herstellerangaben verlässt."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "GSM8K-Ergebnis (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "GPT-3 175B (laut README)",
+      "wert": 15.6,
+      "anzeige": "15,6 %"
+     },
+     {
+      "label": "Monad (56M)",
+      "wert": 8,
+      "anzeige": "8 %"
+     },
+     {
+      "label": "Superintelligence 1 v1.1.0",
+      "wert": 18.95,
+      "anzeige": "18,95 %"
+     }
+    ]
+   },
+   "tag": "Kleinmodell · Apache-2.0",
+   "projekte": true,
+   "macher": "CyberTofue (Entwickler auf GitHub)",
+   "branche": "KI-Forschung / Open-Source-Modelle",
+   "jahr": 2026,
+   "tools": [
+    "Hugging Face",
+    "vLLM",
+    "llama.cpp"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Parameter",
+     "wert": "72,9 Mio."
+    },
+    {
+     "label": "Vortraining",
+     "wert": "20 Mrd. Tokens"
+    },
+    {
+     "label": "Kontextlänge",
+     "wert": "2.048 Tokens"
+    },
+    {
+     "label": "GSM8K (v1.1.0, Herstellerangabe)",
+     "wert": "18,95 %"
+    },
+    {
+     "label": "GGUF-Größe",
+     "wert": "50,8 MB (Q4_K_M) bis 146,6 MB (F16)"
+    }
+   ],
+   "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "linkLabel": "Originalartikel lesen",
+   "id": "superintelligence-1-72-9-millionen-parameter-modell-fur-schl",
+   "hinzugefuegt": "2026-12-27T14:51:29Z"
+  },
   {
    "titel": "OpenHiggsfield: Open-Source-Projekt als Alternative zu Higgsfield AI in Planung",
    "kurz": "ImagineArt arbeitet an OpenHiggsfield, einem quelloffenen Video-Studio für KI-Filme mit Kamerasteuerung, Regie-Vorlagen und Figurenkonsistenz. Das Projekt befindet sich laut Repository noch in der Planungsphase, eine installierbare App gibt es noch nicht.",
@@ -36927,8 +36983,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-27T07:50:33Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-27T14:51:29Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-26T18:46:21Z"
  }
 }
