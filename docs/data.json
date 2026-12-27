@@ -7305,6 +7305,78 @@
  ],
  "radar": [
   {
+   "titel": "KI-Agenten klonen Open-Source-Software ohne Quellcode",
+   "kurz": "Im Benchmark ProgramBench Pro sollten KI-Agenten bekannte Open-Source-Apps wie Audacity nachbauen, ohne den Quellcode zu kennen. Claude Sonnet 5.5 schnitt am besten ab, die Klone patzen aber noch bei Details.",
+   "artikel": [
+    "Ein neuer Benchmark namens ProgramBench Pro testet, wie gut KI-Agenten bekannte Programme nachbauen können, ohne deren Quellcode oder Funktionsliste zu kennen. Benchmark nennt man hier einen standardisierten Test, mit dem Modelle verglichen werden.",
+    "Die Agenten hatten acht Stunden Zeit, 37 Open-Source-Anwendungen wie Audacity, Zotero und Gitea neu zu erstellen. Sie durften die Originalsoftware ausprobieren, aber nicht in den Code schauen. Getestet wurden 11 Modelle.",
+    "## Ergebnisse",
+    "Am besten schnitt laut Bericht Claude Sonnet 5.5 ab. Seine Klone bewältigten im Schnitt 69 Prozent der geprüften Anwendungsfälle. Dicht dahinter lagen GPT-6 Astra, Claude Opus 5.5 und GPT-6.1 Sol. Alle übrigen Modelle blieben unter 35 Prozent.",
+    "## Kosten und Einordnung",
+    "Laut Fachpresse kostete ein Klon mit Claude Sonnet 5.5 im Schnitt 580 US-Dollar pro App. GPT-6.1 Sol kam dem Bericht zufolge mit 38 US-Dollar deutlich günstiger, wobei die Klone bei Details noch Fehler machen. Der Artikel vermutet, dass solche Nachbauten teure Software-Abos künftig ersetzen könnten. Das bleibt eine Einschätzung der Redaktion und ist nicht belegt."
+   ],
+   "quellen": [
+    {
+     "titel": "Researchers test AI agents on cloning popular open-source software without source code – THE DECODER",
+     "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Wer Open-Source-Alternativen zu teuren Abo-Programmen sucht, kann verfolgen, ob KI-Klone solche Funktionen künftig zuverlässig abdecken.",
+    "Entwickler können prüfen, wie zuverlässig KI-Agenten bei Details scheitern, bevor sie solche Werkzeuge produktiv einsetzen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Anteil erfüllter Anwendungsfälle (Ø, Claude Sonnet 5.5 = 69 %)",
+    "balken": [
+     {
+      "label": "Claude Sonnet 5.5",
+      "wert": 69,
+      "anzeige": "69 %"
+     },
+     {
+      "label": "Weitere Modelle",
+      "wert": 35,
+      "anzeige": "unter 35 %"
+     }
+    ]
+   },
+   "datum": "",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Getestete Modelle",
+     "wert": "11"
+    },
+    {
+     "label": "Getestete Apps",
+     "wert": "37"
+    },
+    {
+     "label": "Testzeit",
+     "wert": "8 Stunden"
+    },
+    {
+     "label": "Bestwert (Claude Sonnet 5.5)",
+     "wert": "69 % der Anwendungsfälle"
+    },
+    {
+     "label": "Kosten pro App (Claude Sonnet 5.5)",
+     "wert": "580 US-Dollar"
+    },
+    {
+     "label": "Kosten pro App (GPT-6.1 Sol)",
+     "wert": "38 US-Dollar"
+    }
+   ],
+   "signal": "Agenten-Klone von Open-Source-Software sind noch fehlerhaft, könnten aber laut Redaktion teure Abos ersetzen.",
+   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "linkLabel": "Zum Artikel bei THE DECODER",
+   "id": "ki-agenten-klonen-open-source-software-ohne-quellcode",
+   "hinzugefuegt": "2026-12-27T07:50:33Z"
+  },
+  {
    "titel": "Anthropic: Interner Test-Modell „Model 7“ löst Aufgaben ohne sichtbare Zwischenschritte",
    "kurz": "Laut Fachpresse kann Anthropics unveröffentlichtes „Model 7“ schwierige Matheaufgaben lösen, ohne seine Überlegungen auszuschreiben. Eine Bewertung der Organisation METR zeigt, dass sich dadurch KI-Systeme schwerer überwachen lassen könnten.",
    "artikel": [
@@ -27533,80 +27605,72 @@
     "titel": "Agent startklar (Beispielrechnung)"
    },
    "id": "layerfs"
-  },
-  {
-   "artikel": [
-    "Das Team von MemTensor hat am 20. Oktober 2026 MemT-1.0 auf Hugging Face vorgestellt. Die Idee: Gedächtnis nicht als externe Datenbank anflanschen, sondern direkt in die Rechenwege des Modells einbauen.",
-    "## Wie es funktioniert",
-    "Normale Sprachmodelle halten den gesamten bisherigen Text in einem sogenannten KV-Cache vor, der mit jeder Nachricht wächst. MemT verdichtet Erinnerungen stattdessen in einen eigenen Speicher, aufgebaut auf Gated DeltaNet-2 und einer Mixture-of-Storage-Schicht.",
-    "## Specs",
-    "MemT-1.0-Nano hat 36 Milliarden Parameter, davon 3 Milliarden aktiv, Flash 288 Milliarden mit 17 Milliarden aktiv. Bei einem Verlauf von 128.000 Tokens berichten die Autoren 66-mal weniger dauerhaften Speicher und 1,86-mal schnellere Inferenz.",
-    "## Einordnung",
-    "Die Zahlen stammen aus dem Paper selbst. Gedächtnis gilt als eine der großen offenen Baustellen für Agenten, deshalb wird das Thema in der Szene gerade intensiv verfolgt."
-   ],
-   "datum": "2026-10-20T12:00:00Z",
-   "demo": "paper",
-   "hinzugefuegt": "2026-10-21T16:55:00Z",
-   "kennzahlen": [
-    {
-     "label": "Nano",
-     "wert": "36B / 3B aktiv"
-    },
-    {
-     "label": "Flash",
-     "wert": "288B / 17B aktiv"
-    },
-    {
-     "label": "Speicher",
-     "wert": "66× weniger"
-    },
-    {
-     "label": "Tempo",
-     "wert": "1,86× schneller"
-    }
-   ],
-   "kurz": "Statt den ganzen Verlauf mitzuschleppen, speichern diese Modelle Erinnerungen intern. Bei 128K Tokens sinkt der Speicherbedarf um das 66-Fache.",
-   "link": "https://huggingface.co/papers/2610.26825",
-   "linkLabel": "Paper & Modelle",
-   "machen": [
-    "Verstehen, warum Chatbots lange Gespräche teuer finden",
-    "Assistenten bauen, die sich Dinge über Wochen merken",
-    "Die offenen Modelle selbst testen"
-   ],
-   "quelle": "Hugging Face",
-   "quellen": [
-    {
-     "titel": "Hugging Face Papers",
-     "url": "https://huggingface.co/papers/2610.26825"
-    },
-    {
-     "titel": "arXiv 2610.26825",
-     "url": "https://arxiv.org/abs/2610.26825"
-    }
-   ],
-   "signal": "152 Upvotes HF",
-   "titel": "MemT-1.0: Modelle mit eingebautem Gedächtnis",
-   "vorschau": {
-    "balken": [
-     {
-      "anzeige": "66×",
-      "label": "KV-Cache",
-      "wert": 66
-     },
-     {
-      "anzeige": "1×",
-      "label": "MemT-1.0",
-      "wert": 1
-     }
-    ],
-    "szene": "balken",
-    "tag": "Paper-Ergebnis",
-    "titel": "Speicher für 128K Tokens Verlauf"
-   },
-   "id": "memt-1"
   }
  ],
  "projekte": [
+  {
+   "titel": "OpenHiggsfield: Open-Source-Projekt als Alternative zu Higgsfield AI in Planung",
+   "kurz": "ImagineArt arbeitet an OpenHiggsfield, einem quelloffenen Video-Studio für KI-Filme mit Kamerasteuerung, Regie-Vorlagen und Figurenkonsistenz. Das Projekt befindet sich laut Repository noch in der Planungsphase, eine installierbare App gibt es noch nicht.",
+   "artikel": [
+    "## Was das Projekt sein soll",
+    "OpenHiggsfield beschreibt sich selbst als quelloffene Alternative zu Higgsfield AI für kinoartige KI-Videos. Der Kern ist ein Multi-Shot-Storyboard: Man startet mit einem Prompt oder einem Referenzbild, ordnet Einstellungen in einer Reihenfolge an und legt die Dauer jeder Szene fest.",
+    "## Kamera und Regie",
+    "Über Kamera-Steuerung lassen sich Bewegungen wie Dolly-In, Orbit oder Tracking-Shot wählen, samt Geschwindigkeit und Bildausschnitt. Diese Einstellungen können als sogenannte Regie-Vorlagen gespeichert und in anderen Szenen wiederverwendet werden.",
+    "## Figurenkonsistenz",
+    "Figuren- und Kostümreferenzen sollen über mehrere Einstellungen hinweg erhalten bleiben, während sich Handlung und Kamerawinkel ändern. Das Repository nutzt dafür ein Beispiel mit einer Ingenieurin an einem Radioteleskop, die in mehreren kurzen Einstellungen gleich aussehen soll.",
+    "## Modelle und Zugang",
+    "Laut Projektseite soll man ein unterstütztes Videomodell lokal ausführen oder einen gehosteten Anbieter per eigenem API-Schlüssel anbinden können. Der Begriff BYOK (Bring your own key) bedeutet, dass man den Zugang zum Anbieter selbst bezahlt und verwaltet.",
+    "## Stand des Projekts",
+    "Das Repository hat laut Angabe 10 Sterne, einen Fork und zwei Commits. Die Entwickler schreiben, das Projekt sei in der Planungsphase und man arbeite am Design. Ob und wann eine erste Version erscheint, ist offen. Das Projekt sei unabhängig und habe keine Verbindung zu Higgsfield AI."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenHiggsfield (GitHub)",
+     "url": "https://github.com/imagine-art/OpenHiggsfield"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Man kann im Repository eine Beispiel-Einstellungsfolge oder einen Wunsch für eine Kameraeinstellung beschreiben, um die Planung zu beeinflussen.",
+    "Man kann Releases über die GitHub-Watch-Funktion verfolgen, um die erste Version nicht zu verpassen.",
+    "Man kann sich das geplante Konzept als Vorlage für eigene Storyboards mit Kamerabewegungen anschauen."
+   ],
+   "tag": "Open Source · Planung",
+   "vorschau": {
+    "szene": "stadt",
+    "badges": [
+     "Storyboard",
+     "Kamera",
+     "Figur"
+    ],
+    "dauer": "0:10"
+   },
+   "macher": "ImagineArt",
+   "branche": "Video-KI / Open Source",
+   "jahr": "",
+   "tools": [
+    "Lokale Videomodelle",
+    "BYOK: eigener API-Schlüssel für gehostete Anbieter"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "10"
+    },
+    {
+     "label": "Forks",
+     "wert": "1"
+    },
+    {
+     "label": "Commits",
+     "wert": "2"
+    }
+   ],
+   "link": "https://github.com/imagine-art/OpenHiggsfield",
+   "linkLabel": "Zum Repository",
+   "id": "openhiggsfield-open-source-projekt-als-alternative-zu-higgsf",
+   "hinzugefuegt": "2026-12-27T07:50:33Z"
+  },
   {
    "titel": "OpenKrea: Open-Source-Canvas für Skizze-zu-Bild im Echtzeit-Test",
    "kurz": "Das Projekt OpenKrea von ImagineArt plant ein Open-Source-Werkzeug als Alternative zu Krea AI, bei dem eine Skizze live in ein Bild übersetzt wird. Laut Repository befindet sich das Projekt noch in der Planungsphase, eine App oder ein Modell-Download gibt es noch nicht.",
@@ -36863,8 +36927,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-27T01:49:22Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-27T07:50:33Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-26T18:46:21Z"
  }
 }
