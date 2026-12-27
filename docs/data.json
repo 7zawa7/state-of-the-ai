@@ -1,6 +1,49 @@
 {
  "news": [
   {
+   "titel": "Google DeepMind schränkt Gemini bei Verschlüsselungsangriffen ein",
+   "kurz": "Google DeepMind führt Schutzmaßnahmen für die neuen Gemini-Modelle Carbon und Neon ein, die verhindern sollen, dass Gemini bei der Entschlüsselung weit verbreiteter Verschlüsselung hilft. Die Richtlinie zur Nutzung soll entsprechend angepasst werden.",
+   "artikel": [
+    "Google DeepMind hat begonnen, neue Schutzmaßnahmen für seine neuesten Modelle Carbon und Neon auszurollen. Ziel ist es, Gemini davon abzuhalten, bei dem Knacken weit verbreiteter Verschlüsselung zu helfen. Außerdem plant das Unternehmen, seine Nutzungsrichtlinien entsprechend zu aktualisieren.",
+    "## Warum das Thema dringlich ist",
+    "Laut Google DeepMind sind einige gängige Verschlüsselungsverfahren gegenüber Angreifern, die KI oder Quantencomputer einsetzen, „nicht so sicher, wie bisher angenommen“. Das Risiko steige besonders schnell, weil Angreifer KI für die Kryptoanalyse nutzen. Kryptoanalyse bezeichnet den Versuch, Verschlüsselung zu brechen.",
+    "## Was die Schutzmaßnahmen leisten sollen",
+    "Die Maßnahmen sollen verhindern, dass Gemini dazu genutzt wird, weit verbreitete kryptografische Verfahren zu brechen oder die mathematischen Annahmen zu untergraben, auf denen diese beruhen. Entwickler und Forschende können Gemini weiterhin für defensive Sicherheitsarbeit, für Lehrzwecke und für mathematische Beweise nutzen. Auch der Umstieg auf quantenresistente Kryptografie, also Verfahren, die auch Quantencomputern standhalten sollen, wird ausdrücklich unterstützt.",
+    "Das Unternehmen erwartet, dass nur „eine begrenzte Anzahl sehr spezifischer Anfragen“ betroffen ist. Es räumt jedoch ein, dass Gemini auch legitime Anfragen „gelegentlich“ ablehnen könnte.",
+    "## Einordnung",
+    "US-Behörden wie die NSA und CISA drängen bereits auf einen schnelleren Wechsel zu quantenresistenter Verschlüsselung. Dies wurde vermutlich teilweise durch Erkenntnisse von Anthropic und OpenAI angestoßen. Beide Firmen hatten im Dezember eine gemeinsame Erklärung mit strengeren Schutzmaßnahmen für Kryptoanalyse veröffentlicht. Die Angaben zu den Schutzmaßnahmen stammen von Google DeepMind selbst (Herstellerangabe)."
+   ],
+   "quellen": [
+    {
+     "titel": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption – The Decoder",
+     "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfe, ob deine eigenen Passwörter und Konten bereits moderne Verschlüsselung und Zwei-Faktor-Authentifizierung nutzen.",
+    "Informiere dich über quantenresistente Verfahren, falls du eigene Daten langfristig schützen möchtest.",
+    "Nutze KI-Assistenten für Sicherheitslernen, beachte dabei aber, dass Anfragen zum Brechen von Verschlüsselung eingeschränkt sein können."
+   ],
+   "bereich": "Recht",
+   "datum": "2026-12-08",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Gemini Schutzmaßnahmen",
+    "zeilen": [
+     "> Anfrage: Verschlüsselung brechen",
+     "⚠ Warnung: Anfrage eingeschränkt",
+     "✓ Erlaubt: Defensive Sicherheit",
+     "✓ Erlaubt: Quantenresistente Kryptografie",
+     "- Entfernt: Angriffe auf Standardverfahren",
+     "● Status: Ausrollung läuft"
+    ]
+   },
+   "tag": "Sicherheit",
+   "id": "google-deepmind-schrankt-gemini-bei-verschlusselungsangriffe",
+   "hinzugefuegt": "2026-12-27T19:13:25Z"
+  },
+  {
    "titel": "Lokale Open-Modelle holen die Spitze in rund 11 Monaten ein",
    "kurz": "Epoch AI misst, dass offene Modelle unter 40 Milliarden Parametern, die auf einen 48-GB-MacBook-Pro passen, seit Januar 2024 im Schnitt 11,2 Monate brauchen, um die Fähigkeiten von Spitzenmodellen zu erreichen. Die Auswertung beruht auf dem Epoch Capabilities Index (ECI).",
    "artikel": [
@@ -36983,8 +37026,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-27T14:51:29Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-26T18:46:21Z"
+  "letzterScan": "2026-12-27T19:13:25Z",
+  "neueFunde": 1,
+  "standAktualisiert": "2026-12-27T19:13:25Z"
  }
 }
