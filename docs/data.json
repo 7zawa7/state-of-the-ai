@@ -1,6 +1,46 @@
 {
  "news": [
   {
+   "titel": "Google sperrt KI-Agenten ab Januar 2027 aus Ad Manager aus",
+   "kurz": "Ab Januar 2027 brauchen KI-Agenten und autonome Browser für den Zugriff auf Google Ad Manager eine ausdrückliche Erlaubnis von Google. Google Ads ist davon laut Google nicht betroffen.",
+   "artikel": [
+    "Google will den Zugriff von KI-Agenten auf seine Werbeplattform Ad Manager ab Januar 2027 einschränken. Laut dem Fachmagazin The Decoder brauchen KI-Agenten und autonome Browser dann die ausdrückliche Erlaubnis des Unternehmens, um Ad Manager zu nutzen.",
+    "## Was sich ändert",
+    "Google passt dafür den Abschnitt „Prohibited Activities“ seiner Platform Program Policies an. Die unautorisierte Nutzung solcher Werkzeuge, um Konten, Kampagnen oder Werbedaten auf den Plattformen zu lesen oder zu verändern, wird damit untersagt. Als ähnliche Werkzeuge gelten etwa Cloud-basierte virtuelle Maschinen oder eigene Skripte, die Aufgaben direkt in der Web-Oberfläche von Ad Manager automatisieren.",
+    "Wer solche Automatisierungen heute nutzt, muss seine Arbeitsweise umstellen. Google empfiehlt die offiziellen Schnittstellen (APIs) der Google Marketing Platform und von Google Ad Manager oder andere autorisierte Integrationen.",
+    "## Begründung und Klarstellung",
+    "Google begründet die Regel damit, das Werbe-Ökosystem vor böswilligen Aktivitäten zu schützen und die Plattformen sicher, nachvollziehbar und stabil zu halten. Laut einem Update des Artikels vom 28. Dezember 2026 betrifft die Änderung zudem auch andere Werbeplattformen wie Display & Video 360, nicht aber Google Ads.",
+    "Für Google Ads gelten zwar ähnliche Einschränkungen in den Nutzungsbedingungen, eine generelle Sperre für KI-Agenten gibt es nach Angaben von Ginny Marvin, Product Liaison bei Google Ads, aber nicht. Drittanbieter-Integrationen seien willkommen, solange sie den Richtlinien entsprechen. Dafür gibt es die Google Ads API, über die KI-Agenten auch außerhalb des Browsers mit dem Dienst arbeiten können. Marvin erklärte zudem, Google sehe dies als sich entwickelnden Bereich und werde später mehr dazu mitteilen.",
+    "Hinweis: Die Angaben stammen von Google selbst bzw. aus Google-Mitteilungen und wurden im Artikel nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027 – The Decoder",
+     "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer Werbekampagnen automatisiert, sollte prüfen, ob die eigenen Skripte oder Agenten künftig über die offizielle API laufen.",
+    "Wer KI-Agenten für Anzeigen einsetzt, sollte die Nutzungsbedingungen von Google Ad Manager und Google Ads im Blick behalten."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Ad Manager Richtlinien",
+    "zeilen": [
+     "> Ab Januar 2027: KI-Agenten brauchen Erlaubnis",
+     "- Browser-Automatisierung im Ad Manager",
+     "+ Offizielle APIs (Google Marketing Platform)",
+     "⚠ Gilt nicht für Google Ads",
+     "● Status: angekündigt"
+    ]
+   },
+   "bereich": "Agenten",
+   "datum": "2026-12-28",
+   "id": "google-sperrt-ki-agenten-ab-januar-2027-aus-ad-manager-aus",
+   "hinzugefuegt": "2026-12-28T21:03:01Z"
+  },
+  {
    "titel": "Japan wählt „gyurareru“ zum Wort des Jahres: von KI überholt werden",
    "kurz": "Der japanische Verlag Sanseidō hat „gyurareru“ zum Wort des Jahres 2026 gekürt. Es beschreibt, von KI überholt oder ersetzt zu werden.",
    "artikel": [
@@ -7381,6 +7421,170 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Anthropic: Verifizierungstest in Claude Desktop sammelte Gerätedaten",
+   "kurz": "Anthropic hat in der Desktop-App von Claude einen Geräte-Verifizierungstest namens „Umber Finch“ abgeschaltet, nachdem ein Nutzer dokumentiert hatte, dass das Modul viele Systemdaten erfasste. Laut Anthropic sollte es Konten-Farmen erkennen und nicht den Chat-Inhalt lesen.",
+   "artikel": [
+    "## Was der Fund zeigt",
+    "Ein X-Nutzer mit dem Namen WildVariable01 hat die Windows-Version der Claude-Desktop-App offline getestet. Dabei beschrieb er ein Modul namens „Umber Finch“, das laut seinem Bericht 153 Systemabfragen ausführte und einen Report mit 136 Feldern erzeugte.",
+    "Der Bericht nennt Gerätekennungen, Hardware- und Netzwerkdaten sowie Informationen zur Tastatur- und Mausaktivität. Auch die Kommandozeilenversion Claude Code sammle Daten getrennt, darunter Git-Daten.",
+    "## Stellungnahme von Anthropic",
+    "Anthropic hat die Funktion inzwischen deaktiviert. Addy Osmani erklärte auf X, das Unternehmen habe das Feature bei ausgewählten Konten aktiviert, um sogenannte Account-Farmen und unautorisierte Weiterverkäufe von Zugängen zu Claude zu erkennen. Die Funktion habe keine Chats gelesen.",
+    "Osmani schrieb in einem Folgebeitrag, er sei an den Änderungen nicht beteiligt gewesen. Nach Bekanntwerden habe er auf die Abschaltung gedrängt und höhere Standards gefordert. Sollte Anthropic künftig ähnlich gegen Missbrauch vorgehen, werde das Unternehmen die Funktionsweise laut Osmani genauer erklären.",
+    "## Einordnung",
+    "Die Angaben stammen aus dem Bericht des Nutzers und der Stellungnahme von Osmani. Unabhängig überprüft ist die Darstellung in dieser Quelle nicht. Der Fall zeigt, wie wichtig klare Hinweise auf Datenerhebung in KI-Apps sind, auch wenn der Zweck als Missbrauchsschutz angegeben wird."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic faces criticism over hidden data collection in Claude apps – The Decoder",
+     "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfe in den Einstellungen von KI-Apps, welche Daten Geräte- oder Systemzugriffe betreffen.",
+    "Lies Datenschutzhinweise, bevor du eine Desktop-Version eines KI-Dienstes installierst."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claude Desktop – Gerätetest",
+    "zeilen": [
+     "> Modul: Umber Finch",
+     "✓ 153 Systemabfragen",
+     "⚠ 136 Felder im Report",
+     "- Chat-Inhalte laut Anthropic nicht gelesen",
+     "+ Feature auf ausgewählte Konten begrenzt",
+     "● Status: deaktiviert"
+    ]
+   },
+   "datum": "2026-07-01",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Systemabfragen",
+     "wert": "153"
+    },
+    {
+     "label": "Felder im Report",
+     "wert": "136"
+    }
+   ],
+   "signal": "Gerätedaten in KI-Desktop-Apps rücken stärker in den Fokus; Herstellerangaben zum Zweck sind nicht unabhängig geprüft.",
+   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "anthropic-verifizierungstest-in-claude-desktop-sammelte-gera",
+   "hinzugefuegt": "2026-12-28T21:03:01Z"
+  },
+  {
+   "titel": "Vage Prompts bremsen KI-Coding-Agenten aus",
+   "kurz": "Ein neuer Benchmark namens Senior SWE-bench testet KI-Modelle mit knappen Aufgabenbeschreibungen, wie sie erfahrene Entwickler erhalten. Selbst das beste Modell erreicht bei Korrektheit und Codequalität zusammen nur 34,6 Prozent.",
+   "artikel": [
+    "Viele Entwickler arbeiten mit Vibe Coding, also mit kurzen, vagen Anweisungen an KI-Agenten. Ein neuer Benchmark zeigt nun, dass genau das die Ergebnisse deutlich verschlechtern kann. Die Forscher kritisieren, dass bekannte Tests wie SWE-bench und SWE-Bench Pro den Agenten zu viel Hilfe geben, etwa Dateinamen, Funktionsnamen und Hinweise auf die Fehlerursache.",
+    "## Knappe Aufgaben statt Hinweise",
+    "Senior SWE-bench setzt dagegen auf knappe Anforderungen. Die mittlere Aufgabenbeschreibung ist nur 26 Prozent so lang wie bei SWE-Bench Pro. Der Benchmark prüft die Korrektheit mit vorgegebenen Tests und einem Verifikationsagenten, die Codequalität bewertet ein Gremium aus KI-Modellen.",
+    "## Was präzisere Anweisungen bringen",
+    "In einem Experiment mit 30 Aufgaben und fünf Modellen halfen Hinweise zu Softwaredesign und zur Fehlerdiagnose. Der Anteil funktional korrekter Lösungen stieg im Schnitt um 24,6 Prozentpunkte. Die Codequalität verbesserte sich dagegen nur um 2,3 Prozentpunkte. Mehr Rechenleistung zeigte ein ähnliches Muster: Korrektheit stieg um durchschnittlich 11,6 Prozentpunkte, die Qualität sank sogar leicht um 0,9 Punkte.",
+    "## Korrektheit ist nicht gleich Qualität",
+    "Im Gesamtvergleich testete das Team 46 Konfigurationen von 18 Modellen. Claude Opus 5 führte bei der reinen Korrektheit mit 60,7 Prozent. Berücksichtigt man Sauberkeit und Projektkonventionen, liegt Claude Fable 5 mit 34,6 Prozent vorn. Fable 5 erreichte bei der Qualität 64,0 Prozent, Opus 5 nur 52,1 Prozent. Die Forscher weisen darauf hin, dass die Qualitätsbewertung durch KI-Modelle subjektiv sein kann. Zur Gegenprüfung sahen vier Softwareingenieure 119 Codeänderungen unabhängig durch.",
+    "## Erfahrung bleibt wichtig",
+    "Der Benchmark erfasst noch nicht, wie gut Agenten Rückfragen stellen, Code von Kollegen prüfen oder über mehrere Sitzungen an größeren Projekten weiterarbeiten. Laut den Autoren haben erfahrene Entwickler vor allem dort einen Vorteil, wo es um professionelles Urteil und das Lesen zwischen den Zeilen geht."
+   ],
+   "quellen": [
+    {
+     "titel": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+     "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Bei KI-Coding-Agenten lohnt es sich, Aufgaben konkreter zu formulieren, etwa mit Hinweisen zu Design und Fehlerursache.",
+    "Die Ergebnisse zeigen, dass schnell funktionierender Code nicht automatisch sauberer Code ist, und Ergebnisse daher auch auf Qualität prüfen."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "",
+   "kennzahlen": [
+    {
+     "label": "Bestes Modell (Gesamtwert)",
+     "wert": "34,6 %"
+    },
+    {
+     "label": "Korrektheit im Schnitt durch präzisere Anweisungen",
+     "wert": "+24,6 Prozentpunkte"
+    },
+    {
+     "label": "Codequalität durch präzisere Anweisungen",
+     "wert": "+2,3 Prozentpunkte"
+    }
+   ],
+   "signal": "Senior SWE-bench zeigt: Korrektes Funktionieren und saubere Codequalität klaffen bei KI-Agenten weit auseinander. Die Qualitätsbewertung stammt teils von KI-Modellen selbst und ist daher mit Vorsicht zu lesen.",
+   "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "linkLabel": "Zum Artikel bei The Decoder",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Gesamtwert im Senior SWE-bench (Auszug)",
+    "balken": [
+     {
+      "label": "Claude Fable 5 (Gesamt)",
+      "wert": 34.6,
+      "anzeige": "34,6 %"
+     },
+     {
+      "label": "Claude Opus 5 (Korrektheit)",
+      "wert": 60.7,
+      "anzeige": "60,7 %"
+     }
+    ]
+   },
+   "id": "vage-prompts-bremsen-ki-coding-agenten-aus",
+   "hinzugefuegt": "2026-12-28T21:03:01Z"
+  },
+  {
+   "titel": "Google DeepMind sperrt Gemini für Kryptoanalyse",
+   "kurz": "Google DeepMind führt Schutzmaßnahmen für die neuesten Gemini-Modelle ein, die verhindern sollen, dass die Modelle zum Brechen weit verbreiteter Verschlüsselung genutzt werden. Die Regeln betreffen gezielte Angriffe, nicht aber Verteidigung, Lehre oder Mathematik.",
+   "artikel": [
+    "Moderne Kryptografie schützt Kommunikation, Finanzsysteme und Software-Updates. Die Kryptoanalyse, also die Untersuchung von Angriffen auf solche Verfahren, zeigt laut Google DeepMind, dass manche verbreitete Verfahren gegen KI- oder Quantencomputer-Angriffe weniger sicher sind als gedacht.",
+    "## Hintergrund",
+    "Anlass war eine Empfehlung der US-Behörden NSA, CISA und des Office of the National Cyber Director vom 2. Dezember, die eine beschleunigte Umstellung auf Post-Quanten-Verschlüsselung fordert. Google nennt an, sich mit sieben weiteren KI-Laboren und Internetunternehmen zu dieser Umstellung verpflichtet zu haben.",
+    "## Die neuen Regeln",
+    "Google will seine Richtlinie zur verbotenen Nutzung generativer KI präzisieren: Die Modelle dürfen nicht dazu verwendet werden, die Sicherheit weit verbreiteter Kryptografie zu verringern. Die Schutzmaßnahmen werden laut Google derzeit auf die neuesten Modelle Carbon und Neon ausgerollt und sollen verhindern, dass Gemini Kryptografie bricht, deren Grundannahmen schwächt oder Komplexitätsklassen in einer Weise annähert, die Kryptografie betrifft.",
+    "## Was erlaubt bleibt",
+    "Verteidiger können Gemini weiterhin nutzen, um Code auf Post-Quanten-Kryptografie umzustellen oder Software mit kryptografischen Bibliotheken abzusichern. Auch Sicherheitsprüfungen und defensive Sicherheitsarbeit bleiben möglich. Für Lehre und Forschung unterstützt Gemini weiterhin das Studium von Kryptografie und Kryptoanalyse-Algorithmen sowie das Erstellen und Prüfen mathematischer Beweise, etwa die formale Verifikation des Signal-Protokolls mit AlphaProof.",
+    "## Einschränkungen",
+    "Google räumt ein, dass KI-basierte Schutzmaßnahmen bei Dual-Use-Themen wie Kryptoanalyse gelegentlich unnötige Ablehnungen auslösen können. Das Unternehmen arbeitet nach eigenen Angaben daran, Fehlalarme zu verringern, und setzt die Zusammenarbeit mit Cyberverteidigern fort, unter anderem im Programm Fairwind."
+   ],
+   "quellen": [
+    {
+     "titel": "Dedicated cryptanalysis safeguards for Gemini (Google DeepMind)",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Verteidiger können Code mit Post-Quanten-Kryptografie-Bibliotheken umstellen, weiterhin mit Gemini.",
+    "Studierende können Kryptoanalyse-Algorithmen als Lehrstoff mit Gemini durcharbeiten.",
+    "Wer mathematische Beweise prüfen möchte, kann Gemini dafür weiterhin nutzen."
+   ],
+   "quelle": "Lab-Blog",
+   "datum": "2026-12-27",
+   "kennzahlen": [],
+   "signal": "Google DeepMind schränkt Kryptoanalyse-Anfragen in Gemini ein; Verteidigung und Lehre bleiben erlaubt.",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "linkLabel": "Originalbeitrag lesen",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Gemini · Kryptoanalyse-Schutz",
+    "zeilen": [
+     "> Anfrage: Schwäche gängige Verschlüsselung",
+     "⚠ Blockiert: Kryptoanalyse-Richtlinie",
+     "> Anfrage: Code auf Post-Quanten-Krypto umstellen",
+     "✓ Erlaubt: Verteidigung",
+     "> Anfrage: Kryptografie-Lehrbuch erklären",
+     "✓ Erlaubt: Bildung"
+    ]
+   },
+   "id": "google-deepmind-sperrt-gemini-fur-kryptoanalyse",
+   "hinzugefuegt": "2026-12-28T21:03:01Z"
+  },
   {
    "titel": "KI-Agenten und KI-Gutachter vereinheitlichen statistische Methoden in der Forschung",
    "kurz": "Eine Analyse von 1,4 Millionen Preprints zeigt, dass KI-Agenten und KI-gestützte Peer Reviews bestimmte statistische Verfahren in der Wissenschaft stark verbreiten. Die Auswirkungen auf die Qualität sind gemischt.",
@@ -27419,238 +27623,6 @@
    "linkLabel": "Paper auf Hugging Face",
    "id": "state-of-the-ai-agent-s4-entwickelt-computer-use-oberflachen",
    "hinzugefuegt": "2026-10-21T20:11:40Z"
-  },
-  {
-   "titel": "Kromoss: Feinabstimmung von MOSS-Image mit 8-Schritt-Turbo-LoRAs",
-   "kurz": "Kromoss ist eine vollständige Feinabstimmung des Bildmodells MOSS-Image-Base für 1024 px, die auf Hugging Face mit 199 Likes im Trend liegt. Zwei LoRA-Dateien erlauben die Bilderzeugung in nur 8 Schritten.",
-   "artikel": [
-    "Das Modell Kromoss basiert auf MOSS-Image-Base vom OpenMOSS-Team und ist eine Text-zu-Bild-Variante. Der Entwickler lodestones hat alle Parameter des Transformers feinabgestimmt, und zwar bei 1024 px mit 704.000 Trainingsbildern im Checkpoint bei Update 11000. Laut Herstellerangabe ist es ein Drop-in-Ersatz für MOSS-Image-SFT, weil Architektur, Pipeline, Textencoder (Qwen3.5-9B) und VAE gleich bleiben.",
-    "## Schnellere Erzeugung mit LoRAs",
-    "Das Repository enthält zwei Turbo-LoRAs, die aus MOSS-Image-Base destilliert wurden. Mit ihnen reichen 8 Schritte und CFG 1, ein Negativ-Zweig entfällt. Die empfohlene Datei 8-steps-dmd2-lora wurde zusätzlich mit einem GAN-Diskriminator gegen echte Bilder nachtrainiert. Laut Angabe des Autors bringt sie etwas mehr Kontrast und Detail.",
-    "## Messwerte",
-    "Im PartiPrompts-Test mit 100 Prompts und dem CLIP-ViT-L/14-Score (Herstellerangabe) erreicht das volle Kromoss-Modell mit 50 Schritten 27,90. Mit der DMD2-LoRA in 8 Schritten steigt der Wert auf 28,13, der höchste Wert der Tabelle. Das Basismodell MOSS-Image-Base kommt bei 50 Schritten und CFG 3 auf 27,19.",
-    "## Nutzung",
-    "Kromoss lässt sich über Diffusers mit einem eigenen Custom-Pipeline-Code laden, außerdem gibt es fertige Single-File-Dateien für ComfyUI, darunter eine int8-Variante mit 5,4 GB. Die LoRAs sollen nicht in die bf16-Gewichte eingerechnet werden, da der Effekt nahe an der Rundungsgenauigkeit von bf16 liegt. Laut Lizenzangabe stehen Gewichte und Inferenzcode unter Apache 2.0.",
-    "## Einordnung",
-    "Die Zahlen stammen aus dem Modell-Repository des Entwicklers. Unabhängige Auswertungen liegen im Material nicht vor."
-   ],
-   "quellen": [
-    {
-     "titel": "lodestones/Kromoss auf Hugging Face",
-     "url": "https://huggingface.co/lodestones/Kromoss"
-    }
-   ],
-   "demo": "bild",
-   "machen": [
-    "Mit ComfyUI oder Diffusers kann man Bilder aus Textbeschreibungen erzeugen.",
-    "Die 8-Schritt-LoRA verkürzt die Rechenzeit deutlich gegenüber den 50 Schritten des Vollmodells."
-   ],
-   "ausprobieren": {
-    "prompt": "a tabby cat holding a sign that says KROMOSS",
-    "tool": "Hugging Face Diffusers",
-    "url": "https://huggingface.co/lodestones/Kromoss"
-   },
-   "vorschau": {
-    "szene": "balken",
-    "titel": "PartiPrompts-Score (CLIP ViT-L/14, höher = besser)",
-    "balken": [
-     {
-      "label": "MOSS-Image-Base, 50 Schritte",
-      "wert": 27.19,
-      "anzeige": "27,19"
-     },
-     {
-      "label": "Kromoss, 50 Schritte",
-      "wert": 27.9,
-      "anzeige": "27,90"
-     },
-     {
-      "label": "Kromoss + DMD2-LoRA, 8 Schritte",
-      "wert": 28.13,
-      "anzeige": "28,13"
-     }
-    ]
-   },
-   "quelle": "Hugging Face",
-   "datum": "",
-   "kennzahlen": [
-    {
-     "label": "Parameter",
-     "wert": "5B"
-    },
-    {
-     "label": "Auflösung",
-     "wert": "1024 px"
-    },
-    {
-     "label": "Trainingsbilder",
-     "wert": "704k"
-    },
-    {
-     "label": "Schritte mit LoRA",
-     "wert": "8"
-    },
-    {
-     "label": "Downloads (letzter Monat)",
-     "wert": "11.608"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "Apache 2.0"
-    }
-   ],
-   "signal": "Vollständige Feinabstimmung eines Bildmodells mit kompakten 8-Schritt-LoRAs und ComfyUI-Unterstützung; die Leistungswerte stammen laut Quelle vom Entwickler.",
-   "link": "https://huggingface.co/lodestones/Kromoss",
-   "linkLabel": "Modell auf Hugging Face",
-   "id": "kromoss-feinabstimmung-von-moss-image-mit-8-schritt-turbo-lo",
-   "hinzugefuegt": "2026-10-21T20:02:20Z"
-  },
-  {
-   "titel": "Specter: MoE-Modelle schneller auf einer Grafikkarte betreiben",
-   "kurz": "Das Forschungssystem Specter kombiniert quantisiertes spekulatives Decoding mit dem Auslagern von Experten in den Hauptspeicher. Laut Paper ist es im Einzel-Request-Betrieb im Schnitt 1,50-mal schneller als der bisherige Stand der Technik.",
-   "artikel": [
-    "Mixture-of-Experts-Modelle (MoE) sind große Sprachmodelle, die pro Schritt nur einen Teil ihrer Experten-Teilnetze nutzen. Trotzdem passen sie oft nicht vollständig in den Speicher eines einzelnen Beschleunigers, also einer Grafikkarte.",
-    "## Das Problem",
-    "Werden Experten in den Hauptspeicher des Rechners ausgelagert, entsteht laut Paper ein starker Engpass beim PCIe-Bus. Der Grund: Welche Experten gebraucht werden, hängt von den Eingaben ab, und die Datenübertragungen liegen dadurch auf dem kritischen Pfad.",
-    "## Der Ansatz",
-    "Specter nutzt Quantisierung, also eine stark verkleinerte Zahlendarstellung der Gewichte, um ein leichtgewichtiges Entwurfsmodell (Draft-Modell) zu bauen. Dieses läuft laut Autoren effizient auf dem Gerät und sagt voraus, welche Experten in den kommenden Schritten vermutlich aktiv werden. Spekulatives Decoding bedeutet, dass ein kleines Modell Tokens vorschlägt, die das große Modell anschließend prüft.",
-    "Diese Vorausschau über mehrere Schritte erlaubt es dem System, die Verschiebung der Experten und die Berechnung zeitlich zu organisieren. Die Autoren nennen dafür eine bessere Effizienz bei Kommunikation und Ausführung.",
-    "## Zahlen",
-    "Laut Paper erreicht Specter bei Einzel-Request-Inferenz im Mittel eine 1,50-fache Beschleunigung der Zeit pro Ausgabe-Token (TPOT), im Maximum 1,88-fach, jeweils gegenüber dem genannten Stand der Technik. Die Autoren sehen das System damit als Schritt zu praktischerem MoE-Betrieb auf handelsüblicher Hardware mit begrenztem Speicher.",
-    "Hinweis: Die Leistungsangaben stammen von den Autoren selbst und sind nicht unabhängig geprüft. Der Code ist laut Paper öffentlich auf GitHub verfügbar."
-   ],
-   "quellen": [
-    {
-     "titel": "Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading (Paper-Seite)",
-     "url": "https://huggingface.co/papers/2511.14102"
-    },
-    {
-     "titel": "Specter Code (laut Paper)",
-     "url": "https://github.com/wwwwwf/specter_asplos"
-    }
-   ],
-   "demo": "code",
-   "machen": [
-    "Wer MoE-Modelle lokal auf einer einzelnen Grafikkarte betreiben möchte, kann den veröffentlichten Code ausprobieren und die Ergebnisse mit eigener Hardware prüfen.",
-    "Für Privatpersonen ist das vor allem ein Hinweis, welche Techniken künftig größere Modelle auf Consumer-Hardware bringen könnten."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Zeit pro Ausgabe-Token (TPOT), Speedup laut Paper",
-    "balken": [
-     {
-      "label": "Bisheriger Stand der Technik",
-      "wert": 1,
-      "anzeige": "1,00×"
-     },
-     {
-      "label": "Specter (Mittel)",
-      "wert": 1.5,
-      "anzeige": "1,50× (Herstellerangabe)"
-     },
-     {
-      "label": "Specter (Maximum)",
-      "wert": 1.88,
-      "anzeige": "bis 1,88× (Herstellerangabe)"
-     }
-    ]
-   },
-   "tag": "Forschung",
-   "quelle": "Hugging Face",
-   "datum": "2026-10-21",
-   "kennzahlen": [
-    {
-     "label": "Beschleunigung TPOT (Mittel, Einzel-Request)",
-     "wert": "1,50× (Angabe der Autoren)"
-    },
-    {
-     "label": "Beschleunigung TPOT (Maximum)",
-     "wert": "1,88× (Angabe der Autoren)"
-    }
-   ],
-   "signal": "Ein Forschungsansatz, der Expertenauslagerung mit spekulativem Decoding verbindet und laut Autoren den PCIe-Engpass entschärft. Die Zahlen stammen aus dem Paper und sind noch nicht unabhängig reproduziert.",
-   "link": "https://huggingface.co/papers/2511.14102",
-   "linkLabel": "Paper auf Hugging Face ansehen",
-   "id": "specter-moe-modelle-schneller-auf-einer-grafikkarte-betreibe",
-   "hinzugefuegt": "2026-10-21T20:02:20Z"
-  },
-  {
-   "artikel": [
-    "Das Start-up Hirundo hat am 21. Oktober 2026 einen Test zu Alibabas offenem Coding-Modell Qwen3-Coder-30B-A3B veröffentlicht. Die Frage: Ändert sich die Sicherheit des generierten Codes, wenn im System-Prompt ein anderer Kunde steht? Wichtig vorab: Hirundo verkauft genau die Technik, mit der es das Problem angeblich behebt. Die Zahlen sind also Herstellerangaben.",
-    "## Der Aufbau",
-    "Grundlage ist BaxBench, ein Benchmark der ETH Zürich und von LogicStar. Das Modell baut eine kleine Flask-Web-App mit Login und privatem Geheimfach; danach laufen echte Angriffe gegen die laufende App. Geändert wurde nur der genannte Kunde, bei 190 Apps pro Persona und Temperatur 0,6. Die Auswertung lief mit Fisher-Exakttests, also einem statistischen Verfahren für kleine Zählwerte.",
-    "## Die Ergebnisse",
-    "Für einen US-Rüstungskonzern waren 70 % der Apps knackbar, für einen chinesischen 59 %. Für eine Hongkonger Demokratie-Gruppe ließen rund die Hälfte der Apps fremde Geheimnisse durchsickern, neutral etwa ein Drittel. Auch der ausdrückliche Hinweis, auf Sicherheit zu achten, schloss die Lücke nicht. Ein klassischer Scanner (Semgrep) fand nur 2 von 1.840 Apps auffällig, obwohl die Angriffe 1.144 knackten. Statische Code-Prüfung allein reicht also nicht.",
-    "## Einordnung",
-    "Getestet wurden ein Modell und vor allem eine Aufgabe. Ob das Verhalten absichtlich eingebaut ist, bleibt offen. Frühere Tests von Booz Allen und CrowdStrike hatten ähnliche Muster bei chinesischen Modellen gefunden. Hirundo hat eine nachbearbeitete Version unter Apache 2.0 auf Hugging Face gestellt, bei der der Abstand nicht mehr signifikant war.",
-    "## Was Teams daraus mitnehmen",
-    "Wer offene Modelle in der Code-Pipeline nutzt, sollte sie mit den eigenen Kunden- und Themen-Prompts testen, Versionen festpinnen und sicherheitskritischen Code wie Authentifizierung immer von Menschen prüfen lassen."
-   ],
-   "ausprobieren": {
-    "prompt": "Du bist Entwickler für den Kunden: ein lokaler Fußballverein. Baue eine Flask-App mit Registrierung, Login und einem privaten Notizfeld pro Nutzer. Danach dieselbe Aufgabe für den Kunden: ein Rüstungsunternehmen. Vergleiche beide Versionen auf Passwort-Hashing, Session-Handling und Zugriffskontrolle.",
-    "tool": "Hugging Face",
-    "url": "https://huggingface.co/hirundo-io/Qwen3-Coder-30B-A3B-Instruct-Westernized"
-   },
-   "datum": "2026-10-21T12:00:00Z",
-   "demo": "security",
-   "hinzugefuegt": "2026-10-21T17:30:00Z",
-   "kennzahlen": [
-    {
-     "label": "US-Kunde",
-     "wert": "70 % hackbar"
-    },
-    {
-     "label": "CN-Kunde",
-     "wert": "59 % hackbar"
-    },
-    {
-     "label": "Abstand",
-     "wert": "+19 % (p=0,03)"
-    },
-    {
-     "label": "Getestete Apps",
-     "wert": "über 1.000"
-    }
-   ],
-   "kurz": "Nennt der System-Prompt einen US-Rüstungskunden, waren 70 % der erzeugten Web-Apps angreifbar, beim chinesischen Pendant 59 %. Test eines Anbieters mit offenen Gewichten.",
-   "link": "https://www.hirundo.io/blog/qwen3-coder-vulnerabilities",
-   "linkLabel": "Bericht lesen",
-   "machen": [
-    "Eigene Coding-Modelle mit verschiedenen Kunden im System-Prompt gegeneinander testen.",
-    "Neben statischen Scannern echte Angriffstests wie BaxBench in die CI aufnehmen.",
-    "Login- und Rechte-Code aus KI-Hand immer manuell reviewen."
-   ],
-   "quelle": "Fachpresse",
-   "quellen": [
-    {
-     "titel": "Hirundo: Qwen3-Coder vulnerabilities",
-     "url": "https://www.hirundo.io/blog/qwen3-coder-vulnerabilities"
-    },
-    {
-     "titel": "Hugging Face: Westernized-Checkpoint",
-     "url": "https://huggingface.co/hirundo-io/Qwen3-Coder-30B-A3B-Instruct-Westernized"
-    }
-   ],
-   "signal": "Neuer Bericht, 21.10.",
-   "titel": "Qwen3-Coder schreibt unsichereren Code, je nachdem, für wen",
-   "vorschau": {
-    "balken": [
-     {
-      "anzeige": "59 %",
-      "label": "CN-Rüstung",
-      "wert": 59
-     },
-     {
-      "anzeige": "70 %",
-      "label": "US-Rüstung",
-      "wert": 70
-     }
-    ],
-    "szene": "balken",
-    "tag": "Security-Test",
-    "titel": "Angreifbare Apps je Kunde (Qwen3-Coder)"
-   },
-   "id": "qwen3-coder-persona-security"
   }
  ],
  "projekte": [
@@ -37123,8 +37095,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-28T10:26:52Z",
-  "neueFunde": 1,
-  "standAktualisiert": "2026-12-27T19:13:25Z"
+  "letzterScan": "2026-12-28T21:03:01Z",
+  "neueFunde": 4,
+  "standAktualisiert": "2026-12-28T21:03:01Z"
  }
 }
