@@ -7382,6 +7382,62 @@
  ],
  "radar": [
   {
+   "titel": "KI-Agenten und KI-Gutachter vereinheitlichen statistische Methoden in der Forschung",
+   "kurz": "Eine Analyse von 1,4 Millionen Preprints zeigt, dass KI-Agenten und KI-gestützte Peer Reviews bestimmte statistische Verfahren in der Wissenschaft stark verbreiten. Die Auswirkungen auf die Qualität sind gemischt.",
+   "artikel": [
+    "Eine Studie unter Beteiligung des Hasso-Plattner-Instituts, der LMU München und des Max-Planck-Instituts für Intelligente Systeme untersucht, wie KI-Agenten das wissenschaftliche Arbeiten verändern. Die Forschenden werteten 1,4 Millionen Preprints auf arXiv, bioRxiv und medRxiv sowie mehr als 512.000 öffentliche Peer Reviews auf OpenReview aus, und zwar für den Zeitraum von 2022 bis November 2026.",
+    "## Starker Anstieg bestimmter Verfahren",
+    "Zwischen Januar und November 2026 stieg auf arXiv die Zahl der Arbeiten, die eine Präregistrierung angaben, um den Faktor 16,2. Bei einer Präregistrierung legen Forschende ihren Auswertungsplan öffentlich fest, bevor sie die Ergebnisse sehen, damit sie ihn später nicht nachträglich zugunsten besserer Befunde anpassen können. Auch Bootstrap-Konfidenzintervalle, ein Rechenverfahren zur Abschätzung der Schwankungsbreite einer Messung, nahmen um den Faktor 5,72 zu. Die Holm-Korrektur, die vor zufälligen Befunden bei mehreren Tests schützen soll, wuchs um den Faktor 11,7 und verdrängte den bisherigen Standard.",
+    "Diese Praktiken waren deutlich häufiger in Arbeiten zu finden, die Anzeichen für KI-Nutzung zeigten, etwa als wahrscheinlich KI-generiert markierte Passagen oder Angaben zu KI-Schreibassistenten.",
+    "## Agenten wenden die Verfahren häufiger an",
+    "Die Forschenden gaben sechs KI-Modelle, darunter Claude Opus 5.5 und GPT-6 Astra, die Originaldaten von 200 bestehenden Studien. Die Agenten nutzten die Verfahren deutlich häufiger als die ursprünglichen Autorinnen und Autoren. Tests zur Prüfung von Annahmen führten die Modelle im Schnitt in 43,8 Prozent der Fälle durch, die menschlichen Autoren nur in 3 Prozent.",
+    "## Gutachter fordern die eigenen Methoden ein",
+    "Auf OpenReview wurden statistische Verfahren in Gutachten fast parallel zu ihrer Nutzung in Preprints häufiger erwähnt. Die Holm-Korrektur tauchte in Gutachten 27,8-mal so oft auf wie ein Jahr zuvor. Als wahrscheinlich KI-generiert markierte Gutachten lobten diese Methoden mehr als doppelt so oft und forderten sie fast doppelt so häufig ein, wenn ein Manuskript sie nicht nutzte. Ein zweites Experiment bestätigte, dass KI-Modelle als Gutachter eher genau die Tests verlangten, die sie selbst bevorzugten.",
+    "## Gemischte Folgen für die Qualität",
+    "Einige Aspekte verbesserten sich: Bei Studien mit gepaarten Daten stieg der Anteil korrekt berücksichtigter Paarungen von 50 auf knapp 91 Prozent. Die Präregistrierung verliert dagegen an Wert: 2024 fanden die Forschenden für 73 Prozent der Präregistrierungs-Angaben einen öffentlich zugänglichen Plan, Ende 2026 nur noch für 21 Prozent. Von diesen Plänen lagen 81 Prozent ausschließlich in Code-Repositories der Autoren, etwa auf GitHub, und nirgends bei einer unabhängigen Registrierungsstelle. Die Autoren warnen, dass wissenschaftliche Methoden zunehmend uniform werden könnten, wenn Fachgebiete die Präferenzen weniger kommerzieller Sprachmodelle als Standards übernehmen."
+   ],
+   "quellen": [
+    {
+     "titel": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+     "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Vor einer Studie oder Auswertung prüfen, ob der Analyseplan öffentlich und unabhängig hinterlegt ist, statt nur im eigenen Repository.",
+    "Bei Auswertungen mit mehreren Tests die Korrektur für Mehrfachtests einplanen, da die Holm-Korrektur laut Studie zunehmend genutzt wird."
+   ],
+   "quelle": "Fachpresse",
+   "datum": "2026-12",
+   "kennzahlen": [
+    {
+     "label": "Analysierte Preprints",
+     "wert": "1,4 Mio."
+    },
+    {
+     "label": "Analysierte öffentliche Reviews",
+     "wert": "über 512.000"
+    },
+    {
+     "label": "Anstieg Präregistrierungs-Angaben auf arXiv",
+     "wert": "16,2-fach"
+    },
+    {
+     "label": "Anstieg Holm-Korrektur auf arXiv",
+     "wert": "11,7-fach"
+    },
+    {
+     "label": "Öffentlich auffindbare Pläne 2024 vs. Ende 2026",
+     "wert": "73 % vs. 21 %"
+    }
+   ],
+   "signal": "Ein Feedback-Loop aus KI-Agenten und KI-Gutachtern könnte statistische Methoden in der Wissenschaft vereinheitlichen. Die Studie findet gemischte Effekte: bessere Testauswahl, aber weniger nachprüfbare Präregistrierungen.",
+   "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "linkLabel": "Originalartikel auf The Decoder",
+   "id": "ki-agenten-und-ki-gutachter-vereinheitlichen-statistische-me",
+   "hinzugefuegt": "2026-12-28T10:26:52Z"
+  },
+  {
    "titel": "Nvidia-KI-Chips binden 6–9 % der weltweiten EUV-Kapazität",
    "kurz": "Laut einer Schätzung von Epoch AI nutzten Nvidias KI-Chips 2026 etwa 6 bis 9 Prozent der weltweiten EUV-Lithografiekapazität, nach rund 1 Prozent im Jahr 2023. Der Anteil zeigt, wie stark die KI-Chipfertigung vom Ausbau dieser Maschinen abhängt.",
    "artikel": [
@@ -27595,82 +27651,6 @@
     "titel": "Angreifbare Apps je Kunde (Qwen3-Coder)"
    },
    "id": "qwen3-coder-persona-security"
-  },
-  {
-   "artikel": [
-    "Ein Team der Chinesischen Akademie der Wissenschaften hat am 21. Oktober 2026 Slot-JEPA auf Hugging Face Papers eingereicht. Es setzt auf V-JEPA auf, Metas Video-Weltmodell. Ein Weltmodell sagt vorher, wie sich eine Szene verändert, wenn ein Roboter handelt; JEPA heißt, dass die Vorhersage in einem abstrakten Merkmalsraum statt in Pixeln passiert.",
-    "## Die Idee",
-    "V-JEPA liefert pro Bildausschnitt ein dichtes Merkmalsgitter. Slot-JEPA verdichtet dieses Gitter auf 16 Objekt-Slots plus Masken, die zeigen, wo jedes Objekt liegt, mit nur rund 2,5 % der Zahlenwerte. Der Encoder bleibt eingefroren. Trainiert wird mit Optimal Transport, einem Verfahren, das zwei Verteilungen möglichst günstig aufeinander abbildet. Ein Gedächtnis-Modul holt passende frühere Übergänge hervor.",
-    "## Die Zahlen",
-    "Laut Paper und README löst ein Roboterarm im neuen Test REALM-JEPA 93 von 108 Aufgaben (86,1 %). Das Original V-JEPA 2.1 schafft 35,2 %, mit dem neuen Vorhersagemodul 58,3 %. Beim Ablegen von Objekten springt der Wert von 0 auf 76,7 %. Bei reinen Bildaufgaben wie Segmentierung bleibt die Qualität etwa gleich. Alle Werte stammen von den Autoren.",
-    "## Einordnung",
-    "Die Autoren räumen ein, dass Slots Objekte verschmelzen oder aufteilen können. Code liegt unter Apache 2.0 auf GitHub, die Gewichte als Archive auf Google Drive; einige Datensätze und Metrik-Codes haben eigene Lizenzbedingungen. Der Trend ist klar: Weltmodelle für Robotik werden strukturierter, und Objekt-Denken bringt messbar mehr Planungserfolg."
-   ],
-   "datum": "2026-10-21T12:00:00Z",
-   "demo": "paper",
-   "hinzugefuegt": "2026-10-21T17:30:00Z",
-   "kennzahlen": [
-    {
-     "label": "Slots",
-     "wert": "16"
-    },
-    {
-     "label": "Erfolg",
-     "wert": "86,1 %"
-    },
-    {
-     "label": "V-JEPA 2.1",
-     "wert": "35,2 %"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "Apache 2.0"
-    }
-   ],
-   "kurz": "Forscher der Chinesischen Akademie der Wissenschaften bauen V-JEPA in 16 Objekt-Slots um. Erfolgsrate beim Roboter-Greifen: 86 % statt 35 %.",
-   "link": "https://huggingface.co/papers/2610.28074",
-   "linkLabel": "Paper & Code",
-   "machen": [
-    "Verstehen, warum objektbasierte Weltmodelle Robotern beim Planen helfen.",
-    "Code klonen und eigene Robotik-Szenen mit dem Slot-Interface testen.",
-    "V-JEPA-Pipelines mit Slots um Objekt-Masken erweitern."
-   ],
-   "quelle": "Hugging Face",
-   "quellen": [
-    {
-     "titel": "Hugging Face Papers 2610.28074",
-     "url": "https://huggingface.co/papers/2610.28074"
-    },
-    {
-     "titel": "GitHub: KID-7391/Slot-JEPA",
-     "url": "https://github.com/KID-7391/Slot-JEPA"
-    }
-   ],
-   "signal": "Paper + Code, 21.10.",
-   "titel": "Slot-JEPA: Weltmodell zerlegt Szenen in 16 Objekte, Roboter greift besser",
-   "vorschau": {
-    "balken": [
-     {
-      "anzeige": "35,2 %",
-      "label": "V-JEPA 2.1",
-      "wert": 35.2
-     },
-     {
-      "anzeige": "58,3 %",
-      "label": "+ Prädiktor",
-      "wert": 58.3
-     },
-     {
-      "anzeige": "86,1 %",
-      "label": "Slot-JEPA",
-      "wert": 86.1
-     }
-    ],
-    "szene": "balken",
-    "tag": "Paper-Ergebnis",
-    "titel": "Erfolg Roboterarm, REALM-JEPA"
-   },
-   "id": "slot-jepa"
   }
  ],
  "projekte": [
@@ -37143,8 +37123,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-28T02:44:50Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-28T10:26:52Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-27T19:13:25Z"
  }
 }
