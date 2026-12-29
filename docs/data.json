@@ -7452,6 +7452,161 @@
  ],
  "radar": [
   {
+   "titel": "LLaDA3.0-Live: Vollduplex-Sprachmodell hört und spricht gleichzeitig",
+   "kurz": "Das Forschungspapier stellt LLaDA3.0-Live vor, ein Open-Source-Modell für Sprache-zu-Sprache-Dialoge in Echtzeit. Laut Autoren erreicht es gute Werte in zwei Benchmarks und liegt bei der Sprachsynthese vor GPT-Realtime-2.",
+   "artikel": [
+    "Das Team hinter LLaDA3.0-Live, veröffentlicht als arXiv-Paper und auf Hugging Face mit 40 Upvotes, beschreibt ein Modell für vollduplexe Sprachinteraktion. „Vollduplex“ bedeutet, dass das System gleichzeitig zuhören und sprechen kann, ähnlich wie ein Telefonat, bei dem beide Seiten unterbrechen dürfen.",
+    "## Aufbau",
+    "Das Modell besteht aus drei Teilen: einem streamenden Audio-Encoder, einem Sprachmodell namens Thinker mit 7,9 Milliarden Parametern, von denen 1,3 Milliarden pro Durchlauf aktiv sind (Mixture-of-Experts-Architektur), und einem Audio-Decoder namens Talker, der die Antwort als Sprache ausgibt. Alle Teile arbeiten auf einer gemeinsamen, kausalen Zeitachse, damit Pausen, Rückmeldungen wie „mhm“ und Unterbrechungen verarbeitet werden können.",
+    "## Auslagerung von Aufgaben",
+    "Für Aufgaben wie Suche oder Computer-Agenten trennt das System den Dialog von der Hintergrundausführung. So kann die Unterhaltung weiterlaufen, während im Hintergrund Informationen gesammelt werden.",
+    "## Latenz",
+    "Der Thinker kombiniert autoregressive Generierung mit sogenannter Block-Diffusion in einem gemeinsamen Netz; das dient dem „Self-Speculative Decoding“, bei dem das Modell Vorschläge für mehrere Token macht und sie selbst prüft, um schneller zu antworten. Laut den Autoren erreicht der Talker etwa 10 ms bis zum ersten Audio-Frame und lässt sich bei Prosodie, Emotion, Dialekten und paralinguistischen Merkmalen steuern.",
+    "## Messwerte",
+    "Die Autoren geben an, dass das Modell 94,3 im Artificial Analysis Intelligence Index (Kategorie Conversational Dynamics) erzielt, mit 600 ms Latenz bei Unterbrechungen und 990 ms bei der Wiederaufnahme. Im Full-Duplex-Bench v3 kommt es auf 53 Punkte. Außerdem, so die Angabe, übertrifft es GPT-Realtime-2 bei der Qualität der gestreamten Sprachsynthese.",
+    "Hinweis: Alle Zahlen stammen aus den Angaben der Autoren bzw. des Herstellers (inclusionAI) und sind nicht unabhängig geprüft. Der GitHub-Eintrag wird derzeit mit 0 Sternen angezeigt."
+   ],
+   "quellen": [
+    {
+     "titel": "Hugging Face Paper-Seite: LLaDA3.0-Live",
+     "url": "https://huggingface.co/papers/2612.44721"
+    },
+    {
+     "titel": "Projektseite (inclusionAI)",
+     "url": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/"
+    },
+    {
+     "titel": "GitHub: inclusionAI/LLaDA3.0-Live",
+     "url": "https://github.com/inclusionAI/LLaDA3.0-Live"
+    }
+   ],
+   "demo": "stimme",
+   "machen": [
+    "Forschende können das Modell auf GitHub und über die Projektseite auf eigene Sprachdialoge testen.",
+    "Entwickler können prüfen, wie Unterbrechungen und Rückmeldungen in Echtzeit-Sprachassistenten umgesetzt werden.",
+    "Privatpersonen haben laut Material aktuell keinen dokumentierten Endnutzer-Zugang; das Paper beschreibt ein Forschungsmodell."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Herstellerangabe: Latenz bei Unterbrechungen (ms)",
+    "balken": [
+     {
+      "label": "Unterbrechung",
+      "wert": 600,
+      "anzeige": "600 ms"
+     },
+     {
+      "label": "Wiederaufnahme",
+      "wert": 990,
+      "anzeige": "990 ms"
+     }
+    ]
+   },
+   "radar": true,
+   "quelle": "arXiv",
+   "datum": "2026-12-28",
+   "kennzahlen": [
+    {
+     "label": "Thinker-Parameter gesamt",
+     "wert": "7,9 Mrd. (MoE)"
+    },
+    {
+     "label": "Thinker-Parameter aktiv",
+     "wert": "1,3 Mrd."
+    },
+    {
+     "label": "Talker erster Frame (Herstellerangabe)",
+     "wert": "~10 ms"
+    },
+    {
+     "label": "Artificial Analysis Conversational Dynamics (Herstellerangabe)",
+     "wert": "94,3"
+    },
+    {
+     "label": "Full-Duplex-Bench v3 (Herstellerangabe)",
+     "wert": "53"
+    },
+    {
+     "label": "Latenz Unterbrechung (Herstellerangabe)",
+     "wert": "600 ms"
+    },
+    {
+     "label": "Latenz Wiederaufnahme (Herstellerangabe)",
+     "wert": "990 ms"
+    }
+   ],
+   "signal": "Ein offenes Vollduplex-Sprachmodell mit Angaben zu Latenz und Benchmarks; die Werte stammen von den Autoren und sind unabhängig noch zu prüfen.",
+   "link": "https://huggingface.co/papers/2612.44721",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "llada3-0-live-vollduplex-sprachmodell-hort-und-spricht-gleic",
+   "hinzugefuegt": "2026-12-29T11:32:34Z"
+  },
+  {
+   "titel": "AI-Coding-Agenten ohne Chef: Microsoft-Tests zeigen bessere Ergebnisse",
+   "kurz": "Microsoft-Forscher ließen KI-Agenten Programmieraufgaben ohne feste Hierarchie lösen. Die flexiblen Teams bestanden im Schnitt mehr Tests und waren zugleich deutlich günstiger.",
+   "artikel": [
+    "Bei Microsoft hat ein Forschungsteam untersucht, wie KI-Agenten zusammenarbeiten, wenn sie große Programmierprojekte bearbeiten. Das Besondere: Es gibt keinen Chef-Agenten. Jeder Agent entscheidet selbst, wie viele Teamkollegen er braucht und wer welche Aufgabe übernimmt.",
+    "## Der Ansatz SMAT",
+    "Der Ansatz heißt SMAT. Laut Bericht kann jeder Agent einen anderen Agenten anwerben, sobald er eine Lücke entdeckt. Niemand ist also weisungsbefugt.",
+    "## Die Ergebnisse",
+    "Im Test mit dem Modell GPT-6.2 Sol bestanden die flexiblen Teams im Schnitt 73 Prozent der Tests. Feste Teams mit klarer Rollenverteilung kamen auf 64 Prozent. Die flexible Variante kostete außerdem gut 40 Prozent weniger.",
+    "## Probleme ohne Chef",
+    "Im Beispiel der Nachbildung des Videotools FFmpeg stellte ein Agent fest, dass Code zum Erzeugen von Video fehlte. Niemand meldete sich freiwillig, ihn zu schreiben. In einem anderen Team ließ der leitende Agent die Audio-Funktion unbesetzt, obwohl ein Teammitglied das Problem angesprochen hatte.",
+    "## Offene Frage",
+    "Ob sich der Einsatz von Agenten-Teams überhaupt lohnt, ist laut Fachpresse noch umstritten. Die Ergebnisse stammen aus Tests von Microsoft-Forschern und sind nicht unabhängig überprüft.",
+    "Hinweis: Die Leistungs- und Kostenangaben stammen aus den Tests der Forscher bzw. der Berichterstattung und sind Herstellerangaben."
+   ],
+   "quellen": [
+    {
+     "titel": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest (The Decoder)",
+     "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Man kann verfolgen, wie sich Agenten-Teams in Programmierprojekten organisieren, sobald solche Ansätze öffentlich verfügbar sind.",
+    "Man kann bei eigenen Coding-Agenten prüfen, ob eine feste Rollenverteilung oder flexible Zuständigkeiten bessere Ergebnisse liefern."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Bestandene Tests (Microsoft-Angabe)",
+    "balken": [
+     {
+      "label": "Feste Teams",
+      "wert": 64,
+      "anzeige": "64 %"
+     },
+     {
+      "label": "SMAT (flexibel)",
+      "wert": 73,
+      "anzeige": "73 %"
+     }
+    ]
+   },
+   "tag": "Agenten",
+   "datum": "",
+   "quelle": "Fachpresse",
+   "kennzahlen": [
+    {
+     "label": "Bestandene Tests (flexibel, GPT-6.2 Sol)",
+     "wert": "73 %"
+    },
+    {
+     "label": "Bestandene Tests (feste Teams)",
+     "wert": "64 %"
+    },
+    {
+     "label": "Kostenunterschied",
+     "wert": "gut 40 % günstiger"
+    }
+   ],
+   "signal": "Microsoft-Tests (Herstellerangabe) deuten darauf hin, dass sich KI-Coding-Agenten ohne feste Hierarchie besser und günstiger einsetzen lassen. Ob Agenten-Teams generell sinnvoll sind, ist laut Bericht noch offen.",
+   "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "ai-coding-agenten-ohne-chef-microsoft-tests-zeigen-bessere-e",
+   "hinzugefuegt": "2026-12-29T11:32:34Z"
+  },
+  {
    "titel": "Anthropic: Verifizierungstest in Claude Desktop sammelte Gerätedaten",
    "kurz": "Anthropic hat in der Desktop-App von Claude einen Geräte-Verifizierungstest namens „Umber Finch“ abgeschaltet, nachdem ein Nutzer dokumentiert hatte, dass das Modul viele Systemdaten erfasste. Laut Anthropic sollte es Konten-Farmen erkennen und nicht den Chat-Inhalt lesen.",
    "artikel": [
@@ -27498,164 +27653,74 @@
    "linkLabel": "Modellseite auf Hugging Face",
    "id": "flint-recursive-stellt-mixture-of-experts-modell-fur-coding-",
    "hinzugefuegt": "2026-10-21T22:48:22Z"
-  },
-  {
-   "titel": "Hybrid Reasoning Agents: LLM-Agenten denken im latenten Raum und handeln über Text",
-   "kurz": "Ein arXiv-Preprint stellt HybridAgents vor, die zwischen latentem Denken und textbasierter Werkzeugnutzung wechseln. Laut Autoren verbessert das die Leistung bei 11 Benchmarks und senkt Tokenverbrauch und Kosten.",
-   "artikel": [
-    "Ein arXiv-Preprint von Forschenden um Jiaru Zou und James Zou beschreibt sogenannte Hybrid Reasoning Agents (HybridAgents). Die Idee: Ein Sprachmodell soll intern in einem latenten Raum denken, also in kontinuierlichen Vektoren statt in ausgeschriebenen Wörtern, und nach außen weiterhin über Text mit Werkzeugen und Umgebungen interagieren.",
-    "## Das Problem",
-    "Heutige LLM-Agenten schlussfolgern und kommunizieren meist über Text. Latentes Denken gilt als effizienter, bietet laut Abstract aber keinen direkten Zugriff auf Werkzeuge und ist schlechter nachvollziehbar. Die Autoren wollen beide Ansätze verbinden.",
-    "## Architektur und Training",
-    "Kernstück ist eine leichtgewichtige Komponente namens HybridLink, die den Wechsel zwischen Text- und latentem Modus ermöglicht. Ein kontinuierliches Arbeitsgedächtnis soll den hybriden Kontext über mehrere Gesprächsrunden verlustfrei erhalten. Für das Nachtraining schlagen die Autoren zwei Verfahren vor: HybridSFT, das dem Modell beibringt, mit HybridLink zusammenzuarbeiten, und HybridRL, das lernt, wann es latent denken und wann es über Text handeln soll.",
-    "## Ergebnisse laut Autoren",
-    "Die Autoren testeten das System in drei Modellgrößen auf elf Benchmarks aus Mathematik, Naturwissenschaften, Medizin, Suche und agentischem Schlussfolgern. Gegenüber Frontier-LLM-Agenten und anderen Agenten-Frameworks gibt das Paper eine durchschnittliche Leistungssteigerung von 10,4 Prozent an, dazu 35,5 bis 54,7 Prozent weniger Tokens, eine 1,8- bis 2,6-fache Inferenzgeschwindigkeit und 2,7- bis 3,7-fache Kostenersparnis. Dies sind Angaben der Autoren, nicht unabhängig geprüft.",
-    "## Einordnung",
-    "Die Arbeit umfasst 45 Seiten und 12 Abbildungen. Code und Daten sollen laut Paper verfügbar sein. Auf Hacker News erreichte der Beitrag 517 Punkte. Ob sich die Ergebnisse außerhalb der Paper-Benchmarks bewähren, ist offen."
-   ],
-   "quellen": [
-    {
-     "titel": "arXiv:2610.18861 – Hybrid Reasoning Agents",
-     "url": "https://arxiv.org/abs/2610.18861"
-    },
-    {
-     "titel": "Hacker News Diskussion",
-     "url": "https://news.ycombinator.com/item?id=50145337"
-    }
-   ],
-   "demo": "agent",
-   "machen": [
-    "Als Privatperson lässt sich das Paper vor allem als Forschungsstand verfolgen, da laut Abstract Code und Daten veröffentlicht werden.",
-    "Ein direkt nutzbares Werkzeug wird im Material nicht genannt."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Laut Paper: Tokenverbrauch gegenüber Vergleichssystemen (Reduktion)",
-    "balken": [
-     {
-      "label": "Vergleich",
-      "wert": 35.5,
-      "anzeige": "-35,5 %"
-     },
-     {
-      "label": "HybridAgents",
-      "wert": 54.7,
-      "anzeige": "-54,7 %"
-     }
-    ]
-   },
-   "quelle": "arXiv",
-   "datum": "2026-10-13",
-   "kennzahlen": [
-    {
-     "label": "Leistungssteigerung (Autorenangabe)",
-     "wert": "10,4 %"
-    },
-    {
-     "label": "Tokenreduktion (Autorenangabe)",
-     "wert": "35,5–54,7 %"
-    },
-    {
-     "label": "Inferenzgeschwindigkeit (Autorenangabe)",
-     "wert": "1,8x–2,6x"
-    },
-    {
-     "label": "Kostenersparnis (Autorenangabe)",
-     "wert": "2,7x–3,7x"
-    },
-    {
-     "label": "Benchmarks",
-     "wert": "11 in 3 Modellgrößen"
-    }
-   ],
-   "signal": "Forschungsansatz, der latentes Denken mit Werkzeugnutzung verbindet. Die Zahlen stammen von den Autoren und sind nicht unabhängig geprüft.",
-   "link": "https://arxiv.org/abs/2610.18861",
-   "linkLabel": "Paper auf arXiv lesen",
-   "id": "hybrid-reasoning-agents-llm-agenten-denken-im-latenten-raum-",
-   "hinzugefuegt": "2026-10-21T20:11:40Z"
-  },
-  {
-   "titel": "Agent S4 entwickelt Computer-Use-Oberflächen aus Erfahrung",
-   "kurz": "Ein Forschungspapier beschreibt Agent S4, das Schnittstellen für Computer-Use-Agenten selbst entwickelt. Laut Angaben der Autoren steigt damit die Leistung eines offenen Modells deutlich.",
-   "artikel": [
-    "Computer-Use-Agenten arbeiten bisher mit Schnittstellen, die Menschen von Hand festlegen. Das Papier nennt zwei Beispiele: Ein Agent tippt eine Tabellenzelle nach der anderen, obwohl eine einzelne Codezeile reichen würde, oder er gibt eine ganze Datei aus, um eine einzige Funktion zu finden.",
-    "## Der Ansatz",
-    "Agent S4 ist laut Autoren ein autonomer Forscher für Computer-Use, der aus Aufgabenerfahrung sogenannte Evolving Agent Interfaces baut. Ein Meta-Agent untersucht die Abläufe von Aufgaben-Agenten auf synthetischen Trainingsaufgaben, ohne Erfolgsbewertung, und legt Schnittstellen sowie Nutzungswissen in einem Repository ab. Eine populationsbasierte Evolution wählt anschließend Repositories nach ihrer Leistung auf Validierungsaufgaben aus, die der Meta-Agent nie sieht.",
-    "## Ergebnisse laut Papier",
-    "Auf OSWorld V2 erreicht Agent S4 mit Qwen3.8-27B und dem entwickelten Repository laut Abstract 21,3 Prozent binärer Erfolgswert. Das ist das 3,8-Fache desselben Modells mit festen Schnittstellen. Die Autoren vergleichen dies mit GPT-5.5 (13,0 Prozent) und Claude Opus 4.8 (20,6 Prozent), bei Kosten von etwa 4,3 bzw. 1,5 Prozent dieser Modelle. Auf ScienceBoard steigt die Erfolgsquote mit denselben Schnittstellen von 41,4 auf 58,6 Prozent.",
-    "## Einordnung",
-    "Die Autoren sehen in der automatischen Gestaltung von Schnittstellen eine Verbesserungsquelle neben Fortschritten bei Modellen und Harnesses. Der Code ist laut Papier auf GitHub veröffentlicht. Die Zahlen stammen aus den Angaben der Autoren und sind bisher nicht unabhängig geprüft."
-   ],
-   "quellen": [
-    {
-     "titel": "Evolving Agent Interfaces (arXiv 2610.28601)",
-     "url": "https://huggingface.co/papers/2610.28601"
-    },
-    {
-     "titel": "Code-Repository simular-ai/agent-s",
-     "url": "https://github.com/simular-ai/agent-s"
-    }
-   ],
-   "demo": "agent",
-   "machen": [
-    "Wer Computer-Use-Agenten baut oder testet, kann den veröffentlichten Code auf GitHub prüfen.",
-    "Privatpersonen können das Thema als Beispiel dafür nutzen, wie Agenten wiederkehrende Arbeitsschritte automatisieren."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "OSWorld V2, binärer Erfolgswert",
-    "balken": [
-     {
-      "label": "Qwen3.8-27B, feste Schnittstellen",
-      "wert": 5.6,
-      "anzeige": "5,6 % (berechnet aus 21,3 % / 3,8)"
-     },
-     {
-      "label": "GPT-5.5",
-      "wert": 13.0,
-      "anzeige": "13,0 %"
-     },
-     {
-      "label": "Claude Opus 4.8",
-      "wert": 20.6,
-      "anzeige": "20,6 %"
-     },
-     {
-      "label": "Agent S4 (Qwen3.8-27B)",
-      "wert": 21.3,
-      "anzeige": "21,3 %"
-     }
-    ]
-   },
-   "tag": "Forschung",
-   "quelle": "arXiv",
-   "datum": "2026-10-20",
-   "kennzahlen": [
-    {
-     "label": "OSWorld V2 Erfolg (Agent S4)",
-     "wert": "21,3 %"
-    },
-    {
-     "label": "OSWorld V2 Erfolg (GPT-5.5)",
-     "wert": "13,0 %"
-    },
-    {
-     "label": "OSWorld V2 Erfolg (Claude Opus 4.8)",
-     "wert": "20,6 %"
-    },
-    {
-     "label": "ScienceBoard Erfolg mit Schnittstellen",
-     "wert": "41,4 % → 58,6 %"
-    }
-   ],
-   "signal": "Laut Autoren können Schnittstellen für Computer-Use-Agenten aus Erfahrung entwickelt werden, was eine Verbesserung neben besseren Modellen darstellt. Die Zahlen sind Herstellerangaben der Autoren und nicht unabhängig geprüft.",
-   "link": "https://huggingface.co/papers/2610.28601",
-   "linkLabel": "Paper auf Hugging Face",
-   "id": "state-of-the-ai-agent-s4-entwickelt-computer-use-oberflachen",
-   "hinzugefuegt": "2026-10-21T20:11:40Z"
   }
  ],
  "projekte": [
+  {
+   "titel": "GFlow4AI: Windows-Studio steuert Google Flow über eigene Konten und KI-Agenten",
+   "kurz": "GFlow4AI ist eine kostenlose, quelloffene Windows-App, mit der Claude, ChatGPT, Cursor oder andere MCP- bzw. REST-Agenten Bilder und Videos über eigene Google-Flow-Konten erstellen können. Das Projekt steht laut Eintrag in einer öffentlichen Beta und ist nicht von Google unterstützt.",
+   "artikel": [
+    "GFlow4AI ist ein Open-Source-Projekt auf GitHub, das ein Windows-Programm für die Bilder- und Videoerstellung mit Google Flow bereitstellt. Die Software bündelt ein Eingabefeld für Prompts, eine dauerhafte Warteschlange und eine lokale Bibliothek. Nach Angaben der Projektseite läuft sie auf Windows 10 oder 11 (x64) mit installiertem Google Chrome.",
+    "## So funktioniert es",
+    "Jedes Profil in GFlow4AI entspricht einem Google-Konto mit eigenem Chrome-Fenster und optionalem Proxy. Anfragen landen in einer Warteschlange, die Neustarts übersteht. Ein Profil übernimmt den Auftrag, GFlow4AI erstellt ihn über den Chrome dieses Profils in Google Flow, und das fertige Bild oder Video wird auf die Festplatte geladen.",
+    "Ein KI-Agent kann über MCP (ein Protokoll, über das Assistenten Werkzeuge der Anwendung ansprechen) oder über REST (eine Programmierschnittstelle über HTTP) mit der App sprechen. Die Schnittstelle ist standardmäßig aus und lauscht nur auf die lokale Adresse 127.0.0.1. Jeder Agent bekommt einen eigenen Schlüssel, der nur die eigenen Aufträge sieht und pro Minute auf 60 Anfragen begrenzt ist.",
+    "## Kosten und Schutzmechanismen",
+    "Laut Projektseite gibt es eine Kostenschätzung vor dem Absenden und eine Obergrenze pro Auftrag und pro Tag. Überschreitet ein Auftrag die Grenze, stoppt er ohne verbrauchte Credits. Die Projektseite weist außerdem darauf hin, dass Google Konten mit Automatisierung einschränken kann.",
+    "## Herstellerangaben und Einordnung",
+    "Die Angaben stammen vom Projekt selbst. Laut Seite wurde im Dezember 2026 mit mehreren Flow-Modellen getestet, darunter Nano Banana 2 Lite, Omni 1.2 Flash und Veo 3.1 Lite. Die Entwickler betonen, dass das Projekt unabhängig von Google ist und keine Flow-Zugänge oder Credits gewährt. Google Flow, Veo und Gemini sind Produkte von Google. Das Repository zeigt zum Zeitpunkt des Auszugs 975 Sterne auf GitHub."
+   ],
+   "quellen": [
+    {
+     "titel": "GFlow4AI auf GitHub",
+     "url": "https://github.com/andrew-babo/gflow4ai"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Du kannst einen KI-Assistenten wie Claude oder ChatGPT bitten, Bilder oder kurze Videos in Google Flow mit deinem eigenen Konto erstellen zu lassen.",
+    "Du kannst mehrere Prompts als Stapel in die Warteschlange legen und die Ergebnisse später aus der lokalen Bibliothek holen.",
+    "Du kannst Figuren und Stimmen auf deinem Rechner behalten und in jedem Profil wiederverwenden."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "GFlow4AI",
+    "zeilen": [
+     "> Prompt: Papierboot auf nasser Straße, 3 Sekunden, 360p",
+     "✓ Auftrag in Warteschlange",
+     "● Status: wird in Google Flow erstellt",
+     "✓ Video heruntergeladen in die Bibliothek"
+    ]
+   },
+   "tag": "Open Source · Windows",
+   "branche": "KI-Werkzeuge / Kreativ-Automatisierung",
+   "macher": "andrew-babo (GitHub-Konto)",
+   "jahr": "2026",
+   "tools": [
+    "Google Flow",
+    "Veo 3.1 Lite",
+    "Nano Banana 2",
+    "Omni 1.2 Flash",
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "MCP",
+    "REST"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "975"
+    },
+    {
+     "label": "Version",
+     "wert": "0.5.15"
+    }
+   ],
+   "link": "https://github.com/andrew-babo/gflow4ai",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "gflow4ai-windows-studio-steuert-google-flow-uber-eigene-kont",
+   "hinzugefuegt": "2026-12-29T11:32:34Z"
+  },
   {
    "titel": "OpenFal: Open-Source-Alternative zu fal.ai im Browser",
    "kurz": "OpenFal ist ein quelloffenes Projekt auf GitHub, das als Modellkatalog und Spielwiese für KI-Modelle dient. Es lässt sich im Browser nutzen, mit ComfyUI koppeln oder mit eigenen API-Schlüsseln betreiben.",
@@ -37198,8 +37263,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-29T03:35:13Z",
-  "neueFunde": 2,
+  "letzterScan": "2026-12-29T11:32:34Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-28T21:03:01Z"
  }
 }
