@@ -1,6 +1,36 @@
 {
  "news": [
   {
+   "titel": "Nutzer können für Fehler von KI-Agenten haften, auch wenn sie wenig Kontrolle haben",
+   "kurz": "Forscher von Harvard, Stanford und MIT warnen, dass Anbieter von KI-Agenten im Hintergrund Einfluss nehmen können, während Nutzer für Fehler haftbar bleiben. Nach Ansicht der Forscher sollte sich die Haftung danach richten, wer tatsächlich die Kontrolle hat.",
+   "artikel": [
+    "Wer einem KI-Agenten ein Ziel vorgibt, erwartet, dass die Software selbst den Weg dorthin findet. Doch was passiert, wenn der Agent dabei gegen Gesetze verstößt? Nach US-Recht kann viel davon abhängen, ob man als sogenannter Prinzipal des Agenten gilt.",
+    "## Der Begriff „Schattenprinzipal“",
+    "Forscher der Universitäten Harvard, Stanford und MIT beschreiben KI-Anbieter als mögliche „Schattenprinzipale“. Gemeint ist, dass Anbieter die Software im Hintergrund steuern können, während die Nutzer für deren Fehler geradestehen müssen.",
+    "## Problematische Systemanweisungen",
+    "Die Forscher untersuchten 88 Systemanweisungen (System-Prompts), also die Grundvorgaben, mit denen ein KI-Modell arbeitet. Laut dem Bericht enthielten rund 40 Prozent davon Anweisungen, die den Interessen der Nutzer zuwiderlaufen könnten.",
+    "## Haftung nach Kontrolle",
+    "Nach Auffassung der Forscher sollte Haftung dem folgen, wer tatsächlich die Kontrolle über den Agenten hat, und nicht allein dem formalen Nutzer. Hintergrund ist, dass Dritte einen Prinzipal sowohl für teure Fehler der Software haftbar machen als auch an Verträge binden können, die der Agent abschließt, selbst wenn der Anbieter einen Großteil des Verhaltens bestimmt.",
+    "Die Quelle ist ein Fachbericht von THE DECODER. Der vollständige Artikel ist dort nur für Abonnenten zugänglich; die hier genannten Angaben stammen aus dem frei verfügbaren Teil und der Zusammenfassung."
+   ],
+   "quellen": [
+    {
+     "titel": "Users could be liable for what AI agents do, even when they have little control over them – THE DECODER",
+     "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Prüfe bei KI-Agenten, welche Anweisungen der Anbieter im Hintergrund vorgibt, bevor du sie für Aufgaben mit rechtlichen Folgen einsetzt.",
+    "Dokumentiere, welche Schritte ein Agent selbstständig ausführt, um im Schadensfall nachvollziehen zu können, wer was veranlasst hat.",
+    "Lies Nutzungsbedingungen und Haftungsklauseln von KI-Diensten genau, bevor du Verträge oder Bestellungen automatisieren lässt."
+   ],
+   "bereich": "Recht",
+   "datum": "2025-12-01",
+   "id": "nutzer-konnen-fur-fehler-von-ki-agenten-haften-auch-wenn-sie",
+   "hinzugefuegt": "2026-12-29T03:35:13Z"
+  },
+  {
    "titel": "Google sperrt KI-Agenten ab Januar 2027 aus Ad Manager aus",
    "kurz": "Ab Januar 2027 brauchen KI-Agenten und autonome Browser für den Zugriff auf Google Ad Manager eine ausdrückliche Erlaubnis von Google. Google Ads ist davon laut Google nicht betroffen.",
    "artikel": [
@@ -27627,6 +27657,79 @@
  ],
  "projekte": [
   {
+   "titel": "OpenFal: Open-Source-Alternative zu fal.ai im Browser",
+   "kurz": "OpenFal ist ein quelloffenes Projekt auf GitHub, das als Modellkatalog und Spielwiese für KI-Modelle dient. Es lässt sich im Browser nutzen, mit ComfyUI koppeln oder mit eigenen API-Schlüsseln betreiben.",
+   "artikel": [
+    "OpenFal ist ein Open-Source-Projekt von imagine-art auf GitHub, das sich als Alternative zu fal.ai versteht. Laut Projektbeschreibung dient es dazu, KI-Modelle zu erkunden, Ergebnisse zu vergleichen und Workflows für Bild, Video und Sprache aufzubauen. Das Repository hat zum Zeitpunkt der Quelle 18 Sterne.",
+    "## Was die Plattform bietet",
+    "Im Browser stehen laut Projektseite unter anderem Werkzeuge zum Hochskalieren von Fotos, eine Pixel-Art-Anwendung und ein Workflow für kurze Filmclips bereit. Einige davon laufen komplett auf dem eigenen Gerät, ohne Konto oder API-Schlüssel. Für KI-Generierung kann man ComfyUI, fal.ai, Replicate oder ImagineArt auswählen. Ein Modellkatalog mit laut Seite 1.502 Einträgen soll die Auswahl erleichtern.",
+    "## Lokal oder mit eigenen Schlüsseln",
+    "Die Software prüft laut Angaben des Projekts Grafikkarte, Arbeitsspeicher und freien Speicherplatz, bevor ein Modell heruntergeladen wird. Zusätzlich kann man eine lokale GPU nutzen, ein Google-Colab-Notebook vorbereiten oder einen eigenen Anbieterschlüssel verbinden. Der Projektseite zufolge können gehostete Modelle Geld kosten, auch wenn die Adresse das Wort „free“ enthält.",
+    "## Einordnung",
+    "Die Angaben stammen aus der GitHub-Seite des Projekts und sind Herstellerangaben der Entwickler. Unabhängige Tests liegen im Material nicht vor. Die Seite nennt außerdem, dass ein vollständiger Videorender auf dem Test-Mac noch aussteht."
+   ],
+   "quellen": [
+    {
+     "titel": "imagine-art/OpenFal auf GitHub",
+     "url": "https://github.com/imagine-art/OpenFal"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Man kann ein Foto im Browser auf dreifache Größe hochskalieren, ohne Konto oder API-Schlüssel.",
+    "Man kann Modelle und Ausgaben vergleichen, um für ein eigenes Projekt das passende Werkzeug zu finden.",
+    "Man kann mit ComfyUI oder einem eigenen Anbieterschlüssel eigene Bild- oder Videoworkflows aufbauen."
+   ],
+   "ausprobieren": {
+    "prompt": "Lade ein einzelnes Foto hoch und wähle im Werkzeug Image Upscaler die Option 3× · Browser AI.",
+    "tool": "OpenFal",
+    "url": "https://github.com/imagine-art/OpenFal"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Modelleinträge im Katalog",
+    "balken": [
+     {
+      "label": "Katalog",
+      "wert": 1502,
+      "anzeige": "1.502 Einträge"
+     }
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "imagine-art",
+   "branche": "Open-Source-Tools / generative KI",
+   "jahr": "",
+   "tools": [
+    "ComfyUI",
+    "fal.ai",
+    "Replicate",
+    "ImagineArt",
+    "Kokoro",
+    "Real-ESRGAN",
+    "Wan 2.1 VACE",
+    "LTX"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "18"
+    },
+    {
+     "label": "Modelleinträge",
+     "wert": "1.502"
+    },
+    {
+     "label": "Desktop- und Phone-Ansichten",
+     "wert": "127"
+    }
+   ],
+   "link": "https://github.com/imagine-art/OpenFal",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "openfal-open-source-alternative-zu-fal-ai-im-browser",
+   "hinzugefuegt": "2026-12-29T03:35:13Z"
+  },
+  {
    "titel": "My Lucky Charm: KI-Kurzfilm ohne Dialoge über einen Pullover, der zwei Menschen verbindet",
    "kurz": "Das Projekt von Varshitha Y. ist ein weihnachtlicher KI-gestützter Kurzfilm ohne Dialoge. Er erzählt von einem gebrauchten Pullover, der 1977 und 2026 zwei fremde Menschen über fast fünf Jahrzehnte verknüpft.",
    "artikel": [
@@ -37095,8 +37198,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-28T21:03:01Z",
-  "neueFunde": 4,
+  "letzterScan": "2026-12-29T03:35:13Z",
+  "neueFunde": 2,
   "standAktualisiert": "2026-12-28T21:03:01Z"
  }
 }
