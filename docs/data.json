@@ -1,6 +1,97 @@
 {
  "news": [
   {
+   "titel": "Google: Angreifer kopierte Code von Gemini 4 Hydrogen und Carbon",
+   "kurz": "Google meldet einen Einbruch in eine separate Cloud-Testumgebung, über den Code zweier Gemini-Modelle kopiert wurde. Laut Google sind Produkte und Kundendaten nicht betroffen.",
+   "artikel": [
+    "Google hat einen unbefugten Zugriff auf eine eigenständige Cloud-Testumgebung bestätigt, in der Gemini-Modelle gehostet werden. Der Vorfall fand laut Google am 24. und 25. Dezember 2026 statt. Der Angreifer nutzte eine Schwachstelle, die mit den Zugangsdaten eines Mitarbeiters zusammenhing.",
+    "## Was kopiert wurde",
+    "Nach Googles Angaben erlangte der Angreifer Kopien von Code aus zwei frei verfügbaren Versionen von KI-Modellen: Gemini 4 Hydrogen und Gemini 4 Carbon. Die Sicherheitsteams sperrten den Zugriff nach eigener Aussage wieder.",
+    "## Was Google ausschließt",
+    "Google schreibt, es gebe keine Anzeichen für eine Manipulation der Modelle, für Insider-Beteiligung oder für Zugriff auf Kunden-, Nutzer- oder Trainingsdaten. Auch andere Modelle, einschließlich unveröffentlichter Modelle der nächsten Generation, seien nach bisherigem Stand nicht betroffen. Die Produkte liefen weiter normal.",
+    "## Hintergrund: Distillation",
+    "Google berichtet außerdem von weiteren Versuchen, Code von KI-Modellen zu kopieren, zu „destillieren“ oder abzuziehen. Destillation bezeichnet dabei das Trainieren eines kleineren Modells mit den Antworten eines größeren. Dagegen setzt Google nach eigenen Angaben automatische Erkennung, sogenanntes Anti-Distillation-Sampling und schnelle Kontosperren ein. Zusätzlich nennt das Unternehmen sein Rahmenwerk Secure AI Framework (SAIF).",
+    "## Ermittlungen",
+    "Google arbeitet nach eigenen Angaben mit den Strafverfolgungsbehörden zusammen, um den Vorfall aufzuklären und den Angreifer zu identifizieren. Das Unternehmen kündigt außerdem an, Bedrohungsinformationen mit Partnern zu teilen."
+   ],
+   "quellen": [
+    {
+     "titel": "Google-Blog: Unauthorized exfiltration from a testing environment",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+     "titel": "Hacker News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51104011"
+    }
+   ],
+   "demo": "security",
+   "bereich": "Recht",
+   "datum": "2026-12-29",
+   "machen": [
+    "Wer KI-Modelle selbst betreibt, kann prüft, ob Mitarbeiter-Zugangsdaten mit Mehrfaktor-Authentifizierung geschützt sind.",
+    "Wer Testumgebungen nutzt, kann diese vom Produktivsystem trennen und Zugriffe regelmäßig protokollieren.",
+    "Wer auf Googles Angaben achtet, kann die Herstellerangaben als Aussagen des Unternehmens selbst einordnen, da unabhängige Belege im Material fehlen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Google Cloud Security",
+    "zeilen": [
+     "> Zugriff auf Testumgebung",
+     "⚠ Mitarbeiter-Zugangsdaten ausgenutzt",
+     "- Kopie von Gemini 4 Hydrogen-Code",
+     "- Kopie von Gemini 4 Carbon-Code",
+     "✓ Zugriff durch Sicherheitsteams gesperrt",
+     "● Status: Produkte laufen normal"
+    ]
+   },
+   "id": "google-angreifer-kopierte-code-von-gemini-4-hydrogen-und-car",
+   "hinzugefuegt": "2026-12-29T19:01:32Z"
+  },
+  {
+   "titel": "Anthropic entfernt versteckte Geräte-Prüfung aus Claude Desktop",
+   "kurz": "Anthropic hat ein nicht dokumentiertes Modul namens „Umber Finch“ aus der Claude-Desktop-App entfernt, das Informationen über Geräte einiger Nutzer gesammelt hatte. Nach Kritik erklärte das Unternehmen, es handle sich um einen Betrugspräventions-Test, der inzwischen beendet und dessen Daten gelöscht würden.",
+   "artikel": [
+    "## Was passiert ist",
+    "Anthropic hat aus der Desktop-App von Claude ein Modul entfernt, das still Informationen über die Computer einiger Nutzer erfasste. Entdeckt hatte es der chinesische Entwickler WildVariable. Laut seiner Analyse führte das Modul 153 native Systemabfragen auf seinem PC aus und erstellte einen Bericht mit 136 Datenfeldern. Dazu gehörten Angaben zu Hardware, installierter Sicherheitssoftware und sogar Nutzeraktivität. Das Modul war nicht dokumentiert.",
+    "## Die Erklärung des Unternehmens",
+    "In einem aktualisierten Hilfeartikel bezeichnete Anthropic das Modul als „Fraud-Prevention-Test“. Er lief laut Anthropic vom 15. bis 27. Dezember und betraf weniger als zehn Prozent der Konten mit Free-, Pro-, Max- und Ultra-Tarif. Das Unternehmen schrieb, der Test habe keine Chats, Dokumente oder Eingaben gelesen. Anlass sei ein deutlicher Anstieg von Kontomissbrauch gewesen, etwa durch gefälschte Konten, die weiterverkauft wurden.",
+    "## Konsequenzen",
+    "Anthropic gibt an, den Test beendet, den Code aus der App entfernt und die gesammelten Daten zu löschen. Inaktiver Code lasse sich zusätzlich entfernen, indem man auf die neueste Version der Desktop-App aktualisiert. Im Statement räumt das Unternehmen ein, der Code sei breiter gewesen als nötig und hätte Zugriff auf Daten ermöglichen können, die nicht erhoben wurden. Künftig wolle man bei ähnlichen Tests transparenter informieren.",
+    "## Einordnung",
+    "Die Debatte entzündete sich auch am Begriff „Spyware“, den Kritiker für das Modul verwendeten. Auf Hacker News erreichte der Beitrag 507 Punkte. Das Beispiel zeigt, wie wichtig klare Hinweise für Datenerhebung in Software sind, auch wenn sie der Betrugsabwehr dient."
+   ],
+   "quellen": [
+    {
+     "titel": "The Verge: Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+     "titel": "HN-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51101985"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfe in Desktop-Apps, ob du auf die neueste Version aktualisiert hast, um inaktiven Code zu entfernen.",
+    "Achte bei KI-Apps auf Datenschutzhinweise und Angaben zu Gerätezugriffen, bevor du sie installierst."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claude Desktop – Update",
+    "zeilen": [
+     "> Umber Finch Modul prüfen",
+     "⚠ 153 Systemabfragen entdeckt",
+     "- Modul „Umber Finch“ entfernt",
+     "+ Neueste Version installiert",
+     "● Status: Test beendet, Daten gelöscht laut Anthropic"
+    ]
+   },
+   "bereich": "Apps",
+   "datum": "2026-12-29",
+   "id": "anthropic-entfernt-versteckte-gerate-prufung-aus-claude-desk",
+   "hinzugefuegt": "2026-12-29T19:01:32Z"
+  },
+  {
    "titel": "Nutzer können für Fehler von KI-Agenten haften, auch wenn sie wenig Kontrolle haben",
    "kurz": "Forscher von Harvard, Stanford und MIT warnen, dass Anbieter von KI-Agenten im Hintergrund Einfluss nehmen können, während Nutzer für Fehler haftbar bleiben. Nach Ansicht der Forscher sollte sich die Haftung danach richten, wer tatsächlich die Kontrolle hat.",
    "artikel": [
@@ -27657,6 +27748,72 @@
  ],
  "projekte": [
   {
+   "titel": "Claudus: Desktop-Editor mit grafischer Oberfläche für Claude Code",
+   "kurz": "Claudus ist ein kostenloser, quelloffener Desktop-Editor mit grafischer Oberfläche (GUI) für Claude Code auf macOS, Windows und Linux. Die Software zeigt jeden Schritt des Agenten, lässt Änderungen prüfen und mehrere Agenten gleichzeitig laufen.",
+   "artikel": [
+    "## Was ist Claudus?",
+    "Claudus ist eine Desktop-Anwendung für Claude Code, das Programmierwerkzeug von Anthropic. Claude Code ist ein KI-Agent, der im Terminal Code liest, ändert und Befehle ausführt. Claudus bietet dafür eine grafische Oberfläche. Laut Projektbeschreibung ist es ein frühes Projekt in Version 0.1 und laut Betreiber ein unabhängiges Vorhaben, das nicht von Anthropic gemacht oder unterstützt wird. Das Projekt auf GitHub hat zum Zeitpunkt der Quelle 308 Sterne.",
+    "## Funktionen",
+    "Man kann jeden Schritt verfolgen, den Claude liest, bearbeitet oder ausführt, inklusive Befehlsausgaben und Fortschrittsbalken für laufende Aufgaben. Außerdem lassen sich Subagenten sehen, also Hilfsagenten, die ein Hauptagent startet. Änderungen am Projekt können geprüft werden, bevor sie übernommen werden. Ein Befehl wie Build oder Test startet das Projekt, und es werden Sprachen von JavaScript über Python bis Rust unterstützt, laut Projektangaben.",
+    "## Installation",
+    "Vorausgesetzt werden Git und eine installierte Claude Code. Claudus gibt es als Installer für Mac (Intel und M-Chip), Windows sowie als Pakete für Debian, Ubuntu und andere Linux-Systeme. Laut Herstellerangabe ist die Mac-Version von HAKOBI-TECH LTD signiert und von Apple geprüft. Die Windows-Version ist laut Angabe noch nicht signiert, daher erscheint dort eine Warnung.",
+    "## Updates",
+    "Claudus fragt laut Angabe beim Start und danach alle sechs Stunden bei GitHub nach einer neuen Version. Heruntergeladen wird erst, wenn der Nutzer auf Update klickt. Jede Datei wird mit der Prüfsumme des Releases verglichen."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: HHAKOBIAN/claudus",
+     "url": "https://github.com/HHAKOBIAN/claudus"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Man kann Claude-Code-Aufgaben in einer grafischen Oberfläche verfolgen, statt nur im Terminal.",
+    "Man kann mehrere Agenten parallel laufen lassen und Änderungen vor der Übernahme prüfen.",
+    "Man kann Projekte starten und Fehlerausgaben direkt an Claude zurückgeben."
+   ],
+   "ausprobieren": {
+    "prompt": "Öffne mein Projekt in Claudus und lass Claude die Tests ausführen und die Fehler erklären.",
+    "tool": "Claudus",
+    "url": "https://github.com/HHAKOBIAN/claudus"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claudus",
+    "zeilen": [
+     "> Projekt öffnen",
+     "✓ Claude Code gefunden",
+     "● Agent läuft: 3 von 7 Aufgaben",
+     "- alte Zeile entfernt",
+     "+ neue Zeile hinzugefügt",
+     "⚠ Test fehlgeschlagen: Ausgabe übernehmen"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "HHAKOBIAN (laut GitHub-Konto), Herausgeber laut Angabe HAKOBI-TECH LTD",
+   "branche": "Entwicklertools / KI-Programmierung",
+   "jahr": 2026,
+   "tools": [
+    "Claude Code",
+    "Git",
+    "GitHub"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "308"
+    },
+    {
+     "label": "Version",
+     "wert": "0.1"
+    }
+   ],
+   "link": "https://github.com/HHAKOBIAN/claudus",
+   "linkLabel": "Zum GitHub-Repository",
+   "id": "claudus-desktop-editor-mit-grafischer-oberflache-fur-claude-",
+   "hinzugefuegt": "2026-12-29T19:01:32Z"
+  },
+  {
    "titel": "GFlow4AI: Windows-Studio steuert Google Flow über eigene Konten und KI-Agenten",
    "kurz": "GFlow4AI ist eine kostenlose, quelloffene Windows-App, mit der Claude, ChatGPT, Cursor oder andere MCP- bzw. REST-Agenten Bilder und Videos über eigene Google-Flow-Konten erstellen können. Das Projekt steht laut Eintrag in einer öffentlichen Beta und ist nicht von Google unterstützt.",
    "artikel": [
@@ -37263,7 +37420,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-29T11:32:34Z",
+  "letzterScan": "2026-12-29T19:01:32Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-28T21:03:01Z"
  }
