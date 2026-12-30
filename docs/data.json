@@ -1,6 +1,39 @@
 {
  "news": [
   {
+   "titel": "Telegram veröffentlicht TinyASR: Spracherkennung mit 34 MB pro Sprachpaket",
+   "kurz": "Telegram hat seine Offline-Spracherkennungsbibliothek TinyASR auf die Apache-2.0-Lizenz umgestellt. Die Sprachpakete sind 30 bis 38 MiB groß und laufen auf dem Prozessor, ohne GPU.",
+   "artikel": [
+    "Telegram hat TinyASR, eine Bibliothek zur Spracherkennung direkt auf dem Gerät, von der GPL-3.0-Lizenz auf Apache 2.0 umgestellt. Dadurch können auch Apps mit geschlossenem Quellcode die Software einbinden. Laut Bericht deckt TinyASR 75 Sprachen und Schriftvarianten ab.",
+    "Jedes Sprachpaket ist etwa 30 bis 38 MiB groß und läuft offline auf Smartphones, Laptops und im Browser über WebAssembly. Das Modell hat laut Angaben rund 60 Millionen Parameter und ist mit INT4 quantisiert, was die Größe reduziert. Lange Audiodateien werden über ein gleitendes Fenster verarbeitet.",
+    "## Zwei Durchgänge bei der Erkennung",
+    "Die Software arbeitet in zwei Schritten. Zuerst liefert schnelles Greedy-Decoding einen Live-Text. Danach erstellt ein Durchgang mit vollem Kontext und Beam-Breite 4 das endgültige Transkript. Die Ausgabe enthält Satzzeichen, Groß- und Kleinschreibung, Wortzeitstempel und Absätze. Eine eigene Komponente namens tinylid mit 4 MiB erkennt die Sprache, aus 78 möglichen Sprachen. Pro Sitzung ist nur eine Sprache erlaubt.",
+    "## Leistung laut Telegram",
+    "Telegram gibt eine Wortfehlerrate (WER) an, bei der niedrigere Werte besser sind. Diese Zahlen stammen von Telegram selbst, also von einer Herstellerangabe. Demnach schlägt TinyASR Whisper Small in 193 von 197 gemeinsamen Tests. Gegenüber Apple Speech liegt das Modell in 35 von 70 Vergleichen vorn. Bei Hindi nennt Telegram 10,4 %, Apple Speech 26,1 %. In Englisch und mehreren europäischen Sprachen bleibt Apple Speech laut der Tabelle vorn.",
+    "## Unabhängige Tests",
+    "Ein unabhängiger Test von ComputingForGeeks kam zu einem gemischten Bild. Auf englischen FLEURS-Aufnahmen lag TinyASR bei 9,01 % WER, Whisper Base bei 10,93 %. Bei sauberem LibriSpeech-Audio gewann dagegen Whisper Base knapp. Auf Deutsch führte TinyASR mit 9,11 % gegenüber 18,95 %.",
+    "## Schwächen",
+    "Bei einigen Sprachen sind die Fehlerraten deutlich höher, etwa 34,8 % für Kurmanji-Kurdisch. Bei Besprechungsaufnahmen steigt die englische WER auf 27,7 %, Apple Speech erreicht dort 20,6 %. Größere Modelle wie Whisper Large v3 sind bei Englisch genauer, benötigen aber 3,1 GB. Außerdem sind 10 der 40 Float32-Checkpoints aus INT4 zurückgerechnet und keine Originalgewichte.",
+    "Die Angaben zu Geschwindigkeit und Speicher unterscheiden sich zwischen Model Card und GitHub-README. Laut Model Card braucht das Modell etwa 100 MiB RAM, laut GitHub etwa 120 MiB. Der unabhängige Test maß maximal 166 MiB."
+   ],
+   "quellen": [
+    {
+     "titel": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model – MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+    }
+   ],
+   "demo": "stimme",
+   "machen": [
+    "Ein Diktat-Tool oder eine Notiz-App mit Offline-Spracherkennung auf dem eigenen Laptop ausprobieren.",
+    "Sprachnachrichten in mehreren Sprachen ohne Cloud-Dienst im Browser transkribieren lassen.",
+    "Die Benchmark-Zahlen für die eigene Muttersprache mit anderen Modellen vergleichen."
+   ],
+   "bereich": "Stimme",
+   "datum": "2026-12-29",
+   "id": "telegram-veroffentlicht-tinyasr-spracherkennung-mit-34-mb-pr",
+   "hinzugefuegt": "2026-12-30T06:50:10Z"
+  },
+  {
    "titel": "Google: Angreifer kopierte Code von Gemini 4 Hydrogen und Carbon",
    "kurz": "Google meldet einen Einbruch in eine separate Cloud-Testumgebung, über den Code zweier Gemini-Modelle kopiert wurde. Laut Google sind Produkte und Kundendaten nicht betroffen.",
    "artikel": [
@@ -7542,6 +7575,62 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Agenten schreiben Modellgewichte direkt um – mit gemischtem Erfolg",
+   "kurz": "Ein arXiv-Paper testet, ob Coding-Agenten ohne Gradienten die Gewichte eines Sprachmodells gezielt verbessern können. Gut funktioniert das bei Antwortformat, Reparatur von Trainingsfehlern und Architekturumbauten, kaum bei neuem Reasoning.",
+   "artikel": [
+    "Ein neues Paper auf arXiv, das auf Hugging Face mit 47 Upvotes geteilt wurde, untersucht eine ungewöhnliche Frage: Kann ein LLM-Agent die Leistung eines Modells verbessern, indem er dessen Gewichte direkt bearbeitet? Gemeint sind die Zahlenwerte, aus denen ein neuronales Netz besteht. Die Autoren nennen das „Weight-space Programming“ und testen es ohne Gradienten, also ohne die übliche Rechnung, mit der Modelle normalerweise trainiert werden.",
+    "## Reasoning bleibt schwierig",
+    "Beim Lösen von Mathe-Aufgaben (MATH-500) zeigte sich, dass ein großer Teil eines früher berichteten Gewinns auf einen Wiederholungsfehler zurückging. Wer das Modell einfach neu antworten ließ, wenn die Ausgabe abgeschnitten war, kam schon auf 50,0 Prozent – das veröffentlichte Gewichts-Edit lag bei 51,1 Prozent. Neues logisches Denken ließ sich durch direkte Eingriffe also kaum einprägen.",
+    "## Stärker bei Format und Reparatur",
+    "Deutlich erfolgreicher waren die Agenten beim Steuern des Antwortformats. GPT-6.3 erreichte bei fünf Ausgaberegeln im Mittel 95,6 Prozent Einhaltung; laut Paper handelt es sich dabei um Modellnamen, wie sie die Autoren verwenden. Bei zwölf beschädigten RL-Trainingsläufen holte dasselbe Modell 78,2 Prozent des verlorenen Punktestands zurück, ein festes Reparaturskript nur 23,5 Prozent. Ein einzelnes, ungebundenes Ausgabe-Gewicht (EOS-Zeile, rund 1.000 Parameter) senkte in einem 800-Millionen-Parameter-Modell die Neustarts nach der Antwort von 86,6 auf 2,1 Prozent.",
+    "## Architektur und Modalitäten",
+    "Auch strukturelle Eingriffe gelangen: Ein dichtes Qwen3.5-4B-Modell wurde in ein sogenanntes MoE-Modell (Mixture of Experts, bei dem pro Schritt nur ein Teil der Experten aktiv ist) mit 50 Prozent aktiven Anteilen umgebaut. Laut Paper ergab das einen 1,17-fachen Geschwindigkeitsgewinn auf einer A100-GPU bei vergleichbarer Genauigkeit. Außerdem wurden eingefrorene Bild- und Sprachencoder an ein reines Text-Modell angehängt, ohne einen einzigen Gradientenschritt.",
+    "## Einordnung",
+    "Die Autoren ziehen den Schluss, dass direkte Edits selten neues Denkvermögen in ein fertiges Modell bringen. Als dritter Hebel neben Daten und Algorithmen könnten sie aber an Bedeutung gewinnen, etwa um Fehler im Training zu finden und ohne Zurücksetzen zu reparieren. Die Fähigkeit sei erst in den letzten Monaten entstanden; ein früheres Spitzenmodell (GPT-5.6) scheiterte laut Paper fast vollständig."
+   ],
+   "quellen": [
+    {
+     "titel": "When Agents Can Rewrite Model Weights (arXiv / Hugging Face)",
+     "url": "https://huggingface.co/papers/2612.44245"
+    },
+    {
+     "titel": "Code-Repository (GitHub)",
+     "url": "https://github.com/Xxxxxsun/weight-space-programming"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Forscher können das GitHub-Repository nutzen, um die beschriebenen Gewichts-Edits selbst nachzuvollziehen.",
+    "Wer mit eigenen Modellen arbeitet, kann prüfen, ob ein einzelner Ausgabe-Parameter ähnliche Neustart-Probleme behebt.",
+    "Für Alltagsnutzer bleibt das Thema vor allem eine Beobachtung, da es sich um Forschung ohne fertiges Werkzeug handelt."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-28",
+   "kennzahlen": [
+    {
+     "label": "Format-Einhaltung (GPT-6.3, 5 Regeln)",
+     "wert": "95,6 %"
+    },
+    {
+     "label": "Wiederhergestellter Score, 12 RL-Läufe (GPT-6.3)",
+     "wert": "78,2 % (Fixskript: 23,5 %)"
+    },
+    {
+     "label": "Neustarts nach Antwort (800M-Modell)",
+     "wert": "86,6 % → 2,1 %"
+    },
+    {
+     "label": "MoE-Speedup auf A100 (Herstellerangabe bzw. Paper-Angabe)",
+     "wert": "1,17x"
+    }
+   ],
+   "signal": "Direkte Gewichtsbearbeitung durch Agenten funktioniert bei Format- und Fehlerreparatur, bei neuem Reasoning bisher kaum.",
+   "link": "https://huggingface.co/papers/2612.44245",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "agenten-schreiben-modellgewichte-direkt-um-mit-gemischtem-er",
+   "hinzugefuegt": "2026-12-30T06:50:10Z"
+  },
   {
    "titel": "Anonymer KI-gestützter Beweisversuch zum Langlands-Programm aufgetaucht",
    "kurz": "Auf GitHub wurde ein anonym veröffentlichter, KI-gestützter Beweisversuch für einen Teil des Langlands-Programms bekannt. Der MIT-Mathematiker Andrew Sutherland prüft ihn gerade mit KI; bisher hat er keine Fehler gefunden.",
@@ -27662,82 +27751,54 @@
    },
    "id": "streameval-benchmark-zeigt-schwachen-bei-interaktiver-stream",
    "hinzugefuegt": "2026-10-22T11:36:31Z"
-  },
-  {
-   "titel": "AKV: Agenten verwalten ihren KV-Cache selbst",
-   "kurz": "Ein arXiv-Paper aus dem Umfeld der Tsinghua NICS-EFC stellt „Cache Engineering“ vor: Agenten entfernen gezielt nicht mehr benötigte Cache-Teile, ohne ihren Verlauf umzuschreiben. Das zugehörige Serving-System AKV soll dabei Kosten und Latenz senken.",
-   "artikel": [
-    "Große Sprachmodell-Agenten bearbeiten immer längere Abläufe aus Beobachtungen und Aktionen. Dabei wächst der sogenannte KV-Cache (Key-Value-Cache, also der Zwischenspeicher der Attention-Werte im Modell), und Ein- und Ausgabe sowie Speicherung dieses Caches werden zum größten Kostenfaktor.",
-    "## Der Ansatz",
-    "Bisherige Verfahren des Context Engineering kürzen den Verlauf oder fassen ihn zusammen. Das verändert aber den Anfang der Sequenz, wodurch nachfolgende Cache-Zustände ungültig werden und der beibehaltene Kontext teuer neu berechnet werden muss. Beim Cache Engineering dagegen kann der Agent aktiv steuern, welcher Cache weiter für die Attention genutzt wird. Dafür gibt es die Operation „drop“, die Teile vom weiteren Lesen ausschließt, und „repos“, die die Positionskodierung verbleibender Keys anpasst.",
-    "## Das Serving-System AKV",
-    "Die Autoren weisen darauf hin, dass identische Tokenfolgen je nach Reihenfolge der Cache-Operationen unterschiedliche Cache-Zustände ergeben können. Einfaches Präfix-Matching reicht deshalb für eine korrekte Wiederverwendung nicht aus. AKV bietet eine zustandslose Schnittstelle, die zu bestehenden Serving-APIs passt, und verwaltet intern Wiederverwendung, Verdrängung und Wiederherstellung des Caches.",
-    "## Ergebnisse laut Paper",
-    "Laut den Autoren verbessert eine Rolling-Drop-Strategie für Tool-Antworten den durchschnittlichen Benchmark-Wert um 1,7 Punkte und senkt die durchschnittlichen Kosten um 27,7 Prozent, verglichen mit einer schwellenbasierten Zusammenfassung. Mit AKV seien bis zu 1,2-fache Ausgabedurchsatz und 1,5-fache Beschleunigung der P95-Latenz möglich. Eine rekursive Selbstverbesserung der Cache-Strategien senkte die Kosten zusätzlich um 7,1 Prozent gegenüber manuell entworfenen Regeln. Dies sind Angaben der Autoren, die nicht unabhängig geprüft wurden."
-   ],
-   "quellen": [
-    {
-     "titel": "Cache Engineering for Agents (Hugging Face Paper-Seite)",
-     "url": "https://huggingface.co/papers/2610.28577"
-    },
-    {
-     "titel": "Projektseite AKV",
-     "url": "https://fuvty.github.io/thinking_yard_project_page/projects/akv/"
-    },
-    {
-     "titel": "Code-Repository AKV (GitHub)",
-     "url": "https://github.com/thu-nics/AKV"
-    }
-   ],
-   "demo": "paper",
-   "machen": [
-    "Wer selbst LLM-Agenten betreibt, kann prüfen, ob sich das Paper-Konzept auf den eigenen Einsatz übertragen lässt.",
-    "Entwickler können den verlinkten Code auf GitHub ansehen, um die Cache-Operationen nachzuvollziehen.",
-    "Interessierte können die Projektseite mit Demo-Video durchgehen, um die Idee ohne Fachlektüre zu verstehen."
-   ],
-   "vorschau": {
-    "szene": "terminal",
-    "titel": "AKV – Kennzahlen laut Paper",
-    "zeilen": [
-     "> Kosten gegenüber Zusammenfassung",
-     "✓ -27,7 % (Angabe der Autoren)",
-     "✓ Durchsatz bis 1,2x",
-     "✓ P95-Latenz bis 1,5x schneller",
-     "● Quelle: arXiv 2610.28577"
-    ]
-   },
-   "quelle": "Hugging Face",
-   "datum": "2026-10-22",
-   "kennzahlen": [
-    {
-     "label": "Benchmark-Verbesserung (Rolling-Drop)",
-     "wert": "+1,7 Punkte"
-    },
-    {
-     "label": "Kostenreduktion (Rolling-Drop)",
-     "wert": "-27,7 %"
-    },
-    {
-     "label": "Output-Durchsatz mit AKV",
-     "wert": "bis 1,2x"
-    },
-    {
-     "label": "P95-Latenz mit AKV",
-     "wert": "bis 1,5x schneller"
-    },
-    {
-     "label": "Zusätzliche Kostensenkung durch rekursive Selbstverbesserung",
-     "wert": "-7,1 %"
-    }
-   ],
-   "signal": "Das Paper verlagert Kontextverwaltung vom Verlauf auf den Cache selbst. Die Zahlen stammen von den Autoren und sind nicht unabhängig geprüft.",
-   "link": "https://huggingface.co/papers/2610.28577",
-   "linkLabel": "Paper auf Hugging Face",
-   "id": "akv-agenten-verwalten-ihren-kv-cache-selbst",
-   "hinzugefuegt": "2026-10-22T05:56:54Z"
   }
  ],
  "projekte": [
+  {
+   "titel": "OpenAI Codex Cloud: Live-Vorschau für iPhone- und iPad-Apps im Browser",
+   "kurz": "OpenAI erlaubt es, iPhone- und iPad-Apps in Codex Cloud direkt im Browser zu entwickeln und interaktiv zu testen, ohne Xcode öffnen zu müssen. Laut Herstellerangabe gilt das für ChatGPT Plus, Pro und Business.",
+   "artikel": [
+    "OpenAI hat für Codex Cloud eine neue Vorschaufunktion vorgestellt. Damit lassen sich iPhone- und iPad-Apps während der Entwicklung direkt im Browser ausprobieren, ohne dass Xcode geöffnet werden muss. Xcode ist die Entwicklungsumgebung von Apple für eigene Apps.",
+    "## So funktioniert es",
+    "Man beschreibt die gewünschte App in einer Cloud-Aufgabe und bittet Codex, eine interaktive Live-Vorschau neben dem Chat anzuzeigen. Die Bedienelemente lassen sich testen, danach kann man Codex mitteilen, was geändert werden soll. Laut OpenAI ist die Vorschau für Abonnenten von ChatGPT Plus, Pro und Business mit Codex-Cloud-Zugang verfügbar.",
+    "## Geräte und Einschränkungen",
+    "Die Vorschau funktioniert auf dem Desktop und direkt auf dem iPhone. Für Android-Apps und Apple-Watch-Apps gibt es laut Bericht keine Vorschau. Um die Vorschau auf dem iPhone zu öffnen, meldet man sich mit dem Konto an, dem die Cloud-Umgebung gehört, und öffnet den privaten Link im Chat. Dieser Link zeigt die Vorschau an, ohne die App zu installieren.",
+    "Zum Erstellen, Signieren und Installieren der nativen App benötigt man weiterhin einen Mac mit Xcode. Die Vorschau ersetzt also nicht die finale Build-Umgebung von Apple.",
+    "Die Angaben stammen von OpenAI bzw. aus dessen Hilfeseiten und werden hier als Herstellerangaben wiedergegeben."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser (The Decoder)",
+     "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Eine einfache iPhone- oder iPad-App per Textbeschreibung entwerfen und die Bedienung direkt im Browser testen.",
+    "Änderungswünsche im Chat formulieren und die Vorschau sofort auf dem eigenen iPhone prüfen.",
+    "Ohne Xcode-Installation erste Prototypen einer App ausprobieren; zum Installieren bleibt ein Mac mit Xcode nötig."
+   ],
+   "ausprobieren": {
+    "prompt": "Erstelle eine einfache iPhone-App mit einem Zähler, zwei Buttons zum Erhöhen und Zurücksetzen und zeige mir eine interaktive Live-Vorschau.",
+    "tool": "OpenAI Codex",
+    "url": "https://openai.com/codex/"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Codex Cloud",
+    "zeilen": [
+     "> Beschreibe die App in einer Cloud-Aufgabe",
+     "✓ Live-Vorschau neben dem Chat geöffnet",
+     "● Bedienelemente testen",
+     "+ Änderungswunsch im Chat",
+     "⚠ Zum Installieren: Mac mit Xcode nötig"
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "id": "openai-codex-cloud-live-vorschau-fur-iphone-und-ipad-apps-im",
+   "hinzugefuegt": "2026-12-30T06:50:10Z",
+   "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+  },
   {
    "titel": "Claudus: Desktop-Editor mit grafischer Oberfläche für Claude Code",
    "kurz": "Claudus ist ein kostenloser, quelloffener Desktop-Editor mit grafischer Oberfläche (GUI) für Claude Code auf macOS, Windows und Linux. Die Software zeigt jeden Schritt des Agenten, lässt Änderungen prüfen und mehrere Agenten gleichzeitig laufen.",
@@ -37411,7 +37472,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-30T00:20:36Z",
+  "letzterScan": "2026-12-30T06:50:10Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-30T00:20:36Z"
  }
