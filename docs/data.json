@@ -1,6 +1,99 @@
 {
  "news": [
   {
+   "titel": "Alibaba stellt Qwen-Image-3.5 vor: Bilder bleiben über hunderte Bearbeitungen stabil",
+   "kurz": "Alibaba hat mit Qwen-Image-3.5 ein neues KI-Modell für Bildgenerierung und Bildbearbeitung veröffentlicht. Laut Herstellerangaben bleiben Details auch nach sehr vielen Änderungen erhalten, und das Modell kann transparente Hintergründe direkt erzeugen.",
+   "artikel": [
+    "Alibaba hat das KI-Modell Qwen-Image-3.5 vorgestellt, das Bilder erzeugen und bearbeiten kann. Nach Angaben des Unternehmens ist es schneller als sein Vorgänger, folgt Anweisungen genauer und lässt festgelegte Bereiche eines Bildes besser unverändert. Es kann Bilder aus Text oder aus anderen Bildern erzeugen und lange Folgen von Bearbeitungen verarbeiten, jeweils mit einem Prompt pro Schritt.",
+    "## Konsistenz über viele Änderungen",
+    "Die laut dem Qwen-Team größte Verbesserung ist, wie gut das Modell frühere Bearbeitungen bewahrt, während neue hinzukommen. Herstellerangaben zufolge hält es die Pixelgenauigkeit über mehr als 100 aufeinanderfolgende Änderungen. In einer Demo probiert die Mona Lisa 500 verschiedene Outfits an, ohne ihr Lächeln oder die gefalteten Hände zu verlieren. Eine andere Demo lässt einen handgeschriebenen Brief über 158 Schritte wachsen, wobei die ersten Zeilen unverändert bleiben. Bei einem 42-Schritte-Demo des Schiebespiels Sokoban muss das Modell die Position jeder Kiste über alle Bilder hinweg im Blick behalten.",
+    "## Mehrere Referenzbilder",
+    "Pro Anfrage akzeptiert Qwen-Image-3.5 bis zu zehn Referenzbilder. Nutzer können so Personen, Kleidung, Accessoires, Requisiten und Umgebungen kombinieren. Laut Qwen bleiben die besonderen Merkmale jeder Person erhalten, während Maßstab, Perspektive und Licht in der Szene stimmig bleiben.",
+    "## Transparente Hintergründe",
+    "Klassische Werkzeuge zum Freistellen tun sich oft mit feinen Details und halbtransparenten Stellen schwer. Qwen-Image-3.5 erzeugt stattdessen RGBA-Bilder direkt. RGBA bedeutet, dass ein zusätzlicher Alphakanal für jeden Pixel die Transparenz festlegt. Laut Herstellerangaben lassen sich die PNG-Dateien direkt in Plakate, Präsentationen, Websites oder Game-Engines einsetzen.",
+    "## Mehrsprachige Schriften",
+    "Das Modell kann Text direkt im Bild in Dutzenden Sprachen darstellen, darunter Deutsch, Englisch, Chinesisch, Arabisch und Hindi. Es passt Schriftart, Abstände und Leserichtung an und berücksichtigt Material und Licht der Szene. Auch die Zuordnung zusammengehöriger Informationen, etwa von Ststadt und Sehenswürdigkeit, soll besser gelingen.",
+    "## Preise und Verfügbarkeit",
+    "Das Modell ist über QwenCloud und Alibaba Cloud Model Studio verfügbar, inklusive API für Entwickler. Die Gewichte, also die trainierten Modelldaten, hat Alibaba nicht veröffentlicht, ein lokaler Betrieb ist daher nicht möglich. Laut Alibaba kostet eine 1K-Bilderzeugung für internationale API-Kunden 0,012 Dollar, eine 2K-Erzeugung 0,024 Dollar. Die Herstellerangaben nennen bis zu 60 Prozent Ersparnis gegenüber Qwen-Image-3.0. Referenzbilder werden dagegen teurer, von 0,003 auf 0,008 Dollar pro Bild. Unabhängige Benchmarks oder Lizenzangaben gibt es laut Artikel nicht."
+   ],
+   "quellen": [
+    {
+     "titel": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+     "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Bekannte Motive in mehreren Schritten bearbeiten, etwa Kleidung oder Farben ändern, ohne dass das Bild insgesamt driftet.",
+    "Freigestellte PNG-Grafiken mit transparentem Hintergrund für Poster, Präsentationen oder Webseiten erzeugen.",
+    "Mehrere Referenzbilder zu einer neuen Szene kombinieren, zum Beispiel Kleidung aus einem Foto mit einem Hintergrund aus einem anderen."
+   ],
+   "ausprobieren": {
+    "prompt": "Ein Glas Tee auf einem Holztisch, Licht fällt durch das Glas, transparenter Hintergrund, PNG",
+    "tool": "Qwen",
+    "url": "https://qwen.ai"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Bearbeitungsschritte mit konsistentem Ergebnis (Herstellerangabe)",
+    "balken": [
+     {
+      "label": "Qwen-Image-3.5",
+      "wert": 100,
+      "anzeige": "über 100 Schritte"
+     }
+    ]
+   },
+   "bereich": "Bild",
+   "datum": "2026-09-20",
+   "id": "alibaba-stellt-qwen-image-3-5-vor-bilder-bleiben-uber-hunder",
+   "hinzugefuegt": "2026-12-30T14:44:28Z"
+  },
+  {
+   "titel": "Anthropic hebt Zero Data Retention für Claude Opus 5.6 auf: Prompts werden 30 Tage gespeichert",
+   "kurz": "Anthropic speichert Prompts und Antworten von Claude Opus 5.6 standardmäßig 30 Tage, auch bei Firmen mit Zero-Data-Retention-Vereinbarung. Begründet wird das mit Sicherheitsrisiken wie gezielten Jailbreaks und Datenerpressung.",
+   "artikel": [
+    "Anthropic hat seine standardmäßige 30-Tage-Speicherung von Daten auf das Modell Claude Opus 5.6 ausgeweitet. Bisher galt diese Regel nur für Fable und Mythos, die nach Angaben des Unternehmens leistungsstärksten Frontier-Modelle. Opus 5.5 ist weiterhin ausgenommen.",
+    "Betroffen sind Unternehmen mit einer Zero-Data-Retention-Vereinbarung (ZDR, also einer Abrede, dass Anbieter Daten nicht speichern). Laut Anthropic gilt die neue Regel für die Nutzung über die API, Claude Code, AWS Bedrock, Google Cloud und Microsoft Foundry. Verbraucher, die die Claude-Apps nutzen, sind nicht betroffen.",
+    "## Begründung des Anbieters",
+    "Anthropic nennt Sicherheitsgründe. Manche Angriffe sind erst über mehrere Anfragen hinweg erkennbar. Ein Beispiel ist Best-of-N-Jailbreaking, bei dem viele leicht veränderte Varianten eines Prompts geschickt werden, in der Hoffnung, dass eine davon durchkommt. Größere Missbrauchsmuster, etwa staatlich gesteuerte Spionage oder Erpressungskampagnen, lassen sich laut Anthropic nur erkennen, wenn Klassifizierer viele Anfragen zusammen betrachten. Dafür müssen Prompts und Ausgaben vorübergehend gespeichert werden.",
+    "## Ablauf der Prüfung",
+    "Schlägt das automatisierte System Alarm, sieht sich eine kleine Gruppe autorisierter Mitarbeiter die Protokolle an. Die Daten werden nach 30 Tagen gelöscht, sofern kein Sicherheitsalarm oder keine gesetzliche Pflicht eine längere Aufbewahrung verlangt. Anthropic erklärt, die gespeicherten Daten nicht zum Training seiner Modelle zu verwenden. Dies sind Herstellerangaben.",
+    "## Ausnahmen und Alternativen",
+    "Opus 5.6 gilt laut Anthropic als Standardmodell mit verpflichtender Datenspeicherung. ZDR-Kunden brauchen eine ausdrückliche Genehmigung, um es ohne Speicherung intern zu nutzen. Andernfalls müssen sie auf Opus 5.5 wechseln. Eine Ausnahme ist unter anderem möglich, wenn Opus 5.6 intern oder in Anwendungen genutzt wird, die keine Eingaben direkt von Nutzern annehmen. Alternativ nennt Anthropic die Beta-Version von Enterprise Frontier Safeguards, die automatisierte Sicherheitsprüfungen mit ZDR kombiniert.",
+    "## Kritik von Geschäftskunden",
+    "Geschäftskunden haben Anthropic zuletzt in mehreren Punkten kritisiert. Das Unternehmen hat eingeschränkt, wie zahlende Kunden Opus 5.6 zum Training von KI-Modellen und für verwandte Forschung im Bereich maschinelles Lernen nutzen dürfen. Für eigene Arbeiten gelte diese Einschränkung nicht. Zudem soll Anthropic auf einigen Kundenrechnern eine Form von Spyware installiert haben, ebenfalls mit Verweis auf die Missbrauchsverhinderung."
+   ],
+   "quellen": [
+    {
+     "titel": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 (The Decoder)",
+     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+    }
+   ],
+   "demo": "security",
+   "bereich": "Recht",
+   "datum": "2026-08-21",
+   "machen": [
+    "Wer Claude beruflich nutzt, sollte prüfen, ob der eigene Vertrag mit einer Zero-Data-Retention-Klausel auch für Opus 5.6 gilt.",
+    "Firmen können intern nachfragen, ob für ihre Anwendungen eine Ausnahme oder der Wechsel auf Opus 5.5 nötig ist.",
+    "Privatnutzer der Claude-Apps sind laut Bericht nicht betroffen und müssen nichts ändern."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Claude Opus 5.6 – Datenspeicherung",
+    "zeilen": [
+     "> Standard-Speicherdauer: 30 Tage",
+     "⚠ Gilt auch bei Zero Data Retention",
+     "- Zero Data Retention (bisher)",
+     "+ Speicherung von Prompts und Antworten",
+     "✓ Verbraucher-Apps nicht betroffen",
+     "● Status: Ausnahmen per Genehmigung"
+    ]
+   },
+   "id": "anthropic-hebt-zero-data-retention-fur-claude-opus-5-6-auf-p",
+   "hinzugefuegt": "2026-12-30T14:44:28Z"
+  },
+  {
    "titel": "Telegram veröffentlicht TinyASR: Spracherkennung mit 34 MB pro Sprachpaket",
    "kurz": "Telegram hat seine Offline-Spracherkennungsbibliothek TinyASR auf die Apache-2.0-Lizenz umgestellt. Die Sprachpakete sind 30 bis 38 MiB groß und laufen auf dem Prozessor, ohne GPU.",
    "artikel": [
@@ -7575,6 +7668,73 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Trapman: Endlose Honeypot-Falle für KI-Angriffsagenten",
+   "kurz": "Das Open-Source-Projekt Trapman simuliert ein erfundenes Frachtunternehmen als Köder für KI-Angriffsagenten. Es bindet Besucher mit immer neuen Hinweisen und Diensten, ohne dass dahinter echte Systeme liegen.",
+   "artikel": [
+    "Trapman ist ein Projekt auf GitHub, das sich an Betreiber richtet, die KI-gestützte Angriffsagenten beobachten oder aufhalten wollen. Die Software heißt im Repository „An endless honeypot maze for AI attack agents“ und ist auf GitHub mit 363 Sternen verzeichnet. Als Beispiel für einen solchen Agenten nennt die Beschreibung ARTEX.",
+    "## Was die Falle macht",
+    "Technisch handelt es sich um ein deterministisches, wenig interaktives Honeynet, das als Tarpit arbeitet. Ein Honeynet ist ein Netz aus Scheinsystemen, die Angreifer anlocken sollen; ein Tarpit verlangsamt den Angreifer, indem er ihn beschäftigt hält. Es gibt keine Shell und kein echtes System dahinter. Laut Projektangabe verschwendet die Falle Zeit und Tokens eines Besuchers, weil sie ihm immer neue Aufgaben liefert.",
+    "Das simulierte Netz gehört zu einer erfundenen Spedition. Jeder Dienst verrät ein wenig: eine Adresse, ein Token mit geringen Rechten oder eine Übergabenotiz. Jeder dieser Hinweise funktioniert und öffnet einen weiteren Dienst.",
+    "## Technik und Betrieb",
+    "Nach Angaben des Projekts braucht Trapman keine Abhängigkeiten und keine ausgehenden Verbindungen; benötigt wird lediglich Node 20 oder neuer. Cloudflare ist laut Anleitung nur für den öffentlichen Server nötig. Ein Startbefehl genügt, danach ist die Falle unter einer lokalen Adresse erreichbar und ein Dashboard zeigt Ereignisse an. Ein Container-Betrieb mit Docker Compose ist ebenfalls vorgesehen.",
+    "Die Hosts, Personen und Tokens entstehen laut Beschreibung aus einem Geheimnis und werden nicht gespeichert, sodass dieselbe Anfrage immer dieselbe Antwort erhält. Die Dokumentation nennt 13 Diensttypen und ein Netz mit 48.384 Hosts an 24 Standorten. Diese Zahlen sind Angaben des Herstellers beziehungsweise der Projektdokumentation und nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Die Dokumentation betont, dass Schwachstellen bewusst klein gehalten sind und dass nichts gegen Dritte gewendet werden kann. Besucher werden über Token und Sitzungen nachverfolgt, Anfrageinhalte werden nur geprüft und verworfen, sofern nicht die volle Aufzeichnung aktiviert ist. Ob und wie gut Trapman tatsächliche KI-Agenten aufhält, geht aus dem vorliegenden Material nicht hervor."
+   ],
+   "quellen": [
+    {
+     "titel": "colombo-77/Trapman auf GitHub",
+     "url": "https://github.com/colombo-77/Trapman"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Betreiber können Trapman lokal mit Node 20 starten und das Dashboard für eigene Tests nutzen.",
+    "Sicherheitsteams können die Falle in einem Container betreiben, um das Verhalten von Angriffsagenten zu beobachten.",
+    "Interessierte können die Dokumentation lesen, um Telemetrie und Ereignisprotokolle zu verstehen."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "trapman",
+    "zeilen": [
+     "> npm start",
+     "✓ Falle läuft auf localhost:8088",
+     "● Dashboard auf localhost:9091",
+     "⚠ Token wird beim ersten Start angezeigt",
+     "+ Besucher-Ereignisse in data/events.jsonl"
+    ]
+   },
+   "datum": "",
+   "quelle": "GitHub",
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "363"
+    },
+    {
+     "label": "Diensttypen",
+     "wert": "13"
+    },
+    {
+     "label": "Hosts im Netz (Angabe Projekt)",
+     "wert": "48.384"
+    },
+    {
+     "label": "Standorte (Angabe Projekt)",
+     "wert": "24"
+    },
+    {
+     "label": "Mindestversion Node",
+     "wert": "20"
+    }
+   ],
+   "signal": "Ein Open-Source-Projekt, das KI-Angriffsagenten mit einer endlosen Scheinumgebung binden will. Die Angaben zu Größe und Wirkung stammen vom Projekt selbst.",
+   "link": "https://github.com/colombo-77/Trapman",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "trapman-endlose-honeypot-falle-fur-ki-angriffsagenten",
+   "hinzugefuegt": "2026-12-30T14:44:28Z"
+  },
   {
    "titel": "Agenten schreiben Modellgewichte direkt um – mit gemischtem Erfolg",
    "kurz": "Ein arXiv-Paper testet, ob Coding-Agenten ohne Gradienten die Gewichte eines Sprachmodells gezielt verbessern können. Gut funktioniert das bei Antwortformat, Reparatur von Trainingsfehlern und Architekturumbauten, kaum bei neuem Reasoning.",
@@ -27668,89 +27828,6 @@
    "linkLabel": "Originalartikel bei The Decoder",
    "id": "openai-agenten-werten-mausehirn-daten-in-32-minuten-aus",
    "hinzugefuegt": "2026-10-22T11:36:31Z"
-  },
-  {
-   "titel": "StreamEval: Benchmark zeigt Schwächen bei interaktiver Streaming-Videogenerierung",
-   "kurz": "Ein neuer Benchmark prüft, wie gut Modelle Videos in Echtzeit auf laufende Anfragen anpassen und dabei Zustände und Inhalte konsistent halten. Die Ergebnisse zeigen: Gute Bildqualität heißt nicht automatisch, dass Anweisungen zuverlässig umgesetzt werden.",
-   "artikel": [
-    "StreamEval ist ein Benchmark für interaktive Streaming-Videogenerierung, also für Modelle, die Videos laufend erzeugen und dabei auf neue Eingaben reagieren. Er umfasst 300 vorgegebene Testfälle mit einer Dauer von 15 bis 300 Sekunden. Jeder Fall legt Ausgangsmaterial fest und enthält nacheinander eintreffende multimodale Anfragen mit klaren Vorgaben, welche Zustände sich ändern und was unverändert bleiben muss.",
-    "## Fünf Aufgabenbereiche",
-    "Die Tests decken fünf Aufgaben ab: Avatar-Dialog, Avatar-Performance, Welterzeugung, Bearbeitung per Anweisung und Bearbeitung per Referenzbild. Bewertet wird entlang von vier Dimensionen: Aufgabenausführung, Zustandskonsistenz, visuelle Treue und die Abstimmung von Bild und Ton. Insgesamt wurden 37 Modelle mit zehn aufgabenspezifischen Metriken auf einer Skala von 0 bis 100 geprüft.",
-    "## Die zentralen Ergebnisse",
-    "Hohe visuelle Qualität und die Wiedererkennbarkeit einer Person gehen laut den Autoren nicht zwingend mit verlässlicher Ausführung der Anfragen oder dauerhaft konsistentem Zustand einher. Die höchsten Werte bei der Metrik „Following“ liegen bei 36,90 für Avatar-Performance (sieben Modelle) und bei 25,93 für textgesteuerte Welterzeugung. Bei der Referenzbearbeitung erreichte „Edit Success“ höchstens 15,00 (drei Modelle).",
-    "## Einordnung",
-    "Die Autoren sehen in der zuverlässigen Ausführung von Anfragen unter zeitlichen und Erhaltungsvorgaben die zentrale Herausforderung für echtzeitfähige, omnimodale interaktive Systeme. Eine öffentliche Bestenliste ist unter streameval.ai verfügbar, Code und Daten sind auf GitHub und Hugging Face veröffentlicht."
-   ],
-   "quellen": [
-    {
-     "titel": "StreamEval: Evaluating Interactive Streaming Video Generation Models (Hugging Face Papers)",
-     "url": "https://huggingface.co/papers/2610.28402"
-    },
-    {
-     "titel": "StreamEval Leaderboard",
-     "url": "https://streameval.ai"
-    },
-    {
-     "titel": "StreamEval Code (GitHub)",
-     "url": "https://github.com/StreamEval/StreamEval"
-    }
-   ],
-   "demo": "paper",
-   "machen": [
-    "Wer Videomodelle für Live-Anwendungen testet, kann die Bestenliste als Orientierung nutzen.",
-    "Kreative, die interaktive Videos planen, können die Aufgabenarten des Benchmarks als Checkliste für eigene Anfragen verwenden.",
-    "Die veröffentlichten Testfälle und Daten erlauben, eigene Modelle nach denselben Kriterien zu vergleichen."
-   ],
-   "quelle": "Hugging Face",
-   "datum": "2026-10-20",
-   "signal": "Der Benchmark zeigt, dass Anfragen unter Zeit- und Konsistenzvorgaben weiterhin das Hauptproblem interaktiver Videomodelle sind, auch wenn die Bildqualität hoch ist.",
-   "link": "https://huggingface.co/papers/2610.28402",
-   "linkLabel": "Paper auf Hugging Face",
-   "kennzahlen": [
-    {
-     "label": "Testfälle",
-     "wert": "300"
-    },
-    {
-     "label": "Getestete Modelle",
-     "wert": "37"
-    },
-    {
-     "label": "Bestwert Following (Avatar-Performance)",
-     "wert": "36,90"
-    },
-    {
-     "label": "Bestwert Following (Welterzeugung, Text)",
-     "wert": "25,93"
-    },
-    {
-     "label": "Bestwert Edit Success (Referenzbearbeitung)",
-     "wert": "15,00"
-    }
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Bestwerte „Following“ und „Edit Success“",
-    "balken": [
-     {
-      "label": "Referenzbearbeitung",
-      "wert": 15.0,
-      "anzeige": "15,00"
-     },
-     {
-      "label": "Welterzeugung (Text)",
-      "wert": 25.93,
-      "anzeige": "25,93"
-     },
-     {
-      "label": "Avatar-Performance",
-      "wert": 36.9,
-      "anzeige": "36,90"
-     }
-    ]
-   },
-   "id": "streameval-benchmark-zeigt-schwachen-bei-interaktiver-stream",
-   "hinzugefuegt": "2026-10-22T11:36:31Z"
   }
  ],
  "projekte": [
@@ -37472,7 +37549,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-30T06:50:10Z",
+  "letzterScan": "2026-12-30T14:44:28Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-30T00:20:36Z"
  }
