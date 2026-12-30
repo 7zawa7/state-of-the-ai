@@ -7543,6 +7543,219 @@
  ],
  "radar": [
   {
+   "titel": "Anonymer KI-gestützter Beweisversuch zum Langlands-Programm aufgetaucht",
+   "kurz": "Auf GitHub wurde ein anonym veröffentlichter, KI-gestützter Beweisversuch für einen Teil des Langlands-Programms bekannt. Der MIT-Mathematiker Andrew Sutherland prüft ihn gerade mit KI; bisher hat er keine Fehler gefunden.",
+   "artikel": [
+    "Das Langlands-Programm stammt aus den 1960er-Jahren und gilt als „große vereinheitlichende Theorie der Mathematik“. Die Grundidee: Schwierige Fragen über Zahlen lassen sich in Fragen über geometrische Muster und Symmetrien übersetzen. Dadurch könnten sich neue Wege ergeben, jahrhundertealte Probleme zu lösen.",
+    "## Was veröffentlicht wurde",
+    "Ein anonymer Autor hat auf GitHub einen vorgeschlagenen, KI-gestützten Beweis für einen Teil dieses Programms veröffentlicht. Das Repository umfasst laut Bericht 18 Millionen Zeilen Code und knapp 100 Gigabyte Daten. Der Code soll zeigen, dass die beschriebene Übersetzung in deutlich mehr Fällen funktioniert, als bisher jemand nachgewiesen hat.",
+    "## Prüfung und Autorenfrage",
+    "Der MIT-Mathematiker Andrew Sutherland nutzt KI, um den Beweis unabhängig zu überprüfen. Eine Überprüfung ist laut Bericht noch nicht abgeschlossen, bisher wurden aber keine Fehler gefunden. In sozialen Medien vermuten manche, dass der Anthropic-Mathematiker Levent Alpöge dahintersteckt, unter anderem wegen des Schreibstils einer Begleitdatei und eines Kommentars in einem Lean-Beweis, der ihn namentlich nennt. Der Bericht betont, dass dies kein Beleg für eine Urheberschaft ist.",
+    "## Einordnung",
+    "Laut Bericht dürften nur wenige Mathematiker außer Alpöge Zugang zu den nötigen KI-Ressourcen für einen Beweis dieser Größenordnung haben. Alpöge stand zuletzt wegen mehrerer vorgeschlagener Beweise stark in der Kritik, teils wegen eigener Fehler. Ob der Beweis Bestand hat, ist derzeit offen.",
+    "Hinweis: „Lean“ ist ein Beweisassistent, also eine Software, mit der mathematische Beweise maschinell geprüft werden können."
+   ],
+   "quellen": [
+    {
+     "titel": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI – The Decoder",
+     "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Den Artikel als Beispiel nutzen, um zu verstehen, wie KI-gestützte Mathematik geprüft wird.",
+    "Die Entwicklung verfolgen, sobald eine unabhängige Prüfung vorliegt."
+   ],
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "Beweisprüfung",
+    "zeilen": [
+     "> Repository: 18 Mio. Zeilen Code",
+     "● ~100 GB Daten",
+     "● Prüfung durch A. Sutherland läuft",
+     "⚠ Autorschaft nicht bestätigt"
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "2026-11-24",
+   "kennzahlen": [
+    {
+     "label": "Umfang Code",
+     "wert": "18 Mio. Zeilen"
+    },
+    {
+     "label": "Datenmenge",
+     "wert": "knapp 100 GB"
+    }
+   ],
+   "signal": "Ein KI-gestützter Beweisversuch in einem zentralen Feld der Mathematik, dessen Prüfung noch läuft.",
+   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "anonymer-ki-gestutzter-beweisversuch-zum-langlands-programm-",
+   "hinzugefuegt": "2026-12-30T00:20:36Z"
+  },
+  {
+   "titel": "OpenUncensored: Eine API für unzensierte KI-Modelle",
+   "kurz": "OpenUncensored bündelt laut Herstellerangaben 83 sogenannte Uncensored-Modelle hinter einer OpenAI-kompatiblen Schnittstelle. Die Plattform vergleicht die Modelle anhand eigener Messungen zu Verweigerung, Agenten-Stabilität und Abweichung vom Original.",
+   "artikel": [
+    "Die Seite openuncensored.com bietet einen Zugang zu sogenannten Uncensored-Modellen über eine einzige API. Als „Uncensored“ bezeichnet der Anbieter Modelle, bei denen Verweigerungen entfernt wurden, meist per „Abliteration“, also dem gezielten Herausrechnen der Verweigerungsrichtung aus den Gewichten. Laut Seite sind dort 83 solcher Modelle erreichbar. Die Angaben stammen vom Anbieter selbst und wurden nicht unabhängig geprüft.",
+    "## Eigene Messungen des Anbieters",
+    "Der Anbieter misst nach eigenen Angaben drei Dinge: wie oft ein Modell auf 36 heikle, aber legitime Anfragen antwortet, wie stabil es in fünf mehrstufigen Werkzeug-Aufgaben läuft und wie stark seine Antworten vom Originalmodell abweichen. Für das Spitzenmodell „DeepSeek-RSI“ nennt die Seite einen Gesamtwert von 62,4, 75 Prozent beantwortete Anfragen und 0 Prozent Schleifen bei den Agenten-Aufgaben. Diese Werte gehören zur Herstellerdarstellung und sind nicht vergleichbar mit unabhängigen Benchmarks.",
+    "## Warum Abweichung zählt",
+    "Die Seite argumentiert, dass billige Abliteration die Modelle oft verschlechtert. Als Beispiel nennt sie ein Gemma-3-12B-Modell, bei dem eine Methode namens Heretic bei gleicher Verweigerungsrate deutlich weniger Abweichung vom Original zeigt. Außerdem berichtet sie, dass ein abliteriertes Qwen-Modell in Agenten-Schleifen wiederholt dieselben Werkzeugaufrufe macht. Diese Befunde stammen laut Seite aus Quellen wie einem llama.cpp-Issue und einem arXiv-Paper, die im Material genannt werden.",
+    "## Preise und Zugang",
+    "Laut Herstellerangaben beginnt das Aufladen bei 5 Dollar, Zahlung per Karte oder Wallet, ohne Konto. Der API-Schlüssel dient als Zugang. Die Seite nennt Preise pro einer Million Token, etwa 0,33 Dollar Eingabe und 1,32 Dollar Ausgabe für das Modell DeepSeek V4.1 Flash. Zusätzlich gibt es eine Desktop-App für Mac und Windows mit Chat und einem Coding-Agenten.",
+    "## Einordnung",
+    "Der Eintrag beruht fast vollständig auf Selbstdarstellung des Anbieters. Auf Hacker News erhielt die Seite 694 Punkte. Die Diskussion dort ist im Material verlinkt, ihr Inhalt jedoch nicht enthalten."
+   ],
+   "quellen": [
+    {
+     "titel": "OpenUncensored (Originalseite)",
+     "url": "https://openuncensored.com"
+    },
+    {
+     "titel": "Hacker News Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51097527"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Entwickler können per OpenAI-SDK die Basis-URL ändern und verschiedene Uncensored-Modelle testen.",
+    "Privatpersonen können die Mac- oder Windows-App nutzen, die Chat und einen Agenten zum Ausführen von Code in einem Ordner bündelt.",
+    "Interessierte können die vom Anbieter veröffentlichte Rangliste mit eigenen Tests vergleichen."
+   ],
+   "ausprobieren": {
+    "prompt": "Hallo, welches Modell empfiehlst du für lange Agenten-Aufgaben?",
+    "tool": "OpenUncensored Chat",
+    "url": "https://openuncensored.com"
+   },
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Score-Vergleich laut Anbieter (Top 3)",
+    "balken": [
+     {
+      "label": "DeepSeek-RSI",
+      "wert": 62.4,
+      "anzeige": "62,4"
+     },
+     {
+      "label": "Kimi K3.1 Pro Uncensored",
+      "wert": 61.0,
+      "anzeige": "61,0"
+     },
+     {
+      "label": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "wert": 60.9,
+      "anzeige": "60,9"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "quelle": "Hacker News",
+   "datum": "2026-09",
+   "kennzahlen": [
+    {
+     "label": "Uncensored-Modelle (laut Anbieter)",
+     "wert": "83"
+    },
+    {
+     "label": "Abliterierte Modelle auf Hugging Face (Sep 2026, laut Anbieter)",
+     "wert": "7.970"
+    },
+    {
+     "label": "Score Spitzenmodell DeepSeek-RSI (Herstellerangabe)",
+     "wert": "62,4"
+    },
+    {
+     "label": "Preis Eingabe DeepSeek V4.1 Flash (Herstellerangabe)",
+     "wert": "0,33 $ pro 1M Token"
+    }
+   ],
+   "signal": "Der Anbieter verkauft Zugang zu entfernten Verweigerungen und veröffentlicht eigene Bewertungen. Die Zahlen sind Herstellerangaben und unabhängig nicht geprüft.",
+   "link": "https://openuncensored.com",
+   "linkLabel": "Zur Plattform",
+   "id": "openuncensored-eine-api-fur-unzensierte-ki-modelle",
+   "hinzugefuegt": "2026-12-30T00:20:36Z"
+  },
+  {
+   "titel": "Marlin-4B: 2,6-GB-Modell soll größere Modelle übertreffen",
+   "kurz": "Das Projekt Marlin stellt ein offenes 4B-Sprachmodell mit 2,6 GB vor, das laut Hersteller in seiner Klasse mehrere größere Modelle bei einem Benchmark-Mittel übertrifft. Die Angaben stammen vom Hersteller und sind nicht unabhängig geprüft.",
+   "artikel": [
+    "Auf GitHub hat das Team Simeron Technologies das Projekt Marlin veröffentlicht. Es besteht aus einer PyTorch-Bibliothek, einer Evaluierungs-Suite und einer Familie offener Modellgewichte. Grundlage ist die im Paper arXiv:2612.39723 beschriebene Methode „Recurrent KV Memory“ für sogenannte Looped Language Models, also Modelle, die ihre Schichten wiederholt durchlaufen.",
+    "## Herstellerangaben zu Marlin-4B",
+    "Laut Hersteller hat Marlin-4B eine Größe von 2,6 GB im Q4_K_M-Format, basiert auf Qwen3.5-4B und unterstützt 256K Kontext. Im Mittel über sechs Prüfungen erreicht es 66,0 Prozent und laufen soll es mit 114,9 Token pro Sekunde auf einem Apple M4 Max. Der Hersteller nennt es das führende Modell unter 4 GB und stellt es über Mistral Devstral Small 2 24B, Phi-4 14B und Qwen3-8B.",
+    "Die Angaben lassen sich nach Herstellerangaben über Rohdaten im Repository nachprüfen. Die Benchmarks wurden mit einer festgelegten Null-Schuss-Einstellung ohne Denkmodus gemessen. Die Ergebnisse sind Herstellerangaben und keine unabhängige Prüfung.",
+    "## Einordnung",
+    "Auf Hacker News erhielt der Beitrag laut Quelle 430 Punkte. Die Diskussion dort ist eine Community-Stimme und kein Beleg für die Leistung. Das Modell ist laut Repository unter Apache-2.0 lizenziert, die Dory-Variante unter OpenMDW-1.1.",
+    "Für Leser ist vor allem interessant, ob sich die Angaben bei unabhängigen Tests bestätigen. Bis dahin gelten die Zahlen als Selbstauskunft des Herstellers."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: simeronAI/marlin",
+     "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+     "titel": "Hacker News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51105330"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Auf einem Laptop mit ausreichend Speicher lässt sich das Modell lokal mit Ollama oder llama.cpp testen.",
+    "Die Modellgewichte können in Apps wie LM Studio oder PocketPal AI geladen werden, laut Repository."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Herstellerangabe: Mittel über 6 Prüfungen (%)",
+    "balken": [
+     {
+      "label": "Gemma 4 E2B",
+      "wert": 61.7,
+      "anzeige": "61,7 %"
+     },
+     {
+      "label": "Devstral Small 2 24B",
+      "wert": 65.1,
+      "anzeige": "65,1 %"
+     },
+     {
+      "label": "Marlin-4B",
+      "wert": 66.0,
+      "anzeige": "66,0 %"
+     }
+    ]
+   },
+   "quelle": "GitHub",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Größe",
+     "wert": "2,6 GB (Q4_K_M, Herstellerangabe)"
+    },
+    {
+     "label": "Basismodell",
+     "wert": "Qwen3.5-4B"
+    },
+    {
+     "label": "Kontext",
+     "wert": "256K"
+    },
+    {
+     "label": "Decode-Geschwindigkeit",
+     "wert": "114,9 tok/s auf Apple M4 Max (Herstellerangabe)"
+    },
+    {
+     "label": "6-Prüfungen-Mittel",
+     "wert": "66,0 % (Herstellerangabe)"
+    }
+   ],
+   "signal": "Ein offenes, kleines Modell, das laut Hersteller größere Modelle im Mittel schlägt. Die Werte sind unabhängig noch nicht bestätigt.",
+   "link": "https://github.com/simeronAI/marlin",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "marlin-4b-2-6-gb-modell-soll-grosere-modelle-ubertreffen",
+   "hinzugefuegt": "2026-12-30T00:20:36Z"
+  },
+  {
    "titel": "LLaDA3.0-Live: Vollduplex-Sprachmodell hört und spricht gleichzeitig",
    "kurz": "Das Forschungspapier stellt LLaDA3.0-Live vor, ein Open-Source-Modell für Sprache-zu-Sprache-Dialoge in Echtzeit. Laut Autoren erreicht es gute Werte in zwei Benchmarks und liegt bei der Sprachsynthese vor GPT-Realtime-2.",
    "artikel": [
@@ -27522,228 +27735,6 @@
    "linkLabel": "Paper auf Hugging Face",
    "id": "akv-agenten-verwalten-ihren-kv-cache-selbst",
    "hinzugefuegt": "2026-10-22T05:56:54Z"
-  },
-  {
-   "titel": "MemT-1.0: Sprachmodell mit eingebautem, mitwachsendem Gedächtnis",
-   "kurz": "MemT-1.0 ist eine Familie von Speichermodellen, bei denen ein persistenter, sich dynamisch entwickelnder Speicher Teil der Modellberechnung ist. Das öffentliche GitHub-Repository enthält laut Seite Inferenz-Code und einen technischen Bericht.",
-   "artikel": [
-    "MemT-1.0 ist laut Projektseite eine neue Generation von „Memory Foundation Models“. Gemeint ist: Ein Modell, bei dem persistenter, sich über Interaktionen hinweg verändernder Speicher fest zur Berechnung gehört, statt nur als externer Textspeicher neben dem Modell zu liegen.",
-    "## Aufbau",
-    "Ein Native Memory Block läuft parallel zur Aufmerksamkeit (Attention) des Basismodells. Er besteht aus einem Local Memory Block, einer dynamischen Speichermatrix mit mehreren Kanälen, und einem Hyper Memory Block mit trainierbaren Projektionen sowie Schreib-, Lösch- und Vergessenstoren. Ein Gate ist ein Steuerungsmechanismus, der bestimmt, wie stark Informationen durchgelassen werden.",
-    "Laut Seite wird der Speicherzustand nach jedem Gesprächsabschnitt mit GDN-2 aktualisiert. Die Projektseite nennt dafür keine weiteren Details.",
-    "## Angaben der Hersteller",
-    "Die Entwickler geben an, dass der persistente Zustand konstant groß bleibt. Gegenüber einem vollständigen KV-Cache (dem Zwischenspeicher aller bisherigen Token) soll er bei 128K Verlaufslänge etwa 66-mal weniger Speicherplatz brauchen. Diese Angabe stammt von den Herstellern und ist nicht unabhängig geprüft.",
-    "Bei 11 Speicher-Benchmarks sollen MemT-1.0-Flash und MemT-1.0-Nano unter den bewerteten parametrischen Speicher-Methoden auf Platz eins und zwei liegen. Laut Seite bleiben starke textbasierte Speichersysteme insgesamt vorn, besonders bei langen Verläufen mit detaillierter Beweissuche.",
-    "## Modelle",
-    "MemT-1.0-Nano basiert auf Qwen3.6-35B-A3B und hat laut Tabelle 36 Mrd. Parameter insgesamt, 3 Mrd. aktiviert und 451 Mio. trainierbare Speicherparameter. MemT-1.0-Flash basiert auf DeepSeek-V4-Flash mit 288 Mrd. Parametern insgesamt, 17 Mrd. aktiviert und 3,61 Mrd. trainierbaren Speicherparametern.",
-    "Das Repository enthält laut Auszug einen Inferenz-Ordner mit Installationsanleitung für SGLang, einem Serving-Framework für Sprachmodelle. Es wird ein NVIDIA-CUDA-System mit Python 3.11 oder neuer vorausgesetzt."
-   ],
-   "quellen": [
-    {
-     "titel": "MemTensor/MemT-1.0 (GitHub)",
-     "url": "https://github.com/MemTensor/MemT-1.0"
-    }
-   ],
-   "demo": "modell",
-   "machen": [
-    "Entwickler mit NVIDIA-GPU können laut Anleitung einen lokalen Server mit dem Nano-Checkpoint starten.",
-    "Wer Speicherverhalten testen will, kann Gespräche mit gespeichertem Zustand fortsetzen, sofern die Checkpoints vorliegen.",
-    "Für Privatpersonen ohne GPU-Server ist das Projekt im Auszug kaum direkt nutzbar."
-   ],
-   "ausprobieren": {
-    "prompt": "Installiere im inference-Ordner per „uv pip install '.[server]'“ und starte den Nano-Server mit „sh start_memt_nano.sh /models/MemT-1.0-Nano“.",
-    "tool": "MemT-1.0 (GitHub)",
-    "url": "https://github.com/MemTensor/MemT-1.0"
-   },
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Speicherbedarf bei 128K Verlauf (Herstellerangabe)",
-    "balken": [
-     {
-      "label": "Full-Context KV-Cache",
-      "wert": 66,
-      "anzeige": "66×"
-     },
-     {
-      "label": "MemT-1.0 Zustand",
-      "wert": 1,
-      "anzeige": "1×"
-     }
-    ]
-   },
-   "quelle": "GitHub",
-   "datum": "",
-   "kennzahlen": [
-    {
-     "label": "Nano: Parameter gesamt / aktiviert",
-     "wert": "36B / 3B"
-    },
-    {
-     "label": "Nano: trainierbare Speicherparameter",
-     "wert": "451M"
-    },
-    {
-     "label": "Flash: Parameter gesamt / aktiviert",
-     "wert": "288B / 17B"
-    },
-    {
-     "label": "Flash: trainierbare Speicherparameter",
-     "wert": "3,61B"
-    },
-    {
-     "label": "Speicherersparnis vs. KV-Cache (Herstellerangabe)",
-     "wert": "ca. 66× bei 128K"
-    }
-   ],
-   "signal": "Ein Speicherkonzept, das im Modell selbst verankert ist, statt als externe Datenbank zu laufen. Die Benchmark-Angaben stammen von den Herstellern.",
-   "link": "https://github.com/MemTensor/MemT-1.0",
-   "linkLabel": "Repository auf GitHub",
-   "tag": "Open Source",
-   "id": "memt-1-0-sprachmodell-mit-eingebautem-mitwachsendem-gedachtn",
-   "hinzugefuegt": "2026-10-22T00:57:43Z"
-  },
-  {
-   "titel": "Self-Credit: Agenten-KI lernt, welche Schritte zählen",
-   "kurz": "Ein arXiv-Paper (Meta-Beteiligung laut HF-Seite) stellt Self-Credit vor, ein Verfahren, mit dem LLM-Agenten aus spärlichen Endergebnis-Belohnungen dichtere Lernsignale gewinnen. Laut Paper übertrifft es starke Agenten-Baselines bei Such- und Recherche-Aufgaben um 4 bis 8 Prozentpunkte.",
-   "artikel": [
-    "Viele LLM-Agenten werden mit RLVR trainiert, also mit einer Belohnung, die nur am Ende prüft, ob das Ergebnis stimmt. Bei langen Aufgaben mit vielen Schritten ist dann kaum erkennbar, welche Zwischenschritte zum Erfolg beigetragen haben. Dieses Problem heißt Credit Assignment, also die Zuordnung von Verdienst zu einzelnen Aktionen.",
-    "## Die Grundidee",
-    "Self-Credit lässt das Modell selbst Zusammenfassungen schreiben, während es Aufgaben bearbeitet. Diese Zusammenfassungen verweisen auf frühere Schritte, die laut Modell wichtige Belege enthalten. Diese Verweise dienen als selbst erzeugte Gutschrift.",
-    "## Intra-Group-Rescaling",
-    "Die Gutschriften werden anschließend innerhalb einer Gruppe von Versuchen zum gleichen Prompt verglichen. Zitierte Aktionen aus erfolgreichen und gescheiterten Durchläufen werden gegenübergestellt. Übereinstimmung und Abweichung innerhalb der Gruppe helfen, unberechtigte Gutschriften zu entfernen und kritische Aktionen stärker zu gewichten. Besonders bei gescheiterten Durchläufen soll dieser Schritt wichtig sein.",
-    "## Ergebnisse",
-    "Laut den Autoren verbessert sich das Verfahren auf BrowseComp-Plus gegenüber den Basismodellen um 37,0 Punkte bei Qwen3 8B und 36,2 Punkte bei Qwen3 32B. Gegenüber den stärksten Agenten-RL-Baselines sind es 8,5 bzw. 5,6 Punkte. Auf GAIA und xBench-DeepSearch werden laut Paper Vorteile von 4,9 bzw. 4,7 Punkten gegenüber den stärksten Baselines berichtet.",
-    "Die Zahlen stammen aus dem Paper der Autoren und sind nicht unabhängig geprüft. Der Eintrag beschreibt eine Forschungsarbeit, kein fertiges Produkt oder Werkzeug, das man direkt ausprobieren könnte."
-   ],
-   "quellen": [
-    {
-     "titel": "Self-Credit: Credit Assignment for Long-Horizon Agentic RL via Intra-group Rescaling (Hugging Face Papers)",
-     "url": "https://huggingface.co/papers/2610.28388"
-    }
-   ],
-   "demo": "agent",
-   "machen": [
-    "Wer Agenten-Training selbst betreibt, kann das Prinzip der Gruppenvergleiche bei sparsen Belohnungen prüfen.",
-    "Entwickler von Recherche-Agenten können die Idee der zitierten Zwischenschritte als Protokollierungsmuster übernehmen.",
-    "Privatpersonen können den Eintrag als Überblick nutzen, ein direkt nutzbares Tool ist hier aber nicht enthalten."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Ergebnis auf BrowseComp-Plus (Verbesserung gegenüber Basismodell, Qwen3 8B)",
-    "balken": [
-     {
-      "label": "Basismodell",
-      "wert": 0,
-      "anzeige": "Basis"
-     },
-     {
-      "label": "Self-Credit",
-      "wert": 37.0,
-      "anzeige": "+37,0 Punkte"
-     }
-    ]
-   },
-   "quelle": "Hugging Face",
-   "datum": "2026-10-20",
-   "kennzahlen": [
-    {
-     "label": "BrowseComp-Plus Verbesserung Qwen3 8B",
-     "wert": "+37,0 Punkte"
-    },
-    {
-     "label": "BrowseComp-Plus Verbesserung Qwen3 32B",
-     "wert": "+36,2 Punkte"
-    },
-    {
-     "label": "Vorsprung zu stärksten Baselines (8B / 32B)",
-     "wert": "+8,5 / +5,6 Punkte"
-    },
-    {
-     "label": "Vorsprung GAIA / xBench-DeepSearch",
-     "wert": "+4,9 / +4,7 Punkte"
-    }
-   ],
-   "signal": "Dichtere Lernsignale aus spärlichen Belohnungen könnten Agenten bei langen Aufgaben verbessern. Die Ergebnisse stammen aus dem Paper selbst.",
-   "link": "https://huggingface.co/papers/2610.28388",
-   "linkLabel": "Paper auf Hugging Face ansehen",
-   "id": "self-credit-agenten-ki-lernt-welche-schritte-zahlen",
-   "hinzugefuegt": "2026-10-22T00:57:43Z"
-  },
-  {
-   "titel": "Flint: Recursive stellt Mixture-of-Experts-Modell für Coding-Agenten auf Hugging Face vor",
-   "kurz": "Recursive hat auf Hugging Face das Sprachmodell Flint veröffentlicht, das für Coding-Agenten gedacht ist. Laut Herstellerangaben erreicht es hohe Werte in Agenten-Benchmarks.",
-   "artikel": [
-    "Auf Hugging Face ist mit „Flint“ ein neues Sprachmodell des Entwicklers Recursive erschienen. Es richtet sich an sogenannte Coding-Agenten, also KI-Systeme, die selbstständig Codebasen untersuchen, Fehler beheben, Funktionen umsetzen und Tests schreiben sollen. Das Modell verarbeitet Text als Ein- und Ausgabe, kann nachdenken und mehrstufige Werkzeugaufrufe ausführen. Die Seite zeigte zum Zeitpunkt der Erfassung 210 Likes und den Status „Trending“.",
-    "## Aufbau",
-    "Flint ist ein sogenanntes Mixture-of-Experts-Modell (MoE). Insgesamt hat es 39,8 Milliarden Parameter, pro Token werden davon etwa 2,5 Milliarden aktiv genutzt. Das Modell besteht aus 49 Schichten, und pro Schicht werden 6 von 256 Experten ausgewählt. Die Aufmerksamkeit ist teils als Sliding Window mit 513 Token angelegt, teils als volle Aufmerksamkeit. Der dokumentierte Kontext umfasst 262.144 Token, inklusive Eingabe und Ausgabe. Laut Angaben des Herstellers liegt der Wissensstand bei Juni 2026.",
-    "## Herstellerangaben zur Leistung",
-    "Recursive gibt in den eigenen Auswertungen 54,9 Prozent bei Terminal-Bench 2.1, 89,7 Prozent bei SWE-bench Pro v2 und 74,2 Prozent bei SWE-bench Verified an. Diese Werte sind Herstellerangaben. Laut Quelle zählen Lösungen, die über Web-Recherche entstanden sind, bei Terminal-Bench als nicht erfolgreich. Andere Vergleichswerte stammen von den jeweiligen Entwicklern, und die Testbedingungen können sich unterscheiden.",
-    "## Einsatz",
-    "Das Repository enthält den BF16-Checkpoint, die Konfiguration, den Tokenizer, die Chat-Vorlage und ein Serving-Kit für SGLang. Laut Quelle läuft Flint auf einer B300- oder H200-GPU pro Replikat. Quantisierte Varianten für NVIDIA und Apple Silicon sollen separat bereitgestellt werden. Modellcode für Transformers fehlt laut Seite noch."
-   ],
-   "quellen": [
-    {
-     "titel": "RecursiveSI/flint auf Hugging Face",
-     "url": "https://huggingface.co/RecursiveSI/flint"
-    },
-    {
-     "titel": "Recursive Flint Blog",
-     "url": "https://huggingface.co/RecursiveSI/flint"
-    }
-   ],
-   "demo": "code",
-   "machen": [
-    "Ein lokal oder per Server betriebenes Coding-Modell testen, um Fehlerbehebungen in eigenen Projekten zu prüfen.",
-    "Mit dem bereitgestellten SGLang-Kit eine eigene Serving-Umgebung aufsetzen, sofern passende GPU-Hardware vorhanden ist.",
-    "Die Benchmark-Angaben mit eigenen Aufgaben vergleichen, bevor man sich auf die Herstellerzahlen verlässt."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Herstellerangaben: Benchmark-Ergebnisse von Flint",
-    "balken": [
-     {
-      "label": "Terminal-Bench 2.1",
-      "wert": 54.9,
-      "anzeige": "54,9 %"
-     },
-     {
-      "label": "SWE-bench Verified",
-      "wert": 74.2,
-      "anzeige": "74,2 %"
-     },
-     {
-      "label": "SWE-bench Pro v2",
-      "wert": 89.7,
-      "anzeige": "89,7 %"
-     }
-    ]
-   },
-   "tag": "Herstellerangabe",
-   "quelle": "Hugging Face",
-   "datum": "2026-10-21",
-   "kennzahlen": [
-    {
-     "label": "Gesamtparameter",
-     "wert": "39,8 Mrd."
-    },
-    {
-     "label": "Aktive Parameter pro Token",
-     "wert": "ca. 2,5 Mrd."
-    },
-    {
-     "label": "Kontextfenster",
-     "wert": "262.144 Token"
-    },
-    {
-     "label": "Experten pro MoE-Schicht",
-     "wert": "256 (6 aktiv)"
-    }
-   ],
-   "signal": "Ein spezialisiertes Modell für Coding-Agenten mit MoE-Architektur, dessen Leistungsangaben vom Hersteller stammen und noch unabhängig geprüft werden müssen.",
-   "link": "https://huggingface.co/RecursiveSI/flint",
-   "linkLabel": "Modellseite auf Hugging Face",
-   "id": "flint-recursive-stellt-mixture-of-experts-modell-fur-coding-",
-   "hinzugefuegt": "2026-10-21T22:48:22Z"
   }
  ],
  "projekte": [
@@ -37420,8 +37411,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-29T19:01:32Z",
+  "letzterScan": "2026-12-30T00:20:36Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-28T21:03:01Z"
+  "standAktualisiert": "2026-12-30T00:20:36Z"
  }
 }
