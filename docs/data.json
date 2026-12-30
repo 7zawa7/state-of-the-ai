@@ -1,6 +1,58 @@
 {
  "news": [
   {
+   "titel": "SpaceX soll Grok mit Claude-Antworten trainiert haben",
+   "kurz": "Laut New York Times hat SpaceX über mehr als ein Jahr Anthropics Modelle genutzt, um Musks Chatbot Grok zu trainieren. Nach Protesten von Anthropic wurden die Trainingsprojekte eingestellt.",
+   "artikel": [
+    "Laut einem Bericht der New York Times hat SpaceX über mehr als ein Jahr heimlich KI-Modelle von Anthropic genutzt, um den eigenen Chatbot Grok zu trainieren. Die Times sprach nach eigenen Angaben mit mehr als einem Dutzend aktueller und früherer Mitarbeiter und sah interne Memos ein.",
+    "Demnach verglichen SpaceX-Teams die Antworten von Grok mit denen von Anthropics Modellen. Teilweise nutzten sie Claude-Antworten direkt als Trainingsdaten. Anthropics Nutzungsbedingungen verbieten genau das.",
+    "## Zugang gesperrt",
+    "Als Anthropic den Zugang sperrte, wichen SpaceX-Ingenieure laut Bericht auf persönliche Konten und Drittanbieter aus. Nachdem Anthropic-Manager sich beschwerten, stellte SpaceX den Zugriff ein und beendete die Trainingsprojekte, an denen hunderte Menschen beteiligt waren. Das Team, das Grok trainierte, blieb dauerhaft ausgesperrt. Anthropic kann nun auch prüfen, wie SpaceX die Modelle nutzt.",
+    "## Warum es kein öffentlicher Streit wurde",
+    "Ein wahrscheinlicher Grund: Anthropic soll SpaceX laut Bericht rund 3 Milliarden Dollar pro Monat für Rechenleistung aus Musks Rechenzentren zahlen. Die Firma steht damit zugleich in Konkurrenz und in einer Geschäftsbeziehung zu Anthropic.",
+    "## Hintergrund: Distillation",
+    "Distillation bezeichnet das Training eines KI-Modells mit den Antworten eines anderen Systems. Westliche Firmen werfen chinesischen Laboren solche Praktiken vor und sprechen dabei von Datendiebstahl. Der Fall Musk wurde bereits im Rechtsstreit zwischen OpenAI und SpaceX thematisiert.",
+    "## Schutzmaßnahmen",
+    "Anthropic gibt an, seine Schutzmaßnahmen hätten das Auslesen interner Denkschritte von Claude um 90 bis 99 Prozent verringert. Laut Herstellerangabe begrenzt das Unternehmen den Zugriff auf diese Schritte und erkennt Extraktionsversuche mit Klassifikatoren. Konten werden automatisch gesperrt, zehntausende wurden bereits gebannt. OpenAI zog laut dem Bericht nach: In internen Tests gelang das Auslesen geschützter Denkschritte bei GPT-6 Astra in 54,0 Prozent der Fälle, bei GPT-6.2 Astra nur in 0,2 Prozent. Trotzdem sollen chinesische Entwickler laut Artikel zunehmend auf Googles Gemini-4-Modelle ausweichen."
+   ],
+   "quellen": [
+    {
+     "titel": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers (The Decoder)",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    },
+    {
+     "titel": "The New York Times (laut The Decoder zitiert)",
+     "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Lies die Berichte zu KI-Nutzungsbedingungen, bevor du Modelle-Ausgaben für eigene Trainingsdaten verwendest.",
+    "Achte bei KI-Diensten darauf, welche Regeln für Ausgaben und Training gelten.",
+    "Verfolge, wie Anbieter Missbrauch und Datendiebstahl bei Modellen eindämmen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Laut Anthropic: Reduzierung des Auslesens von Denkschritten",
+    "balken": [
+     {
+      "label": "GPT-6 Astra (frühere Abfragen)",
+      "wert": 54.0,
+      "anzeige": "54,0 %"
+     },
+     {
+      "label": "GPT-6.2 Astra (frühere Abfragen)",
+      "wert": 0.2,
+      "anzeige": "0,2 %"
+     }
+    ]
+   },
+   "bereich": "Recht",
+   "datum": "2026-12-01",
+   "id": "spacex-soll-grok-mit-claude-antworten-trainiert-haben",
+   "hinzugefuegt": "2026-12-30T20:55:45Z"
+  },
+  {
    "titel": "Alibaba stellt Qwen-Image-3.5 vor: Bilder bleiben über hunderte Bearbeitungen stabil",
    "kurz": "Alibaba hat mit Qwen-Image-3.5 ein neues KI-Modell für Bildgenerierung und Bildbearbeitung veröffentlicht. Laut Herstellerangaben bleiben Details auch nach sehr vielen Änderungen erhalten, und das Modell kann transparente Hintergründe direkt erzeugen.",
    "artikel": [
@@ -7668,6 +7720,75 @@
   }
  ],
  "radar": [
+  {
+   "titel": "ByteDance stellt SeedWorld vor: programmierbares Weltmodell für interaktive 4D-Welten",
+   "kurz": "ByteDance kündigt SeedWorld an, ein Weltmodell, das 3D-Szenen mit Physik und Ton erzeugt und sich über Maus, Tastatur oder Sprache steuern lässt. Laut Herstellerangaben hat Training im Simulator reale Roboter bei einfachen Aufgaben zuverlässiger gemacht. Die Vorschau ist derzeit nur auf Einladung für ausgewählte Firmenpartner verfügbar.",
+   "artikel": [
+    "ByteDance hat SeedWorld angekündigt, ein sogenanntes „programmierbares Weltmodell“. Ein Weltmodell ist ein KI-System, das nicht nur das Aussehen einer Umgebung nachbildet, sondern auch, wie sie funktioniert. Nach Angaben des Unternehmens sollen Nutzer Szenen aufbauen, Objekte in Bewegung setzen, Kameras ausrichten und festlegen können, was ein Ereignis auslöst.",
+    "## Steuerung von Raum, Zeit und Interaktion",
+    "Eine simulierte Welt kann laut ByteDance mit einem Textprompt, einem Bild, einem Video, einer Skizze oder einer 3D-Form beginnen. Blickwinkel, Bewegung und Ereignisse lassen sich getrennt einstellen. Über ein 3D-Layout und Bewegungspfade fügt SeedWorld statische Szenen zu einer 4D-Welt zusammen, also einem dreidimensionalen Raum, der sich über die Zeit verändert. Für Echtzeitinteraktion kombiniert das Modell Tastatur- und Mausbedienung mit Anweisungen in natürlicher Sprache.",
+    "## Physik, Gedächtnis und Ton",
+    "Laut Herstellerangaben müssen Nutzer nur die Anfangsbewegung vorgeben. Das Modell berücksichtigt dann Schwerkraft, Trägheit und Kollisionen. Damit die Welt bei längeren Interaktionen konsistent bleibt, soll SeedWorld Objekte auch dann im Gedächtnis behalten, wenn sie aus dem Blickfeld verschwinden. Zusätzlich erzeugt das Modell Umgebungsgeräusche, Dialoge und Musik passend zu den Bildern.",
+    "## Nutzen für Robotik",
+    "ByteDance sieht eine Rolle für SeedWorld auch in der Robotik. Das Team ließ eine modifizierte Version Aufgaben wie das Kaffeekochen simulieren. Sogenannte VLA-Modelle (Vision-Language-Action, also Systeme, die Sehen, Sprache und Handlung verbinden) steuerten dabei Roboter, während SeedWorld jede gewählte Aktion vorhersagte. Mit verstärkendem Lernen in dieser Simulation sollen die Roboter laut den Entwicklern bessere Erfolgsquoten erreicht haben, wobei die Gewinne mit steigender Rechenleistung von 1× bis 64× wuchsen. Diese Ergebnisse stammen aus Herstellerangaben und sind bislang nicht unabhängig geprüft.",
+    "## Einordnung",
+    "Die Vorschau SeedWorld 1.0 Preview soll bei fünf öffentlichen Benchmarks zu Navigation, Physik, Kamerasteuerung und Langzeitsimulation vorne liegen, so ByteDance. ByteDance plant, den Zugang schrittweise auf Basis von Rückmeldungen zu erweitern."
+   ],
+   "quellen": [
+    {
+     "titel": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds – The Decoder",
+     "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+    }
+   ],
+   "demo": "3d",
+   "machen": [
+    "Eigene Szenen aus Text, Bild oder Skizze entwerfen, sobald die Vorschau allgemein zugänglich ist.",
+    "Kamerafahrten und Ereignisse in einer Szene ausprobieren, um Bewegungen gezielt zu inszenieren.",
+    "Die Entwicklung verfolgen, falls man an Spiele-, AR- oder Designanwendungen arbeitet."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "SeedWorld: Erfolgsquote realer Roboter steigt mit Rechenleistung",
+    "balken": [
+     {
+      "label": "Baseline (1×)",
+      "wert": 1,
+      "anzeige": "Basis"
+     },
+     {
+      "label": "SeedWorld-Training (64×)",
+      "wert": 64,
+      "anzeige": "64× Rechenleistung"
+     }
+    ]
+   },
+   "radar": true,
+   "quelle": "Fachpresse",
+   "datum": "2026-01-01",
+   "kennzahlen": [
+    {
+     "label": "Vorschau-Version",
+     "wert": "SeedWorld 1.0 Preview"
+    },
+    {
+     "label": "Zugang",
+     "wert": "Nur Einladung für Firmenpartner"
+    },
+    {
+     "label": "Benchmarks",
+     "wert": "5 öffentliche Benchmarks (Herstellerangabe)"
+    },
+    {
+     "label": "Trainings-Rechenleistung",
+     "wert": "1× bis 64×"
+    }
+   ],
+   "signal": "ByteDance positioniert SeedWorld als Weltmodell mit Physik, Gedächtnis und Ton sowie als Trainingsumgebung für Roboter. Die Angaben stammen von ByteDance und sind noch nicht unabhängig überprüft.",
+   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "linkLabel": "Originalartikel bei The Decoder",
+   "id": "bytedance-stellt-seedworld-vor-programmierbares-weltmodell-f",
+   "hinzugefuegt": "2026-12-30T20:55:45Z"
+  },
   {
    "titel": "Trapman: Endlose Honeypot-Falle für KI-Angriffsagenten",
    "kurz": "Das Open-Source-Projekt Trapman simuliert ein erfundenes Frachtunternehmen als Köder für KI-Angriffsagenten. Es bindet Besucher mit immer neuen Hinweisen und Diensten, ohne dass dahinter echte Systeme liegen.",
@@ -27765,72 +27886,81 @@
    "linkLabel": "Artikel bei THE DECODER lesen",
    "id": "recursive-stellt-flint-vor-sprachmodell-das-von-einer-ki-for",
    "hinzugefuegt": "2026-10-22T16:00:41Z"
-  },
-  {
-   "titel": "OpenAI-Agenten werten Mausehirn-Daten in 32 Minuten aus",
-   "kurz": "OpenAI hat zusammen mit PerturbAI und dem Scripps Research Institute Tausende KI-Agenten eingesetzt, die Daten von Millionen Mauszellen analysierten. Laut OpenAI dauerte die Auswertung 32 Minuten, für Menschen würde sie Monate bis ein Jahr benötigen.",
-   "artikel": [
-    "## Was passiert ist",
-    "OpenAI hat gemeinsam mit PerturbAI und dem Scripps Research Institute tausende KI-Agenten eingesetzt. Sie werteten biologische Daten aus, die aus Millionen von Mauszellen stammen. Laut OpenAI liefen die Agenten auf dem Modell GPT-Rosalind und arbeiteten einen sogenannten Whole-Brain-CRISPR-Atlas durch. Dieser Atlas zeigt, wie Genveränderungen verschiedene Zelltypen im Mausgehirn beeinflussen.",
-    "## Arbeitsweise",
-    "Jeder Agent übernahm eine einzelne Genstörung (Perturbation). Er analysierte, wie die Zellen darauf reagierten, und suchte in der wissenschaftlichen Literatur nach Erklärungen. Die Gesamtanalyse dauerte laut Angaben 32 Minuten. Das Team schätzt, dass dieselbe Arbeit von Hand mehrere Monate bis zu einem Jahr dauern würde.",
-    "## Ergebnisse",
-    "Unter anderem fanden die Agenten unerwartete Unterschiede zwischen zwei krankheitsbezogenen Genen. Außerdem deuteten sie auf einen möglichen Zusammenhang zwischen der Cholesterinregulation und neurodegenerativen Prozessen hin. In verblindeten Vergleichen bevorzugten menschliche Experten die Berichte der verteilten Agenten in 75 Prozent der Fälle gegenüber denen eines einzelnen Agenten.",
-    "## Verfügbarkeit",
-    "Der entstandene „Reasoning Atlas“ ist auf GitHub verfügbar, die dazugehörige Arbeit liegt als Preprint auf bioRxiv vor. Laut OpenAI sollen diese Hinweise Forschenden helfen zu entscheiden, welche Mechanismen sie zuerst im Labor testen. Die Angaben stammen von OpenAI selbst und sind bislang nicht unabhängig geprüft."
-   ],
-   "quellen": [
-    {
-     "titel": "OpenAI agents analyze mouse brain data in 32 minutes, a job that would take humans months – The Decoder",
-     "url": "https://the-decoder.com/openai-agents-analyze-mouse-brain-data-in-32-minutes-a-job-that-would-take-humans-months/"
-    }
-   ],
-   "demo": "agent",
-   "machen": [
-    "Forschende können sich anschauen, welche Genstörungen der Reasoning Atlas auf GitHub auflistet, um eigene Hypothesen zu prüfen.",
-    "Interessierte können die Methodik im bioRxiv-Preprint nachlesen, um zu verstehen, wie verteilte KI-Agenten zusammenarbeiten.",
-    "Wer selbst mit Daten arbeitet, kann prüfen, ob die Aufteilung einer Analyse auf viele Agenten auch für eigene Projekte sinnvoll wäre."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Dauer der Analyse",
-    "balken": [
-     {
-      "label": "Mensch (Schätzung von OpenAI)",
-      "wert": 12,
-      "anzeige": "mehrere Monate bis 1 Jahr"
-     },
-     {
-      "label": "KI-Agenten (laut OpenAI)",
-      "wert": 1,
-      "anzeige": "32 Minuten"
-     }
-    ]
-   },
-   "datum": "2026-10-22",
-   "quelle": "Fachpresse",
-   "kennzahlen": [
-    {
-     "label": "Analysedauer (laut OpenAI)",
-     "wert": "32 Minuten"
-    },
-    {
-     "label": "Menschliche Expertenpräferenz für verteilte Agenten",
-     "wert": "75 %"
-    },
-    {
-     "label": "Mauszellen",
-     "wert": "Millionen"
-    }
-   ],
-   "signal": "Laut OpenAI können KI-Agenten große biologische Datensätze in sehr kurzer Zeit auswerten. Die Angaben stammen vom Hersteller und sind noch nicht unabhängig überprüft.",
-   "link": "https://the-decoder.com/openai-agents-analyze-mouse-brain-data-in-32-minutes-a-job-that-would-take-humans-months/",
-   "linkLabel": "Originalartikel bei The Decoder",
-   "id": "openai-agenten-werten-mausehirn-daten-in-32-minuten-aus",
-   "hinzugefuegt": "2026-10-22T11:36:31Z"
   }
  ],
  "projekte": [
+  {
+   "titel": "Wet Pixels: Pixel-Art mit dynamischer Beleuchtung und Wetter in Godot",
+   "kurz": "Wet Pixels ist ein Open-Source-Projekt von DeadInternetStudios, das Pixel-Art als Werkzeug und KI-Agenten-Skill für beliebige Spiel-Engines bereitstellt. In Godot lassen sich damit Echtzeit-3D-Licht, Wetter und Tageszeit über eine ganze Szene steuern.",
+   "artikel": [
+    "Wet Pixels ist ein Projekt auf GitHub, das sich an Leute richtet, die Pixel-Art für Spiele erstellen. Das Repository trägt laut Seite 1.419 Sterne und steht unter der MIT-Lizenz. Die Versionsangabe lautet 0.2.0 alpha.1, das Projekt befindet sich also noch in einer frühen Phase.",
+    "## Pixel als Objekte mit Eigenschaften",
+    "Laut Projektbeschreibung sollen dieselben Pixel als intelligente Objekte in der Spiel-Engine wirken. Ein Skill für KI-Agenten wie Claude Code oder Codex wird über einen Befehl wie /pixel bzw. $pixel aufgerufen. Die Entwickler nennen dafür Modelle wie Astra 6.3, Opus 5.6 oder Sonnet 5.6 als empfohlene Varianten; diese Angabe stammt vom Projekt selbst.",
+    "## Werkzeuge ohne Godot",
+    "Das Python-Werkzeug kann Zeichnungen, Animationen und Sprite-Sheet-Exporte auch ohne Godot erzeugen. Laut Anleitung genügen dafür Python und die Bibliothek Pillow. Befehle wie pixel import, pixel proof und pixel export legen die Ergebnisse in einem Build-Ordner ab, wobei actor.json die Lage, Dauer und Position der Frames beschreibt.",
+    "## Licht und Wetter in Godot",
+    "Für Echtzeit-Beleuchtung und Wetter nutzt das Projekt laut Seite Godot 4.8 stable. Mit einem Live-Viewer lassen sich Lampen verschieben, Farben ändern und Tageszeit oder Schnee und Regen umschalten. Die Seite beschreibt außerdem, dass beim Fehlschlagen einer Änderung die letzte funktionierende Szene erhalten bleibt.",
+    "Die Angaben zu Leistung und Stabilität sind Herstellerangaben des Projekts und wurden nicht unabhängig geprüft. Das Projekt weist selbst darauf hin, dass es sich um eine Alpha-Version handelt."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: DeadInternetStudios/wet-pixels",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Mit dem Python-Werkzeug lässt sich das mitgelieferte Beispiel „ghost“ ohne Godot als Sprite-Sheet exportieren.",
+    "Eigene Pixel-Art-Pakete können als ZIP oder Aseprite-Export importiert und in Animationen geordnet werden.",
+    "In Godot lassen sich Lampen, Tageszeit und Wetter einer Szene live anpassen."
+   ],
+   "ausprobieren": {
+    "prompt": "$pixel Show the ghost at 3×. Export its sprite sheet. Include the frame data.",
+    "tool": "Wet Pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "pixel export",
+    "zeilen": [
+     "> pixel import ghost.png --clip ghost",
+     "✓ Erfolg: Ebenen in build/ghost gespeichert",
+     "> pixel proof build/ghost --scale 3",
+     "● Status: Kontrollbild build/proof.png erstellt",
+     "> pixel export build/ghost --no-godot",
+     "⚠ Warnung: Alpha-Version, Funktionen können sich ändern"
+    ]
+   },
+   "tag": "Pixel-Art-Werkzeug",
+   "macher": "DeadInternetStudios",
+   "branche": "Spiele-Entwicklung / Pixel-Art",
+   "jahr": "",
+   "tools": [
+    "Python",
+    "Pillow",
+    "Godot 4.8",
+    "Claude Code",
+    "Codex"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "1.419"
+    },
+    {
+     "label": "Version (Herstellerangabe)",
+     "wert": "0.2.0 alpha.1"
+    },
+    {
+     "label": "Godot-Version (Herstellerangabe)",
+     "wert": "4.8 stable"
+    }
+   ],
+   "link": "https://github.com/DeadInternetStudios/wet-pixels",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "wet-pixels-pixel-art-mit-dynamischer-beleuchtung-und-wetter-",
+   "hinzugefuegt": "2026-12-30T20:55:45Z"
+  },
   {
    "titel": "OpenAI Codex Cloud: Live-Vorschau für iPhone- und iPad-Apps im Browser",
    "kurz": "OpenAI erlaubt es, iPhone- und iPad-Apps in Codex Cloud direkt im Browser zu entwickeln und interaktiv zu testen, ohne Xcode öffnen zu müssen. Laut Herstellerangabe gilt das für ChatGPT Plus, Pro und Business.",
@@ -37549,7 +37679,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-30T14:44:28Z",
+  "letzterScan": "2026-12-30T20:55:45Z",
   "neueFunde": 3,
   "standAktualisiert": "2026-12-30T00:20:36Z"
  }
