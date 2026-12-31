@@ -27972,6 +27972,81 @@
  ],
  "projekte": [
   {
+   "titel": "AI Skill Tree: Lernpfad mit knapp 50.000 Ressourcen",
+   "kurz": "Das Open-Source-Projekt unicodef1wn/aiskilltree bündelt auf GitHub einen Lernfahrplan für KI mit 76 Fähigkeiten und 49.968 Ressourcen. Es ist nach Themen wie Prompt Engineering, lokalen LLMs und KI-Agenten sortiert.",
+   "artikel": [
+    "## Was das Projekt ist",
+    "Das Repository „aiskilltree“ auf GitHub stellt einen Lernfahrplan für künstliche Intelligenz bereit. Laut Projektbeschreibung umfasst er 76 Fähigkeiten und 49.968 Ressourcen, also Tutorials, Kurse, Forschungsarbeiten und GitHub-Projekte. Die Inhalte sind nach Fähigkeit sortiert, vom Prompt Engineering über lokale LLMs bis zu KI-Agenten und Videogenerierung.",
+    "## Einstieg und Aufbau",
+    "Die Readme-Datei nennt zwei einfache Einstiege: einen Grundlagenartikel zu KI und das Schreiben eines ersten Prompts. Dabei soll man einem KI-Assistenten einen kurzen Absatz geben und um eine Zusammenfassung in drei Punkten bitten. Danach vergleicht man das Ergebnis mit dem Original. Das Projekt gliedert sich in 17 Themenbereiche, darunter Engineering, Forschung und kreative Arbeit. Ein Lernpfad lässt sich außerdem nach Ziel wählen, etwa eine erste Web-App bauen oder ein Modell auf dem eigenen Laptop betreiben.",
+    "## Hinweise zu den Inhalten",
+    "Die Readme weist darauf hin, dass manche Links veraltet sein können, ein Konto erfordern oder zu kostenpflichtigen Angeboten führen. Die Quellen gehören den jeweiligen Anbietern. Das Repository ist laut Readme ein Import; Änderungen im Repository erscheinen nicht automatisch auf der Website aiskilltree.xyz. Die Lizenz lautet MIT + NO CLAUDE (MITNC-1.0), die Anthropic und bestimmte verbundene Parteien ausschließt. Laut Repository-Angaben hat das Projekt 54 Sterne und 15 Forks.",
+    "## Erklärt",
+    "Ein LLM (Large Language Model) ist ein Sprachmodell, das Texte verarbeitet und erzeugt. Lokale LLMs laufen auf dem eigenen Rechner statt in einer Cloud. KI-Agenten sind Systeme, die selbstständig mehrere Schritte ausführen, etwa Werkzeuge aufrufen."
+   ],
+   "quellen": [
+    {
+     "titel": "unicodef1wn/aiskilltree auf GitHub",
+     "url": "https://github.com/unicodef1wn/aiskilltree"
+    },
+    {
+     "titel": "AI Skill Tree (Website)",
+     "url": "https://aiskilltree.xyz"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Einen Grundlagenartikel lesen und mit einem KI-Assistenten eine kurze Zusammenfassung testen.",
+    "Nach einem Ziel wie „erste Web-App“ oder „Modell auf dem Laptop“ einen passenden Lernpfad auswählen.",
+    "Fehlerhafte oder veraltete Links über das Repository melden."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Ressourcen im Repository (Angabe laut Readme)",
+    "balken": [
+     {
+      "label": "Fähigkeiten",
+      "wert": 76,
+      "anzeige": "76"
+     },
+     {
+      "label": "Ressourcen",
+      "wert": 49968,
+      "anzeige": "49.968"
+     }
+    ]
+   },
+   "tag": "Lernpfad",
+   "macher": "unicodef1wn (GitHub-Nutzer)",
+   "branche": "KI-Bildung",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "GitHub"
+   ],
+   "kennzahlen": [
+    {
+     "label": "Fähigkeiten",
+     "wert": "76"
+    },
+    {
+     "label": "Ressourcen",
+     "wert": "49.968"
+    },
+    {
+     "label": "Sterne",
+     "wert": "54"
+    },
+    {
+     "label": "Forks",
+     "wert": "15"
+    }
+   ],
+   "link": "https://github.com/unicodef1wn/aiskilltree",
+   "linkLabel": "Zum Repository auf GitHub",
+   "id": "ai-skill-tree-lernpfad-mit-knapp-50-000-ressourcen",
+   "hinzugefuegt": "2026-12-31T16:41:00Z"
+  },
+  {
    "titel": "Wet Pixels: Pixel-Art mit dynamischer Beleuchtung und Wetter in Godot",
    "kurz": "Wet Pixels ist ein Open-Source-Projekt von DeadInternetStudios, das Pixel-Art als Werkzeug und KI-Agenten-Skill für beliebige Spiel-Engines bereitstellt. In Godot lassen sich damit Echtzeit-3D-Licht, Wetter und Tageszeit über eine ganze Szene steuern.",
    "artikel": [
@@ -37761,8 +37836,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-31T08:32:34Z",
-  "neueFunde": 3,
+  "letzterScan": "2026-12-31T16:41:00Z",
+  "neueFunde": 1,
   "standAktualisiert": "2026-12-31T01:36:09Z"
  }
 }
