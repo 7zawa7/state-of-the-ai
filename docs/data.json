@@ -1,6 +1,94 @@
 {
  "news": [
   {
+   "titel": "NEJM AI: KI-Prüfung wird fester Bestandteil des Peer Reviews",
+   "kurz": "Die medizinische Fachzeitschrift NEJM AI verlangt ab 2027 nur noch einen externen Gutachter statt zwei und setzt KI-gestützte Redaktionsprüfungen routinemäßig ein. Entscheidungen treffen weiterhin menschliche Redakteure.",
+   "artikel": [
+    "Ab 2027 ändert die Fachzeitschrift NEJM AI ihren Begutachtungsprozess. Die Mindestzahl externer Gutachten sinkt von zwei auf eins. Zusätzlich prüfen Redakteure eingereichte Manuskripte routinemäßig mit KI-Werkzeugen. Die Zeitschrift konzentriert sich auf klinische KI und gehört zur selben Verlagsgruppe wie das New England Journal of Medicine.",
+    "## Hintergrund",
+    "Laut einem Beitrag von Isaac S. Kohane kann die Redaktion nicht genug Fachleute finden, um mit der stark gestiegenen Zahl von Einreichungen Schritt zu halten. Die neue Regel folgt früheren Testphasen und gilt nur für NEJM AI.",
+    "## Ablauf der KI-Prüfung",
+    "Jedes Manuskript geht weiterhin an mindestens einen externen Experten, in manchen Fällen zusätzlich an einen statistischen Gutachter. Der zuständige Redakteur nutzt außerdem KI, um nach statistischen Fehlern, übersehenen Störfaktoren (Confounding, also Verzerrungen durch unberücksichtigte Drittvariablen) und anderen möglichen Problemen zu suchen.",
+    "Zum Schutz der Autorinnen und Autoren dürfen Redakteure nur lizenzierte Enterprise-KI-Werkzeuge verwenden. Deren Anbieter sind vertraglich verpflichtet, unveröffentlichte Manuskripte nicht zu speichern und nicht für das Training ihrer Modelle zu nutzen.",
+    "## Leitplanken",
+    "NEJM AI betont, dass die KI keine Expertenurteile ersetzen soll. Redakteure müssen jedes Manuskript zuerst selbst bewerten, bevor sie KI hinzuziehen, und mehr als ein KI-System befragen, um unzuverlässige Ergebnisse und Verzerrungen einzelner Sprachmodelle abzufangen. Die KI darf Fehler markieren, aber keine Empfehlungen aussprechen. Ob ein Paper abgelehnt oder zur Überarbeitung zurückgegeben wird, entscheiden menschliche Redakteure. Die Chefredaktion muss jede angenommene Arbeit freigeben.",
+    "Das Ziel ist, das Peer Review zu beschleunigen, ohne feste Fristen vorzugeben."
+   ],
+   "quellen": [
+    {
+     "titel": "Medical journal NEJM AI makes AI checks a standard part of peer review (The Decoder)",
+     "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer selbst wissenschaftlich schreibt, kann prüfen, welche Journals KI-gestützte Begutachtung einsetzen und welche Datenschutzregeln sie für Manuskripte vorgeben.",
+    "Autorinnen und Autoren sollten Statistik und Störfaktoren in ihren Arbeiten sauber dokumentieren, da genau solche Punkte nun auch automatisiert geprüft werden.",
+    "Interessierte können verfolgen, wie sich der Begutachtungsprozess in klinischen KI-Journals entwickelt."
+   ],
+   "bereich": "Text",
+   "datum": "2026-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Externe Gutachten pro Manuskript",
+    "balken": [
+     {
+      "label": "Vorher",
+      "wert": 2,
+      "anzeige": "mindestens 2"
+     },
+     {
+      "label": "Ab 2027",
+      "wert": 1,
+      "anzeige": "mindestens 1"
+     }
+    ]
+   },
+   "id": "nejm-ai-ki-prufung-wird-fester-bestandteil-des-peer-reviews",
+   "hinzugefuegt": "2026-12-31T01:36:09Z"
+  },
+  {
+   "titel": "Südkorea erlaubt Beamten, KI-Agenten einfach aufzulegen",
+   "kurz": "Südkorea hat Notfallrichtlinien erlassen, die Behördenmitarbeitern erlauben, Anrufe von KI-Agenten zu beenden. Hintergrund ist eine starke Zunahme solcher Anrufe, unter anderem durch die App Pickle.",
+   "artikel": [
+    "Die südkoreanische Regierung geht gegen Spam-Anrufe von KI-Agenten vor. Also gegen Programme, die im Auftrag ihrer Nutzer selbstständig telefonieren. Immer mehr Menschen nutzen persönliche KI-Assistenten, um Anrufe für sich erledigen zu lassen, und die Hotlines staatlicher Stellen kommen damit kaum mehr nach.",
+    "## Neue Notfallrichtlinien",
+    "Die Regierung hat deshalb Notfallrichtlinien erlassen. Demnach dürfen Angestellte selbst entscheiden, wann sie ein Gespräch mit einem KI-Agenten beenden. Das gilt etwa, wenn der Agent wiederholt anruft, die Leitung zu lange blockiert, beleidigend wird oder sich nicht als KI zu erkennen gibt. Wer so handelt, soll dafür keine Nachteile bei Leistungsbewertungen oder Zufriedenheitswerten haben.",
+    "Ausnahmen gibt es ebenfalls: Wenn eine Anfrage eine Identitätsprüfung erfordert, sollen Bürger selbst anrufen. Steht allerdings Leben oder körperliche Sicherheit einer Person auf dem Spiel, nimmt das Personal das Gespräch an und leitet es sofort weiter, ohne die Identität des Anrufers vorher zu prüfen.",
+    "## Wachsendes Problem",
+    "Ein Verbot von KI-Anrufen ist laut Bericht nicht geplant. Die Behörden fordern Anbieter jedoch auf, klar erkennbar zu machen, wann ein KI-Agent am Telefon ist, und Filter gegen Missbrauch einzusetzen. Für das kommende Jahr sind weitere Maßnahmen vorgesehen, die den rechtlichen Status von KI-Agenten klären und festlegen sollen, wer für ihre Handlungen haftet.",
+    "Die App Pickle hatte Anfang Dezember laut Bericht rund 1,17 Millionen wöchentliche Nutzer, etwa 50-mal so viele wie Ende Oktober. KI-Agenten können E-Mails schreiben, telefonieren, Abos kündigen oder Termine buchen. Dabei belasten sie die Systeme, auf die Menschen und öffentliche Einrichtungen angewiesen sind. Anfragen von KI-Agenten werden deshalb teils abgewiesen, ignoriert oder ganz blockiert. Südkorea könnte damit einen Vorgeschmack auf ein Problem liefern, das sich weiter verschärfen dürfte."
+   ],
+   "quellen": [
+    {
+     "titel": "When AI agents call, South Korea says it's OK to hang up – The Decoder",
+     "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+    },
+    {
+     "titel": "Korea.kr (Quelle laut Artikel)",
+     "url": "https://www.korea.kr"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer selbst einen KI-Anrufassistenten nutzt, sollte ihn so einrichten, dass er sich klar als KI zu erkennen gibt.",
+    "Wer öffentliche Hotlines anruft, kann bei Anfragen mit Identitätsprüfung direkt selbst anrufen, statt einen Agenten vorzuschalten."
+   ],
+   "bereich": "Agenten",
+   "datum": "2025-12-01",
+   "vorschau": {
+    "szene": "netz",
+    "zeilen": [
+     "KI-Agent",
+     "Behörden-Hotline",
+     "Notfallrichtlinie",
+     "Auflegen erlaubt"
+    ]
+   },
+   "id": "sudkorea-erlaubt-beamten-ki-agenten-einfach-aufzulegen",
+   "hinzugefuegt": "2026-12-31T01:36:09Z"
+  },
+  {
    "titel": "SpaceX soll Grok mit Claude-Antworten trainiert haben",
    "kurz": "Laut New York Times hat SpaceX über mehr als ein Jahr Anthropics Modelle genutzt, um Musks Chatbot Grok zu trainieren. Nach Protesten von Anthropic wurden die Trainingsprojekte eingestellt.",
    "artikel": [
@@ -37589,22 +37677,22 @@
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; OpenAI baute mit GPT-Ada zwei spielbare Prototypen in zwei Wochen.",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; OpenAI baute mit GPT-Ada zwei spielbare Prototypen in zwei Wochen. Neu: Codex Cloud zeigt iPhone- und iPad-Apps direkt im Browser live ",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
    "statusText": "Prototyp: ja",
    "tools": [
     "Claude Code",
-    "Lovable",
-    "Bolt.new",
+    "Codex",
     "Cursor",
-    "Codex"
+    "Lovable",
+    "Bolt.new"
    ],
    "id": "apps"
   },
   {
-   "maximum": "Fotorealismus, korrekte Schrift im Bild, Bearbeiten per Satz, natives 4K. Nano Banana 3 zerlegt Bilder in bearbeitbare Ebenen und exportiert SVG; Midjourney V9 erzeugt Text und einfache Diagramme.",
+   "maximum": "Fotorealismus, korrekte Schrift im Bild, Bearbeiten per Satz, natives 4K. Nano Banana 3 zerlegt Bilder in bearbeitbare Ebenen und exportiert SVG; Midjourney V9 erzeugt Text und einfache Diagramme. Qwen-Image-3.5 bleibt laut Hersteller auch nach hunderten Bearbeitungen stabil.",
    "name": "Bilder",
    "reihenfolge": 2,
    "status": "ok",
@@ -37614,7 +37702,7 @@
     "Nano Banana 3",
     "Midjourney v9",
     "Ideogram 4.5",
-    "FLUX"
+    "Qwen-Image-3.5"
    ],
    "id": "bild"
   },
@@ -37679,8 +37767,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-30T20:55:45Z",
-  "neueFunde": 3,
-  "standAktualisiert": "2026-12-30T00:20:36Z"
+  "letzterScan": "2026-12-31T01:36:09Z",
+  "neueFunde": 2,
+  "standAktualisiert": "2026-12-31T01:36:09Z"
  }
 }
