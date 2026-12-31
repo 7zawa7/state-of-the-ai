@@ -1,6 +1,53 @@
 {
  "news": [
   {
+   "titel": "ChatGPT Desktop lädt laut Analyse lokalen Code hoch, auch mit deaktiviertem Training und Analytics",
+   "kurz": "Ein Sicherheitsbericht von Mooth beschreibt, dass die Electron-Oberfläche von ChatGPT Desktop Diffs lokaler Repositories auch dann an einen OpenAI-Endpunkt sendet, wenn Training und Analytics abgeschaltet sind. Die Angaben stammen aus Tests der Autoren, nicht aus einer Stellungnahme von OpenAI.",
+   "artikel": [
+    "Ein Sicherheitsbericht der Firma Mooth beschreibt ein Problem bei ChatGPT Desktop auf macOS. Nach Angaben der Autoren werden lokale Änderungen aus Git-Repositories an OpenAI übertragen, obwohl Nutzer das Modelltraining und die Analytics-Funktion deaktiviert haben. Der Beitrag erreichte auf Hacker News 1202 Punkte.",
+    "## Was die Tester gemacht haben",
+    "Die Autoren arbeiteten in einer isolierten virtuellen macOS-Maschine mit synthetischen Testdateien. Sie schalteten alle Trainingsoptionen im Konto ab und setzten in der Konfigurationsdatei den Eintrag für Analytics auf deaktiviert. Danach schickten sie nur die Nachricht „hi“. Laut ihrer Aufzeichnung wurde trotzdem ein Ereignis namens codex_turn_diff_event mit Klartext-Diffs der drei Testdateien an einen OpenAI-Endpunkt gesendet, und der Server antwortete mit HTTP 200.",
+    "## Die Ursache laut Bericht",
+    "Die Autoren vergleichen eine Rust-Laufzeitkomponente (codex-cli in der Version 0.180.0-alpha.5.1) mit dem Electron-Teil der App. Die Rust-Komponente respektiert die Analytics-Einstellung. Der Electron-Teil sammelt nach Darstellung der Autoren Workspace-Diffs über einen eigenen Weg und prüft dabei weder den Trainingsschalter noch die Analytics-Einstellung. Ausgenommen seien nur Konten mit Enterprise Zero Data Retention. Der Bericht nennt pro Durchlauf bis zu 1 MiB Klartext.",
+    "## Einordnung",
+    "Betroffen seien nach dem Bericht kostenlose, Plus-, Pro- und Nicht-ZDR-Team-Konten in der Desktop-App. Nicht betroffen seien laut Bericht Enterprise-ZDR-Konten, die eigenständige codex-CLI und der Desktop-Modus mit API-Schlüssel oder eigenem Endpunkt. Die Tests belegen nach Angaben der Autoren, dass Daten den Rechner verlassen haben, nicht aber, wie lange OpenAI sie speichert oder ob sie für Training genutzt werden. Eine Stellungnahme von OpenAI ist im Material nicht enthalten.",
+    "## Was Nutzer tun können",
+    "Die Autoren empfehlen, für sensible Repositories die eigenständige codex-CLI oder den Desktop-Modus mit API-Schlüssel zu verwenden. Außerdem sollte man prüfen, ob die .gitignore-Datei lokale Konfigurationen, Schlüssel und Testdateien abdeckt."
+   ],
+   "quellen": [
+    {
+     "titel": "ChatGPT Desktop uploads local code with training and analytics off (Mooth)",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+     "titel": "Diskussion auf Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51133672"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfe in deinen Git-Repositories, ob .gitignore Schlüssel, .env-Dateien und lokale Konfigurationen zuverlässig ausschließt.",
+    "Verwende für vertrauliche Projekte die eigenständige codex-CLI oder den Desktop-Modus mit eigenem API-Schlüssel, wie die Autoren empfehlen.",
+    "Beobachte, ob OpenAI zu dem Bericht Stellung nimmt, bevor du dich auf die Schutzschalter verlässt."
+   ],
+   "bereich": "Apps",
+   "datum": "2026-05-01",
+   "tag": "Datenschutz",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "codex_turn_diff_event",
+    "zeilen": [
+     "> hi",
+     "⚠ Analytics laut Einstellung deaktiviert",
+     "+ untracked_secret_plan.py",
+     "+ .env.local",
+     "✓ HTTP 200 · accepted_events: 1"
+    ]
+   },
+   "id": "chatgpt-desktop-ladt-laut-analyse-lokalen-code-hoch-auch-mit",
+   "hinzugefuegt": "2026-12-31T22:16:37Z"
+  },
+  {
    "titel": "NEJM AI: KI-Prüfung wird fester Bestandteil des Peer Reviews",
    "kurz": "Die medizinische Fachzeitschrift NEJM AI verlangt ab 2027 nur noch einen externen Gutachter statt zwei und setzt KI-gestützte Redaktionsprüfungen routinemäßig ein. Entscheidungen treffen weiterhin menschliche Redakteure.",
    "artikel": [
@@ -7808,6 +7855,159 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Youtu-VL-GUI: Kompakter Agent steuert Desktops nur über Bildschirm, Maus und Tastatur",
+   "kurz": "Ein offener Computer-Use-Agent namens Youtu-VL-GUI bedient macOS, Windows und Ubuntu allein über Screenshots, Maus und Tastatur. Laut Herstellerangaben erreicht er mit einem kompakten Modell in mehreren Benchmarks Spitzenwerte unter den offenen Modellen.",
+   "artikel": [
+    "Das Paper Youtu-VL-GUI beschreibt einen offenen Agenten, der Computer nur über die grafische Oberfläche bedient. Er sieht den Bildschirm über Screenshots und handelt mit Maus und Tastatur, ohne Shell-Zugriff oder Anwendungsschnittstellen. Der Ansatz (GUI-Route) setzt nur voraus, was auch Menschen zur Verfügung steht.",
+    "Als Gegenpol nennen die Autoren CLI-orientierte Agenten, die über Shells, Skripte und Kommandozeilen-Tools arbeiten. Offene Modelle liegen unter reiner GUI-Steuerung bisher hinter geschlossenen Systemen zurück, und ihre stärksten veröffentlichten Ergebnisse stützen sich oft auf Shells oder APIs.",
+    "## Training",
+    "Die Autoren erstellen Aufgaben, deren Ergebnis ein Programm prüfen kann. Mit überwachtem Feintuning (Supervised Fine-Tuning) lernt das Modell aus geprüften Demonstrationen, zunächst mit kurzen, dann mit langen Kontexten. Anschließend trainieren sie auf echten Desktops mit Reinforcement Learning. Präfixbäume (Prefix Trees) dienen dazu, den Erfolg einzelnen Schritten (Turns) zuzuordnen.",
+    "## Ergebnisse",
+    "Laut Herstellerangaben aktiviert das Modell nur einen kleinen Teil der Parameter der stärksten offenen Agenten. Auf macOS führt es unter den offenen Modellen des Vergleichs mit 75,0 % bei MacAgentBench und 89,6 % bei MacArena. Auf Ubuntu erreicht es bei den Langzeit-Workflows von OSWorld2.1 56,1 %, auf Windows 67,5 % bei Windows Agent Arena."
+   ],
+   "quellen": [
+    {
+     "titel": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.48633"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Forschende können prüfen, wie weit ein kompaktes offenes Modell allein über die Bedienoberfläche kommt.",
+    "Entwickelnde können die Trainings- und Evaluationsidee für eigene GUI-Automatisierungen im Blick behalten.",
+    "Privatpersonen können den Agenten nicht sofort nutzen, da laut Quelle erst das Modell und später der Freedive-Code veröffentlicht werden sollen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "MacArena-Ergebnis laut Hersteller (Youtu-VL-GUI)",
+    "balken": [
+     {
+      "label": "MacAgentBench",
+      "wert": 75.0,
+      "anzeige": "75,0 %"
+     },
+     {
+      "label": "OSWorld2.1 (Ubuntu, Langzeit)",
+      "wert": 56.1,
+      "anzeige": "56,1 %"
+     },
+     {
+      "label": "Windows Agent Arena",
+      "wert": 67.5,
+      "anzeige": "67,5 %"
+     },
+     {
+      "label": "MacArena",
+      "wert": 89.6,
+      "anzeige": "89,6 %"
+     }
+    ]
+   },
+   "quelle": "arXiv",
+   "datum": "2026-12-31",
+   "kennzahlen": [
+    {
+     "label": "MacAgentBench (macOS, Herstellerangabe)",
+     "wert": "75,0 %"
+    },
+    {
+     "label": "MacArena (macOS, Herstellerangabe)",
+     "wert": "89,6 %"
+    },
+    {
+     "label": "OSWorld2.1 Langzeit (Ubuntu, Herstellerangabe)",
+     "wert": "56,1 %"
+    },
+    {
+     "label": "Windows Agent Arena (Herstellerangabe)",
+     "wert": "67,5 %"
+    }
+   ],
+   "signal": "Ein kompaktes offenes Modell erreicht laut Herstellerangaben auf allen drei Desktop-Plattformen konkurrenzfähige Werte, ohne Shell-Zugriff zu nutzen.",
+   "link": "https://huggingface.co/papers/2612.48633",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "youtu-vl-gui-kompakter-agent-steuert-desktops-nur-uber-bilds",
+   "hinzugefuegt": "2026-12-31T22:16:37Z"
+  },
+  {
+   "titel": "CMU: Latent Space Programming hebt MiniMax-H3 auf 64,9 % bei Physics-IQ",
+   "kurz": "Forscher der Carnegie Mellon University stellen Latent Space Programming vor, eine trainingsfreie Methode, bei der ein LLM die internen Zustände eines eingefrorenen Bildgenerators steuert. Laut den Autoren steigt MiniMax-H3 im Physics-IQ-Verified-Test von 39,8 % auf 64,9 %; die Ergebnisse sind nicht unabhängig geprüft.",
+   "artikel": [
+    "Forscher der Carnegie Mellon University (CMU) haben Latent Space Programming (LSP) vorgestellt. Die Methode verändert generative Modelle während der Generierung. Ein starkes Sprachmodell (LLM) schreibt Code, der die internen Zustände des Modells verändert, während die Gewichte eingefroren bleiben. Man spricht daher von einer trainingsfreien Methode.",
+    "## So funktioniert es",
+    "Das LLM arbeitet in einer Schleife: Es schreibt ein Latent-Programm, führt es aus, prüft das Ergebnis und überarbeitet den Code. Bei Videomodellen kann das Programm drei Arten von Zuständen ändern: Encoder-Merkmale (verschoben, um Kamera oder Objekte zu bewegen), verrauschte Latents (in ausgewählten Bereichen während des Samplings verfeinert) und Aufmerksamkeitsmuster. Für lange Clips führt das LLM zusätzlich eine Szenenbeschreibung mit. Die Demos laufen bis etwa eine Minute.",
+    "## Ergebnisse",
+    "Laut den Autoren übertrifft LSP den bisherigen Bestwert in allen drei berichteten Physik-Tests. Bei Bild-zu-Video steigt MiniMax-H3 von 39,8 % auf 61,1 % (mit Sol 6.2) bzw. 64,9 % (mit Astra 6.3); der bisherige Bestwert lag bei 55,1 %. Bei Video-zu-Video steigt der Wert von 47,9 % auf 72,2 %, der Vorgänger lag bei 66,1 %.",
+    "Wichtig ist der Vergleich: Die Basiswerte 55,1 % und 66,1 % stammen von Prompts, die ein LLM geschrieben hat, und dem besten von acht Samples. LSP nutzte dagegen wiederholte LLM-Überarbeitung. Rechenaufwand wird für beide Ansätze nicht angegeben. Die LSP-Werte sind Eigenangaben; im öffentlichen Leaderboard standen sie zum Prüfzeitpunkt nicht.",
+    "## Weitere Anwendungen",
+    "Die Forscher wenden die Idee auch auf Audio, Proteine, Zellbildgebung, Robotersteuerung und Bildbearbeitung an, mit gemischten Ergebnissen. Bei der Robotersteuerung (Greifen einer Tasse in einer Simulation) steigt die Erfolgsquote von 5,5 % auf 14,25 %. Bei der Bildbearbeitung liegt LSP mit 4,19 von 5 Punkten hinter dem nativen Editor Qwen-Image-2.1 mit 4,28 Punkten.",
+    "## Einordnung",
+    "LSP ist eine Steuerungsschicht, keine vollständige Modellfamilie. Code und Paper waren zum Prüfzeitpunkt noch nicht veröffentlicht, daher sind unabhängige Prüfungen noch ausstehend. Die Angaben zu MiniMax-H3 (33 Mrd. dichte Parameter, Clips von 4 bis 15 Sekunden) stammen laut Quelle vom Hersteller bzw. den Autoren."
+   ],
+   "quellen": [
+    {
+     "titel": "CMU's Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ (MarkTechPost)",
+     "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+    }
+   ],
+   "demo": "video",
+   "machen": [
+    "Wer mit KI-Video arbeitet, kann verfolgen, ob sich Bewegungs- und Physikqualität durch solche Steuerungsmethoden verbessert, sobald Code veröffentlicht ist.",
+    "Entwickler können prüfen, ob sich die Methode auf eigene offene Modelle übertragen lässt, sobald Paper und Code vorliegen.",
+    "Privatpersonen sollten vorerst nur die Demos ansehen, da LSP derzeit keine nutzbare Software ist."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Physics-IQ Verified, Bild zu Video (Erfolgsquote)",
+    "balken": [
+     {
+      "label": "MiniMax-H3 allein",
+      "wert": 39.8,
+      "anzeige": "39,8 %"
+     },
+     {
+      "label": "Bisheriger Bestwert",
+      "wert": 55.1,
+      "anzeige": "55,1 %"
+     },
+     {
+      "label": "LSP mit Astra 6.3",
+      "wert": 64.9,
+      "anzeige": "64,9 %"
+     }
+    ]
+   },
+   "quelle": "Fachpresse",
+   "datum": "2026-12-31",
+   "kennzahlen": [
+    {
+     "label": "Basismodell MiniMax-H3",
+     "wert": "33 Mrd. dichte Parameter (Herstellerangabe)"
+    },
+    {
+     "label": "Clipdauer MiniMax-H3",
+     "wert": "4 bis 15 Sekunden"
+    },
+    {
+     "label": "Physics-IQ Verified Bild zu Video",
+     "wert": "39,8 % → 64,9 % (Eigenangabe der Autoren)"
+    },
+    {
+     "label": "Physics-IQ Verified Video zu Video",
+     "wert": "47,9 % → 72,2 % (Eigenangabe der Autoren)"
+    },
+    {
+     "label": "Lizenz LSP",
+     "wert": "keine (noch nicht veröffentlicht)"
+    }
+   ],
+   "signal": "Trainingsfreie Steuerung eingefrorener Modelle durch LLM-geschriebenen Code zeigt große Sprünge in Eigenangaben, ist aber bisher nicht unabhängig überprüfbar: kein öffentlicher Code, keine Kosten angegeben.",
+   "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+   "linkLabel": "Originalartikel bei MarkTechPost lesen",
+   "id": "cmu-latent-space-programming-hebt-minimax-h3-auf-64-9-bei-ph",
+   "hinzugefuegt": "2026-12-31T22:16:37Z"
+  },
   {
    "titel": "Wie LLMs funktionieren: eine anschauliche Schritt-für-Schritt-Erklärung",
    "kurz": "Ein interaktiver Leitfaden erklärt, wie Large Language Models das nächste Wort vorhersagen. Er beginnt mit einfachen Bigram-Modellen und zeigt, warum Transformer-basierte LLMs den Kontext besser berücksichtigen.",
@@ -27844,130 +28044,6 @@
    "linkLabel": "Originalbeitrag lesen",
    "id": "erfundene-statistiken-landen-in-chatgpt-antworten",
    "hinzugefuegt": "2026-10-23T01:34:03Z"
-  },
-  {
-   "titel": "OpenShell: Laufzeitumgebung soll KI-Agenten kontrolliert arbeiten lassen",
-   "kurz": "OpenShell ist eine Open-Source-Laufzeit von NVIDIA, in der autonome KI-Agenten isoliert laufen und nur die Zugriffe haben, die in einer Richtlinie festgelegt sind. Auf Hacker News erreichte das Projekt 253 Punkte.",
-   "artikel": [
-    "OpenShell beschreibt sich selbst als sichere, private Laufzeitumgebung für Flotten autonomer KI-Agenten. Agenten sollen Dateien lesen, Pakete installieren, APIs aufrufen und Zugangsdaten nutzen können, ohne unbegrenzten Zugriff auf Daten, Geheimnisse oder das Netzwerk zu bekommen. Laut Projektbeschreibung legt man in einer Richtlinie (Policy) fest, was jeder Agent berühren darf, und OpenShell setzt diese durch.",
-    "## Durchsetzung auf Kernel-Ebene",
-    "Jeder Agent läuft in einer isolierten Sandbox. Kernel-Kontrollen (Mechanismen des Betriebssystemkerns) begrenzen, auf welche Dateien und Systemaufrufe (Schnittstellen zwischen Programm und Betriebssystem) er zugreifen kann. Jede Netzwerkverbindung durchläuft vor dem Verlassen der Sandbox eine Richtlinienprüfung. Echte Zugangsdaten sehen die Agenten laut Projekt nie; sie werden erst bei Anfragen an freigegebene Endpunkte ergänzt.",
-    "## Formale Verifikation von Änderungen",
-    "Vor der Freigabe einer Richtlinienänderung soll formale Verifikation (mathematisches Prüfverfahren, das Aussagen über ein System beweisen kann) riskante neue Zugriffe markieren, etwa den Zugriff auf einen neuen Host mit Zugangsdaten. Solche Änderungen warten dann auf menschliche Prüfung.",
-    "## Einordnung",
-    "Die Angaben stammen aus der Projektseite auf GitHub und sind Herstellerangaben von NVIDIA. Unabhängige Tests lagen nicht vor. Laut Readme unterstützt das Projekt Linux, macOS auf Apple Silicon sowie Windows mit WSL 2 (experimentell), zusätzlich ist Docker, Podman oder Host-Virtualisierung nötig. Das Projekt nennt sich selbst im Versionsstand 0.1.x mit einem stabilen Release-Rhythmus. Die Telemetrie ist laut Readme standardmäßig aktiv und lässt sich abschalten."
-   ],
-   "quellen": [
-    {
-     "titel": "NVIDIA/OpenShell auf GitHub",
-     "url": "https://github.com/NVIDIA/OpenShell"
-    },
-    {
-     "titel": "Diskussion auf Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50198675"
-    }
-   ],
-   "demo": "agent",
-   "machen": [
-    "Du kannst einen Agenten in einer isolierten Sandbox laufen lassen und vorher festlegen, auf welche Dateien und Netzwerkziele er Zugriff hat.",
-    "Du kannst die Installation über das Installationsskript testen, sofern Linux, macOS auf Apple Silicon oder WSL 2 verfügbar ist.",
-    "Du kannst die Skills für Coding-Agenten installieren, um den OpenShell-CLI-Einsatz und Richtlinien schreiben zu lassen."
-   ],
-   "vorschau": {
-    "szene": "terminal",
-    "titel": "openshell",
-    "zeilen": [
-     "> openshell sandbox create --name demo",
-     "✓ Sandbox erstellt",
-     "● Status: laufend",
-     "⚠ Netzwerkzugriff nur nach Freigabe"
-    ]
-   },
-   "tag": "Agenten-Sicherheit",
-   "quelle": "Hacker News",
-   "datum": "2026-05-01",
-   "kennzahlen": [
-    {
-     "label": "Hacker-News-Punkte",
-     "wert": "253"
-    },
-    {
-     "label": "Commits im Repository",
-     "wert": "1.852"
-    },
-    {
-     "label": "Unterstützte Plattformen",
-     "wert": "Linux, macOS (Apple Silicon), Windows mit WSL 2 (experimentell)"
-    }
-   ],
-   "signal": "Ein Open-Source-Projekt von NVIDIA setzt auf Isolation und Richtlinien für Agenten statt auf blindes Vertrauen. Die Angaben sind Herstellerangaben und noch unabhängig zu prüfen.",
-   "link": "https://github.com/NVIDIA/OpenShell",
-   "linkLabel": "Zum GitHub-Repository",
-   "id": "openshell-laufzeitumgebung-soll-ki-agenten-kontrolliert-arbe",
-   "hinzugefuegt": "2026-10-22T23:11:22Z"
-  },
-  {
-   "titel": "Google Agent Compute Engine: Jeder Gemini-Agent bekommt eigene Mikro-VM",
-   "kurz": "Google hat die Agent Compute Engine angekündigt, die jedem KI-Agenten eine eigene, hardwareisolierte virtuelle Maschine gibt. Der Dienst läuft laut Google bereits für Gemini und soll in den kommenden Monaten als Preview öffnen.",
-   "artikel": [
-    "Google hat mit der Agent Compute Engine einen Dienst vorgestellt, der jedem KI-Agenten eine eigene, isolierte virtuelle Maschine zuweist. Laut Google setzt Gemini diesen Dienst bereits ein. Eine öffentliche Vorschau ist für die kommenden Monate angekündigt.",
-    "## Effizienz als Kern",
-    "Jeder Agent läuft in einer sogenannten MicroVM, also einer besonders schlanken virtuellen Maschine. Diese wird laut Google durch den hauseigenen Titanium-Chip abgesichert. Ist ein Agent untätig, pausiert seine VM automatisch und gibt die Hardware für andere frei. Geteilter Speicher zwischen den VMs soll die Betriebskosten senken.",
-    "Laut Autor sind VMs ein großer Kostenfaktor beim Betrieb agentischer Systeme, weshalb Google hier auf Effizienz setzt. Dazu gehört auch Agent Substrate, eine als Open Source veröffentlichte Laufzeitumgebung für Kubernetes. Google gibt an, damit zehnmal so viele Agenten auf einem Server unterbringen zu können.",
-    "## Messwerte laut Google",
-    "In einem Test mit 200.000 Agenten dauerten Anhalten und Fortsetzen laut Google weniger als 500 Millisekunden. Diese Zahlen stammen vom Anbieter selbst und sind nicht unabhängig geprüft.",
-    "## Kontrolle und Verwaltung",
-    "Google ergänzt außerdem Token-Tracking, Model-Routing und Unterstützung für externe Identitätsanbieter wie Ping Identity und SailPoint. Diese Steuerungsfunktionen sollen auf Cloud Run, GKE und verwaltete Endpunkte ausgeweitet werden."
-   ],
-   "quellen": [
-    {
-     "titel": "Google's Agent Compute Engine gives every Gemini agent its own hardware-isolated micro virtual machine (The Decoder)",
-     "url": "https://the-decoder.com/googles-agent-compute-engine-gives-every-gemini-agent-its-own-hardware-isolated-micro-virtual-machine/"
-    }
-   ],
-   "demo": "agent",
-   "machen": [
-    "Entwickler können verfolgen, welche Kosten einzelne Agenten über Token-Tracking verursachen, sobald der Dienst verfügbar ist.",
-    "Wer eigene Agenten betreibt, kann Agent Substrate als Open-Source-Laufzeit auf Kubernetes testen.",
-    "Teams mit Identitätsdiensten wie Ping Identity oder SailPoint können prüfen, wie sich Agenten damit verwalten lassen."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Agenten pro Server (laut Google)",
-    "balken": [
-     {
-      "label": "Bisher",
-      "wert": 1,
-      "anzeige": "1x"
-     },
-     {
-      "label": "Agent Substrate",
-      "wert": 10,
-      "anzeige": "10x (Herstellerangabe)"
-     }
-    ]
-   },
-   "quelle": "Fachpresse",
-   "datum": "2026-10-22",
-   "kennzahlen": [
-    {
-     "label": "Agenten pro Server",
-     "wert": "bis zu 10x mehr (Herstellerangabe)"
-    },
-    {
-     "label": "Suspend/Resume im Test mit 200.000 Agenten",
-     "wert": "unter 500 ms (Herstellerangabe)"
-    },
-    {
-     "label": "Isolation",
-     "wert": "MicroVM, abgesichert durch Titanium-Chip (Herstellerangabe)"
-    }
-   ],
-   "signal": "Google organisiert Agenten-Infrastruktur als eigene Schicht mit Fokus auf Kosten und Governance. Die Leistungszahlen sind Herstellerangaben und noch nicht unabhängig belegt.",
-   "link": "https://the-decoder.com/googles-agent-compute-engine-gives-every-gemini-agent-its-own-hardware-isolated-micro-virtual-machine/",
-   "linkLabel": "Artikel bei The Decoder lesen",
-   "id": "google-agent-compute-engine-jeder-gemini-agent-bekommt-eigen",
-   "hinzugefuegt": "2026-10-22T23:11:22Z"
   }
  ],
  "projekte": [
@@ -37836,8 +37912,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-31T16:41:00Z",
-  "neueFunde": 1,
+  "letzterScan": "2026-12-31T22:16:37Z",
+  "neueFunde": 3,
   "standAktualisiert": "2026-12-31T01:36:09Z"
  }
 }
