@@ -7905,6 +7905,60 @@
  ],
  "radar": [
   {
+   "titel": "DreamOne: Roboter lernen aus selbst erzeugten Videovorstellungen",
+   "kurz": "Ein Forschungspapier stellt DreamOne vor, ein Verfahren, bei dem ein Roboter-Modell zur Laufzeit eigene Videos künftiger Abläufe erzeugt, die erfolgreichen auswählt und damit ohne zusätzliche Aktionsdaten nachtrainiert. Laut Autorenangaben verbessert das die Generalisierung auf unbekannte Aufgaben.",
+   "artikel": [
+    "Ein Team um Junyu Zhang, Runpei Dong und weitere Autoren hat auf arXiv das Paper „DreamOne“ veröffentlicht. Es geht um sogenannte World-Action-Models (WAMs): Modelle, die das Wissen aus Videos über physikalische Abläufe und Sprache auf Roboterhandlungen übertragen sollen. Der Fokus liegt auf Aufgaben, die im Training nicht vorkamen.",
+    "## Die Grundidee",
+    "Die Autoren stützen sich auf zwei Beobachtungen. Erstens kann ein WAM, das lernt, erfolgreiche Videozukünfte zu erzeugen, dadurch auch seine Aktionsvorhersagen verbessern. Zweitens ist es einfacher zu beurteilen, ob ein imaginiertes Video stimmt, als ob eine Handlung stimmt, weil man das Video über multimodales Verstehen prüfen kann, ohne dass der Roboter es physisch ausführen muss.",
+    "## Wie DreamOne arbeitet",
+    "DreamOne erzeugt für eine unbekannte Aufgabe imaginierte Zukunftstrajektorien. Ein Videoverständnis-Teil bewertet diese und wählt erfolgreiche Abläufe aus. Diese Videos fließen in ein Feintuning zur Testzeit ein. Dafür sind laut Paper keine zusätzlichen Aktionsdemonstrationen und keine physischen Interaktionen nötig. Der Prozess lässt sich außerdem iterativ wiederholen.",
+    "## Ergebnisse laut Paper",
+    "Die Autoren berichten über Experimente in Simulation und mit einem realen Franka-Manipulator. Demnach verbessert DreamOne die Generalisierung auf neue Aufgaben deutlich, ohne die bestehenden Fähigkeiten zu verlieren, und iterative Selbstverbesserung bringt weitere Gewinne. Zusätzlich zeigen die Autoren, dass reines Video-Training günstig skaliert und sich ohne Aktionslabels effizient anpassen lässt.",
+    "## Einordnung",
+    "Das Paper ist eine Forschungsarbeit, keine fertige Software für Endnutzer. Die Ergebnisse stammen aus den Angaben der Autoren; eine unabhängige Prüfung liegt nicht vor. Ein Kommentar unter der Hugging-Face-Seite fragt, ob das Verfahren auch hilft, wenn die imaginierten Abläufe physikalisch falsch sind. Eine Antwort darauf ist im Material nicht enthalten."
+   ],
+   "quellen": [
+    {
+     "titel": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models (Hugging Face Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.51192"
+    },
+    {
+     "titel": "Projektseite DreamOne",
+     "url": "https://projects.thelabone.org/dreamone/"
+    },
+    {
+     "titel": "GitHub-Repository DreamOne",
+     "url": "https://github.com/jyzhang1208/DreamOne"
+    }
+   ],
+   "demo": "paper",
+   "quelle": "arXiv",
+   "datum": "2026-12-31",
+   "kennzahlen": [],
+   "signal": "Video-Vorstellungen als Trainingsquelle für Roboteraktionen, ohne Aktionslabels. Laut Autorenangaben verbessert das die Generalisierung auf unbekannte Aufgaben.",
+   "link": "https://huggingface.co/papers/2612.51192",
+   "linkLabel": "Paper auf Hugging Face",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "DreamOne",
+    "zeilen": [
+     "> Eingabe: unbekannte Aufgabe",
+     "● Imaginierte Videos erzeugen",
+     "✓ Erfolgreiche Abläufe ausgewählt",
+     "+ Feintuning zur Testzeit ohne Aktionslabels",
+     "● Iterative Selbstverbesserung"
+    ]
+   },
+   "machen": [
+    "Die Forschungsidee lässt sich als Überblick für eigene Robotik- oder KI-Projekte nutzen.",
+    "Der Code-Link im Paper zeigt, wo sich das Verfahren selbst ausprobieren lässt.",
+    "Das Papier eignet sich als Ausgangspunkt, um die Rolle von Videomodellen in der Robotik zu verstehen."
+   ],
+   "id": "dreamone-roboter-lernen-aus-selbst-erzeugten-videovorstellun",
+   "hinzugefuegt": "2027-01-01T18:17:37Z"
+  },
+  {
    "titel": "Kleine, eigenwillige Sprachmodelle selbst bauen: 40C3-Vortrag von Aurelie Herbelot",
    "kurz": "Im Vortrag „Small, quirky, needy“ auf dem 40C3 stellt Aurelie Herbelot ein Framework vor, mit dem sich winzige Chatbots komplett von Grund auf mit selbst erzeugten Daten trainieren lassen. Die Modelle sind fehlerhaft, unvollständig und persönlich, und genau das soll den Blick auf große Unternehmensmodelle schärfen.",
    "artikel": [
@@ -27988,76 +28042,49 @@
    "linkLabel": "Zum Phoronix-Artikel",
    "id": "linux-kernel-mehrere-sicherheitslucken-versehentlich-auf-off",
    "hinzugefuegt": "2026-10-23T16:54:32Z"
-  },
-  {
-   "titel": "LLMs machen formale Softwareverifikation im großen Maßstab machbar",
-   "kurz": "Anthropic berichtet, dass Claude in Zusammenarbeit mit Theorem Sicherheitseigenschaften von über 100 Open-Source-Bibliotheken auf Assembler-Ebene (RISC-V) formal bewiesen hat. Dabei fand das Modell auch Fehler, die jahrelang unentdeckt geblieben waren.",
-   "artikel": [
-    "Die meisten Softwareprojekte enthalten Fehler, die KI heute leicht finden und ausnutzen kann. Klassische Schutzmaßnahmen reichen daher laut Anthropic nicht mehr aus. Formale Verifikation könnte eine Garantie liefern, dass Code frei von bestimmten Fehlern ist, war bisher aber sehr aufwendig.",
-    "## Was Claude getan hat",
-    "Formale Verifikation bedeutet, Code in ein mathematisches Modell zu übersetzen und zu beweisen, dass er festgelegte Sicherheitsregeln immer einhält. Scheitert ein Beweis, deutet das auf einen möglichen Fehler hin. Laut Anthropic hat Claude für 123 Open-Source-Bibliotheken bewiesen, dass bestimmte Programme unter definierten Annahmen nie mit Speicherfehlern oder fehlschlagenden Assertions abbrechen. Die Annahmen umfassen unter anderem Eingaben unter 64 MB, eine Single-Threaded-Static-Binary auf einer RISC-V-CPU mit Linux.",
-    "## Wie die Spezifikation entsteht",
-    "Eine Spezifikation beschreibt, was „korrekt“ bedeutet. Für viele Programme fehlt sie. Anthropic wandelt deshalb vorhandene Test-Suiten automatisch in eine Spezifikation um, nach der die Testsuite immer bestanden werden muss. Als Einstiegspunkt dienten Fuzz-Tests, bei denen ein Testwerkzeug massenhaft zufällige und veränderte Eingaben erzeugt.",
-    "## Einordnung",
-    "Anthropic betont, dass man damit noch lange nicht alle möglichen Fehler behebt, der Ansatz aber einen Fahrplan dorthin bietet. Die Kosten für das Schreiben von Beweisen sinken laut Anthropic mit besseren Modellen, und wiederverwendbare Beweise könnten die Kosten weiter senken. Anthropic veröffentlicht einen Teil der Beweise sowie eine Claude-Skill, und Theorem bietet an, die Pipeline auf weitere Open-Source-Projekte anzuwenden.",
-    "Herstellerangabe: Die genannten Zahlen und Ergebnisse stammen von Anthropic und wurden nicht unabhängig geprüft. Laut Anthropic hat Claude beim Schreiben der Beweise auch Fehler gefunden, die trotz Billionen von Testläufen unentdeckt blieben."
-   ],
-   "quellen": [
-    {
-     "titel": "LLMs are making formal software verification feasible at a much larger scale (Anthropic)",
-     "url": "https://www.anthropic.com/research/formal-verification"
-    },
-    {
-     "titel": "Diskussion auf Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50202217"
-    }
-   ],
-   "demo": "security",
-   "machen": [
-    "Entwickler können prüfen, ob die veröffentlichten Beweise für eigene Bibliotheken nachvollziehbar sind.",
-    "Wer eigene Open-Source-Projekte pflegt, kann Theorems angebotene Pipeline für die Verifikation anfragen.",
-    "Interessierte können die von Anthropic veröffentlichte Claude-Skill ausprobieren, um mit der Verifikation des eigenen Codes zu beginnen."
-   ],
-   "quelle": "Hacker News",
-   "datum": "",
-   "kennzahlen": [
-    {
-     "label": "Open-Source-Bibliotheken mit bewiesenen Eigenschaften",
-     "wert": "123"
-    },
-    {
-     "label": "Maximale Eingabegröße je Beweis",
-     "wert": "64 MB"
-    },
-    {
-     "label": "Beispiel: seL4 Implementierung zu Verifikation",
-     "wert": "2 vs. 20 Personenjahre"
-    }
-   ],
-   "signal": "Herstellerangabe Anthropic: LLMs können Korrektheitsbeweise für reale Software weitgehend autonom erstellen, was formale Verifikation erstmals in größerem Umfang praktikabel machen könnte.",
-   "link": "https://www.anthropic.com/research/formal-verification",
-   "linkLabel": "Zum Anthropic-Beitrag",
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Aufwand für formale Verifikation des seL4-Kernels (Personenjahre)",
-    "balken": [
-     {
-      "label": "Implementierung",
-      "wert": 2,
-      "anzeige": "2 Personenjahre"
-     },
-     {
-      "label": "Formale Verifikation",
-      "wert": 20,
-      "anzeige": "20 Personenjahre (Herstellerangabe)"
-     }
-    ]
-   },
-   "id": "llms-machen-formale-softwareverifikation-im-grosen-masstab-m",
-   "hinzugefuegt": "2026-10-23T06:26:36Z"
   }
  ],
  "projekte": [
+  {
+   "titel": "FURU Manga Automation: Offene Anleitung für tägliche AI-Comics mit Node.js-Demo",
+   "kurz": "Der GitHub-Eintrag von FURU teilt Prompts und eine lokale Node.js-Demo für die Erstellung täglicher AI-Comics, LINE-Sticker und Merchandise. Im Mittelpunkt steht, was bei einer Wiederholung gespeichert wird, damit ein Lauf nicht doppelt startet.",
+   "artikel": [
+    "FURU beschreibt auf GitHub, wie tägliche Manga-Produktion mit KI organisiert werden kann. Genannt werden zeitgesteuerte Nachrichten-Comics, eine Kurzgeschichte pro Tag sowie LINE-Sticker und Merchandise mit Figuren aus früheren Werken. Das Repository steht unter der MIT-Lizenz.",
+    "## Das zentrale Problem",
+    "Das Projekt fragt, was passiert, wenn ein Prozess nach der Fertigstellung einer Seite abbricht und die Aufgabe erneut gestartet wird. Ein Nachfolgelauf soll anhand einer Aufzeichnung erkennen, wo die letzte Ausführung stehen geblieben ist, statt dieselbe Seite erneut zu zeichnen.",
+    "## Die lokale Demo",
+    "Die Demo ist ein kleines Node.js-Programm ohne zusätzliche Pakete und ohne API-Schlüssel. Beim ersten Lauf entsteht eine Datei mit dem Status CREATED, beim zweiten Lauf meldet sie SKIP, weil die bestehende Aufzeichnung gelesen wird. Laut Beschreibung erzeugt die Demo keine Bilder und führt keine Netzwerkzugriffe aus.",
+    "## Schutz vor doppelter Ausführung",
+    "Beim gleichzeitigen Start zweier Prozesse nutzt die Demo die Option wx beim Schreiben. Damit schlägt das Anlegen fehl, wenn die Datei schon existiert. Der Autor weist darauf hin, dass dies nur lokal gilt und bei Netzwerklaufwerken gesondert geprüft werden muss.",
+    "## Einordnung",
+    "Die Demo schützt eine einzelne lokale Aufzeichnung. Sie belegt nicht, dass ein entfernter Dienst eine Anfrage erhalten hat. Die Anleitung trennt deshalb die Zustände einzelner Produktionsschritte. Für die Bildgenerierung verweist FURU auf die eigene Web-App Super FURU AI 4-koma System, deren Herkunft und Nutzung als Herstellerangabe zu behandeln sind."
+   ],
+   "quellen": [
+    {
+     "titel": "FURU Manga Automation (GitHub)",
+     "url": "https://github.com/FURUYAN1234/furu-manga-automation"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Die Anleitung und die Demo herunterladen und lokal ausführen, um das Prinzip der Ausführungsaufzeichnung nachzuvollziehen.",
+    "Für eigene Serien festlegen, welche Zwischenstände vor einer erneuten Ausführung gespeichert werden sollen.",
+    "Prompts als Vorlage übernehmen und an den eigenen Stil und die eigenen Rechte anpassen."
+   ],
+   "tag": "Open Source · GitHub",
+   "macher": "FURU (FURUYAN1234)",
+   "branche": "Manga / Comics",
+   "jahr": "2025",
+   "tools": [
+    "Node.js 22",
+    "Super FURU AI 4-koma System (Herstellerangabe: FURU)"
+   ],
+   "kennzahlen": "17 ★ auf GitHub (Stand der Quelle)",
+   "link": "https://github.com/FURUYAN1234/furu-manga-automation",
+   "linkLabel": "Zum Repository",
+   "id": "furu-manga-automation-offene-anleitung-fur-tagliche-ai-comic",
+   "hinzugefuegt": "2027-01-01T18:17:37Z"
+  },
   {
    "titel": "picgrep: Bildersuche im Terminal für lokale Fotos und KI-Agenten",
    "kurz": "picgrep ist ein in Rust geschriebenes Kommandozeilenwerkzeug, das lokale Bilder nach Objekten, Anordnung, Text und Ähnlichkeit durchsucht. Laut Projektseite läuft es lokal, offline und ohne Telemetrie.",
@@ -38042,8 +38069,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2027-01-01T10:18:13Z",
-  "neueFunde": 3,
+  "letzterScan": "2027-01-01T18:17:37Z",
+  "neueFunde": 2,
   "standAktualisiert": "2027-01-01T02:46:50Z"
  }
 }
