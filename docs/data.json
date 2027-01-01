@@ -1,6 +1,55 @@
 {
  "news": [
   {
+   "titel": "River-1-Base: Open-Weight-Modell mit 2,66 Billionen Parametern veröffentlicht",
+   "kurz": "Das US-Startup River hat River-1-Base veröffentlicht, ein offenes Basismodell mit 2,66 Billionen Parametern, von denen pro Token 52,8 Milliarden aktiv sind. Laut Herstellerangaben erreicht es mit weniger Pretraining-Rechenaufwand höhere Qualität als Vergleichsmodelle.",
+   "artikel": [
+    "River hat am 31. Dezember 2026 das Modell River-1-Base vorgestellt und die Gewichte auf Hugging Face zur Verfügung gestellt. Es handelt sich um ein sogenanntes Open-Weight-Modell: Die trainierten Gewichte sind frei herunterladbar. Laut Herstellerangabe wurde es in den USA entwickelt.",
+    "## Architektur und Sparsity",
+    "Das Modell besteht aus 1.536 Experten pro Schicht, von denen jeweils 16 pro Token aktiv sind. Diese Bauweise nennt man Mixture of Experts (MoE): Nicht das ganze Netz rechnet bei jedem Wort, sondern nur ein Teil. Der Hersteller gibt ein Verhältnis von 50,4-fach an, also Gesamtparameter zu aktiven Parametern. Ein natives Kontextfenster von 1 Million Token ist angegeben.",
+    "## Training",
+    "Laut Herstellerangaben wurde auf 2.304 GPUs vom Typ NVIDIA GB300 mit 15,42 Billionen Token trainiert. Die Auslastung (MFU, Model FLOPs Utilization) wird mit 57,3 Prozent angegeben. Als Vergleich nennt River ein 33-Billionen-Token-Modell von DeepSeek, das laut Angabe etwa doppelt so viel Rechenaufwand benötigt habe. Der Hersteller beschreibt das Team als vier Personen, die das Projekt in rund 60 Tagen umgesetzt haben.",
+    "## Kosten und Einordnung",
+    "River schätzt den Gesamtaufwand auf rund 1,38 Millionen GPU-Stunden, also etwa 7,5 Millionen Dollar zu einem angenommenen Stundenpreis von 5,45 Dollar. Diese Zahlen sind Herstellerangaben und nicht unabhängig geprüft. Laut Beitrag auf Hacker News erreichte die Veröffentlichung 616 Punkte; dort wird das Modell diskutiert."
+   ],
+   "quellen": [
+    {
+     "titel": "Introducing River-1-Base (River)",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "titel": "Hacker News-Diskussion",
+     "url": "https://news.ycombinator.com/item?id=51136885"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Die Gewichte auf Hugging Face herunterladen und auf eigenen Daten oder Aufgaben testen, sofern die Hardware ausreicht.",
+    "Über die River API an einer Feinabstimmung (Post-Training) mit eigenen Daten zusammenarbeiten.",
+    "Die Herstellerangaben zu Leistung und Kosten mit unabhängigen Benchmarks vergleichen, bevor man sich darauf verlässt."
+   ],
+   "bereich": "Text",
+   "datum": "2026-12-31",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Herstellerangabe: Trainings-Token (Billionen)",
+    "balken": [
+     {
+      "label": "DeepSeek-V4-Pro-Base",
+      "wert": 33,
+      "anzeige": "33 Bio."
+     },
+     {
+      "label": "River-1-Base",
+      "wert": 15.42,
+      "anzeige": "15,42 Bio."
+     }
+    ]
+   },
+   "id": "river-1-base-open-weight-modell-mit-2-66-billionen-parameter",
+   "hinzugefuegt": "2027-01-01T02:46:50Z"
+  },
+  {
    "titel": "ChatGPT Desktop lädt laut Analyse lokalen Code hoch, auch mit deaktiviertem Training und Analytics",
    "kurz": "Ein Sicherheitsbericht von Mooth beschreibt, dass die Electron-Oberfläche von ChatGPT Desktop Diffs lokaler Repositories auch dann an einen OpenAI-Endpunkt sendet, wenn Training und Analytics abgeschaltet sind. Die Angaben stammen aus Tests der Autoren, nicht aus einer Stellungnahme von OpenAI.",
    "artikel": [
@@ -7855,6 +7904,92 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Agnes 3.1 Flash: Sparse-MoE-Vision-Sprachmodell mit 1M-Token-Kontext auf Hugging Face",
+   "kurz": "Der Hersteller Agnes AI hat auf Hugging Face das multimodale Modell Agnes 3.1 Flash veröffentlicht, das Text, Bilder und Videoframes verarbeitet. Laut den mitgelieferten Herstellerangaben erreicht es in einzelnen Benchmarks Spitzenwerte unter den verglichenen Modellen.",
+   "artikel": [
+    "Agnes AI hat mit Agnes 3.1 Flash ein multimodales Sprachmodell auf Hugging Face veröffentlicht. Die Seite ist am 31. Dezember 2026 angelegt und zum Zeitpunkt des Auszugs mit 199 Likes als Trend markiert. Die Lizenz ist Apache-2.0, die Gewichte liegen im BF16-Format vor.",
+    "## Aufbau",
+    "Das Sprachmodell hat laut Herstellerangaben rund 42 Milliarden Parameter, von denen pro Token etwa 4,4 Milliarden aktiv sind. Es handelt sich um ein sogenanntes Mixture-of-Experts-Modell (MoE): Pro Schicht wählt ein Router aus 256 Experten acht aus, dazu kommt ein immer aktiver gemeinsamer Experte. Zusätzlich gehören eine 20-Milliarden-Parameter-Tabelle für N-Gramm-Einbettungen, die zur Laufzeit im Arbeitsspeicher des Hosts liegt, ein 0,9-Milliarden-Modul für Multi-Token-Vorhersage (MTP) und ein 0,45-Milliarden-Bildencoder zum Paket.",
+    "## Fähigkeiten",
+    "Das Modell unterstützt laut Angaben ein Kontextfenster von 1.048.576 Token, Bild- und Videoeingaben sowie einen Denkmodus mit wählbarem Aufwand. Außerdem kann es native Werkzeugaufrufe (Tool Calling) ausführen. Als hervorgehobene Sprachen nennt der Hersteller Englisch und Chinesisch.",
+    "## Benchmarks",
+    "In der vom Hersteller bereitgestellten Auswertung mit elf Benchmarks erzielt Agnes 3.1 Flash bei DeepSWE 1.1 laut Tabelle 73,45 Prozent und liegt damit vor den vier verglichenen Modellen auf Platz eins. Bei HLE-Diamond werden 23,80 Prozent und bei GPQA-Diamond 85,86 Prozent angegeben. Die Angaben stammen von Agnes AI selbst; die Vergleichswerte stammen überwiegend von Artificial Analysis. Laut Hersteller lief Agnes 3.1 Flash mit eigenem Harness, und unterschiedliche Werkzeuge und Umgebungen machen Vergleiche nur eingeschränkt belastbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Agnes-AI/Agnes-3.1-Flash auf Hugging Face",
+     "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Du kannst die Modellkarte und die Benchmark-Tabelle prüfen, bevor du dich für ein Modell entscheidest.",
+    "Wer über ausreichend Hardware verfügt, kann die Gewichte lokal mit der Transformers-Bibliothek laden, die das Paket angibt.",
+    "Für Bildbeschreibungen oder Fragen zu Videoframes lässt sich das Modell als Vision-Sprachmodell testen."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "DeepSWE 1.1 (Herstellerangabe, Prozent)",
+    "balken": [
+     {
+      "label": "Qwen4-35B-A3B",
+      "wert": 61.8,
+      "anzeige": "61,8"
+     },
+     {
+      "label": "GLM-5.3 Flash",
+      "wert": 63.4,
+      "anzeige": "63,4"
+     },
+     {
+      "label": "Claude Opus 4.8",
+      "wert": 59.0,
+      "anzeige": "59,0"
+     },
+     {
+      "label": "GPT-6 Luna",
+      "wert": 66.6,
+      "anzeige": "66,6"
+     },
+     {
+      "label": "Agnes 3.1 Flash",
+      "wert": 73.45,
+      "anzeige": "73,45"
+     }
+    ]
+   },
+   "tag": "Herstellerangabe",
+   "quelle": "Hugging Face",
+   "datum": "2026-12-31",
+   "kennzahlen": [
+    {
+     "label": "Gesamtparameter (Sprachmodell)",
+     "wert": "~42B"
+    },
+    {
+     "label": "Aktiviert pro Token",
+     "wert": "~4,4B"
+    },
+    {
+     "label": "Kontextfenster",
+     "wert": "1.048.576 Token"
+    },
+    {
+     "label": "Experten pro MoE-Block",
+     "wert": "256 (Top-8)"
+    },
+    {
+     "label": "Lizenz",
+     "wert": "Apache-2.0"
+    }
+   ],
+   "signal": "Der Hersteller stellt ein großes MoE-Vision-Sprachmodell mit sehr langem Kontext offen zur Verfügung. Die Benchmark-Werte sind Herstellerangaben und noch nicht unabhängig geprüft.",
+   "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "linkLabel": "Modellseite auf Hugging Face",
+   "id": "agnes-3-1-flash-sparse-moe-vision-sprachmodell-mit-1m-token-",
+   "hinzugefuegt": "2027-01-01T02:46:50Z"
+  },
   {
    "titel": "Youtu-VL-GUI: Kompakter Agent steuert Desktops nur über Bildschirm, Maus und Tastatur",
    "kurz": "Ein offener Computer-Use-Agent namens Youtu-VL-GUI bedient macOS, Windows und Ubuntu allein über Screenshots, Maus und Tastatur. Laut Herstellerangaben erreicht er mit einem kompakten Modell in mehreren Benchmarks Spitzenwerte unter den offenen Modellen.",
@@ -27972,81 +28107,61 @@
    "linkLabel": "Zum Originalbeitrag",
    "id": "alle-ki-modelle-haben-dieselbe-kontroverse-meinung-uber-mens",
    "hinzugefuegt": "2026-10-23T01:34:03Z"
-  },
-  {
-   "titel": "Erfundene Statistiken landen in ChatGPT-Antworten",
-   "kurz": "Ein Entwickler hat eine Website mit 50.000 frei erfundenen Statistiken aufgebaut. Google hat sie weitgehend aussortiert, ChatGPT ruft sie aber weiterhin ab und zitiert sie.",
-   "artikel": [
-    "Der Entwickler Metehan Yesilyurt, GEO-Researcher bei Peec AI, hat vor etwa sieben Monaten die Website stateglobe.com gestartet. Sie enthält 50.000 Statistikseiten, deren Zahlen alle erfunden sind. Laut seinem Bericht hat er keine einzige geprüft. Erstellt wurden die Seiten in einem Tag mit GPT-4.1, die Kosten lagen bei rund 50 US-Dollar inklusive später ergänzter 15.000 Listicles.",
-    "## Google hat die Seite abgestraft",
-    "Nach dem Start war die Seite zunächst in Google sichtbar, nahezu alles wurde innerhalb einer Woche indexiert. Nach zwei Google-Updates brach die Sichtbarkeit jedoch ein. Indexierte Seiten erzielen laut Bericht nur noch 5 bis 20 Impressionen.",
-    "## ChatGPT hört nicht auf",
-    "In den letzten 30 Tagen zählte Cloudflare über 600.000 Bot-Anfragen, rund 72.000 davon kamen vom Agenten ChatGPT-User. Dieser ruft Seiten in Echtzeit ab, um eine Nutzerfrage zu beantworten. Laut dem Autor handelt es sich also nicht um Trainings-Crawls. Außerdem zählt GA4 seit März über 10.000 Sitzungen aus ChatGPT. Auf die Seite verweisen laut Ahrefs und Semrush mehr als 330 Domains, darunter Shopify, DHL und Bluehost.",
-    "## Abruf ist nicht gleich Ranking",
-    "Der Autor erklärt, dass ChatGPT eine Anfrage in Teilanfragen (sogenannte Fanout-Queries) zerlegt, Kandidaten sammelt, neu sortiert und einige Seiten öffnet. Eine Seite kann bei Google unsichtbar sein und trotzdem in diesen Schritten gut abschneiden. Für GEO heißt das: Google-Rankings sind nur ein Signal.",
-    "## Erfundene Zahlen werden weiterverwendet",
-    "Laut Bericht tauchten die erfundenen Zahlen in einer akademischen Arbeit und in einer Bank-Investmentanalyse auf. Im Juni 2026 zeigte ein Sichtbarkeits-Dashboard die Seite bei einigen Prompts auf Platz zwei hinter Statista."
-   ],
-   "quellen": [
-    {
-     "titel": "Publish stats, get cited: The tactic that put my data all over the web (Peec AI)",
-     "url": "https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web"
-    },
-    {
-     "titel": "Diskussion auf Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50165801"
-    }
-   ],
-   "demo": "security",
-   "machen": [
-    "Prüfe Zahlen, die du aus KI-Antworten übernimmst, immer an der Originalquelle, bevor du sie in Präsentationen oder Webseiten nutzt.",
-    "Achte bei eigenen Texten darauf, nur geprüfte Statistiken mit Quellenangabe zu verwenden.",
-    "Wenn du eigene Inhalte für KI-Suche optimierst, bedenke, dass Abrufe in Echtzeit oft unabhängig von Google-Rankings stattfinden."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Bot-Anfragen der letzten 30 Tage (Cloudflare, laut Autor)",
-    "balken": [
-     {
-      "label": "Gesamt",
-      "wert": 600000,
-      "anzeige": "600.000+"
-     },
-     {
-      "label": "ChatGPT-User",
-      "wert": 72000,
-      "anzeige": "72.000"
-     }
-    ]
-   },
-   "quelle": "Hacker News",
-   "datum": "2026-10-07",
-   "kennzahlen": [
-    {
-     "label": "Erfundene Statistiken",
-     "wert": "50.000"
-    },
-    {
-     "label": "Kosten (laut Autor)",
-     "wert": "ca. 50 US-Dollar"
-    },
-    {
-     "label": "Verweisende Domains",
-     "wert": "330+"
-    },
-    {
-     "label": "ChatGPT-Sitzungen (GA4, seit März)",
-     "wert": "10.000+"
-    }
-   ],
-   "signal": "Der Fall zeigt, dass KI-Suchsysteme Inhalte auch dann abrufen und zitieren können, wenn Google sie abstraft. Die Zahlen stammen aus einem Erfahrungsbericht des Autors und sind nicht unabhängig geprüft. Hinweis: Peec AI ist der Anbieter der Plattform, auf deren Blog der Bericht erschien.",
-   "link": "https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web",
-   "linkLabel": "Originalbeitrag lesen",
-   "id": "erfundene-statistiken-landen-in-chatgpt-antworten",
-   "hinzugefuegt": "2026-10-23T01:34:03Z"
   }
  ],
  "projekte": [
+  {
+   "titel": "shrooms.md: Skill-Sammlung, die KI-Agenten zu ungewöhnlichen Ideen anregen soll",
+   "kurz": "Das GitHub-Projekt „shrooms.md“ stellt KI-Agenten eine Datei namens SHROOMS.md zur Verfügung, die ihren Kontext umdeutet, damit sie aus festgefahrenen Mustern ausbrechen. Es ist als Claude-Code-Skill gedacht und hat auf GitHub rund 1.100 Sterne.",
+   "artikel": [
+    "## Worum es geht",
+    "Das Projekt trägt den Untertitel „LOG IN, TURN ON, FREAK OUT“ und richtet sich an KI-Agenten, die in Schleifen stecken oder nur einfallslose Ergebnisse liefern. Laut Repository soll die Datei SHROOMS.md den Kontext des Agenten neu rahmen, damit neue Ideen entstehen. Die Beschreibung spielt dabei bewusst mit Begriffen aus der Drogenkultur; gemeint ist eine Technik, keine echte Substanz.",
+    "## Wie es funktioniert",
+    "Die Dateien im Repository enthalten Sammlungen aus scheinbar zusammenhanglosen Themen, etwa Gezeitentabellen, Steuerrecht, Vogelstimmen oder Mondlandung. Laut Projektseite soll der Agent diese Begriffe verarbeiten und dadurch andere Assoziationen bilden. Eine Datei namens MIXTURE.md beschreibt, welche Mischung der Agent erhält. Die Nutzung ist als Skill möglich, etwa über einen Klon in das Skill-Verzeichnis von Claude Code, mit Befehlen wie „/shrooms light“ oder „/shrooms heroic“, die unterschiedlich starke Dosen angeben.",
+    "## Einordnung",
+    "Die Projektseite verweist auf eine Studie von Harman und Kollegen aus dem Jahr 1966 zu psychedelischen Wirkstoffen beim kreativen Problemlösen. Ob der Ansatz bei KI-Agenten tatsächlich bessere Ergebnisse bringt, belegt das Repository nicht; es handelt sich um eine Sammlung von Prompts und Skills. Das Projekt steht unter MIT-Lizenz, die Zahlen im Almanach-Ordner unter CC BY-SA 4.0."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: xraymemory/shrooms.md",
+     "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    {
+     "titel": "Harman et al. (1966), Psychedelic agents in creative problem-solving",
+     "url": "https://doi.org/10.2466/pr0.1966.19.1.211"
+    }
+   ],
+   "demo": "code",
+   "machen": [
+    "Einen Claude-Code-Skill klonen und bei festgefahrenen Agenten einen der Befehle für eine leichte oder starke Dosis ausprobieren.",
+    "Die Datei MIXTURE.md lesen, um zu verstehen, welche Themen als Impulse dienen.",
+    "Eigene Themenlisten für Prompts zusammenstellen, um den Ansatz mit anderen Impulsen zu testen."
+   ],
+   "tag": "Prompt-Sammlung · MIT-Lizenz",
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "claude › /shrooms light",
+    "zeilen": [
+     "> /shrooms light",
+     "✓ Skill geladen: shrooms",
+     "● Mischung aus MIXTURE.md wird angewendet",
+     "+ Neue Assoziationen im Kontext",
+     "⚠ Wirkung nicht belegt, nur Projektangabe"
+    ]
+   },
+   "macher": "xraymemory (GitHub-Nutzer)",
+   "branche": "KI-Agenten / Prompts",
+   "jahr": "<UNKNOWN>",
+   "tools": [
+    "Claude Code",
+    "GitHub"
+   ],
+   "kennzahlen": "rund 1.100 Sterne (1.082 laut Fund), 41 Forks",
+   "link": "https://github.com/xraymemory/shrooms.md",
+   "linkLabel": "Zum Repository",
+   "id": "shrooms-md-skill-sammlung-die-ki-agenten-zu-ungewohnlichen-i",
+   "hinzugefuegt": "2027-01-01T02:46:50Z"
+  },
   {
    "titel": "AI Skill Tree: Lernpfad mit knapp 50.000 Ressourcen",
    "kurz": "Das Open-Source-Projekt unicodef1wn/aiskilltree bündelt auf GitHub einen Lernfahrplan für KI mit 76 Fähigkeiten und 49.968 Ressourcen. Es ist nach Themen wie Prompt Engineering, lokalen LLMs und KI-Agenten sortiert.",
@@ -37822,7 +37937,7 @@
    "id": "3d"
   },
   {
-   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; OpenAI baute mit GPT-Ada zwei spielbare Prototypen in zwei Wochen. Neu: Codex Cloud zeigt iPhone- und iPad-Apps direkt im Browser live ",
+   "maximum": "Laufende Web-Apps und Mehrspieler-Spiele aus Beschreibungen, oft in Tagen statt Monaten. Ein 3D-Multiplayer-Spiel entstand laut Bericht in 15 Tagen komplett per KI; OpenAI baute mit GPT-Ada zwei spielbare Prototypen in zwei Wochen. Neu: Codex Cloud zeigt iPhone- und iPad-Apps direkt im Browser live.",
    "name": "Apps & Games",
    "reihenfolge": 5,
    "status": "mid",
@@ -37912,8 +38027,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2026-12-31T22:16:37Z",
+  "letzterScan": "2027-01-01T02:46:50Z",
   "neueFunde": 3,
-  "standAktualisiert": "2026-12-31T01:36:09Z"
+  "standAktualisiert": "2027-01-01T02:46:50Z"
  }
 }
