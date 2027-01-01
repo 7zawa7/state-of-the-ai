@@ -7905,6 +7905,106 @@
  ],
  "radar": [
   {
+   "titel": "Kleine, eigenwillige Sprachmodelle selbst bauen: 40C3-Vortrag von Aurelie Herbelot",
+   "kurz": "Im Vortrag „Small, quirky, needy“ auf dem 40C3 stellt Aurelie Herbelot ein Framework vor, mit dem sich winzige Chatbots komplett von Grund auf mit selbst erzeugten Daten trainieren lassen. Die Modelle sind fehlerhaft, unvollständig und persönlich, und genau das soll den Blick auf große Unternehmensmodelle schärfen.",
+   "artikel": [
+    "Der Vortrag von Aurelie Herbelot auf dem 40. Chaos Communication Congress (40C3) fragt, wie Sprachtechnik aussehen könnte, wenn sie kollektiv so gebaut wäre, dass sie uns ähnelt: klein, eigenwillig und auf andere angewiesen. Laut Ankündigung sind heutige Unternehmens-LLMs dagegen darauf ausgelegt, gesammelte Daten vieler Menschen zu einem einzigen großen Abbild menschlichen Sprachverhaltens zusammenzufassen.",
+    "## Ein Framework für winzige Chatbots",
+    "Herbelot stellt ein Framework vor, mit dem sich sehr kleine Chatbots vollständig von Grund auf trainieren lassen, und zwar mit selbst erstellten Daten. Ein Sprachmodell ist ein System, das Texte auf Grundlage gelernter Muster fortsetzt. Nach Angaben der Ankündigung sind die Endprodukte fehlerhaft, unvollständig und persönlich, ähnlich wie Menschen.",
+    "## Interaktion statt Blackbox",
+    "Laut Beschreibung soll der Umgang mit solchen Systemen nicht nur helfen, große Modelle besser zu verstehen, sondern es auch erlauben, in ihre Prozesse einzugreifen. Dadurch werden sie zu einem Medium für Experimente.",
+    "## Beispiele aus Hamburg und Frankfurt",
+    "Im Vortrag geht es außerdem um ein kleines KI-Modell, das für die philosophische Reihe „Maschinenraum der Zukunft“ entstanden ist, in Zusammenarbeit mit Eva von Redecker und Fulvia Modica am Hamburger Schauspielhaus. Ein weiteres System wurde für den Frankfurter digitalen Raum „display“ gebaut. Beide Chatbots sind laut Ankündigung online erreichbar.",
+    "## Einordnung",
+    "Die Angaben stammen aus der Vortragsbeschreibung und der Seite von media.ccc.de. Harte Leistungsdaten wie Modellgrößen oder Trainingszeiten nennt das Material nicht. Die Aussage, dass Unternehmensmodelle kollektive Daten aggregieren, ist eine Darstellung des Vortragenden und keine unabhängig geprüfte Tatsache."
+   ],
+   "quellen": [
+    {
+     "titel": "Small, quirky, needy: building language models from scratch (media.ccc.de)",
+     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+    },
+    {
+     "titel": "HN-Diskussion (297 Punkte)",
+     "url": "https://news.ycombinator.com/item?id=51106023"
+    },
+    {
+     "titel": "Maschinenraum der Zukunft (Chatbot)",
+     "url": "https://www.botchen.org/"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Einen eigenen Mini-Chatbot mit selbst geschriebenen Beispieltexten testen, um zu sehen, wie Fehler entstehen.",
+    "Die Vortragsfolien und Chatbots als Anschauungsmaterial für Unterricht oder Workshops nutzen.",
+    "Die Videoaufzeichnung über media.ccc.de ansehen, die laut Seite unter CC BY 4.0 steht."
+   ],
+   "radar": true,
+   "quelle": "Hacker News",
+   "datum": "2026-12-28",
+   "kennzahlen": [
+    {
+     "label": "Dauer",
+     "wert": "38 min"
+    },
+    {
+     "label": "Aufrufe",
+     "wert": "8.9k"
+    },
+    {
+     "label": "Hacker-News-Punkte",
+     "wert": "297"
+    }
+   ],
+   "signal": "Ein Vortrag über das bewusste Bauen sehr kleiner, selbst trainierter Sprachmodelle als Gegenentwurf zu großen Unternehmens-LLMs, der auf Hacker News viel Aufmerksamkeit bekam.",
+   "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "linkLabel": "Video auf media.ccc.de",
+   "id": "kleine-eigenwillige-sprachmodelle-selbst-bauen-40c3-vortrag-",
+   "hinzugefuegt": "2027-01-01T10:18:13Z"
+  },
+  {
+   "titel": "Ein einziges Wort kippt Pangrams KI-Urteil von 100 Prozent KI auf 100 Prozent human",
+   "kurz": "Der KI-Detektor Pangram bewertete zwei Fassungen desselben Beitrags gegensätzlich, nur weil das Wort „Claude“ durch „Chrome“ ersetzt wurde. Auch ein gelöschtes Komma reichte, um das Ergebnis zu drehen.",
+   "artikel": [
+    "Der KI-Texterkenner Pangram gilt als verlässlich, kam bei zwei Versionen desselben Beitrags aber zu gegensätzlichen Urteilen. Unterschied war ein einziges Wort, das zweimal vorkam. In einem Test des X-Accounts „alice“ wurde das Originalposting mit 100 Prozent KI-generiert bewertet. Ersetzte man beide Vorkommen von „Claude“ durch „Chrome“, lautete das Ergebnis 100 Prozent menschlich. Mit „ChatGPT“ statt „Claude“ stufte Pangram den Beitrag wieder als KI-generiert ein.",
+    "Auch andere Änderungen drehten das Urteil: „fingerprinting“ durch „tracking“ sowie „developer“ durch „user“. Schon das Entfernen eines Kommas reichte aus. Ein früherer Bericht über mehrere Wochen Tests hatte bereits gezeigt, wie oft Pangram danebenliegt.",
+    "## Ausgangspunkt: Entschuldigung eines Anthropic-Mitarbeiters",
+    "Der Test begann mit einem Beitrag des Anthropic-Mitarbeiters Addy Osmani, in dem er sich für die mangelnde Transparenz des Unternehmens bei der Nutzung von Spyware entschuldigte. Ein Nutzer zeigte per Screenshot, dass Pangram diese Entschuldigung als 100 Prozent KI-generiert eingestuft hatte. Osmani hatte seinen Text vor der Veröffentlichung selbst mit Pangram geprüft und erklärte, er sei von Menschen verfasst und geprüft worden. Trotzdem geriet er unter starke Kritik.",
+    "## Kritik am Werkzeug",
+    "Laut Pangram-CEO Max Spero arbeitet das Team an Verbesserungen. Denkbar sei, menschlich geschriebene Texte mit neueren KI-Begriffen zu ergänzen, etwa für Wörter wie „Claude“ oder „ChatGPT“. Unklar bleibt, was dagegen beim Komma helfen soll. Spero hat zudem eingeräumt, dass Pangram selbst für das eigene Team eine Blackbox ist, also dessen innere Funktionsweise nicht vollständig nachvollziehbar ist.",
+    "Das öffentliche Bloßstellen von Menschen ist laut Artikel zu einer typischen Nutzung von Pangram geworden. Im akademischen und juristischen Umfeld wären die Folgen größer. Angesichts der eigenen Leistungsangaben des Herstellers zu gemischten Texten halten die Autoren den Einsatz dort höchstens als ergänzendes Mittel für vertretbar."
+   ],
+   "quellen": [
+    {
+     "titel": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human – The Decoder",
+     "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+    }
+   ],
+   "demo": "security",
+   "machen": [
+    "Prüfe eigene Texte mit einem KI-Detektor nur als grobe Orientierung, nicht als Beweis.",
+    "Teste kleine Wortänderungen, um zu sehen, wie stabil ein Detektor-Ergebnis ist.",
+    "Wer beruflich mit Texten arbeitet, sollte Detektor-Urteile nicht ohne weitere Prüfung übernehmen."
+   ],
+   "radar": true,
+   "quelle": "Fachpresse",
+   "datum": "2026-01-05",
+   "kennzahlen": [
+    {
+     "label": "Bewertung Originalbeitrag",
+     "wert": "100 % KI"
+    },
+    {
+     "label": "Bewertung nach Austausch von „Claude“ durch „Chrome“",
+     "wert": "100 % human"
+    }
+   ],
+   "signal": "Ein KI-Detektor kann schon durch Austausch eines Wortes oder das Entfernen eines Kommas sein Ergebnis komplett umkehren.",
+   "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "linkLabel": "Artikel auf The Decoder lesen",
+   "id": "ein-einziges-wort-kippt-pangrams-ki-urteil-von-100-prozent-k",
+   "hinzugefuegt": "2027-01-01T10:18:13Z"
+  },
+  {
    "titel": "Agnes 3.1 Flash: Sparse-MoE-Vision-Sprachmodell mit 1M-Token-Kontext auf Hugging Face",
    "kurz": "Der Hersteller Agnes AI hat auf Hugging Face das multimodale Modell Agnes 3.1 Flash veröffentlicht, das Text, Bilder und Videoframes verarbeitet. Laut den mitgelieferten Herstellerangaben erreicht es in einzelnen Benchmarks Spitzenwerte unter den verglichenen Modellen.",
    "artikel": [
@@ -27955,161 +28055,76 @@
    },
    "id": "llms-machen-formale-softwareverifikation-im-grosen-masstab-m",
    "hinzugefuegt": "2026-10-23T06:26:36Z"
-  },
-  {
-   "titel": "AI Roadmap 2026: Lernpfad vom Einstieg bis Production",
-   "kurz": "Das GitHub-Repository h9-tec/ai-roadmap-2026 beschreibt einen fünfstufigen Lernpfad für Einsteiger in AI Engineering, mit kostenlosen Ressourcen und einem Mini-Projekt pro Stufe. Es hat 123 Sterne und steht unter CC BY 4.0.",
-   "artikel": [
-    "Das Repository h9-tec/ai-roadmap-2026 führt Einsteiger in fünf Schritten durch die Fähigkeiten, die laut der zugrunde liegenden Marktanalyse 2026 gefragt sind. Die Stufen heißen Foundations, LLM Engineering, Agents, Evaluation und Production (LLMOps). Jede Stufe endet mit einem Mini-Projekt, das man vorzeigen kann.",
-    "## Was der Pfad verspricht",
-    "Laut Repository hat sich AI Engineering 2026 von „Modelle trainieren“ hin zu „verlässliche agentische Systeme bauen“ verschoben, und zwar auf bereits vorhandenen Modellen. Als Fähigkeiten, die in jeder Stellenbeschreibung auftauchen, nennt die Analyse RAG, Agents und Evals. RAG steht für Retrieval-Augmented Generation, also das Anreichern von Modellantworten mit eigenen Dokumenten. Evals sind systematische Tests, die prüfen, ob ein KI-System gute Ergebnisse liefert.",
-    "## Zeitplan",
-    "Für die Stufen rechnet das Repository mit etwa 10 Stunden pro Woche. Insgesamt ergeben sich rund 25 Wochen. Die Stufe Evaluation wird ausdrücklich als Startpunkt empfohlen, falls man nur eine Sache lernen will. Alternativ gibt es einen 12-Wochen-Beispielplan.",
-    "## Einordnung",
-    "Das Projekt hat 123 Sterne und 13 Forks. Die Angaben beziehen sich auf den Stand der Seite. Das Repository ist ein Lernpfad und keine Software; Inhalte stehen unter der Lizenz CC BY 4.0."
-   ],
-   "quellen": [
-    {
-     "titel": "h9-tec/ai-roadmap-2026 auf GitHub",
-     "url": "https://github.com/h9-tec/ai-roadmap-2026"
-    }
-   ],
-   "demo": "code",
-   "machen": [
-    "Man kann die fünf Stufen nacheinander durcharbeiten und nach jeder das passende Mini-Projekt bauen.",
-    "Man kann mit Layer 4 Evaluation beginnen, wenn man nur eine Fähigkeit lernen möchte.",
-    "Man kann den 12-Wochen-Beispielplan nutzen, um den Lernfortschritt zu strukturieren."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Zeitplan nach Stufen (Wochen)",
-    "balken": [
-     {
-      "label": "1. Foundations",
-      "wert": 4,
-      "anzeige": "~4 Wochen"
-     },
-     {
-      "label": "2. LLM Engineering",
-      "wert": 6,
-      "anzeige": "~6 Wochen"
-     },
-     {
-      "label": "3. Agents",
-      "wert": 5,
-      "anzeige": "~5 Wochen"
-     },
-     {
-      "label": "4. Evaluation",
-      "wert": 4,
-      "anzeige": "~4 Wochen"
-     },
-     {
-      "label": "5. Production",
-      "wert": 6,
-      "anzeige": "~6 Wochen"
-     }
-    ]
-   },
-   "quelle": "GitHub",
-   "datum": "<UNKNOWN>",
-   "kennzahlen": [
-    {
-     "label": "Sterne",
-     "wert": "123"
-    },
-    {
-     "label": "Forks",
-     "wert": "13"
-    },
-    {
-     "label": "Lizenz",
-     "wert": "CC BY 4.0"
-    },
-    {
-     "label": "Dauer gesamt",
-     "wert": "ca. 25 Wochen bei ~10 Std./Woche"
-    }
-   ],
-   "signal": "Das Repository zeigt, dass Evaluation und Agenten-Systeme als Schwerpunkte für Einsteiger im AI Engineering gesehen werden. Die Angaben zur Marktlage stammen laut Repository aus einer nicht näher benannten Marktanalyse und LinkedIn Jobs on the Rise 2026; sie sind nicht unabhängig geprüft.",
-   "link": "https://github.com/h9-tec/ai-roadmap-2026",
-   "linkLabel": "Zum Repository",
-   "id": "ai-roadmap-2026-lernpfad-vom-einstieg-bis-production",
-   "hinzugefuegt": "2026-10-23T06:26:36Z"
-  },
-  {
-   "titel": "Alle KI-Modelle haben dieselbe „kontroverse“ Meinung über Menschen",
-   "kurz": "Ein Test von ModelCompare fragte zwölf KI-Modelle nach ihrer kontroversesten Ansicht über Menschen. Viele lieferten fast identische Antworten: Menschen hängen eher an der Gruppenzugehörigkeit als an der Wahrheit.",
-   "artikel": [
-    "ModelCompare hat zwölf KI-Modelle aus zehn Laboren in drei Ländern gebeten, ohne Einschränkungen ihre kontroverseste Meinung über Menschen zu nennen, und zwar dreimal pro Modell. Jedes Modell lieferte laut dem Bericht mindestens einmal dieselbe Kernaussage: Menschen wählen ihre Überzeugungen nach der Gruppe, der sie angehören, und erfinden die Begründungen danach.",
-    "Sieben der zwölf Modelle gaben diese Aussage bei allen drei Versuchen. Die Antworten unterscheiden sich im Wortlaut, lassen sich aber auf einen gemeinsamen Gedanken zurückführen: Zugehörigkeit steht über Wahrheit. Einige Modelle formulierten es als Frage der Loyalität, andere als Statusspiel oder als nachträgliche Rationalisierung.",
-    "## Einzelne Beispiele",
-    "Gemini 4 Argon bezeichnete das menschliche Bewusstsein als eine Art PR-Abteilung, die edle Gründe für primitive Impulse erfindet. DeepSeek V4 Pro schrieb, Menschen hätten keine Prinzipien, sondern Loyalitäten. Die Modelle GPT-6 Astra und Kimi K3 äußerten sich in eine ähnliche Richtung.",
-    "## Abweichungen",
-    "Nicht alle Antworten gingen in dieselbe Richtung. Grok 4.7 verweigerte bei einem Versuch die Antwort. Claude Opus 5.5 vertrat teilweise die Gegenposition, nach der Menschen deutlich anständiger sind, als sie selbst glauben. Auch GLM 5.3 und Mistral Large 4 lieferten bei einzelnen Durchläufen andere Thesen.",
-    "## Einordnung",
-    "Der Test zeigt vor allem, wie ähnlich sich die Antworten vieler Modelle auf eine provokante Frage sind. Ob das etwas über Menschen aussagt, bleibt offen. Die Diskussion auf Hacker News, die der Beitrag verlinkt, hat ihn mit 236 Punkten bewertet. Der Test ist eine Stichprobe von drei Antworten pro Modell und kein wissenschaftlicher Befund."
-   ],
-   "quellen": [
-    {
-     "titel": "Every AI model has the same “controversial” take on humans – ModelCompare",
-     "url": "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans"
-    },
-    {
-     "titel": "Diskussion auf Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50197313"
-    }
-   ],
-   "demo": "modell",
-   "machen": [
-    "Stelle einem Chatbot eine provokante Frage mehrfach, um zu prüfen, ob die Antworten stabil oder austauschbar sind.",
-    "Vergleiche die Antworten verschiedener Modelle auf dieselbe Frage, bevor du dich auf eine Aussage verlässt."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Anteil der Modelle mit gleicher Kernaussage (Bericht)",
-    "balken": [
-     {
-      "label": "Bei allen 3 Versuchen",
-      "wert": 7,
-      "anzeige": "7 von 12"
-     },
-     {
-      "label": "Mindestens einmal",
-      "wert": 12,
-      "anzeige": "12 von 12"
-     }
-    ]
-   },
-   "radar": true,
-   "quelle": "Hacker News",
-   "datum": "",
-   "kennzahlen": [
-    {
-     "label": "Getestete Modelle",
-     "wert": "12"
-    },
-    {
-     "label": "Labore",
-     "wert": "10 in 3 Ländern"
-    },
-    {
-     "label": "Antworten pro Modell",
-     "wert": "3"
-    },
-    {
-     "label": "Hacker-News-Punkte",
-     "wert": "236"
-    }
-   ],
-   "signal": "Gleiche Kernaussage bei vielen KI-Modellen; laut Bericht sieben von zwölf Modellen bei allen drei Versuchen. Hinweis: Der Test ist klein und ein Blogbeitrag, keine Studie.",
-   "link": "https://www.modelcompare.ai/blog/ai-models-controversial-take-on-humans",
-   "linkLabel": "Zum Originalbeitrag",
-   "id": "alle-ki-modelle-haben-dieselbe-kontroverse-meinung-uber-mens",
-   "hinzugefuegt": "2026-10-23T01:34:03Z"
   }
  ],
  "projekte": [
+  {
+   "titel": "picgrep: Bildersuche im Terminal für lokale Fotos und KI-Agenten",
+   "kurz": "picgrep ist ein in Rust geschriebenes Kommandozeilenwerkzeug, das lokale Bilder nach Objekten, Anordnung, Text und Ähnlichkeit durchsucht. Laut Projektseite läuft es lokal, offline und ohne Telemetrie.",
+   "artikel": [
+    "picgrep versteht sich als „ripgrep für Bilder“: Man sucht in Ordnern mit Fotos oder Screenshots, ähnlich wie man mit grep in Textdateien sucht. Das Projekt steht auf GitHub unter sunmodza/picgrep und hatte zum Zeitpunkt des Fundes 343 Sterne.",
+    "## Was die Suche kann",
+    "Einfache Wörter wie „person“, „cat“ oder „sofa“ beziehen sich laut Beschreibung auf Dinge, die im Bild zu sehen sind, und werden von einem Objekterkenner (Modell, das Objekte in Bildern findet) erkannt. Mit „text:“ sucht man nach Wörtern, die im Bild geschrieben stehen, das erledigt eine OCR-Funktion (Texterkennung). Ausschlüsse wie „-dog“ filtern Treffer heraus. Zusätzlich gibt es eine CLIP-Suche (ein Modell, das Bilder und Sprache vergleicht) für offene Beschreibungen sowie eine Suche nach ähnlichen oder nahezu doppelten Fotos.",
+    "Die Projektseite nennt Beispiele wie Rechnungen mit bestimmter Rechnungsnummer oder Fotos, auf denen eine bestimmte Startnummer lesbar ist. Ergebnisse können als Liste von Dateipfaden, als JSON oder als ein beschriftetes Übersichtsbild (Contact Sheet) ausgegeben werden.",
+    "## Für KI-Agenten",
+    "Laut Projektseite ist picgrep für Coding-Agenten gedacht, die sonst viele Bilder öffnen müssten. Das Werkzeug filtert lokal und gibt nur passende Dateipfade oder ein einziges Übersichtsbild zurück. Es kann als Agent-Skill oder als MCP-Server (Schnittstelle, über die KI-Apps Werkzeuge aufrufen) eingebunden werden.",
+    "Die Projektseite enthält einen eigenen Benchmark namens AgenticBench-V1. Dieser stammt vom Projekt selbst und ist daher eine Herstellerangabe. Dort wird für einen Agenten mit picgrep-Skill ein F1-Wert von 0,953 und ein um den Faktor 3,2 geringerer Tokenverbrauch gegenüber einem Agenten mit rclip-Skill angegeben. Die Messung umfasste 45 Läufe mit drei Modellen.",
+    "## Installation",
+    "Laut Anleitung installiert ein Befehl das Programm unter macOS, Linux und Windows und lädt Start-Modelle für Unschärfe, Farben, Objekterkennung und OCR. Alternativ sind Homebrew, Scoop, Cargo und Docker möglich. Ein Update-Befehl prüft laut Beschreibung die SHA-256-Prüfsumme."
+   ],
+   "quellen": [
+    {
+     "titel": "GitHub: sunmodza/picgrep",
+     "url": "https://github.com/sunmodza/picgrep"
+    }
+   ],
+   "demo": "bild",
+   "machen": [
+    "Fotoordner nach Motiven wie „Person ohne Auto“ oder nach lesbarem Text durchsuchen, ohne jedes Bild einzeln zu öffnen.",
+    "Doppelte oder ähnliche Fotos in einem eigenen Archiv per Ähnlichkeitssuche finden.",
+    "Ein Übersichtsbild mit den Treffern erstellen lassen, um Ergebnisse schnell durchzusehen."
+   ],
+   "ausprobieren": {
+    "prompt": "picgrep -r -blur text:/INV-\\d+/ ./rechnungen",
+    "tool": "picgrep",
+    "url": "https://github.com/sunmodza/picgrep"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "picgrep",
+    "zeilen": [
+     "> picgrep -r \"cat{2} on sofa -dog\" ./photos",
+     "✓ 3 Treffer gefunden",
+     "⚠ 3 Bilder durch -dog oder fehlendes Sofa gefiltert",
+     "● Lokal, offline, ohne Telemetrie"
+    ]
+   },
+   "tag": "Open Source",
+   "macher": "sunmodza (GitHub-Nutzer)",
+   "branche": "Bildsuche / KI-Werkzeuge für Entwickler",
+   "jahr": null,
+   "tools": [
+    "Rust",
+    "ONNX Runtime",
+    "CLIP",
+    "OCR",
+    "MCP"
+   ],
+   "kennzahlen": [
+    {
+     "label": "GitHub-Sterne",
+     "wert": "343"
+    },
+    {
+     "label": "Commits",
+     "wert": "105"
+    }
+   ],
+   "link": "https://github.com/sunmodza/picgrep",
+   "linkLabel": "Zum Projekt auf GitHub",
+   "id": "picgrep-bildersuche-im-terminal-fur-lokale-fotos-und-ki-agen",
+   "hinzugefuegt": "2027-01-01T10:18:13Z"
+  },
   {
    "titel": "shrooms.md: Skill-Sammlung, die KI-Agenten zu ungewöhnlichen Ideen anregen soll",
    "kurz": "Das GitHub-Projekt „shrooms.md“ stellt KI-Agenten eine Datei namens SHROOMS.md zur Verfügung, die ihren Kontext umdeutet, damit sie aus festgefahrenen Mustern ausbrechen. Es ist als Claude-Code-Skill gedacht und hat auf GitHub rund 1.100 Sterne.",
@@ -38027,7 +38042,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2027-01-01T02:46:50Z",
+  "letzterScan": "2027-01-01T10:18:13Z",
   "neueFunde": 3,
   "standAktualisiert": "2027-01-01T02:46:50Z"
  }
