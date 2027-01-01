@@ -7905,6 +7905,134 @@
  ],
  "radar": [
   {
+   "titel": "RoboITT: Roboter lernen aus fehlgeschlagenen Versuchen",
+   "kurz": "Die Methode RoboITT wiederholt fehlgeschlagene Roboter-Versuche an zwei Stellen, um Fehler zu verhindern und Erholung zu lernen. Auf 50 Simulationsaufgaben steigt die Erfolgsquote eines Modells deutlich.",
+   "artikel": [
+    "Ein fehlgeschlagener Versuch zeigt zwar, wo eine Vision-Language-Action-Strategie (VLA) Probleme hat, liefert aber kein Beispiel für eine bessere Aktion. Genau hier setzt RoboITT an, eine Methode zum Nachtraining (Post-Training) bereits trainierter Modelle.",
+    "## Zwei Eingriffe im Wiederholungslauf",
+    "Der fehlgeschlagene Versuch wird an einem ausgewählten Zustand zurückgesetzt und abgespielt. Ein proaktiver Eingriff soll vor dem ersten sichtbaren Fehler Vorbeugung lehren. Ein reaktiver Eingriff setzt beim Auftreten des Fehlers an und zeigt, wie sich der Roboter erholen kann. In der Simulation liefern eine eingefrorene Strategie oder ein Programm die neuen Aktionen, am echten Roboter übernimmt die Strategie oder ein Mensch.",
+    "## Training und Ergebnisse",
+    "Die wiederholten Aktionen und lokal fehlerhafte Abschnitte werden maskiert, also vom Training ausgeschlossen. Die übrigen Segmente fließen zusammen mit Demonstrationen und früheren Korrekturen ins Training ein. Danach wird der Vorgang mit dem aktualisierten Modell wiederholt.",
+    "Auf 50 Aufgaben des Simulators RoboTwin 2.0 stieg die Erfolgsquote von π0.5 nach zwei Runden im Modus Clean von 70,68 % auf 83,28 % und im Modus Random von 43,74 % auf 57,14 %. Bei fünf Aufgaben am echten Roboter stieg der Durchschnitt von 14 % nach der ersten Runde auf 67 % und nach der zweiten auf 84 %.",
+    "Die Angaben stammen aus dem Paper der Autorengruppe und sind noch nicht unabhängig geprüft. Das Projekt hat eine eigene Projektseite, die Videos der Experimente zeigt."
+   ],
+   "quellen": [
+    {
+     "titel": "Paper-Seite auf Hugging Face",
+     "url": "https://huggingface.co/papers/2612.51119"
+    },
+    {
+     "titel": "RoboITT Projektseite",
+     "url": "https://wozengyi.github.io/RoboITT/"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Wer eigene Roboter-Policies feinabstimmt, kann fehlgeschlagene Testläufe gezielt wiederverwenden, statt sie wegzuwerfen.",
+    "Forschende können die Idee mit eigenen Simulationsaufgaben prüfen, etwa mit RoboTwin 2.0.",
+    "Teams mit Zugang zu echter Hardware können prüfen, ob menschliche Korrekturen Fehler schneller reduzieren."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Erfolgsquote, Simulation Clean (π0.5)",
+    "balken": [
+     {
+      "label": "Ausgangsmodell",
+      "wert": 70.68,
+      "anzeige": "70,68 %"
+     },
+     {
+      "label": "Nach 2 Runden (RoboITT)",
+      "wert": 83.28,
+      "anzeige": "83,28 %"
+     }
+    ]
+   },
+   "datum": "2026-12-31",
+   "quelle": "arXiv",
+   "kennzahlen": [
+    {
+     "label": "Erfolg Simulation Clean",
+     "wert": "70,68 % → 83,28 %"
+    },
+    {
+     "label": "Erfolg Simulation Random",
+     "wert": "43,74 % → 57,14 %"
+    },
+    {
+     "label": "Erfolg echter Roboter (5 Aufgaben)",
+     "wert": "14 % → 67 % (Runde 1) → 84 % (Runde 2)"
+    }
+   ],
+   "signal": "Fehlgeschlagene Roboterversuche werden zur Trainingsquelle, wobei die Autoren Eingriffe vor und nach dem Fehler setzen.",
+   "link": "https://huggingface.co/papers/2612.51119",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "roboitt-roboter-lernen-aus-fehlgeschlagenen-versuchen",
+   "hinzugefuegt": "2027-01-01T23:46:49Z"
+  },
+  {
+   "titel": "Klassische Bildverarbeitung kehrt zurück: LLM entwirft Segmentierungs-Algorithmen",
+   "kurz": "Ein Forschungspapier zeigt ReClassic, ein Verfahren, in dem ein Large Language Model (LLM) Segmentierungsalgorithmen aus klassischen Operatoren zusammensetzt. Laut Autoren erreichen die so entstandenen Algorithmen bei medizinischen Bildern die Leistung mehrerer tiefer neuronaler Netze.",
+   "artikel": [
+    "Tiefe neuronale Netze dominieren die medizinische Bildsegmentierung seit rund einem Jahrzehnt. Ihr Wissen steckt jedoch in Millionen von Parametern, weshalb sich einzelne Entscheidungen schwer nachvollziehen und korrigieren lassen.",
+    "Klassische Operatoren, also feste mathematische Bildverarbeitungsverfahren wie Otsu, Sobel oder Morphologie, machen dieses Wissen dagegen als explizite Formeln sichtbar. Sie wurden bisher verdrängt, weil jede Formel von Hand entworfen werden musste. Die Autoren sehen den Engpass vor allem im langsamen menschlichen Ausprobieren.",
+    "## So arbeitet ReClassic",
+    "Das Verfahren behandelt Segmentierung als Suche nach Algorithmen. Jeder Algorithmus besteht aus drei Stufen: Er extrahiert Belege, bildet Regionen und passt die Grenzen an. Ein LLM erkennt, welche Stufe fehlschlägt, und überarbeitet Operatoren und Formeln. Die Koeffizienten werden dabei numerisch optimiert. Eine Regularisierung unterdrückt Formelterme, die mehr Komplexität als Genauigkeit bringen.",
+    "## Ergebnisse laut Autoren",
+    "Nach Angaben der Autoren erreicht ReClassic bei Ultraschall-, Mikroskopie- und Laparoskopiebildern eine Dice-Übereinstimmung, die mit sieben tiefen Netzen gleichauf liegt oder sie übertrifft. Dice ist ein Maß für die Überlappung zwischen Vorhersage und Referenz. Pro Bild benötigt das Verfahren laut Papier 15 bis 32 Millisekunden auf einem einzelnen CPU-Thread. Mit nur einem bis fünf annotierten Bildern soll es alle sieben Netze auf jedem Datensatz übertreffen.",
+    "Wichtig: Das fertige Verfahren ist reiner Programmcode ohne neuronales Netz und ohne LLM-Aufruf zur Laufzeit. Die Zahlen stammen aus dem Preprint und sind noch nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era (arXiv:2612.50249)",
+     "url": "https://huggingface.co/papers/2612.50249"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Wer medizinische Bildsegmentierung oder Bildverarbeitung betreibt, kann prüfen, ob sich der Ansatz auf eigene Datensätze übertragen lässt.",
+    "Entwickler mit wenig Rechenleistung können erwägen, transparente Algorithmen statt großer Netze einzusetzen, sofern die Ergebnisse standhalten."
+   ],
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Dice-Übereinstimmung (laut Autoren, Ergebnisse noch nicht unabhängig geprüft)",
+    "balken": [
+     {
+      "label": "Sieben tiefe Netze",
+      "wert": 1,
+      "anzeige": "Referenz"
+     },
+     {
+      "label": "ReClassic",
+      "wert": 1,
+      "anzeige": "gleichauf oder besser"
+     }
+    ]
+   },
+   "radar": true,
+   "quelle": "Hugging Face",
+   "datum": "2027-01-01",
+   "kennzahlen": [
+    {
+     "label": "Laufzeit pro Bild",
+     "wert": "15–32 ms auf einem CPU-Thread (Herstellerangabe der Autoren)"
+    },
+    {
+     "label": "Annotierte Bilder fürs Training",
+     "wert": "1–5"
+    },
+    {
+     "label": "Verglichene tiefe Netze",
+     "wert": "7"
+    }
+   ],
+   "signal": "Ein LLM als Algorithmus-Designer könnte klassische Bildverarbeitung wieder konkurrenzfähig machen, wenn sich die Ergebnisse unabhängig bestätigen.",
+   "link": "https://huggingface.co/papers/2612.50249",
+   "linkLabel": "Paper auf Hugging Face lesen",
+   "id": "klassische-bildverarbeitung-kehrt-zuruck-llm-entwirft-segmen",
+   "hinzugefuegt": "2027-01-01T23:46:49Z"
+  },
+  {
    "titel": "DreamOne: Roboter lernen aus selbst erzeugten Videovorstellungen",
    "kurz": "Ein Forschungspapier stellt DreamOne vor, ein Verfahren, bei dem ein Roboter-Modell zur Laufzeit eigene Videos künftiger Abläufe erzeugt, die erfolgreichen auswählt und damit ohne zusätzliche Aktionsdaten nachtrainiert. Laut Autorenangaben verbessert das die Generalisierung auf unbekannte Aufgaben.",
    "artikel": [
@@ -27932,116 +28060,6 @@
    "linkLabel": "Artikel lesen",
    "id": "unabhangiges-audit-findet-lucken-bei-openais-uberwachung-von",
    "hinzugefuegt": "2026-10-23T20:17:27Z"
-  },
-  {
-   "titel": "IQuest-Q1: Agenten-Modell mit 320 Mrd. Parametern für CLI-Systeme",
-   "kurz": "Der Hersteller stellt mit IQuest-Q1 ein sparsames Mixture-of-Experts-Modell für agentische Kommandozeilen-Aufgaben vor. Die Angaben stammen aus dem arXiv-Paper und sind Herstellerangaben.",
-   "artikel": [
-    "Das Paper „IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems“ beschreibt ein Basismodell mit insgesamt 320 Milliarden Parametern, von denen je Durchlauf 15 Milliarden aktiv sind. Die Autoren nennen es ein sparsames Mixture-of-Experts-Modell (MoE): Bei jeder Anfrage rechnet nur ein Teil der Expertennetze mit, was den Rechenaufwand senkt.",
-    "## Drei Trainingsstufen",
-    "Laut Herstellerangabe entstand das Modell in drei Schritten. Zuerst folgt das Vortraining, bei dem mehrere Verfahren kombiniert werden, darunter Stable SplitNorm, Muon und muP. Eine zweistufige Lernreihenfolge erhöht im zweiten Abschnitt den Anteil an Programmierdaten. Danach folgt ein Mittleres Training, das Datenmischung und Formate erweitert und den Kontextbereich schrittweise vergrößert. Im dritten Schritt wird mit mehreren Gerüsten und mehreren Versionen nachtrainiert.",
-    "## Stabilität beim Lernen",
-    "Die Autoren schreiben, dass ein breiter Stabilitätsspielraum zwischen sicheren und optimalen Lernraten erhalten bleibt. Das bedeutet, dass das Training auch dann stabil läuft, wenn die Lernrate nicht exakt getroffen wird.",
-    "## Einordnung",
-    "Das Paper richtet sich an Agenten, die über die Kommandozeile arbeiten. Eigene Benchmark-Ergebnisse im Material sind nicht enthalten, daher lässt sich die Leistung nicht unabhängig bewerten. Auf der Paper-Seite zeigt sich außerdem eine Zahl von 53 Upvotes auf Hugging Face, was nur Community-Interesse anzeigt."
-   ],
-   "quellen": [
-    {
-     "titel": "Paper-Seite auf Hugging Face",
-     "url": "https://huggingface.co/papers/2610.30949"
-    }
-   ],
-   "demo": "modell",
-   "machen": [
-    "Entwickler können das Paper lesen, um zu verstehen, wie ein Agenten-Modell für Kommandozeilen-Aufgaben trainiert wird.",
-    "Wer eigene Agenten baut, kann die beschriebenen Trainingsschritte als Ideenquelle für Datenmischung und Kontexterweiterung nutzen.",
-    "Privatpersonen können den Eintrag beobachten, ob ein nutzbares Modell veröffentlicht wird."
-   ],
-   "vorschau": {
-    "szene": "terminal",
-    "titel": "IQuest-Q1",
-    "zeilen": [
-     "> Modell: 320B gesamt",
-     "✓ Aktiv pro Durchlauf: 15B",
-     "✓ Drei Trainingsstufen beschrieben",
-     "⚠ Keine unabhängigen Benchmarks im Material",
-     "● Status: Paper veröffentlicht"
-    ]
-   },
-   "tag": "Agenten-Modell",
-   "quelle": "arXiv",
-   "datum": "2026-10-23",
-   "kennzahlen": [
-    {
-     "label": "Gesamtparameter",
-     "wert": "320 Mrd."
-    },
-    {
-     "label": "Aktive Parameter",
-     "wert": "15 Mrd."
-    }
-   ],
-   "signal": "Herstellerangabe: Ein sparsames MoE-Modell mit 320 Mrd. Parametern (15 Mrd. aktiv) wird für agentische CLI-Systeme entwickelt, mit Fokus auf Programmierdaten im Training.",
-   "link": "https://huggingface.co/papers/2610.30949",
-   "linkLabel": "Paper ansehen",
-   "id": "iquest-q1-agenten-modell-mit-320-mrd-parametern-fur-cli-syst",
-   "hinzugefuegt": "2026-10-23T20:17:27Z"
-  },
-  {
-   "titel": "Linux-Kernel: Mehrere Sicherheitslücken versehentlich auf öffentlicher Mailingliste veröffentlicht",
-   "kurz": "Trend Micros Zero Day Initiative hat mehrere Schwachstellenberichte für den Linux-Kernel statt an die private Sicherheitsliste an die öffentliche Kernel-Mailingliste (LKML) geschickt. Einige Lücken haben CVSS-Werte bis 9.0 und sind im Mainline-Kernel noch ungepatcht.",
-   "artikel": [
-    "Über Nacht sind mehrere neue Berichte über Schwachstellen im Linux-Kernel auf der öffentlichen Kernel-Mailingliste (LKML) gelandet, obwohl sie für die nicht öffentliche Sicherheitsliste bestimmt waren. Laut Phoronix geschah das offenbar aus Versehen. Greg Kroah-Hartman, der als zweiter Mann im Kernel-Projekt gilt, antwortete auf jede der Meldungen und fragte nach, warum sie auf der öffentlichen Liste eingereicht wurden.",
-    "## Betroffene Lücken",
-    "Die Berichte stammen von Trend Micros Zero Day Initiative (ZDI). Unter den genannten Fällen ist ZDI-CAN-33549, eine Remote-Code-Execution-Lücke in SMB Direct, die auf einem Integer-Underflow beruht und mit CVSS 9.0 bewertet ist. Dafür gibt es bereits einen Patch in einem Git-Zweig für Linux 7.5, der nun vermutlich schneller in den Mainline-Kernel gelangen soll. Auch ZDI-CAN-33774, eine Race Condition in KSMBD, die zur Remote Code Execution führen kann, ist mit 9.0 bewertet.",
-    "Weitere Meldungen betreffen lokale Rechteausweitung. ZDI-CAN-33367 betrifft skb_zerocopy im Netzwerkcode; hier hatten die Entwickler nach Angaben des Artikels eine Meldung aus einer anderen Quelle erhalten, ein Patch soll bald folgen. ZDI-CAN-34068 ist ein Out-of-Bounds-Write im VMware-Grafiktreiber VMWGFX, ZDI-CAN-32005 eine Stack-Buffer-Overflow-Lücke bei Search-Domain-TCP-Abfragen. ZDI-CAN-34076 betrifft eine nicht initialisierte Ressource im NVMET-Code, die Informationen offenlegen kann.",
-    "## Einordnung",
-    "Phoronix weist darauf hin, dass die Meldungen zunehmen und dies im Kontext KI-gestützter Fehlersuche zu sehen sei. Der Artikel selbst liefert keine weiteren Details zur Ursache, und die Lücken waren zum Zeitpunkt der Berichterstattung im Mainline-Kernel noch nicht geschlossen.",
-    "Fachbegriffe kurz erklärt: CVSS ist ein Standard zur Bewertung des Schweregrads einer Schwachstelle auf einer Skala bis 10. Ein Integer-Underflow entsteht, wenn ein Zahlenwert unter seine untere Grenze fällt und dadurch falsch verarbeitet wird. Mit Mainline ist der offizielle Hauptentwicklungszweig des Kernels gemeint, \"-next\"-Zweige sammeln Änderungen für die kommende Version."
-   ],
-   "quellen": [
-    {
-     "titel": "Several Linux Kernel Vulnerabilities Accidentally Posted To Public Kernel Mailing List (Phoronix)",
-     "url": "https://www.phoronix.com/news/LKML-New-Trend-Vulnerabilities"
-    },
-    {
-     "titel": "Diskussion auf Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50193804"
-    }
-   ],
-   "demo": "security",
-   "machen": [
-    "Wer Linux-Systeme betreibt, sollte Kernel-Updates für SMB- und Netzwerkkomponenten zeitnah einspielen, sobald Patches erscheinen.",
-    "Wer den Kernel-Quellcode nutzt, kann die genannten Patch-Zweige beobachten, um Fixes früh zu prüfen."
-   ],
-   "vorschau": {
-    "szene": "terminal",
-    "titel": "LKML – Sicherheitsmeldungen",
-    "zeilen": [
-     "> ZDI-CAN-33549 (SMB Direct)",
-     "⚠ CVSS 9.0 – Patch im Testzweig",
-     "> ZDI-CAN-33774 (KSMBD)",
-     "⚠ CVSS 9.0 – ungepatcht",
-     "● Status: Mainline noch offen"
-    ]
-   },
-   "datum": "2026-10-22",
-   "quelle": "Fachpresse",
-   "kennzahlen": [
-    {
-     "label": "CVSS (ZDI-CAN-33549, SMB Direct)",
-     "wert": "9.0"
-    },
-    {
-     "label": "CVSS (ZDI-CAN-33774, KSMBD)",
-     "wert": "9.0"
-    }
-   ],
-   "signal": "Sicherheitsmeldungen zum Linux-Kernel nehmen zu; mehrere Lücken mit CVSS 9.0 sind noch nicht im Mainline-Kernel geschlossen.",
-   "link": "https://www.phoronix.com/news/LKML-New-Trend-Vulnerabilities",
-   "linkLabel": "Zum Phoronix-Artikel",
-   "id": "linux-kernel-mehrere-sicherheitslucken-versehentlich-auf-off",
-   "hinzugefuegt": "2026-10-23T16:54:32Z"
   }
  ],
  "projekte": [
@@ -38069,7 +38087,7 @@
   }
  ],
  "meta": {
-  "letzterScan": "2027-01-01T18:17:37Z",
+  "letzterScan": "2027-01-01T23:46:49Z",
   "neueFunde": 2,
   "standAktualisiert": "2027-01-01T02:46:50Z"
  }
