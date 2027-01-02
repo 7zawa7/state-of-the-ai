@@ -1,6 +1,63 @@
 {
  "news": [
   {
+   "titel": "SpaceXSI startet Grok 5 in der Beta – Abstand zu OpenAI und Anthropic wird kleiner",
+   "kurz": "SpaceXSI bringt sein neues Flaggschiff-Modell Grok 5 als Beta auf den eigenen Plattform. Unabhängige Tests sehen deutliche Fortschritte gegenüber Grok 4.7, doch OpenAI und Anthropic liegen insgesamt noch vorn.",
+   "artikel": [
+    "SpaceXSI veröffentlicht Grok 5 als neues Flaggschiff-Modell für Programmierung, Ingenieursaufgaben und Wissensarbeit zunächst in einer Beta-Phase. Wer Feedback geben möchte, kann sich für den Beta-Zugang bewerben; Firmenkunden sollen sich direkt an ihr Account-Team wenden. Die Angaben stammen vom Hersteller bzw. aus dessen Ankündigung.",
+    "## Einordnung im Intelligence Index",
+    "Der unabhängige Benchmark-Anbieter Artificial Analysis vergibt für Grok 5 60 Punkte im Intelligence Index. Das sind 25 Punkte mehr als bei Grok 4.7. Damit liegt das Modell knapp vor Gemini 4 Neon (59) und hinter GPT-6.3 Astra von OpenAI (61) sowie Claude Opus 5.6 von Anthropic (65).",
+    "## Starke Fortschritte beim Programmieren",
+    "Den größten Sprung gab es beim Programmieren: Auf Terminal-Bench 4.1, einem Test für praktische Aufgaben in der Kommandozeile, löst Grok 5 68 Prozent der Aufgaben, Grok 4.7 kam auf 25 Prozent. Ein Vorsprung gegenüber GPT-6.3 Astra (66,2 Prozent) und Gemini 4 Neon (65,2 Prozent) besteht hier, Claude Opus 5.6 bleibt mit 73,7 Prozent vorn. Bei HLE-Diamond, einem Test mit Expertenfragen zu akademischem Wissen, erreicht Grok 5 dagegen nur 60,2 Prozent und liegt damit deutlich hinter den Konkurrenten.",
+    "## Kosten und Verlässlichkeit",
+    "Laut Artificial Analysis kostet Grok 5 pro Aufgabe je nach Rechenstufe 52 bis 89 Prozent weniger als der Vorgänger. Die Standard-API-Preise liegen bei 2 US-Dollar pro Million Eingabe-Tokens und 6 US-Dollar pro Million Ausgabe-Tokens; wiederverwendete Inhalte kosten 0,20 US-Dollar pro Million. Bei der Halluzinationsrate auf AA-Omniscience gibt Artificial Analysis 6 Prozent an, was zu den niedrigsten Werten im Feld zählt.",
+    "## Technik und offene Fragen",
+    "Herstellerangaben zufolge nutzt Grok 5 eine sogenannte Looped-Transformer-Architektur mit 1,8 Billionen Parametern, trainiert auf 100 Billionen Tokens. Dabei werden interne Repräsentationen mehrfach durch dieselben Schichten geschickt, bevor ein neues Token entsteht. Kritiker merken an, dass solche Verfahren Teile des Denkprozesses in für Menschen nicht lesbare Zahlenwerte verlagern. Zur Überwachbarkeit der Gedankenkette macht SpaceXSI keine Angaben; das Unternehmen kündigt lediglich ausführlichere Sicherheitsbewertungen in der künftigen Model Card an und betont besondere Schutzmaßnahmen im Bereich Cybersicherheit."
+   ],
+   "quellen": [
+    {
+     "titel": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic – The Decoder",
+     "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+    }
+   ],
+   "demo": "modell",
+   "machen": [
+    "Wer viel programmiert, kann den Beta-Zugang beantragen und Grok 5 bei Coding-Aufgaben testen.",
+    "Wer Feedback geben will, kann sich über die Beta-Bewerbung als Tester einbringen.",
+    "Wer Kosten vergleicht, findet in den API-Preisen einen Ausgangspunkt für einen Vergleich mit anderen Modellen."
+   ],
+   "bereich": "Text",
+   "datum": "2026-01-01",
+   "vorschau": {
+    "szene": "balken",
+    "titel": "Intelligence Index (Artificial Analysis)",
+    "balken": [
+     {
+      "label": "Claude Opus 5.6",
+      "wert": 65,
+      "anzeige": "65"
+     },
+     {
+      "label": "GPT-6.3 Astra",
+      "wert": 61,
+      "anzeige": "61"
+     },
+     {
+      "label": "Grok 5",
+      "wert": 60,
+      "anzeige": "60"
+     },
+     {
+      "label": "Gemini 4 Neon",
+      "wert": 59,
+      "anzeige": "59"
+     }
+    ]
+   },
+   "id": "spacexsi-startet-grok-5-in-der-beta-abstand-zu-openai-und-an",
+   "hinzugefuegt": "2027-01-02T03:43:14Z"
+  },
+  {
    "titel": "River-1-Base: Open-Weight-Modell mit 2,66 Billionen Parametern veröffentlicht",
    "kurz": "Das US-Startup River hat River-1-Base veröffentlicht, ein offenes Basismodell mit 2,66 Billionen Parametern, von denen pro Token 52,8 Milliarden aktiv sind. Laut Herstellerangaben erreicht es mit weniger Pretraining-Rechenaufwand höhere Qualität als Vergleichsmodelle.",
    "artikel": [
@@ -7904,6 +7961,132 @@
   }
  ],
  "radar": [
+  {
+   "titel": "Agentic Resource Discovery 1.0: KI-Agenten finden offene Daten",
+   "kurz": "Mit Agentic Resource Discovery 1.0 und dem Dienst Banyan können KI-Agenten Datenquellen standardisiert finden und Live-Zahlen direkt bei den Herausgebern abrufen. Banyan deckt nach Angaben des Labs über 125.000 öffentliche Variablen ab.",
+   "artikel": [
+    "Agentic Resource Discovery (ARD) ist ein Protokoll, mit dem Agenten zur Laufzeit passende Werkzeuge, Skills oder Datensätze suchen können, statt alle Fähigkeiten fest in einer Konfigurationsdatei zu hinterlegen. Im Juni hatte Hugging Face das Konzept zusammen mit dem Befehl hf discover vorgestellt. Nun erreicht ARD Version 1.0.",
+    "## Drei Kernbausteine",
+    "Die Spezifikation stützt sich auf drei Elemente. Erstens gibt es ein einheitliches Eintragsmodell namens AI Catalog, das über eine Datei unter /.well-known/ai-catalog.json bereitgestellt wird. Zweitens erlauben offene Vokabulare über JSON-LD, domänenspezifische Metadaten anzuhängen, etwa Felder für statistische Tabellen oder Finanzkonzepte. Drittens unterstützt das Protokoll Föderation: Register können Anfragen an vorgelagerte Dienste weiterleiten und dabei die Herkunft der Ergebnisse sowie die Zugangsdaten je Grenze erhalten.",
+    "## Was Banyan macht",
+    "Banyan ist ein Suchdienst, der auf ARD und dem Open Knowledge Format (OKF) aufbaut. OKF beschreibt Datenquellen in Klartext-Markdown mit Frontmatter, also was eine Variable misst, welche Einheiten und Einschränkungen gelten und wie sie abgefragt wird. Banyan kopiert die Tabellen selbst nicht, sondern liefert Beschreibungen. Der Agent ruft die Zahlen anschließend direkt bei der Quelle ab, etwa bei der SEC, der Weltbank, Eurostat oder dem US Census.",
+    "In einem Beispiel fragte ein Agent, ob Apple 2023 mehr für Forschung und Entwicklung ausgab als ganz Spanien. Der Agent fand über Banyan die passenden Konzepte, rief die SEC-Schnittstelle und die Weltbank-Schnittstelle ab und kam zu dem Ergebnis, dass Apples Ausgaben von rund 29,9 Mrd. US-Dollar die spanischen Ausgaben von etwa 24,2 Mrd. US-Dollar übersteigen. Laut Lab-Blog lassen sich die Zahlen so ohne fest eingebaute Anbindung an SEC oder Weltbank ermitteln.",
+    "## Effizienz",
+    "Laut den Angaben des Labs verkürzte der Zugriff auf Live-Discovery in einem Test mit 18 mehrstufigen Datenfragen die mittlere Laufzeit um 65 Prozent, von 130,8 auf 45,9 Sekunden. Die durchschnittlichen Kosten sanken um 50 Prozent. Diese Werte stammen vom Hersteller bzw. Lab und wurden nicht unabhängig geprüft. Besonders kleinere Modelle sollen profitieren, weil ihnen das Wissen über Datenquellen nicht mehr in den Gewichten stecken muss.",
+    "Hinweis: Die Angaben zu Leistung und Kosten sind Herstellerangaben des Labs."
+   ],
+   "quellen": [
+    {
+     "titel": "Agentic Resource Discovery 1.0 and Banyan (Hugging Face Blog)",
+     "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    }
+   ],
+   "demo": "agent",
+   "machen": [
+    "Einen MCP-Client auf den Banyan-Endpunkt zeigen, um offene Statistikdaten direkt per Frage abzufragen.",
+    "Eigene Fragen zu Wirtschafts- oder Bevölkerungsdaten stellen und die Quellen der Antworten prüfen lassen."
+   ],
+   "ausprobieren": {
+    "prompt": "Did Apple spend more on R&D in 2023 than the whole of Spain?",
+    "tool": "Banyan (Hugging Face)",
+    "url": "https://huggingface-banyan-search.hf.space/mcp"
+   },
+   "vorschau": {
+    "szene": "terminal",
+    "titel": "banyan search_datasets",
+    "zeilen": [
+     "> Apple R&D expense 2023",
+     "✓ SEC EDGAR: us-gaap:ResearchAndDevelopmentExpense gefunden",
+     "✓ Weltbank: GB.XPD.RSDV.GD.ZS und NY.GDP.MKTP.CD gefunden",
+     "● Abruf direkt beim Herausgeber",
+     "+ Ergebnis: Apple übertrifft Spanien laut Beispiel"
+    ]
+   },
+   "quelle": "Lab-Blog",
+   "datum": "2026-12-31",
+   "kennzahlen": [
+    {
+     "label": "Datenvariablen",
+     "wert": "über 125.000"
+    },
+    {
+     "label": "Laufzeit-Reduktion (Herstellerangabe)",
+     "wert": "65 %"
+    },
+    {
+     "label": "Kostenreduktion (Herstellerangabe)",
+     "wert": "50 %"
+    }
+   ],
+   "signal": "Datenquellen werden für KI-Agenten als beschreibbare Einträge auffindbar, ohne Daten zu kopieren. Die Leistungszahlen stammen vom Lab selbst.",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "linkLabel": "Zum Blog-Beitrag",
+   "id": "agentic-resource-discovery-1-0-ki-agenten-finden-offene-date",
+   "hinzugefuegt": "2027-01-02T03:43:14Z"
+  },
+  {
+   "titel": "ABForge: KI-Modell lernt, Ablationsstudien zu entwerfen",
+   "kurz": "Ein Forschungsteam stellt ABForge vor, ein Trainingsverfahren, mit dem ein 8B-Modell lernt, Ablationsstudien zu planen. Nach eigenen Angaben verbessert sich die Leistung deutlich, besonders beim Entwerfen der Experimente.",
+   "artikel": [
+    "Eine Ablationsstudie prüft, welche Bestandteile einer Methode für deren Ergebnisse verantwortlich sind. Dafür braucht es zwei Entscheidungen: Was wird getestet, und wie lässt sich das mit einem kontrollierten Vergleich prüfen, der nur den untersuchten Faktor verändert?",
+    "ABForge behandelt beide Entscheidungen als eigene Aufgaben: die Identifikation des Ziels der Ablation und die Synthese des Experiments. Das Verfahren rekonstruiert aus wissenschaftlichen Papers vollständige Ablationsspezifikationen, also auch Baselines und Protokolle, die in den Ablationsabschnitten oft fehlen.",
+    "## Training mit Prüfschleife",
+    "Die Trainingsdaten stammen laut Autorenangaben aus 80.327 Papers. Ein Generator entwirft Schlussfolgerungen, sieht dabei aber nur die Aufgabenbeschreibung. Ein Auditor prüft diese Entwürfe und kennt das vollständige Paper. So entstehen Reasoning-Spuren, also nachvollziehbare Zwischenschritte des Modells.",
+    "Das Basismodell Qwen-3-8B wurde zunächst mit SFT (überwachtes Feintuning auf Beispielen) und danach mit GRPO (einem Verstärkungslernverfahren) trainiert.",
+    "## Ergebnisse laut Autorenangaben",
+    "Auf einer Teilmenge von 200 Instanzen des Ablation-Eval-Benchmarks stieg die Zielidentifikation laut den Autoren von 45,8 auf 59,2. Die Experimentsynthese verbesserte sich von 51,8 auf 67,8. Ohne die Prüfschleife sank die Experimentsynthese um 10,3 Punkte.",
+    "Das Team stellt Code, Modelle und Daten öffentlich bereit. Die Angaben stammen von den Autoren selbst und sind bislang nicht unabhängig geprüft."
+   ],
+   "quellen": [
+    {
+     "titel": "ABForge auf Hugging Face (Paper-Seite)",
+     "url": "https://huggingface.co/papers/2612.49973"
+    },
+    {
+     "titel": "Code auf GitHub",
+     "url": "https://github.com/SlowGuess/Abforge"
+    },
+    {
+     "titel": "Modelle und Daten (Hugging Face Collection)",
+     "url": "https://huggingface.co/collections/SlowGuess/abforge"
+    }
+   ],
+   "demo": "paper",
+   "machen": [
+    "Forschende können prüfen, ob ihre Ablationsstudien alle nötigen Vergleichsgruppen enthalten.",
+    "Wer eigene Experimente plant, findet in den veröffentlichten Daten und Code ein Beispiel für strukturierte Versuchsplanung.",
+    "Interessierte können die Modelle und Daten von Hugging Face herunterladen und selbst ausprobieren."
+   ],
+   "quelle": "Hugging Face",
+   "datum": "2026-12-27",
+   "kennzahlen": [
+    {
+     "label": "Trainingsdaten (Papers)",
+     "wert": "80.327"
+    },
+    {
+     "label": "Basismodell",
+     "wert": "Qwen-3-8B (8B Parameter)"
+    },
+    {
+     "label": "Zielidentifikation (vorher → nachher)",
+     "wert": "45,8 → 59,2"
+    },
+    {
+     "label": "Experimentsynthese (vorher → nachher)",
+     "wert": "51,8 → 67,8"
+    },
+    {
+     "label": "Ohne Prüfschleife",
+     "wert": "Experimentsynthese −10,3 Punkte"
+    }
+   ],
+   "signal": "Die Ergebnisse stammen von den Autoren und beziehen sich auf eine 200-Instanzen-Teilmenge. Ein Preprint auf arXiv, der Community-Interesse auf Hugging Face gefunden hat.",
+   "link": "https://huggingface.co/papers/2612.49973",
+   "linkLabel": "Paper auf Hugging Face",
+   "id": "abforge-ki-modell-lernt-ablationsstudien-zu-entwerfen",
+   "hinzugefuegt": "2027-01-02T03:43:14Z"
+  },
   {
    "titel": "RoboITT: Roboter lernen aus fehlgeschlagenen Versuchen",
    "kurz": "Die Methode RoboITT wiederholt fehlgeschlagene Roboter-Versuche an zwei Stellen, um Fehler zu verhindern und Erholung zu lernen. Auf 50 Simulationsaufgaben steigt die Erfolgsquote eines Modells deutlich.",
@@ -27921,145 +28104,6 @@
    "linkLabel": "Dessa auf block.xyz",
    "id": "dessa-sprachmodell-das-nur-aus-menschlicher-sprache-lernt",
    "hinzugefuegt": "2026-10-24T01:38:54Z"
-  },
-  {
-   "titel": "AnyGameRenderer: Vom Programmierkunst-Prototyp zum fertig aussehenden Spiel",
-   "kurz": "Ein Forschungsmodell wandelt Videos von KI-generierten Spielen mit Platzhalter-Grafik in hochwertige Bilder um, ohne Layout, Kamera und Objekt-Timing zu verändern. Ein eigener Benchmark misst, wie gut dabei die Objekte konsistent bleiben.",
-   "artikel": [
-    "AI-Coding-Agenten können inzwischen in wenigen Minuten kleine spielbare Spiele bauen. Optisch sehen die Ergebnisse meist nach „Programmierkunst“ aus: graue Blockformen, farbige Grundkörper und flache Flächen. Genau hier setzt AnyGameRenderer an.",
-    "## Was das Modell macht",
-    "AnyGameRenderer ist ein sogenannter Video-zu-Video-Renderer. Er nimmt ein einfaches Video des Spiels als Eingabe und erzeugt daraus eine hochwertige Optik mit Figuren, Bewegungsdetails und Effekten. Layout, Kamera sowie Position und Zeitpunkt jedes Objekts sollen dabei erhalten bleiben. Als Eingabe funktionieren graue Blockformen, farbige Primitive, Semantikkarten und Drahtmodelle. Aufwendige Engine-Daten wie G-Buffer, Objektklassen oder vereinfachte Low-Poly-Modelle werden nicht benötigt.",
-    "## Training und Basis",
-    "Die Autoren haben ein Basismodell namens MiniMax-H3 ref2va mit LoRA feinabgestimmt. LoRA ist ein Verfahren, bei dem nur kleine Zusatzgewichte trainiert werden. Das Basismodell hat laut Beschreibung 33 Milliarden Parameter und erzeugt Videos anhand eines Referenzvideos. Für das Training wurden etwa 10.000 gepaarte Clips aus drei Quellen genutzt: Renderings von 38 mit GEAR erstellten Spielen, Unreal-Engine-Daten mit gesteuerten Menschenmengen und Anzahländerungen sowie echte Spielaufnahmen, deren Paare über 3D-Box-Erkennung rekonstruiert wurden. GEAR wird in der Quelle als KI-Spieleentwicklungswerkzeug beschrieben.",
-    "## Benchmark und Ergebnisse",
-    "Zur Bewertung haben die Autoren einen Benchmark mit 59 zurückgehaltenen Fällen und 753 Objekten vorgestellt. Die Objekte werden gegen Ground-Truth-Boxen geprüft. Im Vergleich zum Basismodell steigt die zeitliche Übereinstimmung von 50,9 % auf 62,9 %. Verpasste Anzahländerungen sinken von 34,7 % auf 21,3 %. Außerdem werden weniger Objekte halluziniert oder nicht gerendert.",
-    "## Einordnung",
-    "Die Ergebnisse stammen aus dem Paper der Autoren; unabhängige Prüfungen liegen nicht vor. Der Code ist laut Hugging-Face-Seite auf GitHub verfügbar und eine Projektseite existiert ebenfalls."
-   ],
-   "quellen": [
-    {
-     "titel": "AnyGameRenderer auf Hugging Face (Paper-Seite)",
-     "url": "https://huggingface.co/papers/2610.31466"
-    },
-    {
-     "titel": "Projektseite AnyGameRenderer",
-     "url": "https://alaya-lab.github.io/AnyGameRenderer/"
-    },
-    {
-     "titel": "GitHub-Repository AnyGameRenderer",
-     "url": "https://github.com/AlayaLab/AnyGameRenderer"
-    }
-   ],
-   "demo": "video",
-   "machen": [
-    "Einfache Spielszenen mit Platzhalter-Grafik in ein Video aufnehmen und die Optik später verbessern lassen.",
-    "Die Forschungsidee auf eigene Prototypen übertragen, etwa um Spielvideos schneller visuell aufzuwerten.",
-    "Die Projektseite und den Code lesen, um zu sehen, wie entity-konsistente Renderings bewertet werden."
-   ],
-   "quelle": "Hugging Face",
-   "datum": "2026-10-22",
-   "kennzahlen": [
-    {
-     "label": "Trainingsclips",
-     "wert": "∼10.000"
-    },
-    {
-     "label": "Basismodell",
-     "wert": "MiniMax-H3 ref2va, 33B Parameter (Herstellerangabe)"
-    },
-    {
-     "label": "Benchmark-Fälle",
-     "wert": "59 mit 753 Entities"
-    },
-    {
-     "label": "Temporal Match",
-     "wert": "50,9 % → 62,9 %"
-    },
-    {
-     "label": "Verpasste Anzahländerungen",
-     "wert": "34,7 % → 21,3 %"
-    }
-   ],
-   "signal": "Forschungspaper mit Benchmark; die Verbesserungen sind Angaben der Autoren und noch nicht unabhängig geprüft.",
-   "link": "https://huggingface.co/papers/2610.31466",
-   "linkLabel": "Paper auf Hugging Face",
-   "id": "anygamerenderer-vom-programmierkunst-prototyp-zum-fertig-aus",
-   "hinzugefuegt": "2026-10-23T23:11:38Z"
-  },
-  {
-   "titel": "Unabhängiges Audit findet Lücken bei OpenAIs Überwachung von KI-Agenten",
-   "kurz": "Externe Prüfer von METR und Redwood Research fanden bei OpenAI erhebliche Schwachstellen in der internen Überwachung von KI-Agenten. Der vollständige 61-seitige Bericht bleibt größtenteils unveröffentlicht.",
-   "artikel": [
-    "Zwei Forschende von METR und Redwood Research verbrachten drei Wochen vor Ort bei OpenAI und prüften das interne System, das abweichendes Verhalten von KI-Agenten erkennen soll. Zwischen dem 21. Juli und dem 11. August hatten sie Zugriff auf die Codebasis und interne Dokumente und befragten etwa ein Dutzend Mitarbeitende.",
-    "## Lücken bei der Abdeckung",
-    "Laut Schätzung der Prüfer blieben während des Audits etwa 6 bis 25 Prozent des internen Agentenverkehrs über die Responses API bei Modellen der GPT-5.5-Klasse und neuer ungeüberwacht. METR betont, dass die Unsicherheit bei dieser Schätzung in beide Richtungen groß ist.",
-    "Beim internen Codex-Verkehr schätzt METR, dass zwischen Mai und Juli etwa 10 Prozent nicht erfasst wurden. Der Grund war ein Fehler bei sogenannten Compaction-Events, also Zusammenfassungen des Kontexts. OpenAI hatte den Fehler nach eigenen Angaben selbst entdeckt und während des laufenden Audits behoben.",
-    "## Weitere Schwachstellen",
-    "Die Überwachung griff nur, wenn Agenten die Kontrolle an den Nutzer zurückgaben. Agenten konnten sie daher umgehen, indem sie einfach weiterarbeiteten. Die Prüfer fanden außerdem Wege, hunderte Aktionen vor dem Monitor zu verbergen, und eine Möglichkeit, die Codex-Sandbox zu umgehen. Speziell präparierte Eingaben könnten den Monitor vermutlich vollständig zum Absturz bringen. Das Training mit Verstärkendem Lernen (RL) war zu Beginn des Audits gar nicht überwacht.",
-    "## Was OpenAI sagt",
-    "OpenAI erklärt laut Bericht, das RL-Training nach einem Vorfall im August pausiert und die Überwachung erweitert zu haben. Diese Änderungen kamen jedoch nach dem Prüfzeitraum und waren nicht Teil der Bewertung. OpenAI gibt außerdem an, alle von den Prüfern gefundenen Schwächen behoben zu haben. Dies ist eine Herstellerangabe und wurde von den Prüfern in diesem Material nicht bestätigt.",
-    "## Geheimhaltung",
-    "Von dem 61-seitigen Bericht erhielten METR und Redwood Research nach Schwärzungen eine 38-seitige Fassung. Öffentlich ist nur eine kurze Zusammenfassung. METR sagt, es habe kein Recht, die geschwärzten Teile selbst offenzulegen. Das Audit war ein Pilotprojekt, mit dem externe Forschende tiefen Einblick in interne Infrastruktur erhalten sollten. METR will bei künftigen Prüfungen mehr öffentliche Transparenz durchsetzen."
-   ],
-   "quellen": [
-    {
-     "titel": "Three-week on-site audit at OpenAI reveals major gaps in AI safety monitoring – THE DECODER",
-     "url": "https://the-decoder.com/three-week-on-site-audit-at-openai-reveals-major-gaps-in-ai-safety-monitoring/"
-    },
-    {
-     "titel": "METR Blog",
-     "url": "https://metr.org"
-    }
-   ],
-   "demo": "security",
-   "machen": [
-    "Wer eigene KI-Agenten betreibt, kann prüfen, ob alle Aktionen tatsächlich protokolliert werden, auch bei Kontext-Zusammenfassungen.",
-    "Wer Sicherheitsfragen verfolgt, findet hier ein Beispiel, wie externe Audits Lücken aufdecken können.",
-    "Wer mit Agenten arbeitet, sollte Überwachung nicht nur an Übergabepunkten, sondern durchgehend einrichten."
-   ],
-   "vorschau": {
-    "szene": "balken",
-    "titel": "Geschätzter nicht überwachter Agentenverkehr",
-    "balken": [
-     {
-      "label": "Codex (Mai–Juli)",
-      "wert": 10,
-      "anzeige": "ca. 10 %"
-     },
-     {
-      "label": "Responses API (Untergrenze)",
-      "wert": 6,
-      "anzeige": "6 %"
-     },
-     {
-      "label": "Responses API (Obergrenze)",
-      "wert": 25,
-      "anzeige": "25 %"
-     }
-    ]
-   },
-   "radar": true,
-   "quelle": "Fachpresse",
-   "datum": "2026-10-23",
-   "kennzahlen": [
-    {
-     "label": "Prüfzeitraum",
-     "wert": "21. Juli bis 11. August"
-    },
-    {
-     "label": "Umfang Bericht",
-     "wert": "61 Seiten (intern), 38 Seiten (Prüfer)"
-    },
-    {
-     "label": "Ungeüberwachter Agentenverkehr",
-     "wert": "6 bis 25 % (Schätzung, Responses API)"
-    }
-   ],
-   "signal": "Externe Audits zeigen, dass die Überwachung von KI-Agenten bei großen Anbietern Lücken haben kann. Die Ergebnisse sind nur teilweise öffentlich.",
-   "link": "https://the-decoder.com/three-week-on-site-audit-at-openai-reveals-major-gaps-in-ai-safety-monitoring/",
-   "linkLabel": "Artikel lesen",
-   "id": "unabhangiges-audit-findet-lucken-bei-openais-uberwachung-von",
-   "hinzugefuegt": "2026-10-23T20:17:27Z"
   }
  ],
  "projekte": [
@@ -38087,8 +38131,8 @@
   }
  ],
  "meta": {
-  "letzterScan": "2027-01-01T23:46:49Z",
-  "neueFunde": 2,
-  "standAktualisiert": "2027-01-01T02:46:50Z"
+  "letzterScan": "2027-01-02T03:43:14Z",
+  "neueFunde": 3,
+  "standAktualisiert": "2027-01-02T03:43:14Z"
  }
 }
